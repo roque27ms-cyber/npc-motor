@@ -22,12 +22,16 @@ def _post(cuerpo):
 
 
 def leer():
-    r = requests.get(URL, params={"clave": CLAVE}, timeout=60)
+    r = requests.get(URL, params={"clave": CLAVE, "api": "1"}, timeout=60)
     r.raise_for_status()
     j = r.json()
     if j.get("error"):
         raise RuntimeError(f"bandeja: {j['error']}")
-    return j["filas"]
+    filas = j["filas"]
+    for f in filas:
+        for k in ("producir", "estado", "aprobada", "web", "ig_hora", "ig_estado", "puntaje", "categoria", "articulo"):
+            f[k] = str(f.get(k, f.get("publicar", "") if k == "producir" else "") or "")
+    return filas
 
 
 def agregar(filas):

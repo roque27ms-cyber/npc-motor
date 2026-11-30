@@ -108,3 +108,13 @@ def crear_entrada(nota, media_id=None):
     r.raise_for_status()
     p = r.json()
     return p["id"], p.get("link"), f"{SITIO}/wp-admin/post.php?post={p['id']}&action=edit"
+
+
+def publicar(post_id):
+    """Pasa un borrador a publicado (con la fecha de ahora) y devuelve su enlace."""
+    r = requests.post(f"{SITIO}/wp-json/wp/v2/posts/{post_id}", json={"status": "publish", "date": None},
+                      headers=_auth(), timeout=60)
+    if r.status_code >= 400:  # algunas versiones no aceptan date=None
+        r = requests.post(f"{SITIO}/wp-json/wp/v2/posts/{post_id}", json={"status": "publish"}, headers=_auth(), timeout=60)
+    r.raise_for_status()
+    return r.json().get("link")

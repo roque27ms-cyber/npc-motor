@@ -29,7 +29,7 @@ RD = ZoneInfo("America/Santo_Domingo")
 ESTADO = os.path.join(os.path.dirname(__file__), "..", "estado")
 MAX_NUEVAS = int(os.environ.get("NPC_MAX_NUEVAS", "8"))     # candidatas nuevas por corrida
 UMBRAL = float(os.environ.get("NPC_UMBRAL", "8"))           # puntaje mínimo para ir a la bandeja
-MAX_PRODUCIR = int(os.environ.get("NPC_MAX_PRODUCIR", "4"))  # notas aprobadas que se redactan por corrida
+MAX_PRODUCIR = int(os.environ.get("NPC_MAX_PRODUCIR", "6"))  # notas aprobadas que se redactan por corrida
 
 
 def cargar(nombre, defecto):
@@ -93,8 +93,53 @@ def nuevas_candidatas(ahora, salud_log):
 
 
 def fila(c):
+    foto = next((f["imagen"] for f in c["fuentes"] if captar.imagen_valida(f.get("imagen"))), "")
     return [c["id"], datetime.fromisoformat(c["creada"]).astimezone(RD).strftime("%Y-%m-%d %H:%M"),
-            c["puntaje"], c["titular"], c["motivo"], len(c["fuentes"]), c["fuentes"][0]["link"]]
+            c["puntaje"], c["titular"], c["motivo"], len(c["fuentes"]), c["fuentes"][0]["link"],
+            "", "", "", "", "", foto, "", "", "", "", "", "", ""]
+
+
+# ---------------- cola de Instagram: 10 al día en 3 bloques (3 mañana, 4 tarde, 3 noche) ----------------
+HORAS_IG = os.environ.get("NPC_HORAS_IG", "08:00,09:00,10:00,12:30,13:30,15:00,16:30,19:30,20:30,21:30").split(",")
+
+
+def hora_instagram(ocupadas, desde):
+    """Primer horario libre del plan diario a partir de `desde` (hora RD). ocupadas: set de 'AAAA-MM-DD HH:MM'."""
+    dia = desde.date()
+    for _ in range(30):
+        for h in HORAS_IG:
+            hh, mm = map(int, h.split(":"))
+            t = datetime(dia.year, dia.month, dia.day, hh, mm, tzinfo=RD)
+            clave = t.strftime("%Y-%m-%d %H:%M")
+            if t >= desde and clave not in ocupadas:
+                return clave
+        dia += timedelta(days=1)
+    return None
+
+
+def publicar_aprobadas(filas, ahora):
+    """Publica en la web lo que se aprobó en la Mesa y le asigna su hora de Instagram (más importante primero)."""
+    ocupadas = {f["ig_hora"] for f in filas if f.get("ig_hora")}
+    pendientes = [f for f in filas if f.get("aprobada", "").lower().startswith("s") and not f.get("web", "").startswith("http")]
+    pendientes.sort(key=lambda f: -float(f.get("puntaje") or 0))
+    hechas = 0
+    for f in pendientes:
+        m = re.search(r"post=(\d+)", f.get("articulo", ""))
+        if not m:
+            bandeja.actualizar(f["id"], {"Estado": "Aprobada, pero no encuentro el borrador en WordPress"})
+            continue
+        try:
+            link = wordpress.publicar(int(m.group(1)))
+        except Exception as e:
+            bandeja.actualizar(f["id"], {"Estado": f"Error al publicar en la web: {str(e)[:150]}"})
+            continue
+        hora = hora_instagram(ocupadas, (ahora + timedelta(minutes=20)).astimezone(RD))
+        ocupadas.add(hora)
+        bandeja.actualizar(f["id"], {"Web": link, "Instagram (hora)": hora, "Instagram (estado)": "Programada",
+                                     "Estado": "Publicada en la web"})
+        print(f"{f['id']}: publicada {link} · Instagram {hora}")
+        hechas += 1
+    return hechas
 
 
 def producir(c):
@@ -117,7 +162,7 @@ def producir(c):
     else:
         img_url = "Sin foto en las fuentes"
     texto_ig = nota["caption"].strip() + "\n\n" + " ".join(nota["hashtags"])
-    campos = {"Imagen": img_url, "Texto para Instagram": texto_ig}
+    campos = {"Imagen": img_url, "Texto para Instagram": texto_ig, "Categoría": nota["etiqueta"]}
     if not wordpress.disponible():
         campos["Estado"] = "Redactada (falta clave de WordPress)"
         return campos
@@ -136,47 +181,59 @@ def producir(c):
     return campos
 
 
+def toca_captar(ahora):
+    ultima = cargar("ultima_captura.json", {}).get("t")
+    if os.environ.get("NPC_FORZAR_CAPTURA") or not ultima:
+        return True
+    return ahora - datetime.fromisoformat(ultima) >= timedelta(minutes=50)
+
+
+def producir_fila(f, previas, salud):
+    c = previas.get(f["id"])
+    if not c:
+        bandeja.actualizar(f["id"], {"Estado": "No encuentro sus fuentes (más de 14 días)"})
+        return
+    bandeja.actualizar(f["id"], {"Estado": "Redactando…"})
+    t0 = datetime.now(UTC)
+    try:
+        campos = producir(c)
+    except Exception as e:
+        traceback.print_exc()
+        campos = {"Estado": f"Error: {str(e)[:200]}"}
+        salud["errores"].append(f"{f['id']}: {e}")
+    print(f"{f['id']}: {campos.get('Estado')} ({(datetime.now(UTC) - t0).seconds // 60} min)")
+    bandeja.actualizar(f["id"], campos)
+
+
 def main():
     ahora = datetime.now(UTC)
     salud = {"corrida": ahora.astimezone(RD).strftime("%Y-%m-%d %H:%M"), "errores": []}
-    nuevas, salud_fuentes = nuevas_candidatas(ahora, salud)
-    salud["nuevas"] = len(nuevas)
-    for c in nuevas:
-        print(f"{c['puntaje']:>5}  {c['titular']}  [{c['motivo']}]")
-
     if not bandeja.disponible():
-        print("Sin bandeja configurada: las candidatas quedan en estado/candidatas.json")
-        guardar("salud.json", salud)
+        print("Sin bandeja configurada")
         return
-    try:
-        if nuevas:
-            salud["agregadas"] = bandeja.agregar([fila(c) for c in reversed(nuevas)])
-        caidas = [[s["fuente"], s["tipo"], s["error"], salud["corrida"]] for s in salud_fuentes if not s["ok"]]
-        bandeja.salud(caidas)
-        filas = bandeja.leer()
-    except Exception as e:
-        salud["errores"].append(f"bandeja: {e}")
-        guardar("salud.json", salud)
-        raise
-    previas = cargar("candidatas.json", {})
-    aprobadas = [f for f in filas if f["publicar"].lower().startswith("s") and not f["estado"]]
-    producidas = 0
-    for f in aprobadas[:MAX_PRODUCIR]:
-        c = previas.get(f["id"])
-        if not c:
-            bandeja.actualizar(f["id"], {"Estado": "No encuentro sus fuentes (más de 14 días)"})
-            continue
-        bandeja.actualizar(f["id"], {"Estado": "Redactando…"})
+    if toca_captar(ahora):
+        nuevas, salud_fuentes = nuevas_candidatas(ahora, salud)
+        salud["nuevas"] = len(nuevas)
+        for c in nuevas:
+            print(f"{c['puntaje']:>5}  {c['titular']}  [{c['motivo']}]")
         try:
-            campos = producir(c)
+            if nuevas:
+                salud["agregadas"] = bandeja.agregar([fila(c) for c in reversed(nuevas)])
+            caidas = [[s["fuente"], s["tipo"], s["error"], salud["corrida"]] for s in salud_fuentes if not s["ok"]]
+            bandeja.salud(caidas)
         except Exception as e:
-            traceback.print_exc()
-            campos = {"Estado": f"Error: {str(e)[:200]}"}
-            salud["errores"].append(f"{f['id']}: {e}")
-        print(f"{f['id']}: {campos.get('Estado')}")
-        bandeja.actualizar(f["id"], campos)
-        producidas += 1
-    salud["producidas"] = producidas
+            salud["errores"].append(f"bandeja: {e}")
+        guardar("ultima_captura.json", {"t": ahora.isoformat()})
+    filas = bandeja.leer()
+    # 1) lo aprobado en la Mesa sale a la web y entra a la cola de Instagram
+    salud["publicadas_web"] = publicar_aprobadas(filas, ahora)
+    # 2) lo que se mandó a producir se redacta (varias a la vez)
+    previas = cargar("candidatas.json", {})
+    pedidas = [f for f in filas if f["producir"].lower().startswith("s") and not f["estado"]][:MAX_PRODUCIR]
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        list(ex.map(lambda f: producir_fila(f, previas, salud), pedidas))
+    salud["producidas"] = len(pedidas)
     guardar("salud.json", salud)
 
 

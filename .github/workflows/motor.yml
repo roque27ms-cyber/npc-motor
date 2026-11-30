@@ -2,7 +2,7 @@ name: Motor NPC Latino
 
 on:
   schedule:
-    - cron: "17 */3 * * *"   # cada 3 horas (UTC): cuida la cuota diaria gratis de IA de Cloudflare
+    - cron: "*/15 * * * *"   # cada 15 min: publica lo aprobado y produce lo pedido; capta noticias 1 vez por hora
   workflow_dispatch:
 
 permissions:
@@ -15,7 +15,7 @@ concurrency:
 jobs:
   correr:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
