@@ -1,0 +1,44 @@
+name: Motor NPC Latino
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"   # cada 2 horas (UTC); cron-job.org también puede despertarlo (workflow_dispatch)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: motor
+  cancel-in-progress: false
+
+jobs:
+  correr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Captar, puntuar, redactar y publicar
+        env:
+          CF_ACCOUNT_ID: ${{ vars.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          NPC_BANDEJA_URL: ${{ secrets.NPC_BANDEJA_URL }}
+          NPC_BANDEJA_CLAVE: ${{ secrets.NPC_BANDEJA_CLAVE }}
+          NPC_WP_USUARIO: ${{ secrets.NPC_WP_USUARIO }}
+          NPC_WP_CLAVE: ${{ secrets.NPC_WP_CLAVE }}
+          NPC_WP_ESTADO: ${{ vars.NPC_WP_ESTADO || 'draft' }}
+        run: python motor/motor.py
+      - name: Guardar el estado
+        if: always()
+        run: |
+          git config user.name "NPC Latino motor"
+          git config user.email "motor@npclatino.com"
+          git add estado
+          git diff --cached --quiet && exit 0
+          git commit -q -m "estado $(TZ=America/Santo_Domingo date '+%Y-%m-%d %H:%M') (hora RD)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done

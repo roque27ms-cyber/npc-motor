@@ -1,0 +1,359 @@
+{
+ "_nota": "Lista de fuentes del motor. Viene de Feedly (sin las alertas de Reddit y el blog técnico de Riot) más búsquedas de Google News enfocadas en esports y en RD. tipo: primaria | medio | japon | google.",
+ "fuentes": [
+  {
+   "nombre": "Riot Games Press Releases",
+   "url": "https://feedproxy.feedly.com/012d574f-af17-4a96-bc2c-19b39cbb6459",
+   "tipo": "primaria",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Rockstar Games (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6VcWc1rAoWdBCM0JxrRQ3A",
+   "tipo": "primaria",
+   "idioma": "en"
+  },
+  {
+   "nombre": "PlayStation.Blog en español",
+   "url": "http://feeds.feedburner.com/SCEEBlogES",
+   "tipo": "primaria",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Xbox Wire",
+   "url": "http://feeds.feedburner.com/MajorNelson",
+   "tipo": "primaria",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Ubisoft (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0KU8F9jJqSLS11LRXvFWmg",
+   "tipo": "primaria",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Gameloft (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSo0TqIHMNPOE-NZ2Dwmkpg",
+   "tipo": "primaria",
+   "idioma": "en"
+  },
+  {
+   "nombre": "VGC News",
+   "url": "https://www.videogameschronicle.com/category/news/feed/",
+   "tipo": "primaria",
+   "idioma": "en"
+  },
+  {
+   "nombre": "VGC Features",
+   "url": "https://www.videogameschronicle.com/category/features/feed/",
+   "tipo": "primaria",
+   "idioma": "en"
+  },
+  {
+   "nombre": "PlayStation.Blog LATAM",
+   "url": "http://blog.latam.playstation.com/feed/",
+   "tipo": "primaria",
+   "idioma": "es"
+  },
+  {
+   "nombre": "The Game Business",
+   "url": "https://www.thegamebusiness.com/feed",
+   "tipo": "primaria",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Capcom Fighters (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPGuorlvarThSlwJpyTHOmQ",
+   "tipo": "primaria",
+   "idioma": "en"
+  },
+  {
+   "nombre": "LevelUp",
+   "url": "https://www.levelup.com/rss/",
+   "tipo": "primaria",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Epic Games (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5Qk8mWBwtMyEj7iQQYRk1A",
+   "tipo": "primaria",
+   "idioma": "en"
+  },
+  {
+   "nombre": "AUTOMATON WEST",
+   "url": "https://automaton-media.com/en/feed/",
+   "tipo": "primaria",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Steam Weekly Top Sellers",
+   "url": "http://store.steampowered.com/feeds/weeklytopsellers.xml",
+   "tipo": "primaria",
+   "idioma": "en"
+  },
+  {
+   "nombre": "This Week in Videogames",
+   "url": "https://thisweekinvideogames.com/feed/",
+   "tipo": "primaria",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Dekazeta",
+   "url": "http://feeds.feedburner.com/dekazeta",
+   "tipo": "primaria",
+   "idioma": "es"
+  },
+  {
+   "nombre": "EventHubs (Street Fighter)",
+   "url": "http://www.eventhubs.com/feeds/latest/",
+   "tipo": "primaria",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Call of Duty (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9YydG57epLqxA9cTzZXSeQ",
+   "tipo": "primaria",
+   "idioma": "en"
+  },
+  {
+   "nombre": "INSIDE",
+   "url": "http://www.nintendo-inside.jp/inside.rdf",
+   "tipo": "japon",
+   "idioma": "ja"
+  },
+  {
+   "nombre": "Famitsu",
+   "url": "https://www.famitsu.com/rss/fcom_all.rdf",
+   "tipo": "japon",
+   "idioma": "ja"
+  },
+  {
+   "nombre": "doope!",
+   "url": "http://doope.jp/feed/",
+   "tipo": "japon",
+   "idioma": "ja"
+  },
+  {
+   "nombre": "4Gamer",
+   "url": "http://www.4gamer.net/rss/index.xml",
+   "tipo": "japon",
+   "idioma": "ja"
+  },
+  {
+   "nombre": "Gamer.ne.jp",
+   "url": "http://www.gamer.ne.jp/feed/news.rdf",
+   "tipo": "japon",
+   "idioma": "ja"
+  },
+  {
+   "nombre": "Esports.net",
+   "url": "https://www.esports.net/feed/",
+   "tipo": "medio",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Atomix",
+   "url": "https://atomix.vg/feed/",
+   "tipo": "medio",
+   "idioma": "es"
+  },
+  {
+   "nombre": "AnaitGames",
+   "url": "http://www.anaitgames.com/feed/",
+   "tipo": "medio",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Esports Insider",
+   "url": "http://www.esportsinsider.com/feed/",
+   "tipo": "medio",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Polygon",
+   "url": "http://www.polygon.com/rss/index.xml",
+   "tipo": "medio",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Destructoid",
+   "url": "https://www.destructoid.com/feed/",
+   "tipo": "medio",
+   "idioma": "en"
+  },
+  {
+   "nombre": "IGN Latinoamérica",
+   "url": "http://latam.ign.com/feed.xml",
+   "tipo": "medio",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Vida Extra",
+   "url": "http://feeds.weblogssl.com/vidaextra",
+   "tipo": "medio",
+   "idioma": "es"
+  },
+  {
+   "nombre": "ElOtroLado",
+   "url": "http://www.elotrolado.net/feed.php?t=1",
+   "tipo": "medio",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Vandal",
+   "url": "http://www.vandal.net/cgi-bin/xml.cgi",
+   "tipo": "medio",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Ars Technica Gaming",
+   "url": "http://feeds.arstechnica.com/arstechnica/gaming/",
+   "tipo": "medio",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Eurogamer.es",
+   "url": "http://www.eurogamer.es/rss/eurogamer_frontpage_feed.rss",
+   "tipo": "medio",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Digital Foundry",
+   "url": "https://www.digitalfoundry.net/feed",
+   "tipo": "medio",
+   "idioma": "en"
+  },
+  {
+   "nombre": "3DJuegos",
+   "url": "https://www.3djuegos.com/feedburner.xml",
+   "tipo": "medio",
+   "idioma": "es"
+  },
+  {
+   "nombre": "GameSpot",
+   "url": "http://www.gamespot.com/rss/game_updates.php",
+   "tipo": "medio",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Xataka Videojuegos",
+   "url": "https://www.xataka.com/categoria/videojuegos/rss2.xml",
+   "tipo": "medio",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Nintenderos",
+   "url": "http://www.nintenderos.com/feed/",
+   "tipo": "medio",
+   "idioma": "es"
+  },
+  {
+   "nombre": "GamesRadar+",
+   "url": "http://www.gamesradar.com/all-platforms/news/rss/",
+   "tipo": "medio",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Hobby Consolas",
+   "url": "http://www.hobbyconsolas.com/rss",
+   "tipo": "medio",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Dot Esports",
+   "url": "https://dotesports.com/feed",
+   "tipo": "medio",
+   "idioma": "en"
+  },
+  {
+   "nombre": "TierraGamer",
+   "url": "http://www.tierragamer.com/index.php/feed/",
+   "tipo": "medio",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Game Informer",
+   "url": "https://www.gameinformer.com/news.xml",
+   "tipo": "medio",
+   "idioma": "en"
+  },
+  {
+   "nombre": "IGN España",
+   "url": "http://es.ign.com/articles/rss",
+   "tipo": "medio",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Kotaku",
+   "url": "https://kotaku.com/rss",
+   "tipo": "medio",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Eurogamer",
+   "url": "http://www.eurogamer.net/rss/eurogamer_frontpage_feed.rss",
+   "tipo": "medio",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Google News: MenaRD",
+   "url": "https://news.google.com/rss/search?q=MenaRD&hl=es-419&gl=DO&ceid=DO:es-419",
+   "tipo": "google",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Google News: esports \"República Dominicana\"",
+   "url": "https://news.google.com/rss/search?q=esports+\"República+Dominicana\"&hl=es-419&gl=DO&ceid=DO:es-419",
+   "tipo": "google",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Google News: videojuegos \"República Dominicana\"",
+   "url": "https://news.google.com/rss/search?q=videojuegos+\"República+Dominicana\"&hl=es-419&gl=DO&ceid=DO:es-419",
+   "tipo": "google",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Google News: \"Street Fighter 6\" torneo",
+   "url": "https://news.google.com/rss/search?q=\"Street+Fighter+6\"+torneo&hl=es-419&gl=DO&ceid=DO:es-419",
+   "tipo": "google",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Google News: \"Smash Bros\" torneo",
+   "url": "https://news.google.com/rss/search?q=\"Smash+Bros\"+torneo&hl=es-419&gl=DO&ceid=DO:es-419",
+   "tipo": "google",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Google News: \"Tekken 8\" torneo",
+   "url": "https://news.google.com/rss/search?q=\"Tekken+8\"+torneo&hl=es-419&gl=DO&ceid=DO:es-419",
+   "tipo": "google",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Google News: Evo fighting games",
+   "url": "https://news.google.com/rss/search?q=Evo+fighting+games&hl=es-419&gl=DO&ceid=DO:es-419",
+   "tipo": "google",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Google News: \"Capcom Cup\"",
+   "url": "https://news.google.com/rss/search?q=\"Capcom+Cup\"&hl=es-419&gl=DO&ceid=DO:es-419",
+   "tipo": "google",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Google News: esports Latinoamérica",
+   "url": "https://news.google.com/rss/search?q=esports+Latinoamérica&hl=es-419&gl=DO&ceid=DO:es-419",
+   "tipo": "google",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Google News: gamer dominicano",
+   "url": "https://news.google.com/rss/search?q=gamer+dominicano&hl=es-419&gl=DO&ceid=DO:es-419",
+   "tipo": "google",
+   "idioma": "es"
+  }
+ ]
+}
