@@ -149,17 +149,29 @@ function mesaAccion(id, tipo) {
   return true;
 }
 
+// Reloj: despierta el motor cada 15 min (GitHub no dispara su propio horario en este repo).
+// Ejecuta instalarReloj() una vez desde el editor para activarlo.
+function relojMotor() { despertarMotor_(); }
+
+function instalarReloj() {
+  ScriptApp.getProjectTriggers().forEach(function (t) {
+    if (t.getHandlerFunction() === 'relojMotor') ScriptApp.deleteTrigger(t);
+  });
+  ScriptApp.newTrigger('relojMotor').timeBased().everyMinutes(15).create();
+  return despertarMotor_();
+}
+
 function despertarMotor_() {
   // Si hay un token de GitHub guardado (Propiedades del script → GITHUB_TOKEN), el motor arranca ya mismo.
   const t = PropertiesService.getScriptProperties().getProperty('GITHUB_TOKEN');
   if (!t) return false;
   try {
-    UrlFetchApp.fetch('https://api.github.com/repos/' + REPO + '/actions/workflows/motor.yml/dispatches', {
+    const r = UrlFetchApp.fetch('https://api.github.com/repos/' + REPO + '/actions/workflows/motor.yml/dispatches', {
       method: 'post', contentType: 'application/json', muteHttpExceptions: true,
       headers: { Authorization: 'Bearer ' + t, Accept: 'application/vnd.github+json' },
       payload: JSON.stringify({ ref: 'main' })
     });
-    return true;
+    return r.getResponseCode() === 204 ? true : 'GitHub respondió ' + r.getResponseCode();
   } catch (e) { return false; }
 }
 
