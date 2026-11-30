@@ -114,7 +114,7 @@ def revisar_yoast_todo(j):
 
 SEO = """Eres el editor SEO de NPC Latino y trabajas con Yoast SEO. Recibes un artículo ya escrito.
 Tu trabajo: elegir la frase clave y ajustar el artículo para que cumpla las reglas de Yoast SIN cambiar los datos,
-sin inventar nada y sin perder la voz (español latino neutro y cercano, abre con «¡Epa, familia!»).
+sin inventar nada y sin perder la voz de la guía (persona del nicho, español latino neutro, sin muletillas fijas ni frases de relleno).
 Reglas:
 - frase_clave: 2 a 4 palabras, lo que un latino buscaría en Google sobre esta noticia.
 - titulo_seo: máx. 60 caracteres y EMPIEZA con la frase clave.

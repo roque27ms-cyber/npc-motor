@@ -8,8 +8,12 @@ El motor lee esta guía antes de escribir cada nota. Solo entra aquí lo que Roq
 - Cuando la noticia toca a República Dominicana, se cuenta como parte de la comunidad latina, no como algo aparte.
 
 ## Tono
-- Cercano y fan, como un amigo que sabe del tema. Nada de groserías.
-- Abrimos con «¡Epa, familia!»; «mi gente» de vez en cuando.
+- Cada nota se siente escrita por **una persona del nicho**: alguien que juega, sigue la escena y sabe de lo que habla
+  (usa el vocabulario real de esa comunidad: roster, DLC, temporada, parche, bracket, top 8, meta…), no un redactor genérico.
+- **Nada de muletillas fijas.** «¡Epa, familia!», «mi gente», «klk» y parecidas NO se usan por defecto; como mucho,
+  de vez en cuando y solo si encajan. Cada nota arranca distinto: con el dato, con una pregunta, con el contexto de la
+  escena o con lo que cambia para el jugador.
+- Cercano y con criterio, nada de groserías ni de frases de relleno («noticias frescas», «prepárense», «emocionante»).
 - No decimos cómo se siente la comunidad si las fuentes no lo dicen.
 
 ## Categoría (etiqueta de la pieza y pie «NPC LATINO | …»)
