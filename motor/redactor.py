@@ -1,5 +1,6 @@
 """Redacta la noticia con la voz de NPC Latino a partir de las fuentes del tema."""
 import re
+from datetime import datetime
 
 import captar
 import ia
@@ -69,7 +70,7 @@ def redactar(candidata):
     if total < MIN_TEXTO:
         return None, imagen, ("las fuentes no traen texto suficiente para escribir sin inventar "
                               f"({total} caracteres); elige otra noticia o pega el enlace del medio original")
-    permitidos = _numeros(mat)
+    permitidos = _numeros(mat + " " + candidata["titular"]) | {str(datetime.now().year), str(datetime.now().year + 1)}
 
     def validar(j):
         for k in ("titulo", "cuerpo_html", "titular_naranja", "titular_blanco", "caption", "extracto"):

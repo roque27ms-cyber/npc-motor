@@ -170,6 +170,7 @@ def main():
             traceback.print_exc()
             campos = {"Estado": f"Error: {str(e)[:200]}"}
             salud["errores"].append(f"{f['id']}: {e}")
+        print(f"{f['id']}: {campos.get('Estado')}")
         bandeja.actualizar(f["id"], campos)
         producidas += 1
     salud["producidas"] = producidas

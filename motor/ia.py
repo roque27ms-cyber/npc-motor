@@ -63,11 +63,11 @@ def json_de(texto):
         return None
 
 
-def chat_json(sistema, mensaje, validar, max_tokens=3000, temperatura=0.4):
+def chat_json(sistema, mensaje, validar, max_tokens=4500, temperatura=0.4):
     """Pide JSON a los modelos en orden; devuelve (json, modelo) del primero que pase `validar`."""
     if not disponible():
         return None, "sin clave de Cloudflare"
-    ultimo = ""
+    fallas = []
     cuerpo = {"messages": [{"role": "system", "content": sistema}, {"role": "user", "content": mensaje}],
               "max_tokens": max_tokens, "temperature": temperatura}
     for modelo in MODELOS:
@@ -75,11 +75,12 @@ def chat_json(sistema, mensaje, validar, max_tokens=3000, temperatura=0.4):
             try:
                 res = _run(modelo, cuerpo, timeout=150)
             except Exception as e:
-                ultimo = str(e)[:200]
+                fallas.append(str(e)[:150])
                 continue
             j = json_de(res.get("response"))
             problema = validar(j) if j else "respuesta sin JSON válido"
             if not problema:
                 return j, modelo
-            ultimo = f"{modelo}: {problema}"
-    return None, ultimo
+            fallas.append(f"{modelo.split('/')[-1]}: {problema}")
+    print("IA sin éxito:", " || ".join(fallas))
+    return None, " || ".join(dict.fromkeys(fallas))
