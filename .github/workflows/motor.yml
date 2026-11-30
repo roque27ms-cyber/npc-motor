@@ -29,6 +29,7 @@ jobs:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           NPC_BANDEJA_URL: ${{ secrets.NPC_BANDEJA_URL }}
           NPC_BANDEJA_CLAVE: ${{ secrets.NPC_BANDEJA_CLAVE }}
+          NPC_GEMINI_CLAVE: ${{ secrets.NPC_GEMINI_CLAVE }}
           NPC_WP_USUARIO: ${{ secrets.NPC_WP_USUARIO }}
           NPC_WP_CLAVE: ${{ secrets.NPC_WP_CLAVE }}
           NPC_WP_ESTADO: ${{ vars.NPC_WP_ESTADO || 'draft' }}

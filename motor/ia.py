@@ -86,11 +86,77 @@ def json_de(texto):
         return None
 
 
+# ---------------- Gemini (Google AI Studio, nivel gratuito): el redactor principal ----------------
+GEMINI_CLAVE = os.environ.get("NPC_GEMINI_CLAVE", "").strip()
+GEMINI_PREFERIDOS = [m for m in os.environ.get("NPC_GEMINI_MODELOS", "").split(",") if m]
+_gemini_modelos = None
+
+
+def _gemini_lista():
+    """Modelos «flash» disponibles para esta clave (los gratuitos), del más nuevo al más viejo."""
+    global _gemini_modelos
+    if _gemini_modelos is not None:
+        return _gemini_modelos
+    _gemini_modelos = list(GEMINI_PREFERIDOS)
+    try:
+        r = requests.get("https://generativelanguage.googleapis.com/v1beta/models",
+                         headers={"x-goog-api-key": GEMINI_CLAVE}, params={"pageSize": 200}, timeout=30)
+        disponibles = [m["name"].split("/")[-1] for m in r.json().get("models", [])
+                       if "generateContent" in m.get("supportedGenerationMethods", [])]
+        flash = [m for m in disponibles if "flash" in m and not re.search(r"image|tts|audio|live|exp|preview|thinking", m)]
+
+        def version(m):
+            v = re.search(r"(\d+(?:\.\d+)?)", m)
+            return (float(v.group(1)) if v else 0, "lite" not in m, -len(m))
+        _gemini_modelos += [m for m in sorted(flash, key=version, reverse=True) if m not in _gemini_modelos]
+    except Exception as e:
+        print("Gemini: no pude listar modelos:", e)
+    _gemini_modelos = _gemini_modelos[:3]
+    print("Gemini modelos:", _gemini_modelos)
+    return _gemini_modelos
+
+
+def _gemini(modelo, sistema, mensajes, max_tokens, temperatura):
+    contenidos = [{"role": "model" if m["role"] == "assistant" else "user", "parts": [{"text": m["content"]}]}
+                  for m in mensajes]
+    cuerpo = {"systemInstruction": {"parts": [{"text": sistema}]}, "contents": contenidos,
+              "generationConfig": {"temperature": temperatura, "maxOutputTokens": max_tokens,
+                                   "responseMimeType": "application/json"}}
+    for intento in range(3):
+        r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
+                          headers={"x-goog-api-key": GEMINI_CLAVE}, json=cuerpo, timeout=180)
+        if r.status_code in (429, 503) and intento < 2:
+            time.sleep(20 * (intento + 1))
+            continue
+        if r.status_code != 200:
+            raise RuntimeError(f"{modelo}: HTTP {r.status_code} {r.text[:160]}")
+        partes = r.json()["candidates"][0]["content"]["parts"]
+        return "".join(p.get("text", "") for p in partes if not p.get("thought"))
+    raise RuntimeError(f"{modelo}: sin respuesta")
+
+
 def chat_json(sistema, mensaje, validar, max_tokens=4500, temperatura=0.4):
-    """Pide JSON a los modelos en orden; devuelve (json, modelo) del primero que pase `validar`."""
-    if not disponible():
-        return None, "sin clave de Cloudflare"
+    """Pide JSON primero a Gemini (si hay clave) y si no a Cloudflare; devuelve (json, modelo) del primero que
+    pase `validar`. Si falla, la IA ve su respuesta y lo que debe corregir (hasta 3 intentos por modelo)."""
     fallas = []
+    if GEMINI_CLAVE:
+        for modelo in _gemini_lista():
+            msgs = [{"role": "user", "content": mensaje}]
+            for intento in range(3):
+                try:
+                    resp = _gemini(modelo, sistema, msgs, max(max_tokens, 8000), temperatura)
+                except Exception as e:
+                    fallas.append(str(e)[:160])
+                    break
+                j = json_de(resp)
+                problema = validar(j) if j else "respuesta sin JSON válido"
+                if not problema:
+                    return j, "gemini/" + modelo
+                fallas.append(f"{modelo}: {problema}")
+                msgs = msgs + [{"role": "assistant", "content": resp},
+                               {"role": "user", "content": f"Corrige esto y responde de nuevo el JSON completo: {problema}"}]
+    if not disponible():
+        return None, " || ".join(fallas) or "sin clave de IA"
     cuerpo = {"messages": [{"role": "system", "content": sistema}, {"role": "user", "content": mensaje}],
               "max_tokens": max_tokens, "temperature": temperatura}
     for modelo in MODELOS:
