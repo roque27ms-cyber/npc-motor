@@ -101,7 +101,7 @@ def producir(c):
     """Redacta, genera la imagen y deja el borrador. Devuelve los campos para la bandeja."""
     nota, foto_url, modelo = redactor.redactar(c)
     if not nota:
-        return {"Estado": f"No se pudo redactar: {modelo}"[:300]}
+        return {"Estado": f"No se redactó: {modelo}"[:300]}
     guardar(f"notas/{c['id']}.json", {**nota, "modelo": modelo, "foto": foto_url})
     png, media_id, img_url = None, None, ""
     if foto_url:

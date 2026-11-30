@@ -111,8 +111,32 @@ def captar(horas=36):
     return unicas, salud
 
 
+def enlace_real(url):
+    """Los enlaces de Google News son redirecciones: devuelve la URL del medio (o la misma si no se pudo)."""
+    if "news.google.com" not in url:
+        return url
+    try:
+        from googlenewsdecoder import gnewsdecoder
+        r = gnewsdecoder(url, interval=1)
+        if r.get("status") and r.get("decoded_url"):
+            return r["decoded_url"]
+    except Exception:
+        pass
+    return url
+
+
+def imagen_valida(url):
+    """Descarta logos y miniaturas: Google News, gstatic, imágenes de menos de 600 px."""
+    if not url or re.search(r"googleusercontent|gstatic|google\.com|logo|favicon|avatar", url, re.I):
+        return False
+    m = re.search(r"[=-]w(\d+)|[?&]w=(\d+)|-(\d+)x\d+\.", url)
+    ancho = next((int(g) for g in (m.groups() if m else []) if g), None)
+    return ancho is None or ancho >= 600
+
+
 def texto_articulo(url, maximo=6000):
     """Texto principal de un artículo (párrafos), para darle más detalle a la redacción."""
+    url = enlace_real(url)
     for intento in range(2):
         try:
             r = requests.get(url, headers=UA, timeout=25)

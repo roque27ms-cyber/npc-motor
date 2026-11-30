@@ -15,8 +15,10 @@ Escribes en español latino, cercano y fan, como la casa:
 - Cierras con una pregunta a la comunidad.
 
 REGLAS DURAS:
-- Usa SOLO los datos de las fuentes que se te dan. No inventes cifras, fechas, nombres ni citas.
-  Si una fuente es un rumor, dilo como rumor.
+- Usa SOLO los datos de las fuentes que se te dan. No inventes cifras, fechas, nombres, citas, causas ni detalles.
+  Si las fuentes no explican por qué pasó algo, NO lo supongas: dilo («todavía no se sabe…»).
+  El contexto que agregues debe ser conocimiento general verificable (qué es el juego, su saga, su comunidad),
+  nunca hechos nuevos sobre la noticia. Si una fuente es un rumor, dilo como rumor.
 - Redacción 100 % propia: no copies frases de las fuentes (puedes traducir y resumir con tus palabras).
 - Si las fuentes están en inglés o japonés, tradúcelas.
 - Entre 450 y 750 palabras en el cuerpo.
@@ -40,23 +42,33 @@ def _numeros(t):
 
 def material(candidata, max_articulos=3):
     """Arma el material: titulares y resúmenes de todas las fuentes, y el texto completo de las mejores."""
-    piezas, imagen = [], None
+    piezas, imagen, total = [], None, 0
     for i, f in enumerate(candidata["fuentes"][:8]):
+        f["link"] = captar.enlace_real(f["link"])  # Google News → medio original (también para citar)
         texto = ""
         if i < max_articulos:
             texto, og = captar.texto_articulo(f["link"])
-            imagen = imagen or og or f.get("imagen")
-        else:
-            imagen = imagen or f.get("imagen")
+            total += len(texto)
+            for img in (og, f.get("imagen")):
+                if not imagen and captar.imagen_valida(img):
+                    imagen = img
+        elif not imagen and captar.imagen_valida(f.get("imagen")):
+            imagen = f.get("imagen")
         piezas.append(f"### Fuente {i + 1}: {f['fuente']} ({f['idioma']}) — {f['link']}\n"
                       f"Titular: {f['titulo']}\nResumen: {f['resumen']}\n"
                       + (f"Texto: {texto}\n" if texto else ""))
-    return "\n".join(piezas), imagen
+    return "\n".join(piezas), imagen, total
+
+
+MIN_TEXTO = 700  # caracteres de texto real de las fuentes; con menos, la IA rellenaría inventando
 
 
 def redactar(candidata):
     """Devuelve (nota, imagen_url, modelo|error)."""
-    mat, imagen = material(candidata)
+    mat, imagen, total = material(candidata)
+    if total < MIN_TEXTO:
+        return None, imagen, ("las fuentes no traen texto suficiente para escribir sin inventar "
+                              f"({total} caracteres); elige otra noticia o pega el enlace del medio original")
     permitidos = _numeros(mat)
 
     def validar(j):
@@ -64,7 +76,7 @@ def redactar(candidata):
             if not isinstance(j.get(k), str) or not j[k].strip():
                 return f"falta {k}"
         palabras = len(re.sub(r"<[^>]+>", " ", j["cuerpo_html"]).split())
-        if palabras < 300:
+        if palabras < 400:
             return f"cuerpo corto ({palabras} palabras)"
         # Ningún número que no esté en las fuentes (años y cifras inventadas = noticia falsa).
         inventados = [n for n in _numeros(re.sub(r"<[^>]+>|https?://\S+", " ", j["cuerpo_html"] + " " + j["titulo"]))
