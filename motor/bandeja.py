@@ -8,7 +8,7 @@ CLAVE = os.environ.get("NPC_BANDEJA_CLAVE", "").strip()
 
 
 def disponible():
-    return bool(URL and CLAVE)
+    return bool(URL)
 
 
 def _post(cuerpo):

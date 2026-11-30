@@ -1,16 +1,18 @@
 /**
  * Bandeja de NPC Latino: el puente entre el motor (GitHub) y la hoja de Google.
- * Se publica como aplicación web. El motor la llama con la clave guardada en CLAVE.
+ * Se publica como aplicación web («cualquier persona»). La URL de la aplicación es larga e imposible de adivinar
+ * y vive como secreto en GitHub (NPC_BANDEJA_URL); CLAVE agrega un candado opcional.
  *
  * Pestaña «Bandeja»: el motor agrega las candidatas; tú escribes «Sí» en ¿Publicar?.
  * Pestaña «Salud»: fuentes que fallaron en la última corrida.
  */
-const CLAVE = 'CAMBIA_ESTA_CLAVE';
+const HOJA_ID = '1OQpFYzlixmS9iBKabzO3ppUzhxJ_P0R4nxsjMRXre8w';
+const CLAVE = '';  // opcional: si la llenas, ponla también en el secreto NPC_BANDEJA_CLAVE
 const COLUMNAS = ['id', 'Fecha (RD)', 'Puntaje', 'Tema', 'Por qué', 'Fuentes', 'Enlace principal',
                   '¿Publicar?', 'Estado', 'Artículo (WordPress)', 'Imagen', 'Texto para Instagram'];
 
 function hoja_(nombre, encabezado) {
-  const libro = SpreadsheetApp.getActiveSpreadsheet();
+  const libro = SpreadsheetApp.openById(HOJA_ID);
   let h = libro.getSheetByName(nombre);
   if (!h) {
     h = libro.insertSheet(nombre);
@@ -36,7 +38,7 @@ function salida_(obj) {
 }
 
 function doGet(e) {
-  if (e.parameter.clave !== CLAVE) return salida_({ error: 'clave' });
+  if (CLAVE && e.parameter.clave !== CLAVE) return salida_({ error: 'clave' });
   const h = bandeja_();
   const v = h.getDataRange().getValues();
   const filas = v.slice(1).map(function (r) {
@@ -47,7 +49,7 @@ function doGet(e) {
 
 function doPost(e) {
   const d = JSON.parse(e.postData.contents);
-  if (d.clave !== CLAVE) return salida_({ error: 'clave' });
+  if (CLAVE && d.clave !== CLAVE) return salida_({ error: 'clave' });
   const lock = LockService.getScriptLock();
   lock.waitLock(20000);
   try {
