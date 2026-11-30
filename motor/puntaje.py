@@ -7,7 +7,7 @@ import ia
 
 UTC = timezone.utc
 PESO_TIPO = {"primaria": 3.0, "medio": 2.0, "google": 1.5, "japon": 1.0}
-UMBRAL_EMB = 0.78
+UMBRAL_EMB = 0.74
 
 # Bono NPC: lo que solo NPC Latino puede contar pesa más.
 BONOS = [
@@ -34,30 +34,27 @@ def _jaccard(a, b):
 
 
 def agrupar(noticias):
-    """Lista de grupos (cada uno una lista de noticias del mismo tema)."""
+    """Lista de grupos (cada uno una lista de noticias del mismo tema).
+    Une una noticia a un grupo si se parece lo suficiente a CUALQUIERA de sus noticias (sirve entre idiomas)."""
     textos = [n["titulo"] + ". " + n["resumen"][:200] for n in noticias]
     vec = ia.embeddings(textos)
-    grupos, centros = [], []
+    grupos, miembros = [], []  # miembros: índices de noticias de cada grupo
     for i, n in enumerate(noticias):
         mejor, sim = None, 0.0
-        for g, c in enumerate(centros):
+        for g, idx in enumerate(miembros):
             if vec:
-                s = sum(x * y for x, y in zip(vec[i], c))
+                s = max(sum(x * y for x, y in zip(vec[i], vec[j])) for j in idx)
             else:
-                s = max(_jaccard(_norm(n["titulo"]), _norm(m["titulo"])) for m in grupos[g])
-                s = s + 0.28 if s >= 0.5 else s  # equivale al umbral de embeddings
+                s = max(_jaccard(_norm(n["titulo"]), _norm(noticias[j]["titulo"])) for j in idx)
+                s = s + 0.25 if s >= 0.5 else s  # equivale al umbral de embeddings
             if s > sim:
                 mejor, sim = g, s
         if mejor is not None and sim >= UMBRAL_EMB:
             grupos[mejor].append(n)
-            if vec:
-                k = len(grupos[mejor])
-                c = [(a * (k - 1) + b) / k for a, b in zip(centros[mejor], vec[i])]
-                nrm = sum(x * x for x in c) ** 0.5 or 1.0
-                centros[mejor] = [x / nrm for x in c]
+            miembros[mejor].append(i)
         else:
             grupos.append([n])
-            centros.append(vec[i] if vec else None)
+            miembros.append([i])
     return grupos
 
 
