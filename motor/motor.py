@@ -155,6 +155,9 @@ def _jpg_publico(f):
     import requests
     from PIL import Image
     url = _url_publica(f.get("imagen"))
+    if not url.startswith("http") and os.path.exists(os.path.join(ESTADO, "piezas", f"{f['id']}.png")):
+        repo = os.environ.get("GITHUB_REPOSITORY", "roque27ms-cyber/npc-motor")
+        url = f"https://raw.githubusercontent.com/{repo}/main/estado/piezas/{f['id']}.png"
     if not url.startswith("http"):
         raise RuntimeError("la nota no tiene pieza de Instagram")
     if url.lower().endswith((".jpg", ".jpeg")):
@@ -177,7 +180,10 @@ def publicar_instagram(filas, ahora):
               and f["ig_hora"] <= ya and f.get("web", "").startswith("http")]
     listas.sort(key=lambda f: f["ig_hora"])
     for f in listas[:1]:
-        texto = f.get("texto_ig", "").strip() or f.get("tema", "")
+        texto = f.get("texto_ig", "").strip()
+        if not texto:
+            n = cargar(f"notas/{f['id']}.json", {})
+            texto = (n.get("caption", "").strip() + "\n\n" + " ".join(n.get("hashtags", []))).strip()
         try:
             link = instagram.publicar(_jpg_publico(f), texto)
             bandeja.actualizar(f["id"], {"Instagram (estado)": "Publicada"})
