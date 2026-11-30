@@ -1,16 +1,11 @@
 [
  {
-  "puntaje": 12.7,
-  "titular": "Un jugador de GTA VI en República Dominicana lleva una semana descargando el juego",
-  "motivo": "3 fuentes · bono RD · bono Franquicia grande"
- },
- {
-  "puntaje": 11.9,
+  "puntaje": 11.8,
   "titular": "Grand Theft Auto VI: The Album Becomes First Videogame Soundtrack to Hit #1 on Billboard Chart",
   "motivo": "2 fuentes · 2 en las últimas 6 h · fuente oficial · bono Franquicia grande"
  },
  {
-  "puntaje": 10.8,
+  "puntaje": 10.7,
   "titular": "Breve: Fatal Fury: City of the Wolves recibirá a Reina el 17 de diciembre",
   "motivo": "2 fuentes · fuente oficial · bono Pelea/esports"
  },
@@ -25,13 +20,8 @@
   "motivo": "2 fuentes · fuente oficial"
  },
  {
-  "puntaje": 6.6,
-  "titular": "Reina de Tekken 8 tiene fecha para Fatal Fury: City of the Wolves",
-  "motivo": "1 fuente · bono Pelea/esports"
- },
- {
   "puntaje": 6.5,
-  "titular": "Podcast Reload: S18E12 – GTA VI, Dig Dig Dino, Volvy’s Adventure, entrevista: VLaDOS, The Pogo Witch",
+  "titular": "Nintendo y Bandai Namco presentan este juguete interactivo de Toad de My Mario que anima a los niños a moverse",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
@@ -41,6 +31,16 @@
  },
  {
   "puntaje": 6.5,
+  "titular": "Reina de Tekken 8 tiene fecha para Fatal Fury: City of the Wolves",
+  "motivo": "1 fuente · bono Pelea/esports"
+ },
+ {
+  "puntaje": 6.4,
+  "titular": "Podcast Reload: S18E12 – GTA VI, Dig Dig Dino, Volvy’s Adventure, entrevista: VLaDOS, The Pogo Witch",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
+ },
+ {
+  "puntaje": 6.4,
   "titular": "La película de Zelda despierta rumores sobre un posible primer vistazo cercano tras su aparición en Nintendo Today",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
@@ -55,7 +55,7 @@
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 5.8,
+  "puntaje": 5.7,
   "titular": "GO1 se corona campeón en Fatal Fury del SWC 2026",
   "motivo": "1 fuente · bono Pelea/esports"
  },
@@ -65,7 +65,7 @@
   "motivo": "1 fuente · bono Pelea/esports"
  },
  {
-  "puntaje": 5.2,
+  "puntaje": 5.1,
   "titular": "Canceled EA Star Wars Game Revealed in Huge New Leak",
   "motivo": "3 fuentes"
  },
@@ -110,7 +110,7 @@
   "motivo": "1 fuente · bono Pelea/esports"
  },
  {
-  "puntaje": 4.1,
+  "puntaje": 4.0,
   "titular": "Nintendo registra la marca Nintendo Labo en nuevos territorios y despierta rumores sobre su posible regreso",
   "motivo": "1 fuente · bono Franquicia grande"
  },
@@ -126,11 +126,6 @@
  },
  {
   "puntaje": 3.8,
-  "titular": "Should you kill Mendez or take the deal in GTA 6?",
-  "motivo": "1 fuente · bono Franquicia grande"
- },
- {
-  "puntaje": 3.8,
   "titular": "El nombre completo de Link en The Legend of Zelda es tan absurdo que hasta Nintendo se lo tomó a guasa",
   "motivo": "1 fuente · bono Franquicia grande"
  },
@@ -142,6 +137,11 @@
  {
   "puntaje": 3.8,
   "titular": "Singer Carly Rae Jepsen Says Grand Theft Auto 6 Will Make Her A ‘Late In Life Gamer’",
+  "motivo": "1 fuente · bono Franquicia grande"
+ },
+ {
+  "puntaje": 3.7,
+  "titular": "Should you kill Mendez or take the deal in GTA 6?",
   "motivo": "1 fuente · bono Franquicia grande"
  },
  {
@@ -186,6 +186,11 @@
  },
  {
   "puntaje": 3.5,
+  "titular": "La avalancha de juegos basura en Steam ya tiene sus primeras consecuencias, y no son nada buenas para los desarrolladores",
+  "motivo": "1 fuente · 1 en las últimas 6 h"
+ },
+ {
+  "puntaje": 3.5,
   "titular": "Todos los Talleres de GTA 6 y qué ofrece cada uno",
   "motivo": "1 fuente · bono Franquicia grande"
  },
@@ -193,10 +198,5 @@
   "puntaje": 3.5,
   "titular": "Octopath Traveler 0 confirma fecha para su próxima actualización gratuita: llega el 3 de diciembre de 2026",
   "motivo": "1 fuente · 1 en las últimas 6 h"
- },
- {
-  "puntaje": 3.5,
-  "titular": "PowerWash Simulator 2 retrasa el DLC Barbie Pack en Nintendo Switch 2",
-  "motivo": "1 fuente · bono Franquicia grande"
  }
 ]
