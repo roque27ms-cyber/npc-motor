@@ -1,7 +1,7 @@
 {
- "corrida": "2026-11-30 01:11",
+ "corrida": "2026-11-30 01:16",
  "errores": [],
- "fuentes_ok": 52,
+ "fuentes_ok": 53,
  "fuentes_caidas": [
   {
    "fuente": "Riot Games Press Releases",
@@ -44,17 +44,10 @@
    "ok": false,
    "error": "HTTP 403",
    "noticias": 0
-  },
-  {
-   "fuente": "Google News: Evo fighting games",
-   "tipo": "google",
-   "ok": false,
-   "error": "HTTP 429",
-   "noticias": 0
   }
  ],
- "noticias": 260,
+ "noticias": 261,
  "temas": 238,
  "nuevas": 0,
- "producidas": 1
+ "producidas": 2
 }

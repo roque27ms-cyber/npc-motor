@@ -1,8 +1,13 @@
 [
  {
-  "puntaje": 17.9,
+  "puntaje": 17.8,
   "titular": "Reina de Tekken 8 tiene fecha para Fatal Fury: City of the Wolves",
   "motivo": "4 fuentes · fuente oficial · bono Pelea/esports · bono Franquicia grande"
+ },
+ {
+  "puntaje": 13.2,
+  "titular": "Un jugador de GTA VI en República Dominicana lleva una semana descargando el juego",
+  "motivo": "3 fuentes · bono RD · bono Franquicia grande"
  },
  {
   "puntaje": 12.2,
@@ -10,7 +15,7 @@
   "motivo": "2 fuentes · 2 en las últimas 6 h · fuente oficial · bono Franquicia grande"
  },
  {
-  "puntaje": 9.0,
+  "puntaje": 8.9,
   "titular": "SNK World Championship 2026 Finals results",
   "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
  },
@@ -65,11 +70,6 @@
   "motivo": "1 fuente · fuente oficial"
  },
  {
-  "puntaje": 4.4,
-  "titular": "Chris Pratt and Anya Taylor-Joy's $1B Animated Hit Officially Lands New Streaming Home",
-  "motivo": "1 fuente · bono Franquicia grande"
- },
- {
   "puntaje": 4.3,
   "titular": "Katsuhiro Harada on current AAA gaming: 'increasingly difficult to take risks,' says discovering indie games has also gotten harder for players",
   "motivo": "1 fuente · fuente oficial"
@@ -78,6 +78,11 @@
   "puntaje": 4.3,
   "titular": "Enterprise Esports beat GIANTX 2-1 to knock British-based side out of VCT EMEA qualifier",
   "motivo": "1 fuente · bono Pelea/esports"
+ },
+ {
+  "puntaje": 4.3,
+  "titular": "Chris Pratt and Anya Taylor-Joy's $1B Animated Hit Officially Lands New Streaming Home",
+  "motivo": "1 fuente · bono Franquicia grande"
  },
  {
   "puntaje": 4.2,
@@ -146,12 +151,12 @@
  },
  {
   "puntaje": 3.7,
-  "titular": "Todos los Talleres de GTA 6 y qué ofrece cada uno",
+  "titular": "Fortnite revelará la identidad de Capitán X en su evento en vivo",
   "motivo": "1 fuente · bono Franquicia grande"
  },
  {
-  "puntaje": 3.7,
-  "titular": "Fortnite revelará la identidad de Capitán X en su evento en vivo",
+  "puntaje": 3.6,
+  "titular": "Todos los Talleres de GTA 6 y qué ofrece cada uno",
   "motivo": "1 fuente · bono Franquicia grande"
  },
  {
@@ -192,11 +197,6 @@
  {
   "puntaje": 3.5,
   "titular": "Wordle español y tildes: Solución para hoy 30 de noviembre de 2026",
-  "motivo": "1 fuente · 1 en las últimas 6 h"
- },
- {
-  "puntaje": 3.4,
-  "titular": "Crunchyroll's Confirms Its Samurai-Action Anime Will Get an Official Format Change for Global Release",
   "motivo": "1 fuente · 1 en las últimas 6 h"
  }
 ]
