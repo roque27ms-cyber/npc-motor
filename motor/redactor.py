@@ -1,4 +1,5 @@
 """Redacta la noticia con la voz de NPC Latino a partir de las fuentes del tema."""
+import os
 import re
 from datetime import datetime
 
@@ -6,8 +7,7 @@ import captar
 import ia
 
 SISTEMA = """Eres redactor de NPC Latino (npclatino.com), portal dominicano de noticias de videojuegos y esports.
-Escribes en español latino, cercano y fan, como la casa:
-- Abres con «¡Epa, familia!» y de vez en cuando usas «mi gente». Nada de groserías.
+Sigue la GUÍA DE VOZ de la casa (va al final de estas instrucciones) y además:
 - Párrafos cortos (2 a 4 frases). Frases claras, voz activa.
 - Subtítulos <h2> en forma de pregunta o de dato concreto (ayudan en Google), por ejemplo «¿Cuándo llega a Switch 2?».
 - Das contexto: qué pasó, por qué importa, antecedentes y qué viene después. Si toca a la comunidad
@@ -32,10 +32,13 @@ Responde SOLO con un objeto JSON válido, sin texto antes ni después:
  "cuerpo_html": "<p>...</p><h2>...</h2><p>...</p>",
  "titular_naranja": "la parte del titular de Instagram que va en naranja: el sujeto y lo que pasó (2 a 5 palabras)",
  "titular_blanco": "el resto del titular de Instagram (3 a 8 palabras); juntos no pasan de 12 palabras",
- "etiqueta": "NOTICIAS o ESPORTS",
+ "etiqueta": "NOTICIAS o ESPORTS, según la regla de categoría de la guía",
  "caption": "texto para Instagram: gancho de 1 línea, 2 o 3 frases de contexto, pregunta a la comunidad y «Lee la nota completa en npclatino.com (link en la bio)»",
  "hashtags": ["#NPCLatino", "#SoloParaGamers", "... 6 a 10 en total"],
- "es_esports": true|false}"""
+ "es_esports": true solo si la etiqueta es ESPORTS}"""
+
+GUIA = open(os.path.join(os.path.dirname(__file__), "..", "guia_voz.md"), encoding="utf-8").read()
+SISTEMA = SISTEMA + "\n\nGUÍA DE VOZ:\n" + GUIA
 
 
 def _numeros(t):
@@ -90,6 +93,8 @@ def redactar(candidata):
     mensaje = f"TEMA: {candidata['titular']}\n\nFUENTES:\n{mat}"
     nota, modelo = ia.chat_json(SISTEMA, mensaje, validar)
     if nota:
+        nota["etiqueta"] = "ESPORTS" if str(nota.get("etiqueta", "")).strip().upper() == "ESPORTS" else "NOTICIAS"
+        nota["es_esports"] = nota["etiqueta"] == "ESPORTS"
         nota["cuerpo_html"] = re.sub(r"[^.!?¡>]*link en la bio[^<]*", "", nota["cuerpo_html"], flags=re.I)
         nota["hashtags"] = [h if h.startswith("#") else "#" + h for h in (nota.get("hashtags") or [])][:10]
         if "#NPCLatino" not in nota["hashtags"]:

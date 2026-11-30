@@ -107,7 +107,7 @@ def producir(c):
     if foto_url:
         try:
             png = imagen.pieza(imagen.bajar_foto(foto_url), nota["titular_naranja"], nota["titular_blanco"],
-                               etiqueta=nota.get("etiqueta") or "NOTICIAS")
+                               etiqueta=nota["etiqueta"], seccion=nota["etiqueta"])
             os.makedirs(os.path.join(ESTADO, "piezas"), exist_ok=True)
             open(os.path.join(ESTADO, "piezas", f"{c['id']}.png"), "wb").write(png)
             img_url = f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'roque27ms-cyber/npc-motor')}" \
