@@ -5,9 +5,14 @@
   "motivo": "4 fuentes · fuente oficial · bono Pelea/esports · bono Franquicia grande"
  },
  {
-  "puntaje": 9.6,
+  "puntaje": 12.3,
   "titular": "Grand Theft Auto VI: The Album Becomes First Videogame Soundtrack to Hit #1 on Billboard Chart",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande"
+  "motivo": "2 fuentes · 2 en las últimas 6 h · fuente oficial · bono Franquicia grande"
+ },
+ {
+  "puntaje": 12.3,
+  "titular": "Un jugador de GTA VI en República Dominicana lleva una semana descargando el juego",
+  "motivo": "2 fuentes · bono RD · bono Franquicia grande"
  },
  {
   "puntaje": 9.0,
@@ -45,9 +50,9 @@
   "motivo": "1 fuente · bono Pelea/esports"
  },
  {
-  "puntaje": 5.2,
-  "titular": "「Grand Theft Auto VI: The Album」がビデオゲーム史上初となる“ビルボード”アルバムチャートの首位を獲得",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
+  "puntaje": 5.0,
+  "titular": "新たな星系や新型WARFRAMEを導入する「Warframe: Tau」アップデートの配信日が12月10日に決定、新トレーラーも",
+  "motivo": "2 fuentes · 2 en las últimas 6 h"
  },
  {
   "puntaje": 4.8,
@@ -61,11 +66,6 @@
  },
  {
   "puntaje": 4.4,
-  "titular": "Enterprise Esports beat GIANTX 2-1 to knock British-based side out of VCT EMEA qualifier",
-  "motivo": "1 fuente · bono Pelea/esports"
- },
- {
-  "puntaje": 4.4,
   "titular": "Chris Pratt and Anya Taylor-Joy's $1B Animated Hit Officially Lands New Streaming Home",
   "motivo": "1 fuente · bono Franquicia grande"
  },
@@ -73,6 +73,11 @@
   "puntaje": 4.3,
   "titular": "Katsuhiro Harada on current AAA gaming: 'increasingly difficult to take risks,' says discovering indie games has also gotten harder for players",
   "motivo": "1 fuente · fuente oficial"
+ },
+ {
+  "puntaje": 4.3,
+  "titular": "Enterprise Esports beat GIANTX 2-1 to knock British-based side out of VCT EMEA qualifier",
+  "motivo": "1 fuente · bono Pelea/esports"
  },
  {
   "puntaje": 4.2,
@@ -86,17 +91,7 @@
  },
  {
   "puntaje": 4.0,
-  "titular": "El nombre completo de Link en The Legend of Zelda es tan absurdo que hasta Nintendo se lo tomó a guasa",
-  "motivo": "1 fuente · bono Franquicia grande"
- },
- {
-  "puntaje": 4.0,
   "titular": "The Wolf Among Us Remastered confirma su tamaño de descarga y precio oficial en Nintendo Switch",
-  "motivo": "1 fuente · bono Franquicia grande"
- },
- {
-  "puntaje": 4.0,
-  "titular": "Singer Carly Rae Jepsen Says Grand Theft Auto 6 Will Make Her A ‘Late In Life Gamer’",
   "motivo": "1 fuente · bono Franquicia grande"
  },
  {
@@ -111,6 +106,11 @@
  },
  {
   "puntaje": 3.9,
+  "titular": "El nombre completo de Link en The Legend of Zelda es tan absurdo que hasta Nintendo se lo tomó a guasa",
+  "motivo": "1 fuente · bono Franquicia grande"
+ },
+ {
+  "puntaje": 3.9,
   "titular": "No todo sería GTA Online. El futuro de GTA 6 podría traer buenas noticias para los fans del modo historia",
   "motivo": "1 fuente · bono Franquicia grande"
  },
@@ -121,7 +121,7 @@
  },
  {
   "puntaje": 3.9,
-  "titular": "He encontrado el incremental perfecto para fans y haters de Pokémon: es peligrosamente adictivo y muy desestresante",
+  "titular": "Singer Carly Rae Jepsen Says Grand Theft Auto 6 Will Make Her A ‘Late In Life Gamer’",
   "motivo": "1 fuente · bono Franquicia grande"
  },
  {
@@ -137,6 +137,11 @@
  {
   "puntaje": 3.8,
   "titular": "¡Ofertones! 7 juegos muy buenos para Switch y Switch 2, por 15 euros o menos, cada uno",
+  "motivo": "1 fuente · bono Franquicia grande"
+ },
+ {
+  "puntaje": 3.8,
+  "titular": "He encontrado el incremental perfecto para fans y haters de Pokémon: es peligrosamente adictivo y muy desestresante",
   "motivo": "1 fuente · bono Franquicia grande"
  },
  {
@@ -192,11 +197,6 @@
  {
   "puntaje": 3.4,
   "titular": "Crunchyroll's Confirms Its Samurai-Action Anime Will Get an Official Format Change for Global Release",
-  "motivo": "1 fuente · 1 en las últimas 6 h"
- },
- {
-  "puntaje": 3.4,
-  "titular": "Game of Thrones Star Officially Confirms His Marvel Character's Fate in the MCU",
   "motivo": "1 fuente · 1 en las últimas 6 h"
  }
 ]

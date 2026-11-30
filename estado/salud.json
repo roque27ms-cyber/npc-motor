@@ -1,5 +1,5 @@
 {
- "corrida": "2026-11-30 01:04",
+ "corrida": "2026-11-30 01:05",
  "errores": [],
  "fuentes_ok": 53,
  "fuentes_caidas": [
@@ -46,9 +46,8 @@
    "noticias": 0
   }
  ],
- "noticias": 259,
- "temas": 244,
- "nuevas": 1,
- "agregadas": 1,
+ "noticias": 260,
+ "temas": 239,
+ "nuevas": 0,
  "producidas": 0
 }
