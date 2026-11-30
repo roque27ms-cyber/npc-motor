@@ -1,7 +1,7 @@
 {
- "corrida": "2026-11-30 00:56",
+ "corrida": "2026-11-30 00:57",
  "errores": [],
- "fuentes_ok": 49,
+ "fuentes_ok": 53,
  "fuentes_caidas": [
   {
    "fuente": "Riot Games Press Releases",
@@ -15,13 +15,6 @@
    "tipo": "primaria",
    "ok": false,
    "error": "HTTP 404",
-   "noticias": 0
-  },
-  {
-   "fuente": "INSIDE",
-   "tipo": "japon",
-   "ok": false,
-   "error": "sin noticias",
    "noticias": 0
   },
   {
@@ -46,37 +39,16 @@
    "noticias": 0
   },
   {
-   "fuente": "Eurogamer.es",
-   "tipo": "medio",
-   "ok": false,
-   "error": "HTTP 404",
-   "noticias": 0
-  },
-  {
-   "fuente": "GameSpot",
-   "tipo": "medio",
-   "ok": false,
-   "error": "HTTP 403",
-   "noticias": 0
-  },
-  {
    "fuente": "Dot Esports",
    "tipo": "medio",
    "ok": false,
    "error": "HTTP 403",
    "noticias": 0
-  },
-  {
-   "fuente": "IGN España",
-   "tipo": "medio",
-   "ok": false,
-   "error": "HTTP 404",
-   "noticias": 0
   }
  ],
- "noticias": 197,
- "temas": 189,
- "nuevas": 4,
- "agregadas": 4,
+ "noticias": 261,
+ "temas": 251,
+ "nuevas": 1,
+ "agregadas": 1,
  "producidas": 0
 }
