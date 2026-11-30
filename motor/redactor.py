@@ -136,7 +136,7 @@ def pase_seo(nota):
         return None, modelo
     nota = {**nota, **{k: j[k] for k in ("frase_clave", "titulo_seo", "meta_descripcion", "cuerpo_html")}}
     kw = nota["frase_clave"].strip()
-    nota["slug"] = _slug(kw + " " + nota["titulo"])
+    nota["slug"] = _slug(kw)  # slug corto: solo la frase clave
     nota["alt_imagen"] = f"{kw}: {nota['titulo']}"[:120]
     nota["extracto"] = nota["meta_descripcion"]
     return nota, revisar_yoast(nota)
