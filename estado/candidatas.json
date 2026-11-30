@@ -129,5 +129,40 @@
   "links": [
    "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rX0pkc2tPQ2pROXNySW81SmxGQWN5VjV3bGZWcnpLQzlCYWx2OU1rTDM3RWIwVVZrYzZUMl9mRUcyZDdQT1lvS2RqYm9QMDE1enVzR0pNa05ocWtEM0pHd3EzZFlwakZWZzlPaTlFSk5kYzlBbEdubnRrUU0?oc=5"
   ]
+ },
+ "5f21406178": {
+  "puntaje": 8.5,
+  "titular": "RuneScape developer Jagex Confirms Data Breach Affecting 300 Million Player Accounts",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial",
+  "fuentes": [
+   {
+    "fuente": "This Week in Videogames",
+    "titulo": "RuneScape developer Jagex Confirms Data Breach Affecting 300 Million Player Accounts",
+    "link": "https://thisweekinvideogames.com/news/runescape-developer-jagex-confirms-data-breach-affecting-300-million-player-accounts/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-11-30T00:05+00:00",
+    "resumen": "Emails, hashed passwords, and authenticator tokens were potentially compromised, with Runescape login servers going offline for 14 hours The post RuneScape developer Jagex Confirms Data Breach Affecting 300 Million Player Accounts appeared first on This Week in Videogames - TWIV .",
+    "imagen": null
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "RuneScape developer Jagex confirms data breach, urges players to change their passwords ASAP",
+    "link": "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-11-29T16:17+00:00",
+    "resumen": "RuneScape developer Jagex has confirmed a data breach that exposed players' email addresses and may also have exposed hashed passwords and authenticator information, and is advising everyone to change their login details. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/Old_School_RuneScape_Sailing_6.jpg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 5.0,
+  "id": "5f21406178",
+  "creada": "2026-11-30T05:04+00:00",
+  "links": [
+   "https://thisweekinvideogames.com/news/runescape-developer-jagex-confirms-data-breach-affecting-300-million-player-accounts/",
+   "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap"
+  ]
  }
 }
