@@ -1,13 +1,18 @@
 [
  {
-  "puntaje": 17.5,
+  "puntaje": 17.4,
   "titular": "Reina de Tekken 8 tiene fecha para Fatal Fury: City of the Wolves",
   "motivo": "4 fuentes · fuente oficial · bono Pelea/esports · bono Franquicia grande"
  },
  {
-  "puntaje": 12.0,
+  "puntaje": 11.9,
   "titular": "Grand Theft Auto VI: The Album Becomes First Videogame Soundtrack to Hit #1 on Billboard Chart",
   "motivo": "2 fuentes · 2 en las últimas 6 h · fuente oficial · bono Franquicia grande"
+ },
+ {
+  "puntaje": 11.9,
+  "titular": "Un jugador de GTA VI en República Dominicana lleva una semana descargando el juego",
+  "motivo": "2 fuentes · bono RD · bono Franquicia grande"
  },
  {
   "puntaje": 8.7,
@@ -15,17 +20,17 @@
   "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
  },
  {
-  "puntaje": 8.3,
+  "puntaje": 7.0,
   "titular": "RuneScape developer Jagex Confirms Data Breach Affecting 300 Million Player Accounts",
-  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial"
+  "motivo": "2 fuentes · fuente oficial"
  },
  {
-  "puntaje": 6.4,
+  "puntaje": 6.3,
   "titular": "GTA 6 ya estaría a las puertas del top 10 de videojuegos más vendidos de la historia con apenas una semana en el mercado",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 6.1,
+  "puntaje": 6.0,
   "titular": "Un curioso detalle de Super Mario 64 DS impide que Yoshi pueda derrotar al Gran Boo en combate",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
@@ -33,11 +38,6 @@
   "puntaje": 5.8,
   "titular": "GO1 se corona campeón en Fatal Fury del SWC 2026",
   "motivo": "1 fuente · bono Pelea/esports"
- },
- {
-  "puntaje": 5.7,
-  "titular": "GTA 6 is the first video game to hit #1 on the Billboard 200 chart",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
   "puntaje": 5.6,
@@ -60,14 +60,14 @@
   "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
  },
  {
-  "puntaje": 4.3,
-  "titular": "✨All the essentials✨",
-  "motivo": "1 fuente · fuente oficial"
+  "puntaje": 4.4,
+  "titular": "GTA 6 is the first video game to hit #1 on the Billboard 200 chart",
+  "motivo": "1 fuente · bono Franquicia grande"
  },
  {
-  "puntaje": 4.3,
-  "titular": "Chris Pratt and Anya Taylor-Joy's $1B Animated Hit Officially Lands New Streaming Home",
-  "motivo": "1 fuente · bono Franquicia grande"
+  "puntaje": 4.2,
+  "titular": "✨All the essentials✨",
+  "motivo": "1 fuente · fuente oficial"
  },
  {
   "puntaje": 4.2,
@@ -78,6 +78,11 @@
   "puntaje": 4.2,
   "titular": "Enterprise Esports beat GIANTX 2-1 to knock British-based side out of VCT EMEA qualifier",
   "motivo": "1 fuente · bono Pelea/esports"
+ },
+ {
+  "puntaje": 4.2,
+  "titular": "Chris Pratt and Anya Taylor-Joy's $1B Animated Hit Officially Lands New Streaming Home",
+  "motivo": "1 fuente · bono Franquicia grande"
  },
  {
   "puntaje": 4.1,
@@ -146,16 +151,6 @@
  },
  {
   "puntaje": 3.6,
-  "titular": "Todos los Talleres de GTA 6 y qué ofrece cada uno",
-  "motivo": "1 fuente · bono Franquicia grande"
- },
- {
-  "puntaje": 3.6,
-  "titular": "PowerWash Simulator 2 retrasa el DLC Barbie Pack en Nintendo Switch 2",
-  "motivo": "1 fuente · bono Franquicia grande"
- },
- {
-  "puntaje": 3.6,
   "titular": "Fortnite revelará la identidad de Capitán X en su evento en vivo",
   "motivo": "1 fuente · bono Franquicia grande"
  },
@@ -163,6 +158,16 @@
   "puntaje": 3.5,
   "titular": "Hay una versión de Harry Potter y la Piedra Filosofal de tres horas que deja aún más sin motivos a Warner Bros. para el remake",
   "motivo": "1 fuente · 1 en las últimas 6 h"
+ },
+ {
+  "puntaje": 3.5,
+  "titular": "Todos los Talleres de GTA 6 y qué ofrece cada uno",
+  "motivo": "1 fuente · bono Franquicia grande"
+ },
+ {
+  "puntaje": 3.5,
+  "titular": "PowerWash Simulator 2 retrasa el DLC Barbie Pack en Nintendo Switch 2",
+  "motivo": "1 fuente · bono Franquicia grande"
  },
  {
   "puntaje": 3.5,
@@ -176,6 +181,16 @@
  },
  {
   "puntaje": 3.5,
+  "titular": "¿Los Anillos de Poder? Mejor no: este pack incluye todas las películas de Peter Jackson en versión extendida",
+  "motivo": "1 fuente · 1 en las últimas 6 h"
+ },
+ {
+  "puntaje": 3.5,
+  "titular": "El señor de los anillos: La caza de Gollum hace oficial el fichaje de la estrella de Outlander para un nuevo papel",
+  "motivo": "1 fuente · 1 en las últimas 6 h"
+ },
+ {
+  "puntaje": 3.5,
   "titular": "GTA 6 se volvió en el lanzamiento físico de la década, a pesar de que no tenía disco",
   "motivo": "1 fuente · bono Franquicia grande"
  },
@@ -183,20 +198,5 @@
   "puntaje": 3.5,
   "titular": "El secreto mejor guardado de GTA 6 es la clave de todo su diseño",
   "motivo": "1 fuente · bono Franquicia grande"
- },
- {
-  "puntaje": 3.4,
-  "titular": "Crunchyroll's Confirms Its Samurai-Action Anime Will Get an Official Format Change for Global Release",
-  "motivo": "1 fuente · 1 en las últimas 6 h"
- },
- {
-  "puntaje": 3.4,
-  "titular": "\"La mayor parte del estudio está trabajando en él\". Todd Howard habla sobre el desarrollo de The Elder Scrolls 6",
-  "motivo": "2 fuentes"
- },
- {
-  "puntaje": 3.4,
-  "titular": "Cataluña libera 52 náyades criadas durante diez años en un laboratorio: son indicadores de la calidad del agua del río Fluvià",
-  "motivo": "1 fuente · 1 en las últimas 6 h"
  }
 ]
