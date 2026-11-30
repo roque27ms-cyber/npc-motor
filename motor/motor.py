@@ -129,6 +129,8 @@ def producir(c):
         _, link, editar = wordpress.crear_entrada(nota, media_id)
         campos["Artículo (WordPress)"] = editar
         campos["Estado"] = "Borrador listo: revisar y publicar" if wordpress.ESTADO == "draft" else "Publicada"
+        if nota.get("avisos_yoast"):
+            campos["Estado"] += " · Yoast (legibilidad): " + "; ".join(nota["avisos_yoast"])
     except Exception as e:
         campos["Estado"] = f"Error en WordPress: {str(e)[:200]}"
     return campos

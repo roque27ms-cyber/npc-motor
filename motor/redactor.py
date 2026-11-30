@@ -56,8 +56,17 @@ TRANSICION = re.compile(r"\b(además|también|sin embargo|por eso|por lo tanto|m
                         r"es decir|sobre todo|al mismo tiempo|ahora|por su parte|asimismo|no obstante)\b", re.I)
 
 
-def revisar_yoast(j):
-    """Reglas de Yoast que se pueden comprobar con el texto. Devuelve la lista de fallas (vacía = bien)."""
+BLANDAS = ("frases pasan", "transición", "párrafos de más")
+
+
+def revisar_yoast(j, solo_claves=False):
+    """Reglas de Yoast que se pueden comprobar con el texto. Devuelve la lista de fallas (vacía = bien).
+    solo_claves=True: solo las que bloquean (frase clave, títulos, metas); la legibilidad queda como aviso."""
+    f = revisar_yoast_todo(j)
+    return [x for x in f if not x.startswith(BLANDAS) and not any(b in x for b in BLANDAS)] if solo_claves else f
+
+
+def revisar_yoast_todo(j):
     f = []
     kw = _plano(j.get("frase_clave", "")).strip()
     if not (2 <= len(kw.split()) <= 4):
@@ -92,6 +101,45 @@ def revisar_yoast(j):
     if any(len(p.split()) > 150 for p in parrafos):
         f.append("hay párrafos de más de 150 palabras")
     return f
+
+
+SEO = """Eres el editor SEO de NPC Latino y trabajas con Yoast SEO. Recibes un artículo ya escrito.
+Tu trabajo: elegir la frase clave y ajustar el artículo para que cumpla las reglas de Yoast SIN cambiar los datos,
+sin inventar nada y sin perder la voz (español latino neutro y cercano, abre con «¡Epa, familia!»).
+Reglas:
+- frase_clave: 2 a 4 palabras, lo que un latino buscaría en Google sobre esta noticia.
+- titulo_seo: máx. 60 caracteres y EMPIEZA con la frase clave.
+- meta_descripcion: entre 120 y 155 caracteres e incluye la frase clave.
+- La frase clave aparece literal en el primer párrafo, en al menos un <h2> y en total entre 3 y 6 veces.
+- Frases cortas (máx. 20 palabras), palabras de transición (además, también, por eso, sin embargo, mientras tanto,
+  por otro lado, después, finalmente) en al menos 3 de cada 10 frases, voz activa.
+- Conserva los enlaces <a href> tal cual.
+Responde SOLO un JSON: {"frase_clave":"...","titulo_seo":"...","meta_descripcion":"...","cuerpo_html":"<p>...</p>..."}"""
+
+
+def _slug(t):
+    return re.sub(r"[^a-z0-9]+", "-", _plano(t)).strip("-")[:70]
+
+
+def pase_seo(nota):
+    """Segunda pasada: frase clave, títulos y metas de Yoast. Devuelve (nota, avisos de legibilidad)."""
+    def validar(j):
+        if not isinstance(j.get("cuerpo_html"), str) or len(re.sub(r"<[^>]+>", " ", j["cuerpo_html"]).split()) < 280:
+            return "devuelve el artículo completo en cuerpo_html"
+        prueba = {**nota, **j, "slug": _slug(j.get("frase_clave", "") + " " + nota["titulo"])}
+        falla = revisar_yoast(prueba, solo_claves=True)
+        return "; ".join(falla) if falla else None
+
+    msg = (f"Titular: {nota['titulo']}\nArtículo:\n{nota['cuerpo_html']}")
+    j, modelo = ia.chat_json(SEO, msg, validar, temperatura=0.3)
+    if not j:
+        return None, modelo
+    nota = {**nota, **{k: j[k] for k in ("frase_clave", "titulo_seo", "meta_descripcion", "cuerpo_html")}}
+    kw = nota["frase_clave"].strip()
+    nota["slug"] = _slug(kw + " " + nota["titulo"])
+    nota["alt_imagen"] = f"{kw}: {nota['titulo']}"[:120]
+    nota["extracto"] = nota["meta_descripcion"]
+    return nota, revisar_yoast(nota)
 
 
 def material(candidata, max_articulos=3):
@@ -132,9 +180,6 @@ def redactar(candidata):
         palabras = len(re.sub(r"<[^>]+>", " ", j["cuerpo_html"]).split())
         if palabras < 300:
             return f"cuerpo corto ({palabras} palabras)"
-        yoast = revisar_yoast(j)
-        if yoast:
-            return "SEO: " + "; ".join(yoast)
         # Ningún número que no esté en las fuentes (años y cifras inventadas = noticia falsa).
         inventados = [n for n in _numeros(re.sub(r"<[^>]+>|https?://\S+", " ", j["cuerpo_html"] + " " + j["titulo"]))
                       if n not in permitidos and len(n) > 1]
@@ -145,6 +190,11 @@ def redactar(candidata):
     mensaje = f"TEMA: {candidata['titular']}\n\nFUENTES:\n{mat}"
     nota, modelo = ia.chat_json(SISTEMA, mensaje, validar)
     if nota:
+        con_seo, avisos = pase_seo(nota)
+        if not con_seo:
+            return None, imagen, f"SEO de Yoast sin cumplir: {avisos}"
+        nota = con_seo
+        nota["avisos_yoast"] = avisos
         nota["etiqueta"] = "ESPORTS" if str(nota.get("etiqueta", "")).strip().upper() == "ESPORTS" else "NOTICIAS"
         nota["es_esports"] = nota["etiqueta"] == "ESPORTS"
         nota["cuerpo_html"] = re.sub(r"[^.!?¡>]*link en la bio[^<]*", "", nota["cuerpo_html"], flags=re.I)
