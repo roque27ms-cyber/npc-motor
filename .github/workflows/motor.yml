@@ -32,6 +32,7 @@ jobs:
           NPC_GEMINI_CLAVE: ${{ secrets.NPC_GEMINI_CLAVE }}
           NPC_WP_USUARIO: ${{ secrets.NPC_WP_USUARIO }}
           NPC_WP_CLAVE: ${{ secrets.NPC_WP_CLAVE }}
+          NPC_IG_TOKEN: ${{ secrets.NPC_IG_TOKEN }}
           NPC_WP_ESTADO: ${{ vars.NPC_WP_ESTADO || 'draft' }}
         run: python motor/motor.py
       - name: Guardar el estado

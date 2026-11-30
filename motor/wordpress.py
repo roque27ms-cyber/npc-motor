@@ -33,9 +33,9 @@ def titulos_recientes(n=100):
         return []
 
 
-def subir_imagen(png, nombre, alt):
+def subir_imagen(png, nombre, alt, tipo="image/png"):
     r = requests.post(f"{SITIO}/wp-json/wp/v2/media", data=png, timeout=90,
-                      headers={**_auth(), "Content-Type": "image/png",
+                      headers={**_auth(), "Content-Type": tipo,
                                "Content-Disposition": f'attachment; filename="{nombre}"'})
     r.raise_for_status()
     m = r.json()

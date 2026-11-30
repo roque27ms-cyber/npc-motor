@@ -20,6 +20,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import bandeja  # noqa: E402
 import captar  # noqa: E402
 import imagen  # noqa: E402
+import instagram  # noqa: E402
 import puntaje  # noqa: E402
 import redactor  # noqa: E402
 import wordpress  # noqa: E402
@@ -142,6 +143,52 @@ def publicar_aprobadas(filas, ahora):
     return hechas
 
 
+def _url_publica(img):
+    """La pieza en una URL que Instagram pueda descargar (WordPress o el repo en crudo)."""
+    m = re.match(r"https://github\.com/([^/]+/[^/]+)/blob/(.+)", img or "")
+    return f"https://raw.githubusercontent.com/{m.group(1)}/{m.group(2)}" if m else (img or "")
+
+
+def _jpg_publico(f):
+    """Instagram solo acepta JPEG: convierte la pieza y la sube a la biblioteca de WordPress."""
+    import io
+    import requests
+    from PIL import Image
+    url = _url_publica(f.get("imagen"))
+    if not url.startswith("http"):
+        raise RuntimeError("la nota no tiene pieza de Instagram")
+    if url.lower().endswith((".jpg", ".jpeg")):
+        return url
+    r = requests.get(url, timeout=60)
+    r.raise_for_status()
+    buf = io.BytesIO()
+    Image.open(io.BytesIO(r.content)).convert("RGB").save(buf, "JPEG", quality=92)
+    _, src = wordpress.subir_imagen(buf.getvalue(), f"{f['id']}-instagram.jpg", f.get("tema", "NPC Latino"),
+                                    tipo="image/jpeg")
+    return src
+
+
+def publicar_instagram(filas, ahora):
+    """Sale a Instagram lo que tiene su hora cumplida. Una por corrida, para no publicar seguidas."""
+    if not instagram.disponible():
+        return 0
+    ya = ahora.astimezone(RD).strftime("%Y-%m-%d %H:%M")
+    listas = [f for f in filas if f.get("ig_estado") == "Programada" and f.get("ig_hora")
+              and f["ig_hora"] <= ya and f.get("web", "").startswith("http")]
+    listas.sort(key=lambda f: f["ig_hora"])
+    for f in listas[:1]:
+        texto = f.get("texto_ig", "").strip() or f.get("tema", "")
+        try:
+            link = instagram.publicar(_jpg_publico(f), texto)
+            bandeja.actualizar(f["id"], {"Instagram (estado)": "Publicada"})
+            print(f"{f['id']}: Instagram {link}")
+            return 1
+        except Exception as e:
+            bandeja.actualizar(f["id"], {"Instagram (estado)": f"Error: {str(e)[:180]}"})
+            print(f"{f['id']}: error Instagram {e}")
+    return 0
+
+
 def producir(c):
     """Redacta, genera la imagen y deja el borrador. Devuelve los campos para la bandeja."""
     nota, foto_url, modelo = redactor.redactar(c)
@@ -225,9 +272,21 @@ def main():
             salud["errores"].append(f"bandeja: {e}")
         guardar("ultima_captura.json", {"t": ahora.isoformat()})
     filas = bandeja.leer()
+    if instagram.disponible():
+        try:
+            c = instagram.cuenta()
+            salud["instagram"] = f"@{c.get('username')} ({c.get('media_count')} posts, {instagram.limite()}/50 hoy)"
+        except Exception as e:
+            salud["errores"].append(f"instagram: {e}")
+    print("Instagram:", salud.get("instagram", "sin token"))
     # 1) lo aprobado en la Mesa sale a la web y entra a la cola de Instagram
     salud["publicadas_web"] = publicar_aprobadas(filas, ahora)
-    # 2) lo que se mandó a producir se redacta (varias a la vez)
+    # 2) lo que ya tiene su hora sale a Instagram
+    try:
+        salud["publicadas_ig"] = publicar_instagram(bandeja.leer() if salud["publicadas_web"] else filas, ahora)
+    except Exception as e:
+        salud["errores"].append(f"instagram: {e}")
+    # 3) lo que se mandó a producir se redacta (varias a la vez)
     previas = cargar("candidatas.json", {})
     pedidas = [f for f in filas if f["producir"].lower().startswith("s") and not f["estado"]][:MAX_PRODUCIR]
     from concurrent.futures import ThreadPoolExecutor

@@ -1,0 +1,60 @@
+"""Publicación en Instagram (@npclatino) con la API Graph de Meta.
+
+Usa un token de usuario del sistema del portfolio NPC Latino (no caduca), guardado en el secreto NPC_IG_TOKEN.
+Flujo oficial: crear contenedor con image_url + caption -> esperar FINISHED -> media_publish.
+"""
+import os
+import time
+
+import requests
+
+TOKEN = os.environ.get("NPC_IG_TOKEN", "").strip()
+IG_ID = os.environ.get("NPC_IG_ID", "17841462140805075").strip()  # @npclatino
+API = "https://graph.facebook.com/v23.0"
+
+
+def disponible():
+    return bool(TOKEN and IG_ID)
+
+
+def _req(metodo, ruta, **datos):
+    datos["access_token"] = TOKEN
+    r = getattr(requests, metodo)(f"{API}/{ruta}", data=datos if metodo == "post" else None,
+                                  params=datos if metodo == "get" else None, timeout=60)
+    j = r.json()
+    if "error" in j:
+        e = j["error"]
+        raise RuntimeError(f"Instagram {e.get('code')}: {e.get('error_user_msg') or e.get('message')}")
+    return j
+
+
+def cuenta():
+    return _req("get", IG_ID, fields="username,media_count")
+
+
+def publicar(image_url, caption):
+    """Publica una foto en el feed. Devuelve el enlace permanente."""
+    if not image_url.startswith("http"):
+        raise RuntimeError("la pieza no tiene una URL pública")
+    cont = _req("post", f"{IG_ID}/media", image_url=image_url, caption=caption[:2200])["id"]
+    for _ in range(20):
+        estado = _req("get", cont, fields="status_code").get("status_code")
+        if estado == "FINISHED":
+            break
+        if estado in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Instagram no procesó la imagen ({estado})")
+        time.sleep(3)
+    media = _req("post", f"{IG_ID}/media_publish", creation_id=cont)["id"]
+    try:
+        return _req("get", media, fields="permalink").get("permalink") or media
+    except Exception:
+        return media
+
+
+def limite():
+    """Publicaciones usadas en las últimas 24 h (Meta permite 50 por API)."""
+    try:
+        d = _req("get", f"{IG_ID}/content_publishing_limit", fields="quota_usage")["data"]
+        return d[0].get("quota_usage", 0) if d else 0
+    except Exception:
+        return 0
