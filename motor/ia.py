@@ -25,13 +25,35 @@ def _run(modelo, cuerpo, timeout=90):
     return r.json().get("result", {})
 
 
+CACHE = os.path.join(os.path.dirname(__file__), "..", "estado", "vectores.json")
+
+
 def embeddings(textos, lote=50):
-    """Vectores normalizados de cada texto; None si la IA no está disponible."""
+    """Vectores normalizados de cada texto; None si la IA no está disponible.
+    Guarda los vectores ya calculados (estado/vectores.json) para no gastar IA dos veces en la misma noticia."""
     if not disponible() or not textos:
         return None
+    try:
+        cache = json.load(open(CACHE, encoding="utf-8"))
+    except (OSError, ValueError):
+        cache = {}
+    claves = [t[:500] for t in textos]
+    faltan = [t for t in dict.fromkeys(claves) if t not in cache]
+    nuevos = _embeddings(faltan, lote) if faltan else []
+    if nuevos is None:
+        return None
+    cache.update(zip(faltan, nuevos))
+    vivos = set(claves)
+    cache = {k: v for k, v in cache.items() if k in vivos}  # solo lo que sigue en la ventana de noticias
+    os.makedirs(os.path.dirname(CACHE), exist_ok=True)
+    json.dump(cache, open(CACHE, "w", encoding="utf-8"), separators=(",", ":"))
+    return [cache[k] for k in claves]
+
+
+def _embeddings(textos, lote):
     out = []
     for i in range(0, len(textos), lote):
-        parte = [t[:500] for t in textos[i:i + lote]]
+        parte = textos[i:i + lote]
         for intento in range(3):
             try:
                 res = _run(MODELO_EMB, {"text": parte})
@@ -44,7 +66,7 @@ def embeddings(textos, lote=50):
     norm = []
     for v in out:
         n = sum(x * x for x in v) ** 0.5 or 1.0
-        norm.append([x / n for x in v])
+        norm.append([round(x / n, 5) for x in v])
     return norm
 
 

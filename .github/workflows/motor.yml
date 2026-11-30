@@ -2,7 +2,7 @@ name: Motor NPC Latino
 
 on:
   schedule:
-    - cron: "17 */2 * * *"   # cada 2 horas (UTC); cron-job.org también puede despertarlo (workflow_dispatch)
+    - cron: "17 */3 * * *"   # cada 3 horas (UTC): cuida la cuota diaria gratis de IA de Cloudflare
   workflow_dispatch:
 
 permissions:

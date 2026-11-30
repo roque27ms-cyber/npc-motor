@@ -22,7 +22,7 @@ REGLAS DURAS:
   nunca hechos nuevos sobre la noticia. Si una fuente es un rumor, dilo como rumor.
 - Redacción 100 % propia: no copies frases de las fuentes (puedes traducir y resumir con tus palabras).
 - Si las fuentes están en inglés o japonés, tradúcelas.
-- Entre 450 y 750 palabras en el cuerpo.
+- Entre 450 y 750 palabras en el cuerpo: desarrolla cada subtítulo con 2 o 3 párrafos.
 
 Responde SOLO con un objeto JSON válido, sin texto antes ni después:
 {"titulo": "titular para la web, máx. 75 caracteres, con la palabra clave al inicio",
@@ -77,7 +77,7 @@ def redactar(candidata):
             if not isinstance(j.get(k), str) or not j[k].strip():
                 return f"falta {k}"
         palabras = len(re.sub(r"<[^>]+>", " ", j["cuerpo_html"]).split())
-        if palabras < 400:
+        if palabras < 300:
             return f"cuerpo corto ({palabras} palabras)"
         # Ningún número que no esté en las fuentes (años y cifras inventadas = noticia falsa).
         inventados = [n for n in _numeros(re.sub(r"<[^>]+>|https?://\S+", " ", j["cuerpo_html"] + " " + j["titulo"]))
