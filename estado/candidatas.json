@@ -778,5 +778,53 @@
    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-soundtrack-becomes-first-video-game-album-to-ever-top-billboard-200-adding-to-rockstars-growing-record-collection/",
    "https://www.eurogamer.net/gta6-album-breaking-records-billboard"
   ]
+ },
+ "3ad15da81a": {
+  "puntaje": 10.4,
+  "titular": "Nintendo President Shuntaro Furukawa reveals the two core principles that guides Nintendo's business activities",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "EventHubs (Street Fighter)",
+    "titulo": "Nintendo President Shuntaro Furukawa reveals the two core principles that guides Nintendo's business activities",
+    "link": "https://www.eventhubs.com/news/2026/nov/30/two-principles-nintendo-business-activities/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-11-30T21:54+00:00",
+    "resumen": "It's been a little over a year since the Switch 2 released on June 5, 2025. Since then, it's been selling on pace to becoming the best-selling gaming device of all time. Nintendo recently decided to increase the price of the Switch 2 in consideration of global business environment. Even so, we recently heard from Nintendo President Shuntaro Furukawa how he would like Nintendo to absorb Switch 2 manufacturing costs for as long as possible, but another price ...",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.6,
+  "id": "3ad15da81a",
+  "creada": "2026-11-30T22:30+00:00",
+  "links": [
+   "https://www.eventhubs.com/news/2026/nov/30/two-principles-nintendo-business-activities/"
+  ]
+ },
+ "4ff51e72a5": {
+  "puntaje": 9.4,
+  "titular": "Street Fighter Movie Officially Sets Streaming Release Date",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "Polygon",
+    "titulo": "Street Fighter Movie Officially Sets Streaming Release Date",
+    "link": "https://www.polygon.com/street-fighter-movie-streaming-release-date-december-2026/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-11-30T22:10+00:00",
+    "resumen": "The 2026 Street Fighter movie gets a streaming release date as digital purchases arrive on Dec. 1, just six weeks after its theatrical debut.",
+    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/mr_11542r.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "4ff51e72a5",
+  "creada": "2026-11-30T22:30+00:00",
+  "links": [
+   "https://www.polygon.com/street-fighter-movie-streaming-release-date-december-2026/"
+  ]
  }
 }
