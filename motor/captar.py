@@ -15,7 +15,8 @@ import feedparser
 import requests
 
 UTC = timezone.utc
-UA = {"User-Agent": "Mozilla/5.0 (NPC Latino motor; +https://npclatino.com)"}
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+                    "Chrome/131.0 Safari/537.36", "Accept": "application/rss+xml, application/xml, text/xml, */*"}
 RAIZ = os.path.join(os.path.dirname(__file__), "..")
 
 

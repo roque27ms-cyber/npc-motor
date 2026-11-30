@@ -69,7 +69,7 @@
   },
   {
    "nombre": "LevelUp",
-   "url": "https://www.levelup.com/rss/",
+   "url": "https://www.levelup.com/rss",
    "tipo": "primaria",
    "idioma": "es"
   },
@@ -117,13 +117,13 @@
   },
   {
    "nombre": "INSIDE",
-   "url": "http://www.nintendo-inside.jp/inside.rdf",
+   "url": "https://www.inside-games.jp/rss/index.rdf",
    "tipo": "japon",
    "idioma": "ja"
   },
   {
    "nombre": "Famitsu",
-   "url": "https://www.famitsu.com/rss/fcom_all.rdf",
+   "url": "https://www.famitsu.com/feed/",
    "tipo": "japon",
    "idioma": "ja"
   },
@@ -213,7 +213,7 @@
   },
   {
    "nombre": "Eurogamer.es",
-   "url": "http://www.eurogamer.es/rss/eurogamer_frontpage_feed.rss",
+   "url": "https://www.eurogamer.es/feed",
    "tipo": "medio",
    "idioma": "es"
   },
@@ -231,7 +231,7 @@
   },
   {
    "nombre": "GameSpot",
-   "url": "http://www.gamespot.com/rss/game_updates.php",
+   "url": "https://www.gamespot.com/feeds/mashup/",
    "tipo": "medio",
    "idioma": "en"
   },
@@ -279,7 +279,7 @@
   },
   {
    "nombre": "IGN España",
-   "url": "http://es.ign.com/articles/rss",
+   "url": "https://es.ign.com/feed.xml",
    "tipo": "medio",
    "idioma": "es"
   },
