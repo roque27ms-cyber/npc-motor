@@ -27,3 +27,9 @@ El motor lee esta guía antes de escribir cada nota. Solo entra aquí lo que Roq
   (además, también, sin embargo, por eso, mientras tanto, por otro lado, primero, después, finalmente, en resumen),
   y no empezar tres frases seguidas con la misma palabra.
 - **Enlaces**: al menos uno saliente (la fuente) y uno interno a otra nota de npclatino.com.
+
+## Enlaces (importantes)
+- **Externos**: cada artículo enlaza sus fuentes dentro del texto («según Medio»), al menos 2 si hay 2 fuentes o más.
+- **Internos**: al menos 2 enlaces a otras notas de npclatino.com sobre los mismos juegos, personas o temas,
+  dentro de frases y con texto descriptivo (nunca «aquí»).
+- Nunca se inventan enlaces: solo las fuentes reales y notas que existen en la web.

@@ -4,6 +4,7 @@ import re
 from datetime import datetime
 
 import captar
+import wordpress
 import ia
 
 SISTEMA = """Eres redactor de NPC Latino (npclatino.com), portal dominicano de noticias de videojuegos y esports.
@@ -12,7 +13,11 @@ Sigue la GUÍA DE VOZ de la casa (va al final de estas instrucciones) y además:
 - Subtítulos <h2> en forma de pregunta o de dato concreto (ayudan en Google), por ejemplo «¿Cuándo llega a Switch 2?».
 - Das contexto: qué pasó, por qué importa, antecedentes y qué viene después. Si toca a la comunidad
   dominicana o latina (jugadores como MenaRD, torneos, precios, horarios), dilo y destácalo.
-- Citas las fuentes con enlace dentro del texto: «según <a href="URL">Medio</a>».
+- ENLACES EXTERNOS: citas las fuentes con enlace dentro del texto: «según <a href="URL">Medio</a>», al menos 2 veces
+  si hay 2 fuentes o más. Solo URLs de la lista FUENTES.
+- ENLACES INTERNOS: enlaza de forma natural, dentro de frases, al menos 2 notas de npclatino.com de la lista
+  NOTAS DE NPC LATINO (si la lista trae menos, usa las que haya). Texto del enlace descriptivo, nunca «aquí».
+  Solo URLs de esa lista: nunca inventes enlaces.
 - Cierras con una pregunta a la comunidad. El artículo web NO lleva «link en la bio» ni llamados a Instagram.
 - No afirmes cómo se siente la comunidad («está emocionada», «está ansiosa») si las fuentes no lo dicen.
 
@@ -113,7 +118,7 @@ Reglas:
 - La frase clave aparece literal en el primer párrafo, en al menos un <h2> y en total entre 3 y 6 veces.
 - Frases cortas (máx. 20 palabras), palabras de transición (además, también, por eso, sin embargo, mientras tanto,
   por otro lado, después, finalmente) en al menos 3 de cada 10 frases, voz activa.
-- Conserva los enlaces <a href> tal cual.
+- Conserva TODOS los enlaces <a href> tal cual (externos a las fuentes e internos a npclatino.com).
 Responde SOLO un JSON: {"frase_clave":"...","titulo_seo":"...","meta_descripcion":"...","cuerpo_html":"<p>...</p>..."}"""
 
 
@@ -121,13 +126,13 @@ def _slug(t):
     return re.sub(r"[^a-z0-9]+", "-", _plano(t)).strip("-")[:70]
 
 
-def pase_seo(nota):
+def pase_seo(nota, fuentes=(), internas=()):
     """Segunda pasada: frase clave, títulos y metas de Yoast. Devuelve (nota, avisos de legibilidad)."""
     def validar(j):
         if not isinstance(j.get("cuerpo_html"), str) or len(re.sub(r"<[^>]+>", " ", j["cuerpo_html"]).split()) < 280:
             return "devuelve el artículo completo en cuerpo_html"
-        prueba = {**nota, **j, "slug": _slug(j.get("frase_clave", "") + " " + nota["titulo"])}
-        falla = revisar_yoast(prueba, solo_claves=True)
+        prueba = {**nota, **j, "slug": _slug(j.get("frase_clave", ""))}
+        falla = revisar_yoast(prueba, solo_claves=True) + revisar_enlaces(j["cuerpo_html"], fuentes, internas)
         return "; ".join(falla) if falla else None
 
     msg = (f"Titular: {nota['titulo']}\nArtículo:\n{nota['cuerpo_html']}")
@@ -162,6 +167,27 @@ def material(candidata, max_articulos=3):
     return "\n".join(piezas), imagen, total
 
 
+def _enlaces(html):
+    return re.findall(r'href="([^"]+)"', html or "")
+
+
+def revisar_enlaces(html, fuentes, internas):
+    """Enlaces obligatorios: externos (fuentes) e internos (npclatino.com), y ninguno inventado."""
+    f = []
+    links = _enlaces(html)
+    ext_ok = {x["link"] for x in fuentes}
+    int_ok = {x["link"] for x in internas}
+    inventados = [l for l in links if l not in ext_ok and l not in int_ok]
+    if inventados:
+        f.append(f"enlaces que no están en las listas (no inventes URLs): {inventados[:3]}")
+    if not any(l in ext_ok for l in links):
+        f.append("falta al menos un enlace externo a la fuente dentro del texto")
+    minimo = min(2, len(internas))
+    if sum(1 for l in set(links) if l in int_ok) < minimo:
+        f.append(f"faltan enlaces internos: pon al menos {minimo} a notas de la lista NOTAS DE NPC LATINO")
+    return f
+
+
 MIN_TEXTO = 700  # caracteres de texto real de las fuentes; con menos, la IA rellenaría inventando
 
 
@@ -171,6 +197,8 @@ def redactar(candidata):
     if total < MIN_TEXTO:
         return None, imagen, ("las fuentes no traen texto suficiente para escribir sin inventar "
                               f"({total} caracteres); elige otra noticia o pega el enlace del medio original")
+    internas = wordpress.relacionadas(candidata["titular"] + " " + " ".join(f["titulo"] for f in candidata["fuentes"][:3]))
+    lista_int = "\n".join(f"- {x['titulo']} — {x['link']}" for x in internas) or "(ninguna)"
     permitidos = _numeros(mat + " " + candidata["titular"]) | {str(datetime.now().year), str(datetime.now().year + 1)}
 
     def validar(j):
@@ -181,16 +209,19 @@ def redactar(candidata):
         if palabras < 300:
             return f"cuerpo corto ({palabras} palabras)"
         # Ningún número que no esté en las fuentes (años y cifras inventadas = noticia falsa).
+        enl = revisar_enlaces(j["cuerpo_html"], candidata["fuentes"], internas)
+        if enl:
+            return "; ".join(enl)
         inventados = [n for n in _numeros(re.sub(r"<[^>]+>|https?://\S+", " ", j["cuerpo_html"] + " " + j["titulo"]))
                       if n not in permitidos and len(n) > 1]
         if inventados:
             return f"cifras que no están en las fuentes: {inventados[:5]}"
         return None
 
-    mensaje = f"TEMA: {candidata['titular']}\n\nFUENTES:\n{mat}"
+    mensaje = f"TEMA: {candidata['titular']}\n\nFUENTES:\n{mat}\n\nNOTAS DE NPC LATINO (para enlaces internos):\n{lista_int}"
     nota, modelo = ia.chat_json(SISTEMA, mensaje, validar)
     if nota:
-        con_seo, avisos = pase_seo(nota)
+        con_seo, avisos = pase_seo(nota, candidata["fuentes"], internas)
         if not con_seo:
             return None, imagen, f"SEO de Yoast sin cumplir: {avisos}"
         nota = con_seo
