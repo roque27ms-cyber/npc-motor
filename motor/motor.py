@@ -123,7 +123,8 @@ def producir(c):
         return campos
     try:
         if png:
-            media_id, src = wordpress.subir_imagen(png, f"{nota.get('slug') or c['id']}.png", nota["titulo"])
+            media_id, src = wordpress.subir_imagen(png, f"{nota.get('slug') or c['id']}.png",
+                                                   nota.get("alt_imagen") or nota["titulo"])
             campos["Imagen"] = src or img_url
         _, link, editar = wordpress.crear_entrada(nota, media_id)
         campos["Artículo (WordPress)"] = editar

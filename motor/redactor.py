@@ -45,6 +45,55 @@ def _numeros(t):
     return set(re.sub(r"[.,]", "", n) for n in re.findall(r"\d[\d.,]*\d|\d", t or ""))
 
 
+def _plano(t):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", (t or "").lower())
+    return re.sub(r"\s+", " ", "".join(c for c in t if not unicodedata.combining(c)))
+
+
+TRANSICION = re.compile(r"\b(además|también|sin embargo|por eso|por lo tanto|mientras tanto|por otro lado|primero|después|"
+                        r"luego|finalmente|en resumen|así que|aunque|incluso|de hecho|por ejemplo|en cambio|por último|"
+                        r"es decir|sobre todo|al mismo tiempo|ahora|por su parte|asimismo|no obstante)\b", re.I)
+
+
+def revisar_yoast(j):
+    """Reglas de Yoast que se pueden comprobar con el texto. Devuelve la lista de fallas (vacía = bien)."""
+    f = []
+    kw = _plano(j.get("frase_clave", "")).strip()
+    if not (2 <= len(kw.split()) <= 4):
+        return ["la frase clave debe tener de 2 a 4 palabras"]
+    html = j["cuerpo_html"]
+    texto = _plano(re.sub(r"<[^>]+>", " ", html))
+    parrafos = [re.sub(r"<[^>]+>", " ", p) for p in re.findall(r"(?is)<p[^>]*>(.*?)</p>", html)]
+    h2 = [_plano(re.sub(r"<[^>]+>", " ", h)) for h in re.findall(r"(?is)<h2[^>]*>(.*?)</h2>", html)]
+    ts = j.get("titulo_seo", "")
+    md = j.get("meta_descripcion", "")
+    if len(ts) > 60 or kw not in _plano(ts)[:len(kw) + 15]:
+        f.append("título SEO de máx. 60 caracteres que empiece con la frase clave")
+    if not (120 <= len(md) <= 156) or kw not in _plano(md):
+        f.append(f"meta descripción de 120 a 155 caracteres con la frase clave (tiene {len(md)})")
+    if not parrafos or kw not in _plano(parrafos[0]):
+        f.append("la frase clave debe estar en el primer párrafo")
+    if not any(kw in h for h in h2):
+        f.append("la frase clave debe estar en al menos un subtítulo H2")
+    if kw.replace(" ", "-") not in _plano(j.get("slug", "")).replace(" ", "-"):
+        f.append("el slug debe contener la frase clave")
+    palabras = len(texto.split())
+    veces = texto.count(kw)
+    dens = 100 * veces / max(palabras, 1)  # como Yoast: apariciones por cada 100 palabras
+    if not (0.5 <= dens <= 3.0):
+        f.append(f"densidad de la frase clave {dens:.1f} % (debe estar entre 0.5 % y 3 %; hoy aparece {veces} veces)")
+    frases = [x for x in re.split(r"(?<=[.!?])\s+", re.sub(r"<[^>]+>", " ", html)) if len(x.split()) > 2]
+    largas = sum(1 for x in frases if len(x.split()) > 20)
+    if frases and largas / len(frases) > 0.25:
+        f.append(f"{largas} de {len(frases)} frases pasan de 20 palabras (máx. 25 %)")
+    if frases and sum(1 for x in frases if TRANSICION.search(x)) / len(frases) < 0.3:
+        f.append("usa palabras de transición en al menos 3 de cada 10 frases")
+    if any(len(p.split()) > 150 for p in parrafos):
+        f.append("hay párrafos de más de 150 palabras")
+    return f
+
+
 def material(candidata, max_articulos=3):
     """Arma el material: titulares y resúmenes de todas las fuentes, y el texto completo de las mejores."""
     piezas, imagen, total = [], None, 0
@@ -83,6 +132,9 @@ def redactar(candidata):
         palabras = len(re.sub(r"<[^>]+>", " ", j["cuerpo_html"]).split())
         if palabras < 300:
             return f"cuerpo corto ({palabras} palabras)"
+        yoast = revisar_yoast(j)
+        if yoast:
+            return "SEO: " + "; ".join(yoast)
         # Ningún número que no esté en las fuentes (años y cifras inventadas = noticia falsa).
         inventados = [n for n in _numeros(re.sub(r"<[^>]+>|https?://\S+", " ", j["cuerpo_html"] + " " + j["titulo"]))
                       if n not in permitidos and len(n) > 1]
@@ -96,6 +148,7 @@ def redactar(candidata):
         nota["etiqueta"] = "ESPORTS" if str(nota.get("etiqueta", "")).strip().upper() == "ESPORTS" else "NOTICIAS"
         nota["es_esports"] = nota["etiqueta"] == "ESPORTS"
         nota["cuerpo_html"] = re.sub(r"[^.!?¡>]*link en la bio[^<]*", "", nota["cuerpo_html"], flags=re.I)
+        nota["extracto"] = nota.get("meta_descripcion") or nota["extracto"]
         nota["hashtags"] = [h if h.startswith("#") else "#" + h for h in (nota.get("hashtags") or [])][:10]
         if "#NPCLatino" not in nota["hashtags"]:
             nota["hashtags"].insert(0, "#NPCLatino")

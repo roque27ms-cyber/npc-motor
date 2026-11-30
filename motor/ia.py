@@ -93,16 +93,22 @@ def chat_json(sistema, mensaje, validar, max_tokens=4500, temperatura=0.4):
     cuerpo = {"messages": [{"role": "system", "content": sistema}, {"role": "user", "content": mensaje}],
               "max_tokens": max_tokens, "temperature": temperatura}
     for modelo in MODELOS:
-        for intento in range(2):
+        msgs = list(cuerpo["messages"])
+        for intento in range(3):
             try:
-                res = _run(modelo, cuerpo, timeout=150)
+                res = _run(modelo, {**cuerpo, "messages": msgs}, timeout=150)
             except Exception as e:
                 fallas.append(str(e)[:150])
-                continue
-            j = json_de(res.get("response"))
+                break
+            resp = res.get("response")
+            j = json_de(resp)
             problema = validar(j) if j else "respuesta sin JSON válido"
             if not problema:
                 return j, modelo
             fallas.append(f"{modelo.split('/')[-1]}: {problema}")
+            # siguiente intento: la IA ve su respuesta y lo que debe corregir
+            msgs = list(cuerpo["messages"]) + [
+                {"role": "assistant", "content": resp if isinstance(resp, str) else json.dumps(resp, ensure_ascii=False)},
+                {"role": "user", "content": f"Corrige esto y responde de nuevo el JSON completo: {problema}"}]
     print("IA sin éxito:", " || ".join(fallas))
     return None, " || ".join(dict.fromkeys(fallas))

@@ -16,3 +16,14 @@ El motor lee esta guía antes de escribir cada nota. Solo entra aquí lo que Roq
 - **ESPORTS** solo cuando la noticia es de **competencia**: torneos, resultados, equipos, jugadores profesionales, ligas, fichajes, premios de esports.
 - **NOTICIAS** para todo lo demás: lanzamientos, DLC, personajes nuevos, tráileres, consolas, industria, ofertas, cine y series de videojuegos.
 - Ejemplo: «Reina de Tekken 8 llega a Fatal Fury» es NOTICIAS (es contenido de un juego), aunque sea un juego de pelea.
+
+## SEO (reglas de Yoast) — obligatorias en cada artículo
+- **Frase clave** de 2 a 4 palabras, la que un latino escribiría en Google (ej. «Reina Fatal Fury»).
+- La frase clave va: al inicio del **título SEO** (máx. 60 caracteres), en la **meta descripción** (120 a 155 caracteres),
+  en el **primer párrafo**, en **al menos un subtítulo H2**, en el **slug** y en el **texto alternativo de la imagen**.
+- **Densidad** de la frase clave entre 0.5 % y 3 % (unas 3 a 6 veces en 500 palabras), natural, sin forzar.
+- **Legibilidad**: frases cortas (máx. 20 palabras en al menos 3 de cada 4), párrafos de máx. 150 palabras,
+  un subtítulo cada 300 palabras como mucho, voz activa, palabras de transición en al menos 3 de cada 10 frases
+  (además, también, sin embargo, por eso, mientras tanto, por otro lado, primero, después, finalmente, en resumen),
+  y no empezar tres frases seguidas con la misma palabra.
+- **Enlaces**: al menos uno saliente (la fuente) y uno interno a otra nota de npclatino.com.
