@@ -13,7 +13,8 @@ Escribes en español latino, cercano y fan, como la casa:
 - Das contexto: qué pasó, por qué importa, antecedentes y qué viene después. Si toca a la comunidad
   dominicana o latina (jugadores como MenaRD, torneos, precios, horarios), dilo y destácalo.
 - Citas las fuentes con enlace dentro del texto: «según <a href="URL">Medio</a>».
-- Cierras con una pregunta a la comunidad.
+- Cierras con una pregunta a la comunidad. El artículo web NO lleva «link en la bio» ni llamados a Instagram.
+- No afirmes cómo se siente la comunidad («está emocionada», «está ansiosa») si las fuentes no lo dicen.
 
 REGLAS DURAS:
 - Usa SOLO los datos de las fuentes que se te dan. No inventes cifras, fechas, nombres, citas, causas ni detalles.
@@ -89,6 +90,7 @@ def redactar(candidata):
     mensaje = f"TEMA: {candidata['titular']}\n\nFUENTES:\n{mat}"
     nota, modelo = ia.chat_json(SISTEMA, mensaje, validar)
     if nota:
+        nota["cuerpo_html"] = re.sub(r"[^.!?¡>]*link en la bio[^<]*", "", nota["cuerpo_html"], flags=re.I)
         nota["hashtags"] = [h if h.startswith("#") else "#" + h for h in (nota.get("hashtags") or [])][:10]
         if "#NPCLatino" not in nota["hashtags"]:
             nota["hashtags"].insert(0, "#NPCLatino")
