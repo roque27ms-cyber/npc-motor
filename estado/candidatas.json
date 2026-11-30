@@ -743,5 +743,40 @@
   "links": [
    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSEt4WkRDOHJBMmxaMGFRSGN2bEVTS2Q3Z0R0eTlHWmpLaUYtZGRkMzNGUmFIT1MycnZrU1Z2bzJkVGprMnhmb3huWEJVRVJCbHdCZTNPSHRXaFo4MV83aDNqeEs3MG5QT1NUanlubG9ISTF1VzZROGIzcVNPWlJFbWNuM1d1V2ZYTUhLaThmYjNlVWhoS1NjaXVHd2FtejVtclJncW12bTI5bVpOSU440gGjAUFVX3lxTFBZZGNWb1ZjWnRfbVoydmdjc2hPLWNHLXZaRGpwSUNIaEtHcVZFaFpUX1I2UTRDdjR6TUJkV0dFRlF6UU12NXk3SWw0WGdOb3ZRTmJmSzhPcWE4RXh2eVVjZ3lLQzdtTl84SmpXVjR6VktybGY5TXR0YUtJVmZkWnpiR2JxNnlrWTFOaWEwdmx3V0dlQlAxVFhwZzc5ZzNWMjBsQ1E?oc=5"
   ]
+ },
+ "5a78dbc3ac": {
+  "puntaje": 9.9,
+  "titular": "GTA 6 soundtrack becomes first video game album to ever top Billboard 200",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "GTA 6 soundtrack becomes first video game album to ever top Billboard 200",
+    "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-soundtrack-becomes-first-video-game-album-to-ever-top-billboard-200-adding-to-rockstars-growing-record-collection/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-11-30T16:30+00:00",
+    "resumen": "It features Tame Impala, SZA, Lana Del Rey, and more",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/XQnuvvuBRMrQAYbjKieGzm-1920-80.jpg"
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "Even GTA 6: The Album is breaking records after becoming the first video game soundtrack to ever top the Billboard charts",
+    "link": "https://www.eurogamer.net/gta6-album-breaking-records-billboard",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-11-30T21:02+00:00",
+    "resumen": "GTA 6 's record-breaking success has extended well beyond the game itself. GTA 6: The Album just became the first-ever video game project to hit number one on the Billboard 200 chart. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.5,
+  "id": "5a78dbc3ac",
+  "creada": "2026-11-30T21:30+00:00",
+  "links": [
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-soundtrack-becomes-first-video-game-album-to-ever-top-billboard-200-adding-to-rockstars-growing-record-collection/",
+   "https://www.eurogamer.net/gta6-album-breaking-records-billboard"
+  ]
  }
 }
