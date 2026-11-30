@@ -22,13 +22,12 @@ FOTO = (60, 110, 1020, 810)  # caja de la foto
 RADIO = 28
 
 
-def fuente(peso=900, tam=60):
-    f = ImageFont.truetype(os.path.join(RAIZ, "Montserrat.ttf"), tam)
-    try:
-        f.set_variation_by_axes([peso])
-    except Exception:
-        pass
-    return f
+TITULAR = "BasementGrotesque-Black.otf"   # titular (tipografía de la marca)
+DETALLE = "MonaspaceKrypton-ExtraLight.otf"  # etiqueta y pie
+
+
+def fuente(archivo, tam):
+    return ImageFont.truetype(os.path.join(RAIZ, archivo), tam)
 
 
 def _fondo():
@@ -85,8 +84,8 @@ def _foto(im, foto):
 
 def _etiqueta(im, texto):
     d = ImageDraw.Draw(im)
-    f = fuente(800, 26)
-    t = " ".join(texto.upper())
+    f = fuente(DETALLE, 30)
+    t = texto.upper()
     ancho = d.textlength(t, font=f) + 70
     x0 = (W - ancho) / 2
     d.rounded_rectangle([x0, 92, x0 + ancho, 136], 22, fill=NARANJA)
@@ -104,8 +103,8 @@ def _titular(im, naranja, blanco):
     """Titular en mayúsculas: primero la parte naranja y sigue la blanca, centrado, ajustando el tamaño."""
     d = ImageDraw.Draw(im)
     palabras = [(w, NARANJA) for w in naranja.upper().split()] + [(w, BLANCO) for w in blanco.upper().split()]
-    for tam in range(66, 38, -2):
-        f = fuente(900, tam)
+    for tam in range(62, 34, -2):
+        f = fuente(TITULAR, tam)
         esp = d.textlength(" ", font=f)
         lineas, actual, ancho = [], [], 0
         for w, c in palabras:
@@ -132,8 +131,8 @@ def _titular(im, naranja, blanco):
 
 def _pie(im, seccion):
     d = ImageDraw.Draw(im)
-    f = fuente(800, 27)
-    d.text((W / 2, 1255), f"NPC LATINO   |   {seccion.upper()}", font=f, fill=BLANCO, anchor="mm")
+    f = fuente(DETALLE, 30)
+    d.text((W / 2, 1255), f"NPC LATINO  |  {seccion.upper()}", font=f, fill=BLANCO, anchor="mm")
 
 
 def bajar_foto(url):
