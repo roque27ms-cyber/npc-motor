@@ -14,7 +14,7 @@ BONOS = [
     (12, "RD", r"menard|dominican|rep[uú]blica dominicana|\brd\b|santo domingo|santiago de los caballeros|"
                r"efight club|caribe[nñ]o|quisqueya"),
     (6, "Latino", r"latinoam[eé]rica|latam|latino|m[eé]xico|puerto rico|colombia|argentina|chile|per[uú]|"
-                  r"venezuela|costa rica|panam[aá]|en espa[nñ]ol"),
+                  r"venezuela|costa rica|panam[aá]"),
     (6, "Pelea/esports", r"street fighter|\bsf6\b|tekken|smash|\bevo\b|capcom cup|fighting game|"
                          r"juegos? de pelea|torneo|tournament|esports?|campe[oó]n|champion|"
                          r"red bull|topanga|\bufa\b|combo breaker|ceo 20"),
