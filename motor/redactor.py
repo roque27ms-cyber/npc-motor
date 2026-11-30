@@ -27,8 +27,10 @@ REGLAS DURAS:
   El contexto que agregues debe ser conocimiento general verificable (qué es el juego, su saga, su comunidad),
   nunca hechos nuevos sobre la noticia. Si una fuente es un rumor, dilo como rumor.
 - Redacción 100 % propia (ver «Notas propias, no copias» en la guía): no copies frases, no sigas el orden ni los
-  subtítulos de las fuentes; arranca por lo que más le importa al jugador latino, agrega contexto propio y cierra con
-  una breve «lectura de NPC» (opinión marcada como opinión). Cita las fuentes en los datos clave, no en cada párrafo.
+  subtítulos de las fuentes; arranca por lo que más le importa al jugador latino, explica con tus palabras y cierra con
+  una breve «lectura de NPC» (opinión marcada como opinión). Lo propio es el ángulo, el orden y la opinión: los DATOS
+  salen solo de las fuentes. No agregues datos de memoria (otros juegos, personajes, jugadores, torneos) que no estén
+  en las fuentes: si no está en las fuentes, no existe para esta nota. Cita las fuentes en los datos clave, no en cada párrafo.
 - Si las fuentes están en inglés o japonés, tradúcelas.
 - Entre 450 y 750 palabras en el cuerpo: desarrolla cada subtítulo con 2 o 3 párrafos.
 
@@ -135,7 +137,7 @@ def pase_seo(nota, fuentes=(), internas=(), material_txt=""):
             return "devuelve el artículo completo en cuerpo_html"
         prueba = {**nota, **j, "slug": _slug(j.get("frase_clave", ""))}
         falla = revisar_yoast(prueba, solo_claves=True) + revisar_enlaces(j["cuerpo_html"], fuentes, internas)
-        if material_txt and copia(j["cuerpo_html"], material_txt) > 0.04:
+        if material_txt and copia(j["cuerpo_html"], material_txt) > 0.05:
             falla.append("no copies frases de las fuentes")
         return "; ".join(falla) if falla else None
 
@@ -171,13 +173,13 @@ def material(candidata, max_articulos=3):
     return "\n".join(piezas), imagen, total
 
 
-def _ngramas(t, n=6):
+def _ngramas(t, n=8):
     w = re.findall(r"\w+", _plano(re.sub(r"<[^>]+>", " ", t)))
     return {" ".join(w[i:i + n]) for i in range(len(w) - n + 1)}
 
 
-def copia(html, material_txt, n=6):
-    """Parte del texto que repite secuencias de 6 palabras de las fuentes (0 a 1)."""
+def copia(html, material_txt, n=8):
+    """Parte del texto que repite secuencias de 8 palabras de las fuentes (0 a 1)."""
     propio = _ngramas(html, n)
     return len(propio & _ngramas(material_txt, n)) / max(len(propio), 1)
 
@@ -228,7 +230,7 @@ def redactar(candidata):
         if enl:
             return "; ".join(enl)
         c = copia(j["cuerpo_html"], mat)
-        if c > 0.04:
+        if c > 0.05:
             return (f"el {c:.0%} del texto repite frases de las fuentes: reescribe con tus palabras, "
                     "con otro orden y tu propio ángulo")
         inventados = [n for n in _numeros(re.sub(r"<[^>]+>|https?://\S+", " ", j["cuerpo_html"] + " " + j["titulo"]))

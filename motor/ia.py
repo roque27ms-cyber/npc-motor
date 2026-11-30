@@ -7,7 +7,8 @@ import time
 import requests
 
 MODELO_EMB = "@cf/baai/bge-m3"  # multilingüe: español, inglés y japonés en el mismo espacio
-MODELOS = [m for m in os.environ.get("NPC_MODELOS", "@cf/meta/llama-4-scout-17b-16e-instruct,"
+MODELOS = [m for m in os.environ.get("NPC_MODELOS", "@cf/meta/llama-3.3-70b-instruct-fp8-fast,"
+                                     "@cf/meta/llama-4-scout-17b-16e-instruct,"
                                      "@cf/mistralai/mistral-small-3.1-24b-instruct,"
                                      "@cf/openai/gpt-oss-20b").split(",") if m]
 
