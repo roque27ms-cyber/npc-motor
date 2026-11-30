@@ -20,6 +20,8 @@ NARANJA = (255, 106, 19)
 BLANCO = (255, 255, 255)
 FOTO = (60, 110, 1020, 810)  # caja de la foto
 RADIO = 28
+CAJA = (64, 108, 1025, 806)  # caja de la foto en plantilla/fondo.png
+PILDORA = (419, 84, 666, 130)  # etiqueta «NOTICIAS» en plantilla/fondo.png
 
 
 TITULAR = "BasementGrotesque-Black.otf"   # titular (tipografía de la marca)
@@ -31,9 +33,6 @@ def fuente(archivo, tam):
 
 
 def _fondo():
-    p = os.path.join(RAIZ, "fondo.png")
-    if os.path.exists(p):
-        return Image.open(p).convert("RGB").resize((W, H))
     rnd = random.Random(7)
     im = Image.new("RGB", (W, H), AZUL)
     capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -84,8 +83,8 @@ def _foto(im, foto):
 
 def _etiqueta(im, texto):
     d = ImageDraw.Draw(im)
-    f = fuente(DETALLE, 30)
-    t = texto.upper()
+    f = fuente(TITULAR, 26)
+    t = " ".join(texto.upper())
     ancho = d.textlength(t, font=f) + 70
     x0 = (W - ancho) / 2
     d.rounded_rectangle([x0, 92, x0 + ancho, 136], 22, fill=NARANJA)
@@ -131,7 +130,7 @@ def _titular(im, naranja, blanco):
 
 def _pie(im, seccion):
     d = ImageDraw.Draw(im)
-    f = fuente(DETALLE, 30)
+    f = fuente(TITULAR, 24)
     d.text((W / 2, 1255), f"NPC LATINO  |  {seccion.upper()}", font=f, fill=BLANCO, anchor="mm")
 
 
@@ -141,13 +140,37 @@ def bajar_foto(url):
     return Image.open(io.BytesIO(r.content))
 
 
+def _con_plantilla(foto, etiqueta):
+    """Usa el fondo exportado del diseño (plantilla/fondo.png) y las franjas que van sobre la foto (encima.png)."""
+    im = Image.open(os.path.join(RAIZ, "fondo.png")).convert("RGB")
+    x0, y0, x1, y1 = CAJA
+    ph = ImageOps.fit(foto.convert("RGB"), (x1 - x0, y1 - y0), Image.LANCZOS, centering=(0.5, 0.3))
+    mascara = Image.new("L", ph.size, 0)
+    ImageDraw.Draw(mascara).rounded_rectangle([0, 0, ph.size[0] - 1, ph.size[1] - 1], 46, fill=255)
+    im.paste(ph, (x0, y0), mascara)
+    encima = Image.open(os.path.join(RAIZ, "encima.png")).convert("RGBA")
+    im.paste(encima, (0, 0), encima)
+    # la etiqueta «NOTICIAS» de la plantilla va por encima de la foto
+    fondo = Image.open(os.path.join(RAIZ, "fondo.png")).convert("RGB")
+    px0, py0, px1, py1 = PILDORA
+    m = Image.new("L", (px1 - px0, py1 - py0), 0)
+    ImageDraw.Draw(m).rounded_rectangle([0, 0, px1 - px0 - 1, py1 - py0 - 1], 20, fill=255)
+    im.paste(fondo.crop(PILDORA), (px0, py0), m)
+    if etiqueta.upper() != "NOTICIAS":  # la plantilla ya trae «NOTICIAS»
+        _etiqueta(im, etiqueta)
+    return im
+
+
 def pieza(foto, naranja, blanco, etiqueta="NOTICIAS", seccion="ESPORTS"):
     """Devuelve el PNG (bytes) listo para Instagram."""
-    im = _fondo()
-    _franja_naranja(im)
-    _foto(im, foto)
-    _etiqueta(im, etiqueta)
-    _logo(im)
+    if os.path.exists(os.path.join(RAIZ, "fondo.png")):
+        im = _con_plantilla(foto, etiqueta)
+    else:
+        im = _fondo()
+        _franja_naranja(im)
+        _foto(im, foto)
+        _etiqueta(im, etiqueta)
+        _logo(im)
     _titular(im, naranja, blanco)
     _pie(im, seccion)
     b = io.BytesIO()
