@@ -33,3 +33,11 @@ El motor lee esta guía antes de escribir cada nota. Solo entra aquí lo que Roq
 - **Internos**: al menos 2 enlaces a otras notas de npclatino.com sobre los mismos juegos, personas o temas,
   dentro de frases y con texto descriptivo (nunca «aquí»).
 - Nunca se inventan enlaces: solo las fuentes reales y notas que existen en la web.
+
+## Notas propias, no copias
+- La nota se siente de NPC: citamos la fuente, pero la contamos con nuestras palabras, nuestro orden y nuestro ángulo.
+- No seguimos la estructura de la fuente (ni su orden de párrafos ni sus subtítulos). Arrancamos por lo que más le importa al jugador latino.
+- Cada nota lleva un aporte propio: contexto (qué es el juego, la saga, antecedentes conocidos), por qué importa y una
+  **lectura de NPC** (opinión breve, marcada como opinión), sin inventar hechos.
+- Citamos la fuente en los datos clave, no en cada párrafo. Como mucho una cita textual corta por nota.
+- Nunca copiamos frases de la fuente; el motor rechaza la nota si encuentra frases copiadas.

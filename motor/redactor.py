@@ -26,7 +26,9 @@ REGLAS DURAS:
   Si las fuentes no explican por qué pasó algo, NO lo supongas: dilo («todavía no se sabe…»).
   El contexto que agregues debe ser conocimiento general verificable (qué es el juego, su saga, su comunidad),
   nunca hechos nuevos sobre la noticia. Si una fuente es un rumor, dilo como rumor.
-- Redacción 100 % propia: no copies frases de las fuentes (puedes traducir y resumir con tus palabras).
+- Redacción 100 % propia (ver «Notas propias, no copias» en la guía): no copies frases, no sigas el orden ni los
+  subtítulos de las fuentes; arranca por lo que más le importa al jugador latino, agrega contexto propio y cierra con
+  una breve «lectura de NPC» (opinión marcada como opinión). Cita las fuentes en los datos clave, no en cada párrafo.
 - Si las fuentes están en inglés o japonés, tradúcelas.
 - Entre 450 y 750 palabras en el cuerpo: desarrolla cada subtítulo con 2 o 3 párrafos.
 
@@ -126,13 +128,15 @@ def _slug(t):
     return re.sub(r"[^a-z0-9]+", "-", _plano(t)).strip("-")[:70]
 
 
-def pase_seo(nota, fuentes=(), internas=()):
+def pase_seo(nota, fuentes=(), internas=(), material_txt=""):
     """Segunda pasada: frase clave, títulos y metas de Yoast. Devuelve (nota, avisos de legibilidad)."""
     def validar(j):
         if not isinstance(j.get("cuerpo_html"), str) or len(re.sub(r"<[^>]+>", " ", j["cuerpo_html"]).split()) < 280:
             return "devuelve el artículo completo en cuerpo_html"
         prueba = {**nota, **j, "slug": _slug(j.get("frase_clave", ""))}
         falla = revisar_yoast(prueba, solo_claves=True) + revisar_enlaces(j["cuerpo_html"], fuentes, internas)
+        if material_txt and copia(j["cuerpo_html"], material_txt) > 0.04:
+            falla.append("no copies frases de las fuentes")
         return "; ".join(falla) if falla else None
 
     msg = (f"Titular: {nota['titulo']}\nArtículo:\n{nota['cuerpo_html']}")
@@ -165,6 +169,17 @@ def material(candidata, max_articulos=3):
                       f"Titular: {f['titulo']}\nResumen: {f['resumen']}\n"
                       + (f"Texto: {texto}\n" if texto else ""))
     return "\n".join(piezas), imagen, total
+
+
+def _ngramas(t, n=6):
+    w = re.findall(r"\w+", _plano(re.sub(r"<[^>]+>", " ", t)))
+    return {" ".join(w[i:i + n]) for i in range(len(w) - n + 1)}
+
+
+def copia(html, material_txt, n=6):
+    """Parte del texto que repite secuencias de 6 palabras de las fuentes (0 a 1)."""
+    propio = _ngramas(html, n)
+    return len(propio & _ngramas(material_txt, n)) / max(len(propio), 1)
 
 
 def _enlaces(html):
@@ -212,6 +227,10 @@ def redactar(candidata):
         enl = revisar_enlaces(j["cuerpo_html"], candidata["fuentes"], internas)
         if enl:
             return "; ".join(enl)
+        c = copia(j["cuerpo_html"], mat)
+        if c > 0.04:
+            return (f"el {c:.0%} del texto repite frases de las fuentes: reescribe con tus palabras, "
+                    "con otro orden y tu propio ángulo")
         inventados = [n for n in _numeros(re.sub(r"<[^>]+>|https?://\S+", " ", j["cuerpo_html"] + " " + j["titulo"]))
                       if n not in permitidos and len(n) > 1]
         if inventados:
@@ -221,7 +240,9 @@ def redactar(candidata):
     mensaje = f"TEMA: {candidata['titular']}\n\nFUENTES:\n{mat}\n\nNOTAS DE NPC LATINO (para enlaces internos):\n{lista_int}"
     nota, modelo = ia.chat_json(SISTEMA, mensaje, validar)
     if nota:
-        con_seo, avisos = pase_seo(nota, candidata["fuentes"], internas)
+        con_seo, avisos = pase_seo(nota, candidata["fuentes"], internas, mat)
+        if con_seo:
+            con_seo["copia_pct"] = round(100 * copia(con_seo["cuerpo_html"], mat), 1)
         if not con_seo:
             return None, imagen, f"SEO de Yoast sin cumplir: {avisos}"
         nota = con_seo
