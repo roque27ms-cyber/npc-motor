@@ -2291,5 +2291,88 @@
    "https://blog.es.playstation.com/2026/12/01/helldivers-2-anuncia-un-nuevo-bono-de-guerra-esencial-helldrivers-disponible-el-8-de-diciembre/",
    "https://blog.latam.playstation.com/2026/12/01/helldivers-2-anuncia-un-nuevo-bono-de-guerra-esencial-helldrivers-disponible-el-8-de-diciembre/"
   ]
+ },
+ "6768d4ece0": {
+  "puntaje": 10.4,
+  "titular": "Players’ Choice: Votad por el mejor lanzamiento de noviembre",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "PlayStation.Blog en español",
+    "titulo": "Players’ Choice: Votad por el mejor lanzamiento de noviembre",
+    "link": "https://blog.es.playstation.com/2026/12/01/players-choice-votad-por-el-mejor-lanzamiento-de-noviembre/",
+    "tipo": "primaria",
+    "idioma": "es",
+    "fecha": "2026-12-01T16:01+00:00",
+    "resumen": "El mes pasado estuvo repleto de lanzamientos que han batido récords. Algunos de los mayores lanzamientos incluyeron Grand Theft Auto VI y Warhammer Survivors. ¿Cuál ha sido vuestro juego favorito? ¿Cómo funciona? Al final de cada mes, PlayStation Blog abrirá una encuesta en la que podrás votar por el mejor juego nuevo lanzado durante ese mes. […]",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.5,
+  "id": "6768d4ece0",
+  "creada": "2026-12-01T16:30+00:00",
+  "links": [
+   "https://blog.es.playstation.com/2026/12/01/players-choice-votad-por-el-mejor-lanzamiento-de-noviembre/"
+  ]
+ },
+ "a8284a4644": {
+  "puntaje": 10.1,
+  "titular": "Hideo Kojima says OD is so scary that ‘not just number one, but number two will come out’",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · fuente oficial",
+  "fuentes": [
+   {
+    "fuente": "VGC News",
+    "titulo": "Hideo Kojima says OD is so scary that ‘not just number one, but number two will come out’",
+    "link": "https://www.videogameschronicle.com/news/hideo-kojima-says-od-is-so-scary-that-not-just-number-one-but-number-two-will-come-out/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-01T12:23+00:00",
+    "resumen": "The Death Stranding creator joked that he wanted to include diapers with a special edition",
+    "imagen": "https://www.videogameschronicle.com/files/2026/12/od-kojima.jpg"
+   },
+   {
+    "fuente": "Kotaku",
+    "titulo": "Hideo Kojima Jokes That OD: Knock Is So Scary You’ll Do ‘Not Just Number One, But Number Two’",
+    "link": "https://kotaku.com/hideo-kojima-od-knock-death-stranding-xbox-horror-games-2001002012",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-01T11:30+00:00",
+    "resumen": "However, there will also be a mode for those who can't handle horror",
+    "imagen": "https://kotaku.com/app/uploads/2026/12/OD-KNOCK.jpeg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 4.1,
+  "id": "a8284a4644",
+  "creada": "2026-12-01T16:30+00:00",
+  "links": [
+   "https://www.videogameschronicle.com/news/hideo-kojima-says-od-is-so-scary-that-not-just-number-one-but-number-two-will-come-out/",
+   "https://kotaku.com/hideo-kojima-od-knock-death-stranding-xbox-horror-games-2001002012"
+  ]
+ },
+ "fe12dc5d1c": {
+  "puntaje": 10.0,
+  "titular": "Kirby and the World Beyond release date and special Joy-Con controllers confirmed by Nintendo",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "VGC News",
+    "titulo": "Kirby and the World Beyond release date and special Joy-Con controllers confirmed by Nintendo",
+    "link": "https://www.videogameschronicle.com/news/kirby-and-the-world-beyond-release-date-and-special-joy-con-controllers-confirmed-by-nintendo/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-01T14:04+00:00",
+    "resumen": "The 3D Kirby platformer will be released in March",
+    "imagen": "https://www.videogameschronicle.com/files/2026/12/Screenshot-2026-12-01-140146.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 2.4,
+  "id": "fe12dc5d1c",
+  "creada": "2026-12-01T16:30+00:00",
+  "links": [
+   "https://www.videogameschronicle.com/news/kirby-and-the-world-beyond-release-date-and-special-joy-con-controllers-confirmed-by-nintendo/"
+  ]
  }
 }
