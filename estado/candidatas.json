@@ -1027,5 +1027,334 @@
   "links": [
    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT2pUaVZzNldvbTNtNzlvS1JsYkE4bGNBb2kyOFZkSUlNNzM5THJyOVhRSGx6Sy15MEVnX0NVamtqeWFPcmhscGhNSU13LXRsWGhaLWxxRnJXVjB6cWxwdHhvMGsyUmhnOWRDQV9GSmFWTkt5a0pjdGpWQmNiaUdhakttdmNrVFFLUWYtcXhqeGZPMVBGaDYxQTI3eElOTG1FeWE3NkVoWUdCNV9Fd1VYbm5KdklvN2dVT2Z6YW53?oc=5"
   ]
+ },
+ "4f85fdf093": {
+  "puntaje": 23.0,
+  "titular": "Valve cancela el Steam Next Fest de febrero de 2027 tras la polémica por los videojuegos generados con IA",
+  "motivo": "9 fuentes · 2 en las últimas 6 h · fuente oficial",
+  "fuentes": [
+   {
+    "fuente": "This Week in Videogames",
+    "titulo": "Valve Cancels Upcoming Steam Next Fest to Address “Substantial Increase in Games”",
+    "link": "https://thisweekinvideogames.com/news/valve-cancels-steam-next-fest-february-2027-to-address-substantial-increase-in-games/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-11-30T23:09+00:00",
+    "resumen": "The number of demos in the most recent Steam Next Fest doubled to over 8000, which users attribute to the influx of AI-assisted creations The post Valve Cancels Upcoming Steam Next Fest to Address “Substantial Increase in Games” appeared first on This Week in Videogames - TWIV .",
+    "imagen": null
+   },
+   {
+    "fuente": "ElOtroLado",
+    "titulo": "Steam cancela la edición de febrero de 2027 del Next Fest para introducir mejoras ante el aumento del número de juegos",
+    "link": "https://www.elotrolado.net/noticias/juegos/steam-next-fest-demos-aumento",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-11-30T23:57+00:00",
+    "resumen": "Valve ha anunciado la cancelación de la edición de febrero de 2027 del Next Fest para poder mejorar las próximas convocatorias del evento. El Next Fest de Steam es una cita de una semana de duración que tiene como objetivo promocionar los próximos lanzamientos mediante demos jugables. La última convocatoria levantó polémica entre algunos equipos de desarrollo y usuarios debido a la gran cantidad de juegos creados con IA generativa. El motivo que ha llevado a Valve a cancelar la edición de febrero de 2027 del Next Fest es una combinación de tres desafíos, que podrían resumirse en uno… Leer noti",
+    "imagen": "https://images.elotrolado.net/headers/upload/8/2/82fece_next-fest_news.jpg"
+   },
+   {
+    "fuente": "Vandal",
+    "titulo": "Valve cancela el Steam Next Fest de febrero de 2027 tras la polémica por los videojuegos generados con IA",
+    "link": "https://vandal.elespanol.com/noticia/2026335001/valve-cancela-el-steam-next-fest-de-febrero-de-2027-tras-la-polemica-por-los-videojuegos-generados-con-ia/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-01T06:27+00:00",
+    "resumen": "Tras la polémica por los juegos generados con IA en el Next Fest de octubre, Valve cancela su próximo festival de demos para mejorar los procesos de revisión y las herramientas de descubrimiento de St Las críticas por la gran cantidad de videojuegos de escasa calidad generados por IA durante el último Steam Next Fest parecen haber tenido consecuencias ya que Valve ha anunciado la cancelación del Steam Next Fest de febrero de 2027 con el objetivo de mejorar las próximas ediciones del Next Fest. La decisión, anunciada durante la tarde de ayer, llega después de que la propia Valve respondiera a l",
+    "imagen": "https://media.vandal.net/m/12-2026/1/20261217205929_1.jpg"
+   },
+   {
+    "fuente": "doope!",
+    "titulo": "Valveが「Steam Nextフェス：2027年2月エディション」の開催中止を発表、登録・参加タイトルの急増が審査プロセスを圧迫",
+    "link": "https://doope.jp/2026/12173253.html",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-11-30T23:54+00:00",
+    "resumen": "昨今、AIの台頭に伴うタイトルリリースの爆発的な増加に伴い、Steam側の審査プロセスがボトルネックとなり、一部タイトルの発売にも影響が出る状況となっていますが、新たにValveがSteamを更新し、来年2月の実施を予定 […]",
+    "imagen": null
+   },
+   {
+    "fuente": "4Gamer",
+    "titulo": "「Steam Nextフェス：2027年2月エディション」が中止に。件数増加による審査の遅延が生じているため",
+    "link": "https://www.4gamer.net/games/038/G003821/20261201004/",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-01T01:36+00:00",
+    "resumen": "Valveは本日（2026年12月1日），「SteamNextフェス：2027年2月エディション」の開催を中止すると発表した。中止の理由は「審査やイベント運営の改善に時間を確保するため」と説明されている。なお，2027年2月エディションに代わるフェスの開催は予定されていない。",
+    "imagen": null
+   },
+   {
+    "fuente": "Ars Technica Gaming",
+    "titulo": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+    "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-11-30T22:19+00:00",
+    "resumen": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+    "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png"
+   },
+   {
+    "fuente": "GameSpot",
+    "titulo": "February’s Steam Next Fest Canceled After Recent Dumpster Fire",
+    "link": "https://www.gamespot.com/articles/februarys-steam-next-fest-canceled-after-recent-dumpster-fire/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-11-30T21:33+00:00",
+    "resumen": "The recent Steam Next Fest was, to put it mildly, a bit of a disaster , with AI slop flooding the store and making it remarkably difficult to find games worth playing. Now, Valve has acknowledged that improvements need to be made, and it is cancelling the February 2027 Steam Next Fest as a result. Valve laid out a few challenges it's currently facing with Steam Next Fest. They include a \"substantial increase in games and their associated content\" launching on Steam, which has created bottlenecks in the review process. We've already seen several games have to postpone their official launches be",
+    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/11/Next-Fest-main.webp?w=300"
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "Valve can't handle all the games coming to Steam, cancels February Next Fest to focus on fixing it",
+    "link": "https://www.gamesradar.com/games/valve-cant-handle-all-the-games-coming-to-steam-cancels-the-february-next-fest-event-to-focus-on-fixing-it/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-11-30T22:18+00:00",
+    "resumen": "AI-powered new releases are clogging up Valve's submission process",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/Akh2QCcXR3ysWNXUPDdn2g-1920-80.jpg"
+   },
+   {
+    "fuente": "Kotaku",
+    "titulo": "Valve Is So Overwhelmed Right Now It’s Canceling The February 2027 Steam Next Fest",
+    "link": "https://kotaku.com/valve-is-so-overwhelmed-right-now-its-canceling-the-february-2027-steam-next-fest-2001001983",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-11-30T22:11+00:00",
+    "resumen": "The flood of new games is only getting worse",
+    "imagen": "https://kotaku.com/app/uploads/2022/04/18j1erop9hyhzjpg-e1788096089169-1280x726.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.1,
+  "id": "4f85fdf093",
+  "creada": "2026-12-01T06:30+00:00",
+  "links": [
+   "https://thisweekinvideogames.com/news/valve-cancels-steam-next-fest-february-2027-to-address-substantial-increase-in-games/",
+   "https://www.elotrolado.net/noticias/juegos/steam-next-fest-demos-aumento",
+   "https://vandal.elespanol.com/noticia/2026335001/valve-cancela-el-steam-next-fest-de-febrero-de-2027-tras-la-polemica-por-los-videojuegos-generados-con-ia/",
+   "https://doope.jp/2026/12173253.html",
+   "https://www.4gamer.net/games/038/G003821/20261201004/",
+   "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+   "https://www.gamespot.com/articles/februarys-steam-next-fest-canceled-after-recent-dumpster-fire/",
+   "https://www.gamesradar.com/games/valve-cant-handle-all-the-games-coming-to-steam-cancels-the-february-next-fest-event-to-focus-on-fixing-it/",
+   "https://kotaku.com/valve-is-so-overwhelmed-right-now-its-canceling-the-february-2027-steam-next-fest-2001001983"
+  ]
+ },
+ "8dc6410478": {
+  "puntaje": 21.8,
+  "titular": "Phantom Blade Zero recibirá nuevo contenido y S-Game aspira a convertirlo en una saga",
+  "motivo": "9 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "ElOtroLado",
+    "titulo": "Phantom Blade Zero recibirá nuevo contenido y S-Game aspira a convertirlo en una saga",
+    "link": "https://www.elotrolado.net/noticias/juegos/phantom-blade-zero-saga",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-11-30T20:54+00:00",
+    "resumen": "Un mes después del lanzamiento de Phantom Blade Zero para PlayStation 5 y PC a través de Steam y Epic Games Store, Soulframe Liang, director creativo y ejecutivo S-Game, ha publicado un mensaje para valorar el debut del juego y anunciar que el equipo de desarrollo se encuentra trabajando en nuevo contenido jugable. Por ahora, no hay detalles. El desarrollador también ha avanzado su intención de que Phantom Blade Zero se convierta en una saga. En su texto, el máximo responsable de S-Game asegura que el lanzamiento de Phantom Blade Zero solo es el punto de partida. \"Phantom Blade Zero… Leer noti",
+    "imagen": "https://images.elotrolado.net/headers/upload/0/5/059bbf_phantom-blade_news.jpg"
+   },
+   {
+    "fuente": "3DJuegos",
+    "titulo": "Más de un fan de Phantom Blade Zero se alegrará. Los creadores confirman que el RPG de acción todavía no ha dicho su última palabra",
+    "link": "https://www.3djuegos.com/juegos/phantom-blade-zero/noticias/fan-phantom-blade-zero-se-alegrara-creadores-confirman-que-rpg-accion-todavia-no-ha-dicho-su-ultima-palabra",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-11-30T21:30+00:00",
+    "resumen": "El estudio S-GAME ya ha alcanzado el éxito con Phantom Blade Zero , pero ningún miembro del equipo se está durmiendo en los laureles. De hecho, la compañía todavía no ha terminado con su RPG de acción y sugiere que los jugadores verán nuevos contenidos jugables y una historia ampliada en el futuro. Por lo tanto, es muy probable que los desarrolladores nos den motivos para regresar a su mundo de fantasía oscura y kung-fu en el futuro. Este plan sobre Phantom Blade Zero ha salido a la luz por Soulframe Liang, director creativo del título, CEO de S-GAME y quien ha publicado una carta abierta en X",
+    "imagen": "https://i.blogs.es/946cdd/phantom-blade-zero/1024_2000.jpeg"
+   },
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Phantom Blade Zero recibirá nuevo contenido jugable y S-GAME planea expandir este universo con una franquicia",
+    "link": "https://www.hobbyconsolas.com/videojuegos/phantom-blade-zero-recibira-nuevo-contenido-jugable-s-game-planea-expandir-este-universo-con-una-franquicia_7067872_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-11-30T20:49+00:00",
+    "resumen": "Los planes a medio plazo de S-GAME son añadir contenido y hacer ajustes en la jugabilidad, con vistas a posibles secuelas que den lugar a una saga.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/10/28/6ae25d3e938798-80436028.jpeg"
+   },
+   {
+    "fuente": "TierraGamer",
+    "titulo": "Phantom Blade Zero vendió tan bien que S-Game ya prepara más contenido para los jugadores",
+    "link": "https://tierragamer.com/noticias/videojuegos/phantom-blade-zero-vendio-tan-bien-que-s-game-ya-prepara-mas-contenido-para-los-jugadores/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-01T05:00+00:00",
+    "resumen": "El director de Phantom Blade Zero compartió que las ventas del juego superaron sus expectativas y por ello habrá más contenido para el título. La entrada Phantom Blade Zero vendió tan bien que S-Game ya prepara más contenido para los jugadores la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
+    "imagen": null
+   },
+   {
+    "fuente": "Polygon",
+    "titulo": "Phantom Blade Zero Developer Officially Confirms DLC Is on the Way",
+    "link": "https://www.polygon.com/phantom-blade-zero-dlc-in-development/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-11-30T20:28+00:00",
+    "resumen": "Phantom Blade Zero developer S-Game is working on more content for the wuxia action game as it's launch is just the beginning.",
+    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/phantombladezero_review_pose_11.jpg"
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "Phantom Blade Zero sales \"far exceeded\" expectations, new content is \"already in development\"",
+    "link": "https://www.gamesradar.com/games/action-rpg/phantom-blade-zero-sales-far-exceeded-expectations-new-content-is-already-in-development/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-11-30T20:25+00:00",
+    "resumen": "Phantom Blade Zero DLC of some kind is expected",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/xrF4t8wBAZKyJMgFyeuYjh-1920-80.jpg"
+   },
+   {
+    "fuente": "Game Informer",
+    "titulo": "Phantom Blade Zero: New Gameplay Content Already In Development As Studio Reflects On One Month Since Launch",
+    "link": "https://gameinformer.com/2026/11/30/phantom-blade-zero-new-gameplay-content-already-in-development-as-studio-reflects-on-one",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-11-30T20:13+00:00",
+    "resumen": "Phantom Blade Zero launched on October 29 and became the fastest-selling game on Steam in its first 72 hours, not to mention the players hopping in on PlayStation 5, where the game is a console-exclusive title. Since then, nearly 50% of players across PS5 and PC have already finished the game, with daily peak concurrents still exceeding 100,000 on Steam today (after a peak of roughly 830,000). Those are impressive numbers, so it's no surprise that developer S-Game is already working on new content. To celebrate one month since the launch of Phantom Blade Zero, S-Game CEO and creative director ",
+    "imagen": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/10/27/eae397c8/screenshot_3.jpg.webp"
+   },
+   {
+    "fuente": "Kotaku",
+    "titulo": "Phantom Blade Zero Already Has ‘New Gameplay Content’ In Development: ‘The Stories Of Phantom Blade Will Continue To Unfold’",
+    "link": "https://kotaku.com/phantom-blade-zero-already-has-new-gameplay-content-in-development-the-stories-of-phantom-blade-will-continue-to-unfold-2001001970",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-11-30T20:18+00:00",
+    "resumen": "The hit action game has reached a 96 percent positive rating on Steam",
+    "imagen": "https://kotaku.com/app/uploads/2026/10/phantom-blade-0-header-1280x720.jpg"
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "Phantom Blade Zero director confirms \"new gameplay content\" is on the way as studio celebrates first-month sales 'exceeding expectations'",
+    "link": "https://www.eurogamer.net/phantom-blade-zero-new-gameplay-content-stories",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-11-30T20:12+00:00",
+    "resumen": "Phantom Blade Zero game director Qiwei Liang has thanked players after first-month sales of the action-RPG \"exceeded\" developer S-Game's expectations, promising \"new gameplay content\" and additional stories are on the way. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/2-(1)-(1).png?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.5,
+  "id": "8dc6410478",
+  "creada": "2026-12-01T06:30+00:00",
+  "links": [
+   "https://www.elotrolado.net/noticias/juegos/phantom-blade-zero-saga",
+   "https://www.3djuegos.com/juegos/phantom-blade-zero/noticias/fan-phantom-blade-zero-se-alegrara-creadores-confirman-que-rpg-accion-todavia-no-ha-dicho-su-ultima-palabra",
+   "https://www.hobbyconsolas.com/videojuegos/phantom-blade-zero-recibira-nuevo-contenido-jugable-s-game-planea-expandir-este-universo-con-una-franquicia_7067872_0.html",
+   "https://tierragamer.com/noticias/videojuegos/phantom-blade-zero-vendio-tan-bien-que-s-game-ya-prepara-mas-contenido-para-los-jugadores/",
+   "https://www.polygon.com/phantom-blade-zero-dlc-in-development/",
+   "https://www.gamesradar.com/games/action-rpg/phantom-blade-zero-sales-far-exceeded-expectations-new-content-is-already-in-development/",
+   "https://gameinformer.com/2026/11/30/phantom-blade-zero-new-gameplay-content-already-in-development-as-studio-reflects-on-one",
+   "https://kotaku.com/phantom-blade-zero-already-has-new-gameplay-content-in-development-the-stories-of-phantom-blade-will-continue-to-unfold-2001001970",
+   "https://www.eurogamer.net/phantom-blade-zero-new-gameplay-content-stories"
+  ]
+ },
+ "afb0190e51": {
+  "puntaje": 13.2,
+  "titular": "Street Fighter League JAPAN 2026 | Division S EPISODE 9",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "Capcom Fighters (YouTube)",
+    "titulo": "Street Fighter League JAPAN 2026 | Division S EPISODE 9",
+    "link": "https://www.youtube.com/watch?v=4oxQExNh8sc",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-01T05:21+00:00",
+    "resumen": "TEAM MATCH1: Saishunkan Sol KUMAMOTO vs ZETA DIVISION Geekly TEAM MATCH2: FUKUSHIMA IBUSHIGIN vs HIROSHIMA TEAM iXA TEAM MATCH3: KADOKAWA FAV gaming vs Crazy Raccoon Street Fighter League JAPAN is a 4-on-4 team battle tournament series by the best competitive players from Japan in Street Fighter 6. Twelve teams comprised of four players each will compete over the course of one season to determine which teams from SFL JAPAN will compete against the best teams from SFL AMERICAS and EMEAA in the Street Fighter League 2026 Championship at the end of the season. Street Fighter League JAPAN 2026 htt",
+    "imagen": "https://www.youtube.com/v/4oxQExNh8sc?version=3"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.2,
+  "id": "afb0190e51",
+  "creada": "2026-12-01T06:30+00:00",
+  "links": [
+   "https://www.youtube.com/watch?v=4oxQExNh8sc"
+  ]
+ },
+ "40268d638d": {
+  "puntaje": 9.4,
+  "titular": "Skyblivion, the fan-made Oblivion remake in Skyrim's engine, sets Q1 2027 release date",
+  "motivo": "3 fuentes · 2 en las últimas 6 h · Japón se adelantó",
+  "fuentes": [
+   {
+    "fuente": "doope!",
+    "titulo": "Skyrim上に“Oblivion”を再構築する大規模再MOD「Skyblivion」のリリース時期が2027年Q1に決定、ショーケースイベントの実施も",
+    "link": "https://doope.jp/2026/12173259.html",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-01T00:15+00:00",
+    "resumen": "予てから完成が近いと報じられていたものの、先日元ボランティアスタッフとプロジェクトの間に法的なトラブルが浮上していた“The Elder Scrolls V: Skyrim”向けの“The Elder Scrolls I […]",
+    "imagen": null
+   },
+   {
+    "fuente": "4Gamer",
+    "titulo": "「Oblivion」を「Skyrim」で作り直す大型MOD「Skyblivion」，2027年第1四半期に配信予定。正式な配信日は今後発表へ",
+    "link": "https://www.4gamer.net/games/017/G001779/20261201012/",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-01T03:42+00:00",
+    "resumen": "SkyblivionTeamは，「TheElderScrollsIV:Oblivion」を「Skyrim」のエンジンで作り直す大型MOD「Skyblivion」を2027年第1四半期に配信する予定だと発表した。今後開催予定の配信イベント「SkyblivionSummit」では，正式な配信日に加え，新機能や改良点が明らかになる。",
+    "imagen": null
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "Skyblivion, the fan-made Oblivion remake in Skyrim's engine, sets Q1 2027 release date",
+    "link": "https://www.gamesradar.com/games/the-elder-scrolls/skyblivion-the-fan-made-oblivion-remake-being-developed-in-skyrims-engine-sets-q1-2027-release-date/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-01T00:49+00:00",
+    "resumen": "The remake was originally supposed to come out in 2025, and then 2026, technically making this another Skyblivion delay",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/yV5uZNvQscipUphZD4w7Va-1920-80.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 2.8,
+  "id": "40268d638d",
+  "creada": "2026-12-01T06:30+00:00",
+  "links": [
+   "https://doope.jp/2026/12173259.html",
+   "https://www.4gamer.net/games/017/G001779/20261201012/",
+   "https://www.gamesradar.com/games/the-elder-scrolls/skyblivion-the-fan-made-oblivion-remake-being-developed-in-skyrims-engine-sets-q1-2027-release-date/"
+  ]
+ },
+ "94170fd77a": {
+  "puntaje": 8.3,
+  "titular": "No necesitas 1.000 horas en juegos de estrategia para disfrutar de Dawn of War IV: basta con que te flipe Warhammer 40.000",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vida Extra",
+    "titulo": "No necesitas 1.000 horas en juegos de estrategia para disfrutar de Dawn of War IV: basta con que te flipe Warhammer 40.000",
+    "link": "https://www.vidaextra.com/analisis/no-necesitas-1-000-horas-juegos-estrategia-para-disfrutar-dawn-of-war-iv-basta-que-te-flipe-warhammer-40-000",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-11-30T16:00+00:00",
+    "resumen": "Soy un completo negado en videojuegos de estrategia y gestión de recursos, desde Age of Empires , They Are Billions y Frostpunk hasta entregas más recientes como Warhammer 40K: Mechanicus II . Comprendo cada uno de ellos y aprecio el gran valor de este género, pero sencillamente me veo sobrepasado tanto por las dificultades altas como por sus jugadores habituales. Nada de esto me ha frenado a la hora de hacer incursiones y experimentar con el género de estrategia durante los últimos años, y todo gracias a mi pasión por Warhammer 40K. Lo pasé muy, muy bien con Mechanicus II en mayo de este año,",
+    "imagen": "https://i.blogs.es/d96dee/dawn-of-war-4-main/1024_2000.jpeg"
+   },
+   {
+    "fuente": "3DJuegos",
+    "titulo": "He dedicado 29 años a probar los mejores RTS del mercado y lo de este juego de estrategia es tremendo. Análisis de Warhammer 40.000: Dawn of War 4",
+    "link": "https://www.3djuegos.com/juegos/warhammer-40000-dawn-of-war-iv/analisis/he-dedicado-29-anos-a-probar-mejores-rts-mercado-este-juego-estrategia-tremendo-analisis-warhammer-40-000-dawn-of-war-4",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-01T05:06+00:00",
+    "resumen": "Crecí rodeado de consolas Nintendo pero muy pronto entró en casa un PC y con él, descubrí el que acabaría convirtiéndose en uno de mis géneros favoritos . Porque sí, adoro la estrategia . Me da igual si es por turnos, en tiempo real, con batallas multitudinarias o una escala más contenida. Desde finales de los 90 hasta el día de hoy, no he dejado de disfrutar de auténticas obras maestras del género y muchas otras joyas no tan conocidas que han mantenido viva esa pasión. Y te aseguro que hacía mucho tiempo que un RTS no me sorprendía del modo en el que lo ha hecho Warhammer 40.000: Dawn of War ",
+    "imagen": "https://i.blogs.es/33b074/dow01/1024_2000.jpeg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.4,
+  "id": "94170fd77a",
+  "creada": "2026-12-01T06:30+00:00",
+  "links": [
+   "https://www.vidaextra.com/analisis/no-necesitas-1-000-horas-juegos-estrategia-para-disfrutar-dawn-of-war-iv-basta-que-te-flipe-warhammer-40-000",
+   "https://www.3djuegos.com/juegos/warhammer-40000-dawn-of-war-iv/analisis/he-dedicado-29-anos-a-probar-mejores-rts-mercado-este-juego-estrategia-tremendo-analisis-warhammer-40-000-dawn-of-war-4"
+  ]
  }
 }
