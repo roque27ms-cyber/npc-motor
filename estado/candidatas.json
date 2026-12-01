@@ -2256,5 +2256,40 @@
    "https://www.anaitgames.com/podcast/recarga-activa/gta-6-supera-el-millon-de-copias-vendidas-en-espana-triplicando-el-anterior-record-en-sus-primeros-dias",
    "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s"
   ]
+ },
+ "a75f94a37a": {
+  "puntaje": 12.0,
+  "titular": "Helldivers 2 anuncia un nuevo bono de guerra esencial, Helldrivers, disponible el 8 de diciembre",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · fuente oficial",
+  "fuentes": [
+   {
+    "fuente": "PlayStation.Blog en español",
+    "titulo": "Helldivers 2 anuncia un nuevo bono de guerra esencial, Helldrivers, disponible el 8 de diciembre",
+    "link": "https://blog.es.playstation.com/2026/12/01/helldivers-2-anuncia-un-nuevo-bono-de-guerra-esencial-helldrivers-disponible-el-8-de-diciembre/",
+    "tipo": "primaria",
+    "idioma": "es",
+    "fecha": "2026-12-01T14:02+00:00",
+    "resumen": "Helldivers, este bono de guerra es un poco diferente a lo que habéis visto hasta ahora. Queríamos explorar una selección de armas, armaduras y elementos altamente concentrada, compacta y tan espectacular como siempre, lista para desbloquearse a lo largo de dos páginas en lugar de tres. Y estamos impacientes por compartir el resultado con vosotros. […]",
+    "imagen": null
+   },
+   {
+    "fuente": "PlayStation.Blog LATAM",
+    "titulo": "Helldivers 2 anuncia un nuevo Bono de guerra esencial, Helldrivers, disponible el 8 de diciembre",
+    "link": "https://blog.latam.playstation.com/2026/12/01/helldivers-2-anuncia-un-nuevo-bono-de-guerra-esencial-helldrivers-disponible-el-8-de-diciembre/",
+    "tipo": "primaria",
+    "idioma": "es",
+    "fecha": "2026-12-01T15:26+00:00",
+    "resumen": "Helldivers, este Bono de guerra es un poco distinto de lo que ya han visto. Queríamos explorar una selección de armas, armaduras y objetos concentrada, compacta y rimbombante, disponible para desbloquear en dos páginas en lugar de tres. Nos llena de emoción compartir con ustedes nuestras ideas. Presentamos el nuevo “Bono de guerra esencial”. Esta […]",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.1,
+  "id": "a75f94a37a",
+  "creada": "2026-12-01T15:30+00:00",
+  "links": [
+   "https://blog.es.playstation.com/2026/12/01/helldivers-2-anuncia-un-nuevo-bono-de-guerra-esencial-helldrivers-disponible-el-8-de-diciembre/",
+   "https://blog.latam.playstation.com/2026/12/01/helldivers-2-anuncia-un-nuevo-bono-de-guerra-esencial-helldrivers-disponible-el-8-de-diciembre/"
+  ]
  }
 }
