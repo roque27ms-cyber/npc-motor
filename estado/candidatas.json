@@ -2599,5 +2599,64 @@
   "links": [
    "https://news.xbox.com/en-us/2026/12/01/marathon-the-art-of-symbiosis/"
   ]
+ },
+ "32cec3d523": {
+  "puntaje": 13.4,
+  "titular": "Xbox Game Pass anuncia los juegos que llegarán al servicio en diciembre",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Dekazeta",
+    "titulo": "Xbox Game Pass anuncia los juegos que llegarán al servicio en diciembre",
+    "link": "https://www.dekazeta.net/xbox-game-pass-anuncia-los-juegos-que-llegaran-al-servicio-en-diciembre/",
+    "tipo": "primaria",
+    "idioma": "es",
+    "fecha": "2026-12-01T18:33+00:00",
+    "resumen": "Xbox Game Pass incorpora en diciembre juegos como Schedule I, Doki Doki Literature Club Plus!, The Outer Worlds 2 y There Are No Ghosts at the Grand.",
+    "imagen": "https://www.dekazeta.net/wp-content/uploads/2024/04/xbox-game-pass-300x195.webp"
+   },
+   {
+    "fuente": "Vida Extra",
+    "titulo": "Xbox Game Pass: confirmados los 14 juegos de diciembre y los 13 que lo abandonarán",
+    "link": "https://www.vidaextra.com/xbox-series/xbox-game-pass-confirmados-14-juegos-diciembre-13-que-abandonaran",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-01T17:50+00:00",
+    "resumen": "Acaba de empezar diciembre y Microsoft no ha querido esperar más para revelar cuáles serán los últimos videojuegos que se unirán a Xbox Game Pass antes de que acabe el 2026. Entre ellos tenemos un total de 14 juegos que se irán habilitando poco a poco hasta el próximo 17 de diciembre y entre los que podemos encontrar una amplia variedad de propuestas con las que no faltará el entretenimiento durante las fiestas navideñas. A los recién llegados The Outlast Trials y Hela: Of Mice & Magic , que están disponibles desde hoy, se unirá mañana The Outer Worlds 2 para los suscriptores de Game Pass Prem",
+    "imagen": "https://i.blogs.es/bb3d01/tow2/1024_2000.jpeg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 2.0,
+  "id": "32cec3d523",
+  "creada": "2026-12-01T20:30+00:00",
+  "links": [
+   "https://www.dekazeta.net/xbox-game-pass-anuncia-los-juegos-que-llegaran-al-servicio-en-diciembre/",
+   "https://www.vidaextra.com/xbox-series/xbox-game-pass-confirmados-14-juegos-diciembre-13-que-abandonaran"
+  ]
+ },
+ "e225c1d390": {
+  "puntaje": 10.2,
+  "titular": "Happy Holidays From EA Play!",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Xbox Wire",
+    "titulo": "Happy Holidays From EA Play!",
+    "link": "https://news.xbox.com/en-us/2026/12/01/ea-play-december/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-01T19:00+00:00",
+    "resumen": "Make the most of the season with EA Play! Explore the world of EA with unlimited access to a library of top titles, trials, rewards, and more. From Dec. 1-15, we’re spotlighting top titles, trials, and The Play List – complete with festive member rewards and challenges to keep you cozy. We’re kicking off Dec. […] The post Happy Holidays From EA Play! appeared first on XBOX Wire .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.5,
+  "id": "e225c1d390",
+  "creada": "2026-12-01T20:30+00:00",
+  "links": [
+   "https://news.xbox.com/en-us/2026/12/01/ea-play-december/"
+  ]
  }
 }
