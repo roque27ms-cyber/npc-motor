@@ -2658,5 +2658,29 @@
   "links": [
    "https://news.xbox.com/en-us/2026/12/01/ea-play-december/"
   ]
+ },
+ "44f3dba9e7": {
+  "puntaje": 10.4,
+  "titular": "The Marvel Tokon: Fighting Souls player count on PS5 is very likely a lot lower than previously expected",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "EventHubs (Street Fighter)",
+    "titulo": "The Marvel Tokon: Fighting Souls player count on PS5 is very likely a lot lower than previously expected",
+    "link": "https://www.eventhubs.com/news/2026/dec/01/marvel-tokon-ps5-player-expectations/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-01T20:53+00:00",
+    "resumen": "We usually get the Steam numbers when it comes to player count. And that can sometimes not tell the complete story. However, Sony added a Community Activity widget to the PlayStation 5's Welcome Hub that gives us more insight into who is playing what. And it's still not looking that hot for Marvel Tokon.",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.6,
+  "id": "44f3dba9e7",
+  "creada": "2026-12-01T21:30+00:00",
+  "links": [
+   "https://www.eventhubs.com/news/2026/dec/01/marvel-tokon-ps5-player-expectations/"
+  ]
  }
 }
