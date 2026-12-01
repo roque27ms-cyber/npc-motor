@@ -1864,5 +1864,51 @@
    "https://www.4gamer.net/games/999/G999901/20261201020/",
    "https://www.eurogamer.net/world-of-warcraft-boss-blizzard-legacy-games-starcraft-diablo"
   ]
+ },
+ "d0e6a8ccd9": {
+  "puntaje": 10.4,
+  "titular": "Rockstar se ha cargado el glitch más popular de GTA 6, y la comunidad ha reaccionado como cabría esperar",
+  "motivo": "3 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "Encuentran otra forma de jugar a GTA 6 en primera persona después de que Rockstar lo arreglase en el último parche",
+    "link": "https://vandal.elespanol.com/noticia/2026335022/encuentran-otra-forma-de-jugar-a-gta-6-en-primera-persona-despues-de-que-rockstar-lo-arreglase-en-el-ultimo-parche/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-01T12:07+00:00",
+    "resumen": "Rockstar corrigió un glitch que permitía jugar a Grand Theft Auto VI en primera persona, pero la comunidad ha encontrado otra manera de forzar esta perspectiva. Grand Theft Auto VI ha recibido algunas actualizaciones tras el lanzamiento para corregir bugs relacionados con el progreso, el clima o una vista en primera persona , aunque eso no ha impedido que se encuentra otra manera de forzar la vista subjetiva . Rockstar Games ha eliminado ciertos errores molestos, como uno que afectaba al clima dinámico . Cuando una actualización bloqueó el glitch sobre la perspectiva la comunidad lo lamentó, y",
+    "imagen": "https://media.vandal.net/m/12-2026/1/2026121136108_1.jpg"
+   },
+   {
+    "fuente": "IGN España",
+    "titulo": "Rockstar se ha cargado el glitch más popular de GTA 6, y la comunidad ha reaccionado como cabría esperar",
+    "link": "https://es.ign.com/grand-theft-auto-vi/236077/rockstar-se-ha-cargado-el-glitch-mas-popular-de-gta-6-y-la-comunidad-ha-reaccionado-como-cabria-espe",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-11-30T13:02+00:00",
+    "resumen": "Mucha gente lo estaba aprovechando El último parche de GTA 6 ha introducido un gran cambio en el juego: ha eliminado el fallo de la perspectiva en primera persona que los jugadores llevaban utilizando desde que salió el juego. La épica saga criminal de Rockstar no se lanzó con un modo oficial en primera persona, …",
+    "imagen": "https://sm.ign.com/ign_es/news/r/rockstar-j/rockstar-just-killed-the-gta-6-first-person-glitch-sparking_jq55.jpg"
+   },
+   {
+    "fuente": "Kotaku",
+    "titulo": "Some GTA 6 Players Are Sad After Rockstar Patches Out First-Person Bug: ‘Why Would They Do That?’",
+    "link": "https://kotaku.com/some-gta-6-players-are-sad-after-rockstar-patches-out-first-person-bug-why-would-they-do-that-2001001904",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-11-30T15:45+00:00",
+    "resumen": "The studio also patched out a less-useful glitch that removed the framerate limit on Xbox as part of a massive update",
+    "imagen": "https://kotaku.com/app/uploads/2025/05/feed8131c865d8e6c207e1b96f96096e-1280x720.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.4,
+  "id": "d0e6a8ccd9",
+  "creada": "2026-12-01T12:30+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026335022/encuentran-otra-forma-de-jugar-a-gta-6-en-primera-persona-despues-de-que-rockstar-lo-arreglase-en-el-ultimo-parche/",
+   "https://es.ign.com/grand-theft-auto-vi/236077/rockstar-se-ha-cargado-el-glitch-mas-popular-de-gta-6-y-la-comunidad-ha-reaccionado-como-cabria-espe",
+   "https://kotaku.com/some-gta-6-players-are-sad-after-rockstar-patches-out-first-person-bug-why-would-they-do-that-2001001904"
+  ]
  }
 }
