@@ -2457,5 +2457,88 @@
    "https://www.elotrolado.net/hilo_marvel-cosmic-invasion-supera-los-2-millones-de-jugadores_2539236",
    "https://vandal.elespanol.com/noticia/2026335037/marvel-cosmic-invasion-ya-supera-los-2-millones-de-jugadores-y-confirma-nuevos-contenidos-para-2027/"
   ]
+ },
+ "5a365a02d1": {
+  "puntaje": 13.9,
+  "titular": "There Are No Ghosts at the Grand, Schedule I y Doki Doki Literature Club Plus! ponen rumbo a Game Pass",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Xbox Wire",
+    "titulo": "Coming to XBOX Game Pass: There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club Plus!, and More",
+    "link": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-01T17:00+00:00",
+    "resumen": "While we’re wrapping up our final Coming Soon announce for 2026 (we’ll be back in January, promise), we still have some more games to make their way to your soon-to-be-played list. Now grab your mouse or controller and pick out what you want to play next – and check out your Playback while downloading your […] The post Coming to XBOX Game Pass: There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club Plus!, and More appeared first on XBOX Wire .",
+    "imagen": null
+   },
+   {
+    "fuente": "ElOtroLado",
+    "titulo": "There Are No Ghosts at the Grand, Schedule I y Doki Doki Literature Club Plus! ponen rumbo a Game Pass",
+    "link": "https://www.elotrolado.net/noticias/juegos/game-pass-diciembre-2026",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-01T18:02+00:00",
+    "resumen": "La última tanda de incorporaciones a Game Pass de 2026 está a la altura de las recientes, lo cual no es una buena noticia para los suscriptores. No será hasta 2027 cuando volvamos a tener noticias sobre los próximos juegos que llegarán al servicio. Como este mes no se incorporarán más títulos, se han publicado dos listas con los trece títulos que abandonarán Game Pass, entre ellos Legend of Mana, Trials of Mana, Visions of Mana y Lost Records: Bloom & Rage. La aventura narrativa There Are No Ghosts at the Grand aún no tiene fecha de lanzamiento, pero Xbox dice que estará disponible el… Leer no",
+    "imagen": "https://images.elotrolado.net/headers/upload/b/f/bfc791_doki-doki_news.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.5,
+  "id": "5a365a02d1",
+  "creada": "2026-12-01T18:30+00:00",
+  "links": [
+   "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/",
+   "https://www.elotrolado.net/noticias/juegos/game-pass-diciembre-2026"
+  ]
+ },
+ "413d7378f7": {
+  "puntaje": 13.4,
+  "titular": "Agent Spider gameplay trailer for Invincible Vs revealed, releases next week",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "EventHubs (Street Fighter)",
+    "titulo": "Agent Spider gameplay trailer for Invincible Vs revealed, releases next week",
+    "link": "https://www.eventhubs.com/news/2026/dec/01/agent-spider-invincible-vs-trailer/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-01T18:06+00:00",
+    "resumen": "During Evo France 2026 back in October, it was revealed that Agent Spider is planned to join the roster of Invincible Vs. It's clear that Agent Spider is intended to be a homage to the time in which Spider-Man himself was featured in an Invincible Vs comic. Earlier today, the Invincible Vs developers released Agent Spider's gameplay trailer. This provides us with our first look at how this web-head functions within the game.",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.4,
+  "id": "413d7378f7",
+  "creada": "2026-12-01T18:30+00:00",
+  "links": [
+   "https://www.eventhubs.com/news/2026/dec/01/agent-spider-invincible-vs-trailer/"
+  ]
+ },
+ "ada62b7127": {
+  "puntaje": 10.3,
+  "titular": "Minecraft Dungeons II: The Humblers Awaken is Out Today",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Xbox Wire",
+    "titulo": "Minecraft Dungeons II: The Humblers Awaken is Out Today",
+    "link": "https://news.xbox.com/en-us/2026/12/01/minecraft-dungeons-ii-the-humblers-awaken-is-out-today/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-01T17:30+00:00",
+    "resumen": "The post Minecraft Dungeons II: The Humblers Awaken is Out Today appeared first on XBOX Wire .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.0,
+  "id": "ada62b7127",
+  "creada": "2026-12-01T18:30+00:00",
+  "links": [
+   "https://news.xbox.com/en-us/2026/12/01/minecraft-dungeons-ii-the-humblers-awaken-is-out-today/"
+  ]
  }
 }
