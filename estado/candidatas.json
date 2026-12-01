@@ -2682,5 +2682,29 @@
   "links": [
    "https://www.eventhubs.com/news/2026/dec/01/marvel-tokon-ps5-player-expectations/"
   ]
+ },
+ "7434efc77d": {
+  "puntaje": 10.3,
+  "titular": "Inside The Eternal Castle’s Strange and Surreal Post-AI World",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Xbox Wire",
+    "titulo": "Inside The Eternal Castle’s Strange and Surreal Post-AI World",
+    "link": "https://news.xbox.com/en-us/2026/12/01/inside-the-eternal-castles-strange-and-surreal-post-ai-world/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-01T22:30+00:00",
+    "resumen": "The surreal adventure, The Eternal Castle, arrives today on XBOX. We spoke with creative director Leonard Menchiari about the mysterious world behind the game. 1. The World After the AI AG: The game takes place in a future shaped by an AI-related catastrophe, but players discover its consequences rather than witnessing the events themselves. What […] The post Inside The Eternal Castle’s Strange and Surreal Post-AI World appeared first on XBOX Wire .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.0,
+  "id": "7434efc77d",
+  "creada": "2026-12-01T23:30+00:00",
+  "links": [
+   "https://news.xbox.com/en-us/2026/12/01/inside-the-eternal-castles-strange-and-surreal-post-ai-world/"
+  ]
  }
 }
