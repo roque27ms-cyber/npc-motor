@@ -4798,5 +4798,53 @@
   "links": [
    "https://esportsinsider.com/2026/12/eternal-fire-sweep-pcific-esports-to-set-up-galatasaray-clash-in-turkiye-qualifier"
   ]
+ },
+ "d8b65fe05f": {
+  "puntaje": 16.1,
+  "titular": "Revelamos detalles de la expansión Price FC para UFC 6, disponible el 11 de diciembre",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "PlayStation.Blog en español",
+    "titulo": "Revelamos detalles de la expansión Price FC para UFC 6, disponible el 11 de diciembre",
+    "link": "https://blog.es.playstation.com/2026/12/03/revelamos-detalles-de-la-expansion-price-fc-para-ufc-6-disponible-el-11-de-diciembre/",
+    "tipo": "primaria",
+    "idioma": "es",
+    "fecha": "2026-12-03T11:22+00:00",
+    "resumen": "La expansión PRIDE FC llegará a EA Sports UFC 6 para PS5 el 11 de diciembre. Es la primera expansión que hemos hecho para el juego EA Sports UFC. Añade 20 combatientes de Pride, un cuadrilátero de cuatro lados con cuerda en vez del Octágono, reglas propias y un modo de torneo Grand Prix. A […]",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.1,
+  "id": "d8b65fe05f",
+  "creada": "2026-12-03T12:30+00:00",
+  "links": [
+   "https://blog.es.playstation.com/2026/12/03/revelamos-detalles-de-la-expansion-price-fc-para-ufc-6-disponible-el-11-de-diciembre/"
+  ]
+ },
+ "234e95a8fe": {
+  "puntaje": 9.6,
+  "titular": "Controversial Pokémon and Palworld clone PickMos gets new gameplay trailer showcasing dual evolution paths for Piko, strategic battles using 3 summons at once",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "AUTOMATON WEST",
+    "titulo": "Controversial Pokémon and Palworld clone PickMos gets new gameplay trailer showcasing dual evolution paths for Piko, strategic battles using 3 summons at once",
+    "link": "https://automaton-media.com/en/news/controversial-pokemon-and-palworld-clone-pickmos-gets-new-gameplay-trailer-showcasing-dual-evolution-paths-for-piko-strategic-battles-using-3-summons-at-once/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-03T08:24+00:00",
+    "resumen": "Publisher Networkgo and developer PocketGame just released a new trailer for their upcoming open-world creature collector PickMos.",
+    "imagen": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261203-76127-header.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 4.1,
+  "id": "234e95a8fe",
+  "creada": "2026-12-03T12:30+00:00",
+  "links": [
+   "https://automaton-media.com/en/news/controversial-pokemon-and-palworld-clone-pickmos-gets-new-gameplay-trailer-showcasing-dual-evolution-paths-for-piko-strategic-battles-using-3-summons-at-once/"
+  ]
  }
 }
