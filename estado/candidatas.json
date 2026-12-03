@@ -4846,5 +4846,77 @@
   "links": [
    "https://automaton-media.com/en/news/controversial-pokemon-and-palworld-clone-pickmos-gets-new-gameplay-trailer-showcasing-dual-evolution-paths-for-piko-strategic-battles-using-3-summons-at-once/"
   ]
+ },
+ "8e38590cc2": {
+  "puntaje": 12.4,
+  "titular": "Pokémon Champions estrena el reglamento M-D con 24 Pokémon y nuevas Megaevoluciones",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "TierraGamer",
+    "titulo": "Pokémon Champions estrena el reglamento M-D con 24 Pokémon y nuevas Megaevoluciones",
+    "link": "https://tierragamer.com/noticias/videojuegos/pokemon-champions-reglamento-m-d-24-pokemon/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-03T13:00+00:00",
+    "resumen": "Pokémon Champions ya activó el reglamento M-D con 24 Pokémon adicionales, nuevas Megaevoluciones y cambios para los Combates Clasificatorios. La entrada Pokémon Champions estrena el reglamento M-D con 24 Pokémon y nuevas Megaevoluciones la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.5,
+  "id": "8e38590cc2",
+  "creada": "2026-12-03T13:30+00:00",
+  "links": [
+   "https://tierragamer.com/noticias/videojuegos/pokemon-champions-reglamento-m-d-24-pokemon/"
+  ]
+ },
+ "e69750372f": {
+  "puntaje": 10.3,
+  "titular": "Sony updates PS5 firmware for the fourth time in six weeks as it continues to fight jailbreaks",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "VGC News",
+    "titulo": "Sony updates PS5 firmware for the fourth time in six weeks as it continues to fight jailbreaks",
+    "link": "https://www.videogameschronicle.com/news/sony-updates-ps5-firmware-for-the-fourth-time-in-six-weeks-as-it-continues-to-fight-jailbreaks/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-03T12:27+00:00",
+    "resumen": "Shortly after a hacker warned players not to update their console, Sony has rolled out another patch",
+    "imagen": "https://www.videogameschronicle.com/files/2024/11/ps5-pro.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.1,
+  "id": "e69750372f",
+  "creada": "2026-12-03T13:30+00:00",
+  "links": [
+   "https://www.videogameschronicle.com/news/sony-updates-ps5-firmware-for-the-fourth-time-in-six-weeks-as-it-continues-to-fight-jailbreaks/"
+  ]
+ },
+ "3d674bd816": {
+  "puntaje": 10.3,
+  "titular": "Take-Two Interactive DMCAs Several More GTA VI PC Port Projects on GitHub",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "This Week in Videogames",
+    "titulo": "Take-Two Interactive DMCAs Several More GTA VI PC Port Projects on GitHub",
+    "link": "https://thisweekinvideogames.com/news/take-two-interactive-dmcas-several-more-gta-vi-pc-port-projects-on-github/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-03T12:38+00:00",
+    "resumen": "On 1 December 2026, 10 GitHub repositories for GTA VI PC ports (and dozens more mirrors and forks of those projects) were taken down. The post Take-Two Interactive DMCAs Several More GTA VI PC Port Projects on GitHub appeared first on This Week in Videogames - TWIV .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.9,
+  "id": "3d674bd816",
+  "creada": "2026-12-03T13:30+00:00",
+  "links": [
+   "https://thisweekinvideogames.com/news/take-two-interactive-dmcas-several-more-gta-vi-pc-port-projects-on-github/"
+  ]
  }
 }
