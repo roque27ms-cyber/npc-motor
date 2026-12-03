@@ -118,6 +118,29 @@ def hora_instagram(ocupadas, desde):
     return None
 
 
+def pieza_instagram(f):
+    """Arma la pieza de Instagram (plantilla 1080×1350) de una nota aprobada. Devuelve su URL o un error."""
+    nota = cargar(f"notas/{f['id']}.json", {})
+    foto = nota.get("foto") or f.get("foto")
+    if not nota or not foto:
+        return None, "Sin foto para la pieza de Instagram"
+    try:
+        png = imagen.pieza(imagen.bajar_foto(foto), nota["titular_naranja"], nota["titular_blanco"],
+                           etiqueta=nota["etiqueta"], seccion=nota["etiqueta"])
+    except Exception as e:
+        return None, f"Sin pieza de Instagram ({e.__class__.__name__})"
+    os.makedirs(os.path.join(ESTADO, "piezas"), exist_ok=True)
+    open(os.path.join(ESTADO, "piezas", f"{f['id']}.png"), "wb").write(png)
+    try:
+        _, src = wordpress.subir_imagen(png, f"{f['id']}-instagram.png", nota.get("alt_imagen") or nota.get("titulo", ""))
+        if src:
+            return src, None
+    except Exception:
+        pass
+    repo = os.environ.get("GITHUB_REPOSITORY", "roque27ms-cyber/npc-motor")
+    return f"https://github.com/{repo}/blob/main/estado/piezas/{f['id']}.png", None
+
+
 def publicar_aprobadas(filas, ahora):
     """Publica en la web lo que se aprobó en la Mesa y le asigna su hora de Instagram (más importante primero)."""
     ocupadas = {f["ig_hora"] for f in filas if f.get("ig_hora")}
@@ -134,10 +157,19 @@ def publicar_aprobadas(filas, ahora):
         except Exception as e:
             bandeja.actualizar(f["id"], {"Estado": f"Error al publicar en la web: {str(e)[:150]}"})
             continue
+        # Solo lo aprobado para la web tiene versión de Instagram: la pieza se arma ahora.
+        img, error = (f["imagen"], None) if f.get("imagen", "").startswith("http") else pieza_instagram(f)
+        if not img:
+            bandeja.actualizar(f["id"], {"Web": link, "Imagen": error, "Instagram (estado)": error,
+                                         "Estado": "Publicada en la web"})
+            print(f"{f['id']}: publicada {link} · {error}")
+            hechas += 1
+            continue
+        f["imagen"] = img
         hora = hora_instagram(ocupadas, (ahora + timedelta(minutes=20)).astimezone(RD))
         ocupadas.add(hora)
-        bandeja.actualizar(f["id"], {"Web": link, "Instagram (hora)": hora, "Instagram (estado)": "Programada",
-                                     "Estado": "Publicada en la web"})
+        bandeja.actualizar(f["id"], {"Web": link, "Imagen": img, "Instagram (hora)": hora,
+                                     "Instagram (estado)": "Programada", "Estado": "Publicada en la web"})
         print(f"{f['id']}: publicada {link} · Instagram {hora}")
         hechas += 1
     return hechas
@@ -195,36 +227,41 @@ def publicar_instagram(filas, ahora):
     return 0
 
 
+def _foto_original(url):
+    """La foto de la noticia en JPEG (máx. 1600 px de ancho) para la imagen destacada de la web."""
+    import io
+    foto = imagen.bajar_foto(url).convert("RGB")
+    if foto.width > 1600:
+        foto = foto.resize((1600, round(foto.height * 1600 / foto.width)))
+    buf = io.BytesIO()
+    foto.save(buf, "JPEG", quality=88)
+    return buf.getvalue(), "image/jpeg"
+
+
 def producir(c):
     """Redacta, genera la imagen y deja el borrador. Devuelve los campos para la bandeja."""
     nota, foto_url, modelo = redactor.redactar(c)
     if not nota:
         return {"Estado": f"No se redactó: {modelo}"[:300]}
     guardar(f"notas/{c['id']}.json", {**nota, "modelo": modelo, "foto": foto_url})
-    png, media_id, img_url = None, None, ""
-    if foto_url:
-        try:
-            png = imagen.pieza(imagen.bajar_foto(foto_url), nota["titular_naranja"], nota["titular_blanco"],
-                               etiqueta=nota["etiqueta"], seccion=nota["etiqueta"])
-            os.makedirs(os.path.join(ESTADO, "piezas"), exist_ok=True)
-            open(os.path.join(ESTADO, "piezas", f"{c['id']}.png"), "wb").write(png)
-            img_url = f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'roque27ms-cyber/npc-motor')}" \
-                      f"/blob/main/estado/piezas/{c['id']}.png"
-        except Exception as e:
-            img_url = f"Sin imagen ({e.__class__.__name__})"
-    else:
-        img_url = "Sin foto en las fuentes"
+    media_id = None
+    # La pieza de Instagram NO se hace aquí: se hace solo cuando la nota se aprueba para la web (publicar_aprobadas).
     texto_ig = nota["caption"].strip() + "\n\n" + " ".join(nota["hashtags"])
-    campos = {"Imagen": img_url, "Texto para Instagram": texto_ig, "Categoría": nota["etiqueta"]}
+    campos = {"Imagen": "Se hace al aprobar" if foto_url else "Sin foto en las fuentes",
+              "Texto para Instagram": texto_ig, "Categoría": nota["etiqueta"]}
     if not wordpress.disponible():
         campos["Estado"] = "Redactada (falta clave de WordPress)"
         return campos
     try:
-        if png:
-            media_id, src = wordpress.subir_imagen(png, f"{nota.get('slug') or c['id']}.png",
-                                                   nota.get("alt_imagen") or nota["titulo"])
-            campos["Imagen"] = src or img_url
-        _, link, editar = wordpress.crear_entrada(nota, media_id)
+        foto_src = None
+        if foto_url:  # la foto original de la noticia: destacada y dentro del artículo
+            try:
+                jpg, tipo = _foto_original(foto_url)
+                media_id, foto_src = wordpress.subir_imagen(jpg, f"{nota.get('slug') or c['id']}.jpg",
+                                                            nota.get("alt_imagen") or nota["titulo"], tipo=tipo)
+            except Exception as e:
+                print(f"{c['id']}: no pude subir la foto original ({e})")
+        _, link, editar = wordpress.crear_entrada(nota, media_id, foto_src)
         campos["Artículo (WordPress)"] = editar
         campos["Estado"] = "Borrador listo: revisar y publicar" if wordpress.ESTADO == "draft" else "Publicada"
         if nota.get("avisos_yoast"):

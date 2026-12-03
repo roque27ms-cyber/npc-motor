@@ -134,9 +134,56 @@ def imagen_valida(url):
     return ancho is None or ancho >= 600
 
 
-def texto_articulo(url, maximo=6000):
-    """Texto principal de un artículo (párrafos), para darle más detalle a la redacción."""
+# Fuentes oficiales: la empresa, la plataforma o el organizador (no medios). Solo estas se citan y se enlazan.
+OFICIALES = {
+    "playstation.com": "PlayStation", "sony.com": "Sony", "xbox.com": "Xbox", "microsoft.com": "Microsoft",
+    "nintendo.com": "Nintendo", "nintendo.co.jp": "Nintendo", "nintendo.es": "Nintendo", "nintendo-europe.com": "Nintendo",
+    "pokemon.com": "Pokémon", "pokemon.co.jp": "Pokémon", "ea.com": "EA", "ubisoft.com": "Ubisoft",
+    "rockstargames.com": "Rockstar Games", "take2games.com": "Take-Two", "2k.com": "2K",
+    "riotgames.com": "Riot Games", "leagueoflegends.com": "League of Legends", "playvalorant.com": "Valorant",
+    "lolesports.com": "LoL Esports", "valorantesports.com": "Valorant Esports",
+    "capcom.com": "Capcom", "capcom-games.com": "Capcom", "capcomusa.com": "Capcom", "streetfighter.com": "Street Fighter",
+    "capcomprotour.com": "Capcom Pro Tour", "bandainamcoent.com": "Bandai Namco", "bandainamcoent.co.jp": "Bandai Namco",
+    "tekken.com": "Tekken", "sega.com": "SEGA", "sega.jp": "SEGA", "atlus.com": "Atlus", "square-enix.com": "Square Enix",
+    "square-enix-games.com": "Square Enix", "konami.com": "Konami", "epicgames.com": "Epic Games", "fortnite.com": "Fortnite",
+    "activision.com": "Activision", "callofduty.com": "Call of Duty", "blizzard.com": "Blizzard", "battle.net": "Blizzard",
+    "bethesda.net": "Bethesda", "steampowered.com": "Steam", "steamcommunity.com": "Steam",
+    "valvesoftware.com": "Valve", "counter-strike.net": "Counter-Strike", "wbgames.com": "WB Games",
+    "cdprojekt.com": "CD PROJEKT", "cdprojektred.com": "CD PROJEKT RED", "bungie.net": "Bungie",
+    "minecraft.net": "Minecraft", "mojang.com": "Mojang", "arcsystemworks.jp": "Arc System Works",
+    "snk-corp.co.jp": "SNK", "garena.com": "Garena", "ff.garena.com": "Free Fire", "krafton.com": "Krafton",
+    "pubg.com": "PUBG", "supercell.com": "Supercell", "hoyoverse.com": "HoYoverse", "embark-studios.com": "Embark Studios",
+    "evo.gg": "Evo", "pgl.ro": "PGL", "pglesports.com": "PGL", "blast.tv": "BLAST", "eslgaming.com": "ESL",
+    "esl.com": "ESL", "eslfaceitgroup.com": "ESL FACEIT Group", "esportsworldcup.com": "Esports World Cup",
+    "thegameawards.com": "The Game Awards",
+}
+
+
+def dominio(url):
+    return urlparse(url or "").netloc.lower().split(":")[0].removeprefix("www.")
+
+
+def nombre_oficial(url, fuente=""):
+    """Nombre de la empresa si el enlace es de una fuente oficial; None si es un medio.
+    Los canales de YouTube de fuentes.json marcados «(YouTube)» y tipo primaria son oficiales."""
+    d = dominio(url)
+    if d in ("youtube.com", "youtu.be", "m.youtube.com"):
+        return fuente.replace("(YouTube)", "").strip() if fuente.endswith("(YouTube)") else None
+    for k, v in OFICIALES.items():
+        if d == k or d.endswith("." + k):
+            return v
+    return None
+
+
+def id_youtube(url):
+    m = re.search(r"(?:youtube\.com/(?:watch\?v=|embed/|shorts/)|youtu\.be/)([A-Za-z0-9_-]{11})", url or "")
+    return m.group(1) if m else None
+
+
+def analizar_articulo(url, maximo=6000):
+    """Texto principal (párrafos), imagen og:image, enlaces oficiales citados y videos de YouTube del artículo."""
     url = enlace_real(url)
+    vacio = {"texto": "", "og": None, "oficiales": [], "videos": []}
     for intento in range(2):
         try:
             r = requests.get(url, headers=UA, timeout=25)
@@ -146,11 +193,30 @@ def texto_articulo(url, maximo=6000):
             pass
         time.sleep(2)
     else:
-        return "", None
+        return vacio
     h = r.text
     og = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', h) or \
         re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image', h)
-    h = re.sub(r"(?is)<(script|style|nav|footer|header|aside|form)[^>]*>.*?</\1>", " ", h)
-    parrafos = [limpiar(p, 2000) for p in re.findall(r"(?is)<p[^>]*>(.*?)</p>", h)]
-    parrafos = [p for p in parrafos if len(p) > 60]
-    return " ".join(parrafos)[:maximo], (html.unescape(og.group(1)) if og else None)
+    cuerpo = re.sub(r"(?is)<(script|style|nav|footer|header|aside|form)[^>]*>.*?</\1>", " ", h)
+    parrafos_html = [p for p in re.findall(r"(?is)<p[^>]*>(.*?)</p>", cuerpo) if len(limpiar(p, 2000)) > 60]
+    texto = " ".join(limpiar(p, 2000) for p in parrafos_html)[:maximo]
+    oficiales, vistos = [], set()
+    for p in parrafos_html:  # solo enlaces dentro del texto del artículo (no menús ni anuncios)
+        for link in re.findall(r'href=["\'](https?://[^"\'#]+)', p):
+            link = html.unescape(link)
+            nombre = nombre_oficial(link)
+            if nombre and link not in vistos and dominio(link) != dominio(url):
+                vistos.add(link)
+                oficiales.append({"fuente": nombre, "link": link})
+    videos = []
+    for v in re.findall(r'<iframe[^>]+src=["\']([^"\']+)', h):
+        vid = id_youtube(html.unescape(v))
+        if vid and vid not in videos:
+            videos.append(vid)
+    return {"texto": texto, "og": html.unescape(og.group(1)) if og else None,
+            "oficiales": oficiales[:4], "videos": videos[:2]}
+
+
+def texto_articulo(url, maximo=6000):
+    a = analizar_articulo(url, maximo)
+    return a["texto"], a["og"]

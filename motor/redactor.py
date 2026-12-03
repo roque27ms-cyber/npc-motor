@@ -13,10 +13,14 @@ Sigue la GUÍA DE VOZ de la casa (va al final de estas instrucciones) y además:
 - Subtítulos <h2> en forma de pregunta o de dato concreto (ayudan en Google), por ejemplo «¿Cuándo llega a Switch 2?».
 - Das contexto: qué pasó, por qué importa, antecedentes y qué viene después. Si toca a la comunidad
   dominicana o latina (jugadores como MenaRD, torneos, precios, horarios), dilo y destácalo.
-- ENLACES EXTERNOS: citas las fuentes con enlace dentro del texto: «según <a href="URL">Medio</a>», al menos 2 veces
-  si hay 2 fuentes o más. Solo URLs de la lista FUENTES.
-- ENLACES INTERNOS: enlaza de forma natural, dentro de frases, al menos 2 notas de npclatino.com de la lista
-  NOTAS DE NPC LATINO (si la lista trae menos, usa las que haya). Texto del enlace descriptivo, nunca «aquí».
+- FUENTES OFICIALES: solo se citan y se enlazan las fuentes OFICIALES (la empresa, la plataforma, el estudio o el
+  organizador del torneo) de la lista FUENTES OFICIALES: «según anunció <a href="URL">PlayStation</a>». Al menos 1 enlace
+  si la lista trae alguna. NUNCA nombres ni enlaces a otros medios (Vandal, IGN, 3DJuegos, Esports Insider, etc.): sus
+  datos se usan, pero no se citan. Si la lista está vacía, no pongas enlaces externos; atribuye los datos a la empresa
+  o al organizador («Capcom confirmó…», «según el organizador…») solo si la fuente dice que lo confirmó ella.
+- ENLACES INTERNOS: enlaza de forma natural, dentro de frases, 1 o 2 notas de npclatino.com de la lista
+  NOTAS DE NPC LATINO, SOLO si tratan del mismo juego, saga, jugador, equipo o torneo. Si ninguna tiene relación
+  real, no enlaces ninguna: nunca fuerces una frase para meter un enlace. Texto descriptivo, nunca «aquí».
   Solo URLs de esa lista: nunca inventes enlaces.
 - Cierras con una pregunta a la comunidad. El artículo web NO lleva «link en la bio» ni llamados a Instagram.
 - No afirmes cómo se siente la comunidad («está emocionada», «está ansiosa») si las fuentes no lo dicen.
@@ -30,9 +34,11 @@ REGLAS DURAS:
   subtítulos de las fuentes; arranca por lo que más le importa al jugador latino, explica con tus palabras y cierra con
   una breve «lectura de NPC» (opinión marcada como opinión). Lo propio es el ángulo, el orden y la opinión: los DATOS
   salen solo de las fuentes. No agregues datos de memoria (otros juegos, personajes, jugadores, torneos) que no estén
-  en las fuentes: si no está en las fuentes, no existe para esta nota. Cita las fuentes en los datos clave, no en cada párrafo.
+  en las fuentes: si no está en las fuentes, no existe para esta nota.
 - Si las fuentes están en inglés o japonés, tradúcelas.
-- Entre 450 y 750 palabras en el cuerpo: desarrolla cada subtítulo con 2 o 3 párrafos.
+- Entre 300 y 600 palabras en el cuerpo, según lo que den las fuentes. Mejor corta y sólida que larga con relleno:
+  cada párrafo debe aportar un dato, contexto útil o qué significa para el jugador. Nada de frases genéricas
+  («la escena exige máxima regularidad», «esto demuestra que…») ni de repetir lo ya dicho.
 
 Responde SOLO con un objeto JSON válido, sin texto antes ni después:
 {"titulo": "titular para la web, máx. 75 caracteres, con la palabra clave al inicio",
@@ -122,7 +128,8 @@ Reglas:
 - La frase clave aparece literal en el primer párrafo, en al menos un <h2> y en total entre 3 y 6 veces.
 - Frases cortas (máx. 20 palabras), palabras de transición (además, también, por eso, sin embargo, mientras tanto,
   por otro lado, después, finalmente) en al menos 3 de cada 10 frases, voz activa.
-- Conserva TODOS los enlaces <a href> tal cual (externos a las fuentes e internos a npclatino.com).
+- Conserva TODOS los enlaces <a href> tal cual (externos a fuentes oficiales e internos a npclatino.com).
+- No nombres medios (Vandal, IGN, 3DJuegos, Esports Insider…): solo empresas, plataformas u organizadores.
 Responde SOLO un JSON: {"frase_clave":"...","titulo_seo":"...","meta_descripcion":"...","cuerpo_html":"<p>...</p>..."}"""
 
 
@@ -154,23 +161,45 @@ def pase_seo(nota, fuentes=(), internas=(), material_txt=""):
 
 
 def material(candidata, max_articulos=3):
-    """Arma el material: titulares y resúmenes de todas las fuentes, y el texto completo de las mejores."""
-    piezas, imagen, total = [], None, 0
+    """Arma el material: titulares y resúmenes de todas las fuentes, y el texto completo de las mejores.
+    Devuelve (texto, imagen, total, oficiales, videos): oficiales = fuentes oficiales que se pueden citar
+    (las de la lista y las que enlazan los artículos); videos = ids de YouTube para insertar en la nota.
+    La foto se toma primero de una fuente oficial."""
+    piezas, total, oficiales, videos = [], 0, [], []
+    img_oficial, img_medio = None, None
+
+    def agrega_oficial(nombre, link):
+        if link not in {o["link"] for o in oficiales}:
+            oficiales.append({"fuente": nombre, "link": link})
+
     for i, f in enumerate(candidata["fuentes"][:8]):
-        f["link"] = captar.enlace_real(f["link"])  # Google News → medio original (también para citar)
-        texto = ""
+        f["link"] = captar.enlace_real(f["link"])  # Google News → medio original
+        nombre_of = captar.nombre_oficial(f["link"], f.get("fuente", ""))
+        if nombre_of:
+            agrega_oficial(nombre_of, f["link"])
+        vid = captar.id_youtube(f["link"])
+        if vid and vid not in videos:
+            videos.append(vid)
+        texto, og = "", None
         if i < max_articulos:
-            texto, og = captar.texto_articulo(f["link"])
+            a = captar.analizar_articulo(f["link"])
+            texto, og = a["texto"], a["og"]
             total += len(texto)
-            for img in (og, f.get("imagen")):
-                if not imagen and captar.imagen_valida(img):
-                    imagen = img
-        elif not imagen and captar.imagen_valida(f.get("imagen")):
-            imagen = f.get("imagen")
-        piezas.append(f"### Fuente {i + 1}: {f['fuente']} ({f['idioma']}) — {f['link']}\n"
+            for o in a["oficiales"]:
+                agrega_oficial(o["fuente"], o["link"])
+            videos += [v for v in a["videos"] if v not in videos]
+        for img in (og, f.get("imagen")):
+            if captar.imagen_valida(img):
+                if nombre_of and not img_oficial:
+                    img_oficial = img
+                elif not img_medio:
+                    img_medio = img
+        marca = (f"OFICIAL ({nombre_of}) — se puede citar y enlazar: {f['link']}" if nombre_of
+                 else "medio — usa sus datos, pero NO lo nombres ni lo enlaces")
+        piezas.append(f"### Fuente {i + 1} [{marca}] ({f['idioma']})\n"
                       f"Titular: {f['titulo']}\nResumen: {f['resumen']}\n"
                       + (f"Texto: {texto}\n" if texto else ""))
-    return "\n".join(piezas), imagen, total
+    return "\n".join(piezas), img_oficial or img_medio, total, oficiales[:5], videos[:2]
 
 
 def _ngramas(t, n=8):
@@ -188,8 +217,15 @@ def _enlaces(html):
     return re.findall(r'href="([^"]+)"', html or "")
 
 
+MEDIOS = re.compile(r"\b(Vandal|IGN|3D ?Juegos|Hobby ?Consolas|Vida ?Extra|Xataka|Eurogamer|GameSpot|Polygon|Kotaku|"
+                    r"Destructoid|Esports Insider|Esports\.net|Dot Esports|EventHubs|VGC|Video Games Chronicle|LevelUp|"
+                    r"Nintenderos|TierraGamer|Tierra Gamer|ElOtroLado|AnaitGames|Atomix|Dekazeta|Game Informer|"
+                    r"GamesRadar|Automaton|AUTOMATON|This Week in Videogames|The Game Business|Digital Foundry|"
+                    r"Ars Technica|Famitsu|4Gamer|Hobbyconsolas)\b")
+
+
 def revisar_enlaces(html, fuentes, internas):
-    """Enlaces obligatorios: externos (fuentes) e internos (npclatino.com), y ninguno inventado."""
+    """Enlaces: externos solo a fuentes oficiales, internos a npclatino.com, ninguno inventado y sin nombrar medios."""
     f = []
     links = _enlaces(html)
     ext_ok = {x["link"] for x in fuentes}
@@ -197,11 +233,12 @@ def revisar_enlaces(html, fuentes, internas):
     inventados = [l for l in links if l not in ext_ok and l not in int_ok]
     if inventados:
         f.append(f"enlaces que no están en las listas (no inventes URLs): {inventados[:3]}")
-    if not any(l in ext_ok for l in links):
-        f.append("falta al menos un enlace externo a la fuente dentro del texto")
-    minimo = min(2, len(internas))
-    if sum(1 for l in set(links) if l in int_ok) < minimo:
-        f.append(f"faltan enlaces internos: pon al menos {minimo} a notas de la lista NOTAS DE NPC LATINO")
+    if ext_ok and not any(l in ext_ok for l in links):
+        f.append("falta al menos un enlace a una FUENTE OFICIAL dentro del texto")
+    nombrados = sorted(set(MEDIOS.findall(re.sub(r"<[^>]+>", " ", html or ""))))
+    if nombrados:
+        f.append(f"no nombres medios, solo fuentes oficiales: quita {nombrados[:4]}")
+    # Los internos ya vienen filtrados por relación con el tema; no se obligan (el motor pone «Te puede interesar»).
     return f
 
 
@@ -210,7 +247,7 @@ MIN_TEXTO = 700  # caracteres de texto real de las fuentes; con menos, la IA rel
 
 def redactar(candidata):
     """Devuelve (nota, imagen_url, modelo|error)."""
-    mat, imagen, total = material(candidata)
+    mat, imagen, total, oficiales, videos = material(candidata)
     if total < MIN_TEXTO:
         return None, imagen, ("las fuentes no traen texto suficiente para escribir sin inventar "
                               f"({total} caracteres); elige otra noticia o pega el enlace del medio original")
@@ -226,9 +263,12 @@ def redactar(candidata):
         if palabras < 300:
             return f"cuerpo corto ({palabras} palabras)"
         # Ningún número que no esté en las fuentes (años y cifras inventadas = noticia falsa).
-        enl = revisar_enlaces(j["cuerpo_html"], candidata["fuentes"], internas)
+        enl = revisar_enlaces(j["cuerpo_html"], oficiales, internas)
         if enl:
             return "; ".join(enl)
+        medios_ig = sorted(set(MEDIOS.findall(j["caption"])))
+        if medios_ig:
+            return f"el caption no nombra medios, solo fuentes oficiales: quita {medios_ig[:4]}"
         c = copia(j["cuerpo_html"], mat)
         if c > 0.05:
             return (f"el {c:.0%} del texto repite frases de las fuentes: reescribe con tus palabras, "
@@ -239,10 +279,12 @@ def redactar(candidata):
             return f"cifras que no están en las fuentes: {inventados[:5]}"
         return None
 
-    mensaje = f"TEMA: {candidata['titular']}\n\nFUENTES:\n{mat}\n\nNOTAS DE NPC LATINO (para enlaces internos):\n{lista_int}"
+    lista_of = "\n".join(f"- {o['fuente']} — {o['link']}" for o in oficiales) or "(ninguna: no pongas enlaces externos)"
+    mensaje = (f"TEMA: {candidata['titular']}\n\nFUENTES (material):\n{mat}\n\nFUENTES OFICIALES (las únicas que se citan "
+               f"y enlazan):\n{lista_of}\n\nNOTAS DE NPC LATINO (para enlaces internos):\n{lista_int}")
     nota, modelo = ia.chat_json(SISTEMA, mensaje, validar)
     if nota:
-        con_seo, avisos = pase_seo(nota, candidata["fuentes"], internas, mat)
+        con_seo, avisos = pase_seo(nota, oficiales, internas, mat)
         if con_seo:
             con_seo["copia_pct"] = round(100 * copia(con_seo["cuerpo_html"], mat), 1)
         if not con_seo:
@@ -256,5 +298,7 @@ def redactar(candidata):
         nota["hashtags"] = [h if h.startswith("#") else "#" + h for h in (nota.get("hashtags") or [])][:10]
         if "#NPCLatino" not in nota["hashtags"]:
             nota["hashtags"].insert(0, "#NPCLatino")
-        nota["fuentes"] = [{"fuente": f["fuente"], "link": f["link"]} for f in candidata["fuentes"][:8]]
+        nota["fuentes"] = oficiales  # lo único que se cita en la web
+        nota["fuentes_material"] = [{"fuente": f["fuente"], "link": f["link"]} for f in candidata["fuentes"][:8]]
+        nota["videos"] = videos
     return nota, imagen, modelo

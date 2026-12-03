@@ -7,8 +7,9 @@ Corre gratis en GitHub Actions cada 2 horas:
 3. **Puntúa** el potencial viral: cobertura, velocidad, fuente oficial, Japón adelantado y bono NPC
    (RD y MenaRD, Latinoamérica, juegos de pelea y esports).
 4. Manda las mejores a la **bandeja** (hoja de Google). Ahí se marca «Sí» en ¿Publicar?.
-5. Con las aprobadas **redacta** con la voz de NPC, genera la **pieza de Instagram** (1080×1350)
-   y deja el **borrador en WordPress** con imagen destacada.
+5. Con las marcadas para producir **redacta** con la voz de NPC y deja el **borrador en WordPress** con la foto
+   original de la noticia como destacada y dentro del artículo (más el video de YouTube si lo hay). Solo se citan fuentes oficiales.
+6. Cuando se aprueba en «¿Publicar?», sale a la web y recién ahí se arma la **pieza de Instagram** (1080×1350) y se programa.
 
 ## Secretos (Settings → Secrets and variables → Actions)
 | Nombre | Qué es |

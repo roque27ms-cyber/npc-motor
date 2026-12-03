@@ -30,12 +30,15 @@ El motor lee esta guía antes de escribir cada nota. Solo entra aquí lo que Roq
   un subtítulo cada 300 palabras como mucho, voz activa, palabras de transición en al menos 3 de cada 10 frases
   (además, también, sin embargo, por eso, mientras tanto, por otro lado, primero, después, finalmente, en resumen),
   y no empezar tres frases seguidas con la misma palabra.
-- **Enlaces**: al menos uno saliente (la fuente) y uno interno a otra nota de npclatino.com.
+- **Enlaces**: al menos uno saliente a la fuente oficial (si la hay) y uno interno a otra nota de npclatino.com del mismo tema.
 
 ## Enlaces (importantes)
-- **Externos**: cada artículo enlaza sus fuentes dentro del texto («según Medio»), al menos 2 si hay 2 fuentes o más.
-- **Internos**: al menos 2 enlaces a otras notas de npclatino.com sobre los mismos juegos, personas o temas,
-  dentro de frases y con texto descriptivo (nunca «aquí»).
+- **Externos: solo fuentes oficiales** (la empresa, la plataforma, el estudio o el organizador del torneo:
+  PlayStation, Xbox, Nintendo, Capcom, Riot, PGL, Evo…). Se citan y se enlazan dentro del texto («según anunció PlayStation»).
+- **Nunca se nombran ni se enlazan otros medios** (Vandal, IGN, 3DJuegos, Esports Insider…): sus datos se usan, pero no se citan.
+  Si no hay fuente oficial, la nota no lleva enlaces externos.
+- **Internos**: 1 o 2 enlaces a otras notas de npclatino.com **solo si son del mismo juego, saga, jugador, equipo o torneo**,
+  dentro de frases y con texto descriptivo (nunca «aquí»). Si no hay ninguna relacionada, no se fuerza.
 - Nunca se inventan enlaces: solo las fuentes reales y notas que existen en la web.
 
 ## Notas propias, no copias
@@ -43,5 +46,10 @@ El motor lee esta guía antes de escribir cada nota. Solo entra aquí lo que Roq
 - No seguimos la estructura de la fuente (ni su orden de párrafos ni sus subtítulos). Arrancamos por lo que más le importa al jugador latino.
 - Cada nota lleva un aporte propio: el ángulo, el orden, la explicación de por qué importa y una
   **lectura de NPC** (opinión breve, marcada como opinión). Los datos salen solo de las fuentes: nada de memoria.
-- Citamos la fuente en los datos clave, no en cada párrafo. Como mucho una cita textual corta por nota.
+- Citamos la fuente oficial en los datos clave, no en cada párrafo. Como mucho una cita textual corta por nota.
 - Nunca copiamos frases de la fuente; el motor rechaza la nota si encuentra frases copiadas.
+
+## Imágenes y recursos del artículo web
+- La imagen destacada es la **foto original** de la noticia (de la fuente oficial si la hay), nunca la pieza de Instagram.
+- Dentro del artículo va esa foto después del primer párrafo y, si las fuentes traen un video de YouTube, el video insertado.
+- La pieza de Instagram (plantilla) se arma **solo cuando la nota se aprueba para la web**.

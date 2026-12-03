@@ -43,28 +43,39 @@ def subir_imagen(png, nombre, alt, tipo="image/png"):
     return m["id"], m.get("source_url")
 
 
-VACIAS = set("de la el los las un una y o en a con por para del al que se su sus es son ya the of and to in for on".split())
+VACIAS = set("de la el los las un una y o en a con por para del al que se su sus es son ya the of and to in for on "
+             "with from as at by new nuevo nueva nuevos nuevas game games juego juegos videojuego video gaming "
+             "trailer tráiler update actualización season temporada stage fase major round ronda team equipo "
+             "esports news noticias official oficial review análisis how why what cómo por qué qué este esta "
+             "estos estas más gets gives says has have will can now ahora llega llegan".split())
+
+
+def _claves(texto):
+    """Nombres propios del tema (juegos, sagas, personas, equipos): palabras con mayúscula o con números."""
+    palabras = [w for w in re.findall(r"[A-Za-zÁÉÍÓÚÑáéíóúñ0-9]+", texto) if w.lower() not in VACIAS and len(w) > 1]
+    return [w for w in palabras if w[0].isupper() or any(ch.isdigit() for ch in w)]
 
 
 def relacionadas(texto, maximo=6):
-    """Notas ya publicadas de npclatino.com sobre los mismos juegos, personas o temas (para enlaces internos)."""
-    palabras = [w for w in re.findall(r"[A-Za-zÁÉÍÓÚÑáéíóúñ0-9]+", texto) if w.lower() not in VACIAS and len(w) > 2]
-    busquedas = []
-    for i in range(len(palabras) - 1):  # pares de palabras con mayúscula: nombres de juegos y personas
-        if palabras[i][0].isupper() and palabras[i + 1][0].isupper():
-            busquedas.append(f"{palabras[i]} {palabras[i + 1]}")
-    busquedas += [w for w in palabras if w[0].isupper()]
+    """Notas ya publicadas de npclatino.com sobre los MISMOS juegos, personas o equipos (para enlaces internos).
+    Solo se aceptan las que comparten un nombre propio del tema en su título: nada de enlaces de relleno."""
+    claves = _claves(texto)
+    busquedas = [f"{a} {b}" for a, b in zip(claves, claves[1:])] + [w for w in claves if len(w) > 3]
+    clave_set = {w.lower() for w in claves if (len(w) > 3 or any(ch.isdigit() for ch in w))
+                 and not re.fullmatch(r"(19|20)\d\d", w)}  # los años no dicen que sea el mismo tema
     out, vistos = [], set()
-    for q in list(dict.fromkeys(busquedas))[:8]:
+    for q in list(dict.fromkeys(busquedas))[:10]:
         try:
             r = requests.get(f"{SITIO}/wp-json/wp/v2/posts", params={"search": q, "per_page": 3, "_fields": "link,title"},
                              headers=UA, timeout=30)
             if r.status_code != 200:
                 continue
             for p in r.json():
-                if p["link"] not in vistos:
+                titulo = re.sub(r"<[^>]+>|&#\d+;", "", p["title"]["rendered"])
+                comunes = clave_set & {w.lower() for w in _claves(titulo)}
+                if p["link"] not in vistos and comunes:
                     vistos.add(p["link"])
-                    out.append({"link": p["link"], "titulo": re.sub(r"<[^>]+>|&#\d+;", "", p["title"]["rendered"])})
+                    out.append({"link": p["link"], "titulo": titulo})
         except (requests.RequestException, ValueError, KeyError):
             continue
         if len(out) >= maximo:
@@ -88,7 +99,33 @@ def enlace_interno(frase):
     return None, None
 
 
-def crear_entrada(nota, media_id=None):
+def _figura_foto(src, alt):
+    alt = (alt or "").replace('"', "&quot;")
+    return (f'<figure class="wp-block-image size-large"><img src="{src}" alt="{alt}"/></figure>')
+
+
+def _figura_video(vid):
+    return ('<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube '
+            'wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">\n'
+            f'https://www.youtube.com/watch?v={vid}\n</div></figure>')
+
+
+def _insertar_recursos(html, foto_src=None, alt="", videos=()):
+    """Foto de la noticia después del primer párrafo y el video (si hay) antes del segundo subtítulo."""
+    if foto_src:
+        i = html.find("</p>")
+        i = i + 4 if i >= 0 else 0
+        html = html[:i] + _figura_foto(foto_src, alt) + html[i:]
+    if videos:
+        h2 = [m.start() for m in re.finditer(r"(?i)<h2", html)]
+        i = h2[1] if len(h2) > 1 else (h2[0] if h2 else len(html))
+        html = html[:i] + _figura_video(videos[0]) + html[i:]
+    return html
+
+
+def crear_entrada(nota, media_id=None, foto_src=None):
+    """Borrador en WordPress. media_id = foto original de la noticia (destacada, nunca la pieza de Instagram);
+    foto_src = su URL para ponerla también dentro del artículo. Solo se citan las fuentes oficiales."""
     cats = [CATEGORIAS["noticias"]] + ([CATEGORIAS["esports"]] if nota.get("es_esports") else [])
     fuentes = "".join(f'<li><a href="{f["link"]}" rel="noopener" target="_blank">{f["fuente"]}</a></li>'
                       for f in nota.get("fuentes", []))
@@ -96,7 +133,9 @@ def crear_entrada(nota, media_id=None):
     if "npclatino.com" not in nota["cuerpo_html"]:
         link, titulo = enlace_interno(nota.get("frase_clave", ""))
         interno = f'<p>Te puede interesar: <a href="{link}">{titulo}</a></p>' if link else ""
-    cuerpo = nota["cuerpo_html"] + interno + (f"<h2>Fuentes</h2><ul>{fuentes}</ul>" if fuentes else "")
+    cuerpo = _insertar_recursos(nota["cuerpo_html"], foto_src, nota.get("alt_imagen") or nota["titulo"],
+                                nota.get("videos") or [])
+    cuerpo = cuerpo + interno + (f"<h2>Fuentes oficiales</h2><ul>{fuentes}</ul>" if fuentes else "")
     datos = {"title": nota["titulo"], "slug": nota.get("slug") or None, "content": cuerpo,
              "excerpt": nota["extracto"], "status": ESTADO, "categories": cats,
              "meta": {"_yoast_wpseo_focuskw": nota.get("frase_clave", ""),
