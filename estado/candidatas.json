@@ -4678,5 +4678,29 @@
   "links": [
    "https://news.xbox.com/en-us/2026/12/02/indie-selects-december/"
   ]
+ },
+ "a085a305ed": {
+  "puntaje": 13.3,
+  "titular": "Masahiro Sakurai thought two barriers prevented this character from joining Super Smash Bros. Melee... but both have since been resolved",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "EventHubs (Street Fighter)",
+    "titulo": "Masahiro Sakurai thought two barriers prevented this character from joining Super Smash Bros. Melee... but both have since been resolved",
+    "link": "https://www.eventhubs.com/news/2026/dec/02/masahiro-sakurai-detective-club-ssbu/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-02T23:47+00:00",
+    "resumen": "Super Smash Bros. Ultimate features a roster made up of 86 characters (counting Echo Fighters separately from the fighters that they're echoing). Of course, this is mostly due to the game's theme of \"Everyone Is Here.\" The rest of the development team was apparently stunned into silence upon hearing from Masahiro Sakurai himself that he wanted to bring back every character that had ever previously been playable throughout Super Smash Bros. history.",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.7,
+  "id": "a085a305ed",
+  "creada": "2026-12-03T00:30+00:00",
+  "links": [
+   "https://www.eventhubs.com/news/2026/dec/02/masahiro-sakurai-detective-club-ssbu/"
+  ]
  }
 }
