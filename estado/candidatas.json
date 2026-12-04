@@ -6950,5 +6950,62 @@
   "links": [
    "https://www.eventhubs.com/news/2026/dec/03/tekken-6-recomp-dmca/"
   ]
+ },
+ "988a9a887c": {
+  "puntaje": 11.4,
+  "titular": "Larian Studios revela nuevos detalles de Divinity: será más grande e interactivo que Baldur's Gate 3",
+  "motivo": "4 fuentes · 3 en las últimas 6 h",
+  "fuentes": [
+   {
+    "fuente": "IGN Latinoamérica",
+    "titulo": "Larian Studios revela nuevos detalles de Divinity: será más grande e interactivo que Baldur's Gate 3",
+    "link": "https://latam.ign.com/divinity/115587/divinity-larian-studios-baldurs-gate-3",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-04T00:58+00:00",
+    "resumen": "Larian Studios ha compartido nuevos detalles sobre Divinity, prometiendo una experiencia aún más masiva, interactiva y ambiciosa que la vista en Baldur's Gate 3. Tras el éxito crítico de Baldur's Gate 3 , Larian Studios presentó avances sobre el desarrollo de Divinity a través de un breve documental publicado por el equipo de producción. Entre los cambios estructurales, el estudio depuró la cronología de la saga para fijar una línea temporal oficial. Además, el proyecto …",
+    "imagen": "https://sm.ign.com/ign_latam/screenshot/default/divinity-larian-studios-baldurs-gate-3_48r8.jpg"
+   },
+   {
+    "fuente": "3DJuegos",
+    "titulo": "\"Hace que Baldur's Gate 3 parezca un juego lineal\". Divinity, el próximo RPG de fantasía de Larian, promete más libertad que nunca",
+    "link": "https://www.3djuegos.com/juegos/divinity-larian-studios/noticias/hace-que-baldur-s-gate-3-parezca-juego-lineal-divinity-proximo-rpg-fantasia-larian-promete-libertad-que-nunca",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-04T05:01+00:00",
+    "resumen": "Los fans de Baldur's Gate 3 tienen muchas ganas de sumergirse en otro universo de fantasía: Divinity, el próximo RPG de Larian Studios . Parece que todavía quedan varios años para que el título llegue al mercado, pero el estudio está trabajando con veteranos y nuevos desarrolladores para que su regreso al mundo de Rivellon sea lo más abierto posible. La última vez que Larian anunció novedades de Divinity fue a principios de noviembre, pero ahora conocemos más detalles sobre su sistema de decisiones y cómo afectarán a las diversas facciones. Tus decisiones cambiarán el mundo de Divinity Larian ",
+    "imagen": "https://i.blogs.es/1f8b39/original/1024_2000.jpeg"
+   },
+   {
+    "fuente": "doope!",
+    "titulo": "Larian Studios最新作「Divinity」は“バルダーズ・ゲート3”でさえ一本道に感じられる飛躍的進化を果たす、最新の開発ドキュメンタリー映像が公開",
+    "link": "https://doope.jp/2026/12173422.html",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-04T01:13+00:00",
+    "resumen": "ビデオゲーム史に残る傑作“バルダーズ・ゲート3”を生んだLarian Studiosの次回作として、昨年末にアナウンスされ、幾つかのディテールが報じられた「Divinity」ですが、“Divinity”シリーズの集大成的 […]",
+    "imagen": null
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "Divinity makes Baldur's Gate 3 \"look like it was a linear game,\" Larian boss Swen Vincke says",
+    "link": "https://www.gamesradar.com/games/rpg/divinity-makes-baldurs-gate-3-look-like-it-was-a-linear-game-larian-boss-swen-vincke-says-weve-never-done-something-like-this-before/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-03T22:49+00:00",
+    "resumen": "\"It's the same leap as you saw from Divinity: Original Sin 2 to Baldur's Gate 3\"",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/xV5cJVBezzJhcTNCn9yzb9-1920-80.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.5,
+  "id": "988a9a887c",
+  "creada": "2026-12-04T05:30+00:00",
+  "links": [
+   "https://latam.ign.com/divinity/115587/divinity-larian-studios-baldurs-gate-3",
+   "https://www.3djuegos.com/juegos/divinity-larian-studios/noticias/hace-que-baldur-s-gate-3-parezca-juego-lineal-divinity-proximo-rpg-fantasia-larian-promete-libertad-que-nunca",
+   "https://doope.jp/2026/12173422.html",
+   "https://www.gamesradar.com/games/rpg/divinity-makes-baldurs-gate-3-look-like-it-was-a-linear-game-larian-boss-swen-vincke-says-weve-never-done-something-like-this-before/"
+  ]
  }
 }
