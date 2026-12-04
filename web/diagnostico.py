@@ -15,7 +15,7 @@ SITIO = "https://npclatino.com"
 API = SITIO + "/wp-json"
 U, C = os.environ.get("NPC_WP_USUARIO", ""), os.environ.get("NPC_WP_CLAVE", "")
 AUTH = {"Authorization": "Basic " + base64.b64encode(f"{U}:{C}".encode()).decode(), "User-Agent": "NPC Latino web"}
-OUT = os.path.join(os.path.dirname(__file__), "informes")
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "informes")
 os.makedirs(OUT, exist_ok=True)
 R = {"fecha": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "errores": []}
 

@@ -17,7 +17,7 @@ concurrency:
 jobs:
   correr:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -28,7 +28,7 @@ jobs:
         env:
           NPC_WP_USUARIO: ${{ secrets.NPC_WP_USUARIO }}
           NPC_WP_CLAVE: ${{ secrets.NPC_WP_CLAVE }}
-        run: python "web/$(head -1 web/correr.txt | tr -d '[:space:]')"
+        run: cd web && python "$(head -1 correr.txt | tr -d '[:space:]')"
       - name: Guardar el informe
         if: always()
         run: |
