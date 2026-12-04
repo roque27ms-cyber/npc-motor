@@ -7785,5 +7785,395 @@
   "links": [
    "https://news.xbox.com/en-us/2026/12/04/designed-for-xbox-holiday-gift-guide-2026/"
   ]
+ },
+ "1cc3c71321": {
+  "puntaje": 22.9,
+  "titular": "PlayerUnknown Productions se declara en bancarrota",
+  "motivo": "6 fuentes · 5 en las últimas 6 h · fuente oficial",
+  "fuentes": [
+   {
+    "fuente": "This Week in Videogames",
+    "titulo": "PlayerUnknown Productions Files for Bankruptcy",
+    "link": "https://thisweekinvideogames.com/news/playerunknown-productions-files-for-bankruptcy/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-04T11:01+00:00",
+    "resumen": "The studio formed in 2021 by PUBG creator Brendan Greene has ceased operations, and all remaining employees have been laid off. The post PlayerUnknown Productions Files for Bankruptcy appeared first on This Week in Videogames - TWIV .",
+    "imagen": null
+   },
+   {
+    "fuente": "Vandal",
+    "titulo": "PlayerUnknown Productions, el estudio del creador de PUBG, se ha declarado en bancarrota",
+    "link": "https://vandal.elespanol.com/noticia/2026338037/playerunknown-productions-el-estudio-del-creador-de-pubg-se-ha-declarado-en-bancarrota/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-04T16:16+00:00",
+    "resumen": "PlayerUnknown Productions, el estudio de Brendan Greene, no consiguió el éxito esperado con Prologue: Go Wayback! y este verano se declaró en bancarrota. PlayerUnknown Productions , el estudio de Brendan Greene -creador de PUBG - tras abandonar Krafton, se declaró en bancarrota este verano , aunque la noticia no se había hecho pública. En junio de este año el equipo pasó por una reestructuración -despidos- para reducir el tamaño del estudio, y se anunció que Prologue: Go Wayback! , un juego de supervivencia, exploración y mundo abierto , pasaba a un modelo gratuito . La intención era continuar",
+    "imagen": "https://media.vandal.net/m/18/188170/prologue-go-wayback-202510291750263_1.jpg"
+   },
+   {
+    "fuente": "Eurogamer.es",
+    "titulo": "PlayerUnknown Productions se declara en bancarrota",
+    "link": "https://www.eurogamer.es/playerunknown-productions-se-declara-en-bancarrota",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-04T18:16+00:00",
+    "resumen": "PlayerUnknown Productions, el estudio de desarrollo de Brendan Greene (el creador de PUBG), se ha declarado en bancarrota. Leer más",
+    "imagen": "https://assetsio.gnwcdn.com/image_qIEIDES.jpg?width=690&quality=85&format=jpg&auto=webp"
+   },
+   {
+    "fuente": "Destructoid",
+    "titulo": "PlayerUnknown Productions files for bankruptcy after latest project fails to generate investor interest",
+    "link": "https://www.destructoid.com/pubg-creator-studio-shutting-down/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-04T17:57+00:00",
+    "resumen": "The studio was founded by PUBG creator Brendan \"PlayerUnknown\" Greene. The post PlayerUnknown Productions files for bankruptcy after latest project fails to generate investor interest appeared first on Destructoid .",
+    "imagen": null
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "PUBG creator's studio apparently bankrupt 2 months after making its survival game free on Steam",
+    "link": "https://www.gamesradar.com/games/battle-royale/pubg-creators-studio-apparently-bankrupt-2-months-after-making-its-survival-game-free-on-steam-amid-internal-restructuring/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-04T17:24+00:00",
+    "resumen": "Brendan Greene wanted to make \"something groundbreaking\"",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/XdMbjWVVSpJoYajm4MASNM-1920-80.jpg"
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy",
+    "link": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-04T15:48+00:00",
+    "resumen": "The dream of remaking the internet appears to be over: PUBG creator Brendan Greene's studio PlayerUnknown Productions has declared bankruptcy. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/brendan-greene-pubg.jpg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.2,
+  "id": "1cc3c71321",
+  "creada": "2026-12-04T19:30+00:00",
+  "links": [
+   "https://thisweekinvideogames.com/news/playerunknown-productions-files-for-bankruptcy/",
+   "https://vandal.elespanol.com/noticia/2026338037/playerunknown-productions-el-estudio-del-creador-de-pubg-se-ha-declarado-en-bancarrota/",
+   "https://www.eurogamer.es/playerunknown-productions-se-declara-en-bancarrota",
+   "https://www.destructoid.com/pubg-creator-studio-shutting-down/",
+   "https://www.gamesradar.com/games/battle-royale/pubg-creators-studio-apparently-bankrupt-2-months-after-making-its-survival-game-free-on-steam-amid-internal-restructuring/",
+   "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy"
+  ]
+ },
+ "ef1ee832d2": {
+  "puntaje": 15.4,
+  "titular": "Activision compra el estudio Methodical Games para liderar el desarrollo del próximo Halo",
+  "motivo": "6 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "IGN Latinoamérica",
+    "titulo": "Halo: Methodical Games asume el desarrollo de la próxima entrega de la saga bajo la tutela de Activision",
+    "link": "https://latam.ign.com/halo-campaign-evolved/115569/halo-methodical-games",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-03T18:33+00:00",
+    "resumen": "Activision anunció la integración de Methodical Games como su nuevo estudio interno enfocado en el desarrollo del próximo juego principal de Halo. Activision oficializó la incorporación de Methodical Games como unidad interna dedicada en exclusiva al desarrollo de la siguiente gran entrega de Halo . El estudio, situado en Raleigh, Carolina del Norte, asume el proyecto con la meta de revitalizar la franquicia insignia de Xbox . El objetivo del estudio es crear \" el …",
+    "imagen": "https://sm.ign.com/ign_latam/screenshot/default/halo-methodical-games_g9am.png"
+   },
+   {
+    "fuente": "ElOtroLado",
+    "titulo": "El nuevo Halo está desarrollado por veteranos de la saga y de Titanfall, Gears of War, Fortnite, Destiny y Call of Duty",
+    "link": "https://www.elotrolado.net/noticias/juegos/halo-methodical-games-activision",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-03T17:58+00:00",
+    "resumen": "Activision ha anunciado que Methodical Games, el último estudio que se ha unido a su red, será el responsable de liderar el próximo juego de la saga Halo. Este equipo se dedicará única y exclusivamente a la franquicia protagonizada por el Jefe Maestro, un movimiento con el que Activision quiere demostrar su compromiso con Halo. Halo Studios, un equipo que ha quedado muy mermado tras los últimos recortes, seguirá brindando soporte a los juegos actuales. Variety ha podido confirmar que a día de hoy no se prevén cambios en el estudio. Methodical Games es un equipo de desarrollo fundado… Leer noti",
+    "imagen": "https://images.elotrolado.net/headers/upload/9/e/9e53da_methodical-halo_news.jpg"
+   },
+   {
+    "fuente": "Eurogamer.es",
+    "titulo": "Activision compra el estudio Methodical Games para liderar el desarrollo del próximo Halo",
+    "link": "https://www.eurogamer.es/activision-compra-el-estudio-methodical-games-para-liderar-el-desarrollo-del-proximo-halo",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-04T08:53+00:00",
+    "resumen": "Activision ha anunciado la compra del estudio norteamericano Methodical Games para liderar el desarrollo del próximo Halo. Leer más",
+    "imagen": "https://assetsio.gnwcdn.com/Methodical-TOUT.jpg?width=690&quality=85&format=jpg&auto=webp"
+   },
+   {
+    "fuente": "doope!",
+    "titulo": "「Halo」シリーズ最新作の開発スタジオがActivision傘下の「Methodical Games」に決定、Call of DutyやDestiny、Titanfallのベテランたちが在籍する新スタジオ",
+    "link": "https://doope.jp/2026/12173423.html",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-04T01:54+00:00",
+    "resumen": "XBOXビジネスの大規模な再編とリセットに伴い、Age of Empiresシリーズの“World’s Edge”や名門“Rare”と共に、Activision Blizzardへと移管された「Halo」シリーズですが、 […]",
+    "imagen": null
+   },
+   {
+    "fuente": "4Gamer",
+    "titulo": "「Halo」次回作は「Call of Duty」や「Titanfall」の開発経験者が集うMethodical Gamesが主導。Activision傘下の専任スタジオに",
+    "link": "https://www.4gamer.net/games/956/G095668/20261205001/",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-04T15:22+00:00",
+    "resumen": "Activisionは2026年12月4日，傘下に加わったMethodicalGamesがFPS「Halo」シリーズ次回作の開発を主導すると発表した。「CallofDuty」や「Titanfall」の開発経験者が集う米国のスタジオで，今後は「Halo」に特化した制作チームとなる。HaloStudiosは既存作のサポートを引き続き担う。",
+    "imagen": null
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "Activision's new Halo game sounds like the classic FPS, with a single-player and co-op campaign",
+    "link": "https://www.gamesradar.com/games/halo/activisions-new-halo-game-sounds-like-the-classic-fps-with-single-player-and-co-op-alongside-vehicle-gameplay-and-the-original-combat-sandbox-according-to-job-listing/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-04T17:51+00:00",
+    "resumen": "Developer Methodical had previously been working on \"open world survival scavenging and extraction multiplayer PvPvE games\"",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/xcrDd9ehhhCX74EfbyUvga-1920-80.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.7,
+  "id": "ef1ee832d2",
+  "creada": "2026-12-04T19:30+00:00",
+  "links": [
+   "https://latam.ign.com/halo-campaign-evolved/115569/halo-methodical-games",
+   "https://www.elotrolado.net/noticias/juegos/halo-methodical-games-activision",
+   "https://www.eurogamer.es/activision-compra-el-estudio-methodical-games-para-liderar-el-desarrollo-del-proximo-halo",
+   "https://doope.jp/2026/12173423.html",
+   "https://www.4gamer.net/games/956/G095668/20261205001/",
+   "https://www.gamesradar.com/games/halo/activisions-new-halo-game-sounds-like-the-classic-fps-with-single-player-and-co-op-alongside-vehicle-gameplay-and-the-original-combat-sandbox-according-to-job-listing/"
+  ]
+ },
+ "6009d319eb": {
+  "puntaje": 13.4,
+  "titular": "Uno de los minijuegos de GTA 6 esconde un mapa ultradetallado, que sugiere un posible DLC de Liberty City",
+  "motivo": "3 fuentes · 3 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Uno de los minijuegos de GTA 6 esconde un mapa ultradetallado, que sugiere un posible DLC de Liberty City",
+    "link": "https://www.hobbyconsolas.com/videojuegos/uno-los-minijuegos-gta-6-esconde-un-mapa-ultradetallado-que-sugiere-un-posible-dlc-liberty-city_7070031_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-04T18:19+00:00",
+    "resumen": "Street Trash 3, el minijuego incluido en GTA 6, sorprende con el nivel de detalle de su mapa y abre la posibilidad de ser un futuro contenido para el juego de Rockstar.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/04/6b1301ed0c7137-93646653.jpeg"
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "GTA 6 modder uncovers map that looks like Liberty City hiding in a minigame, building up DLC hopes",
+    "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-modder-uncovers-map-that-looks-just-like-liberty-city-hiding-in-a-minigame-building-up-dlc-hopes-thanks-to-the-absurd-level-of-detail-we-were-never-meant-to-see/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-04T15:29+00:00",
+    "resumen": "Rockstar is just flexing at this point",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/Wu9zic5mx4dwLSMymWQwJJ-1920-80.jpg"
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
+    "link": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-04T19:12+00:00",
+    "resumen": "GTA 6 players have managed to break into a map housing the crime fest's playable zombie minigame, and what they've found is an area that seems almost too detailed and too similar to Liberty City for a simple, fleeting side activity. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "6009d319eb",
+  "creada": "2026-12-04T19:30+00:00",
+  "links": [
+   "https://www.hobbyconsolas.com/videojuegos/uno-los-minijuegos-gta-6-esconde-un-mapa-ultradetallado-que-sugiere-un-posible-dlc-liberty-city_7070031_0.html",
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-modder-uncovers-map-that-looks-just-like-liberty-city-hiding-in-a-minigame-building-up-dlc-hopes-thanks-to-the-absurd-level-of-detail-we-were-never-meant-to-see/",
+   "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame"
+  ]
+ },
+ "b50b78863e": {
+  "puntaje": 10.3,
+  "titular": "Prison Architect 2 reaparece con un nuevo tráiler y confirma su lanzamiento para primavera de 2027",
+  "motivo": "3 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "Prison Architect 2 reaparece con un nuevo tráiler y confirma su lanzamiento para primavera de 2027",
+    "link": "https://vandal.elespanol.com/noticia/2026338012/prison-architect-2-reaparece-con-un-nuevo-trailer-y-confirma-su-lanzamiento-para-primavera-de-2027/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-04T09:01+00:00",
+    "resumen": "Paradox Interactive ha anunciado que Prison Architect 2, la esperada secuela del simulador de gestión de prisiones que dará el salto a las 3D, llegará en primavera de 2027 a PS5, Xbox Series y PC. Paradox Interactive ha anunciado durante el PC Gaming Show: Most Wanted 2026 que Prison Architect 2 , la esperada secuela de su exitoso simulador de construcción y gestión de prisiones , se pondrá a la venta en primavera de 2027 para PS5 , XBOX Series y PC (Steam), a un precio de 39,99 euros . Tras una larga espera, la compañía sueca ha mostrado un nuevo tráiler con imágenes de su jugabilidad y ha de",
+    "imagen": "https://media.vandal.net/m/15/159672/prison-architect-2-20261249461755_10.jpg"
+   },
+   {
+    "fuente": "doope!",
+    "titulo": "刑務所運営シム続編「Prison Architect 2」の再アナウンストレーラーが公開、開発スタジオのさらなる変更も",
+    "link": "https://doope.jp/2026/12173471.html",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-04T14:07+00:00",
+    "resumen": "傑作刑務所運営シム“Prison Architect”が3Dタイトルに生まれ変わる続編として、2024年1月にアナウンスされ、2024年5月に報じられた無期限の開発延期と開発スタジオの変更を経て、先日約2年ぶりとなる続報 […]",
+    "imagen": null
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "Two years after losing its developer and being indefinitely delayed, Prison Architect 2 resurfaces with a new release window - and yet another developer",
+    "link": "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-04T16:26+00:00",
+    "resumen": "Two years after Paradox Interactive announced an indefinite delay for Prison Architect 2, the publisher has revealed its long-in-the-works management sequel will finally launch in \"spring\" 2027. It's also confirmed the project has shifted developer once more, meaning it's now been in the hands of three known studios since its inception. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/header-prison-architect-2.jpg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 3.1,
+  "id": "b50b78863e",
+  "creada": "2026-12-04T19:30+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026338012/prison-architect-2-reaparece-con-un-nuevo-trailer-y-confirma-su-lanzamiento-para-primavera-de-2027/",
+   "https://doope.jp/2026/12173471.html",
+   "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date"
+  ]
+ },
+ "f1a3f160c0": {
+  "puntaje": 10.1,
+  "titular": "El sucesor de Cassette Beasts, uno de los mejores RPG al estilo Pokémon de los últimos años, ya tiene fecha",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · Japón se adelantó · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "El sucesor de Cassette Beasts, uno de los mejores RPG al estilo Pokémon de los últimos años, ya tiene fecha",
+    "link": "https://vandal.elespanol.com/noticia/2026338041/el-sucesor-de-cassette-beasts-uno-de-los-mejores-rpg-al-estilo-pokemon-de-los-ultimos-anos-ya-tiene-fecha/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-04T17:45+00:00",
+    "resumen": "Cassette Beasts 2002 llegará el 4 de marzo de 2027 a PS5, Xbox Series, Switch 2 y PC con más de 250 criaturas y 50.000 fusiones posibles. Raw Fury y Bytten Studio han anunciado que Cassette Beasts 2002 , la nueva entrega de su aclamada saga de RPG de captura de monstruos , se pondrá a la venta el 4 de marzo de 2027 en PS5 , XBOX Series , Nintendo Switch 2 y PC , a través de Steam y Microsoft Store. El anuncio se ha producido durante el PC Gaming Show: Most Wanted 2026, donde se ha mostrado un nuevo tráiler de esta aventura de rol por turnos que nos trasladará a Nodnol, una ciudad inspirada en ",
+    "imagen": "https://media.vandal.net/m/12-2026/4/20261241852166_1.jpg"
+   },
+   {
+    "fuente": "4Gamer",
+    "titulo": "カセットテープに記録したモンスターへ変身して戦うRPG「Cassette Beasts 2002」の発売日が2027年3月4日に決定",
+    "link": "https://www.4gamer.net/games/037/G103749/20261204052/",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-04T11:00+00:00",
+    "resumen": "RawFuryは本日（2026年12月4日），ByttenStudioが開発中の新作タイトル「CassetteBeasts2002」を2027年3月4日にリリースすると発表した。カセットテープに“ビースト”と呼ばれるモンスターを記録し，その姿に変身して戦うオープンワールドのターン制RPGだ。",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.8,
+  "id": "f1a3f160c0",
+  "creada": "2026-12-04T19:30+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026338041/el-sucesor-de-cassette-beasts-uno-de-los-mejores-rpg-al-estilo-pokemon-de-los-ultimos-anos-ya-tiene-fecha/",
+   "https://www.4gamer.net/games/037/G103749/20261204052/"
+  ]
+ },
+ "6fec4ff649": {
+  "puntaje": 9.6,
+  "titular": "El clásico de culto Sanitarium vuelve con una versión mejorada el 15 de diciembre",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "Una de las aventuras de terror más aclamadas de los 90 regresa este mes y llega por primera vez a consolas",
+    "link": "https://vandal.elespanol.com/noticia/2026338036/una-de-las-aventuras-de-terror-mas-aclamadas-de-los-90-regresa-este-mes-y-llega-por-primera-vez-a-consolas/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-04T16:02+00:00",
+    "resumen": "Sanitarium Enhanced, la versión mejorada de la aventura de terror psicológico de 1998, llegará el 15 de diciembre a PlayStation, Xbox y PC, y poco después a Nintendo Switch. Ziggurat Interactive ha anunciado que Sanitarium Enhanced , la versión remasterizada de la aclamada aventura gráfica de terror psicológico desarrollada por DreamForge Intertainment en 1998 , se pondrá a la venta el 15 de diciembre en PS4 , PS5 , XBOX Series y PC a través de Steam, Epic Games Store y GOG. La versión para Nintendo Switch llegará poco después, aunque todavía no cuenta con una fecha concreta. Considerado uno d",
+    "imagen": "https://media.vandal.net/m/12-2026/4/202612416494237_1.jpg"
+   },
+   {
+    "fuente": "Eurogamer.es",
+    "titulo": "El clásico de culto Sanitarium vuelve con una versión mejorada el 15 de diciembre",
+    "link": "https://www.eurogamer.es/el-clasico-de-culto-sanitarium-vuelve-con-una-version-mejorada-el-15-de-diciembre",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-04T17:28+00:00",
+    "resumen": "Ziggurat Interactive ha anunciado Sanitarium Enhanced, una versión mejorada del clásico de culto de 1998. Leer más",
+    "imagen": "https://assetsio.gnwcdn.com/Sanitarium-Enhanced_12-04-26-1440x810.png.jpeg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 2.0,
+  "id": "6fec4ff649",
+  "creada": "2026-12-04T19:30+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026338036/una-de-las-aventuras-de-terror-mas-aclamadas-de-los-90-regresa-este-mes-y-llega-por-primera-vez-a-consolas/",
+   "https://www.eurogamer.es/el-clasico-de-culto-sanitarium-vuelve-con-una-version-mejorada-el-15-de-diciembre"
+  ]
+ },
+ "e0aa7f6018": {
+  "puntaje": 9.1,
+  "titular": "Fate/EXTRA Record tendrá demo este mismo mes y podrás probar gratis el inicio del juego",
+  "motivo": "2 fuentes · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "AUTOMATON WEST",
+    "titulo": "Fate/EXTRA Record demo coming to PC and consoles on December 18",
+    "link": "https://automaton-media.com/en/news/fate-extra-record-demo-coming-to-pc-and-consoles-on-december-18/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-04T05:56+00:00",
+    "resumen": "The demo will allow players to experience the first round of the Holy Grail War.",
+    "imagen": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261204-76163-header.jpg"
+   },
+   {
+    "fuente": "Vandal",
+    "titulo": "Fate/EXTRA Record tendrá demo este mismo mes y podrás probar gratis el inicio del juego",
+    "link": "https://vandal.elespanol.com/noticia/2026338023/fateextra-record-tendra-demo-este-mismo-mes-y-podras-probar-gratis-el-inicio-del-juego/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-04T11:06+00:00",
+    "resumen": "Marvelous ha confirmado que el 18 de diciembre podremos descargar una demo gratuita de Fate/EXTRA Record, el remake de un clásico RPG anime. Marvelous ha anunciado que a partir del próximo día 18 de diciembre podremos probar Fate/Extra Record de forma completamente gratuita gracias al estreno de una demo que estará disponible en PlayStation 5, PlayStation 4, Nintendo Switch 2 y Nintendo Switch . El inicio de la aventura Para celebrar este anuncio, la compañía ha distribuido un nuevo tráiler en el que nos presentan a muchos de sus personajes, nos muestran momentos de exploración en mazmorras, l",
+    "imagen": "https://media.vandal.net/m/12-2026/4/20261241264213_1.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 8.4,
+  "id": "e0aa7f6018",
+  "creada": "2026-12-04T19:30+00:00",
+  "links": [
+   "https://automaton-media.com/en/news/fate-extra-record-demo-coming-to-pc-and-consoles-on-december-18/",
+   "https://vandal.elespanol.com/noticia/2026338023/fateextra-record-tendra-demo-este-mismo-mes-y-podras-probar-gratis-el-inicio-del-juego/"
+  ]
+ },
+ "e264231cde": {
+  "puntaje": 9.1,
+  "titular": "GTA 6 y su música serán protagonistas en The Game Awards 2026: anunciada una actuación especial en directo",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "GTA 6 y su música serán protagonistas en The Game Awards 2026: anunciada una actuación especial en directo",
+    "link": "https://vandal.elespanol.com/noticia/2026338031/gta-6-y-su-musica-seran-protagonistas-en-the-game-awards-2026-anunciada-una-actuacion-especial-en-directo/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-04T15:04+00:00",
+    "resumen": "Grand Theft Auto VI, gran candidato a llevarse el premio principal de The Game Awards 2026, contará con una actuación musical de su banda sonora. Aunque el auténtico interés por seguir The Game Awards 2026 en la madrugada del 11 de diciembre -a la 1:30 horas en la península española - está en ver las próximas novedades de la industria, y los juegos premiados del año, los fans de Grand Theft Auto VI tienen un motivo más para verlo: una actuación especial dedicada a su música. Entre premios y nuevos tráilers, The Game Awards también suele ofrecer algunos conciertos de los títulos destacados de c",
+    "imagen": "https://media.vandal.net/m/12-2026/4/20261241614234_1.jpg"
+   },
+   {
+    "fuente": "GameSpot",
+    "titulo": "GTA 6’s Music Will Take Center Stage At The Game Awards",
+    "link": "https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-04T15:13+00:00",
+    "resumen": "The year's biggest game, Grand Theft Auto 6, is officially headed to The Game Awards. A special live musical performance will be held at the show, though it's not yet clear who will be in the lineup. https://twitter.com/thegameawards/status/2128855367950147999 This is part of a longstanding tradition at The Game Awards, where artists behind the soundtracks of critically acclaimed games appear on stage each year. Last year saw Lorién Testard & Alice Duport-Percier perform \"Une vie à t'aimer\" from Clair Obscur: Expedition 33, and other notable musical moments from TGA history include the Old God",
+    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-28.jpg?w=300"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 4.3,
+  "id": "e264231cde",
+  "creada": "2026-12-04T19:30+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026338031/gta-6-y-su-musica-seran-protagonistas-en-the-game-awards-2026-anunciada-una-actuacion-especial-en-directo/",
+   "https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/"
+  ]
  }
 }
