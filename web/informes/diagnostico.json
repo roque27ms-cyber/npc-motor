@@ -1,0 +1,903 @@
+{
+ "fecha": "2026-12-04 17:21 UTC",
+ "errores": [],
+ "usuario": {
+  "nombre": "Roque Martinez",
+  "roles": [
+   "administrator"
+  ],
+  "puede": {
+   "manage_options": true,
+   "activate_plugins": true,
+   "delete_plugins": true,
+   "update_plugins": true,
+   "manage_categories": true,
+   "edit_others_posts": true,
+   "edit_theme_options": true
+  }
+ },
+ "plugins": [
+  {
+   "plugin": "advanced-custom-fields/acf",
+   "nombre": "Advanced Custom Fields",
+   "version": "6.8.12",
+   "estado": "active"
+  },
+  {
+   "plugin": "advanced-post-queries/advanced-post-queries",
+   "nombre": "Advanced Post Queries",
+   "version": "1.1.4",
+   "estado": "active"
+  },
+  {
+   "plugin": "block-wp-login/block-wp-login",
+   "nombre": "Block wp-login",
+   "version": "1.6",
+   "estado": "active"
+  },
+  {
+   "plugin": "classic-editor/classic-editor",
+   "nombre": "Classic Editor",
+   "version": "1.7.0",
+   "estado": "active"
+  },
+  {
+   "plugin": "code-snippets/code-snippets",
+   "nombre": "Code Snippets",
+   "version": "4.1.1",
+   "estado": "active"
+  },
+  {
+   "plugin": "contact-form-7/wp-contact-form-7",
+   "nombre": "Contact Form 7",
+   "version": "6.2.6",
+   "estado": "active"
+  },
+  {
+   "plugin": "duplicator/duplicator",
+   "nombre": "Duplicator",
+   "version": "5.2.0",
+   "estado": "active"
+  },
+  {
+   "plugin": "easypromos/easypromos",
+   "nombre": "Easypromos",
+   "version": "1.3.91",
+   "estado": "active"
+  },
+  {
+   "plugin": "elementor/elementor",
+   "nombre": "Elementor",
+   "version": "4.4.2",
+   "estado": "active"
+  },
+  {
+   "plugin": "elementor-pro/elementor-pro",
+   "nombre": "Elementor Pro",
+   "version": "4.4.2",
+   "estado": "active"
+  },
+  {
+   "plugin": "envato-market/envato-market",
+   "nombre": "Envato Market",
+   "version": "2.0.14",
+   "estado": "active"
+  },
+  {
+   "plugin": "youtube-feed-pro/youtube-feed",
+   "nombre": "Feeds for YouTube Pro Basic",
+   "version": "2.12.0",
+   "estado": "active"
+  },
+  {
+   "plugin": "mailchimp-for-wp/mailchimp-for-wp",
+   "nombre": "MC4WP: Mailchimp for WordPress",
+   "version": "4.15.0",
+   "estado": "active"
+  },
+  {
+   "plugin": "newzin_plugin/newzin_plugin",
+   "nombre": "Newzin Theme Addons",
+   "version": "1.0.9",
+   "estado": "active"
+  },
+  {
+   "plugin": "permalink-manager/permalink-manager",
+   "nombre": "Permalink Manager Lite",
+   "version": "2.6.2",
+   "estado": "active"
+  },
+  {
+   "plugin": "popular-posts-by-webline/popularposts-by-webline",
+   "nombre": "Popular Posts by Webline",
+   "version": "1.1.1",
+   "estado": "active"
+  },
+  {
+   "plugin": "publishpress-authors/publishpress-authors",
+   "nombre": "PublishPress Authors",
+   "version": "4.20.1",
+   "estado": "active"
+  },
+  {
+   "plugin": "redux-framework/redux-framework",
+   "nombre": "Redux Framework",
+   "version": "4.5.19",
+   "estado": "active"
+  },
+  {
+   "plugin": "google-site-kit/google-site-kit",
+   "nombre": "Site Kit by Google",
+   "version": "1.192.0",
+   "estado": "active"
+  },
+  {
+   "plugin": "the-post-grid/the-post-grid",
+   "nombre": "The Post Grid",
+   "version": "7.9.11",
+   "estado": "active"
+  },
+  {
+   "plugin": "header-footer-elementor/header-footer-elementor",
+   "nombre": "Ultimate Addons for Elementor (UAE)",
+   "version": "2.9.8",
+   "estado": "active"
+  },
+  {
+   "plugin": "wordfence/wordfence",
+   "nombre": "Wordfence Security",
+   "version": "9.1.1",
+   "estado": "active"
+  },
+  {
+   "plugin": "wp-graphql/wp-graphql",
+   "nombre": "WPGraphQL",
+   "version": "2.29.0",
+   "estado": "active"
+  },
+  {
+   "plugin": "wordpress-seo/wp-seo",
+   "nombre": "Yoast SEO",
+   "version": "28.9",
+   "estado": "active"
+  },
+  {
+   "plugin": "wordpress-seo-premium/wp-seo-premium",
+   "nombre": "Yoast SEO Premium",
+   "version": "28.9",
+   "estado": "active"
+  }
+ ],
+ "temas": [
+  {
+   "tema": "config_1774818238",
+   "nombre": "PopularFX",
+   "version": "1.2.6",
+   "estado": "inactive"
+  },
+  {
+   "tema": "error_404_1774635266",
+   "nombre": "PopularFX",
+   "version": "1.2.6",
+   "estado": "inactive"
+  },
+  {
+   "tema": "newzin-child",
+   "nombre": "Newzin Child",
+   "version": "1.0.0",
+   "estado": "inactive"
+  },
+  {
+   "tema": "newzin",
+   "nombre": "Newzin",
+   "version": "1.1.1",
+   "estado": "active"
+  },
+  {
+   "tema": "sinatra",
+   "nombre": "Sinatra",
+   "version": "1.5.0",
+   "estado": "inactive"
+  },
+  {
+   "tema": "twentytwentyfive",
+   "nombre": "Twenty Twenty-Five",
+   "version": "1.5",
+   "estado": "inactive"
+  },
+  {
+   "tema": "twentytwentyfour",
+   "nombre": "Twenty Twenty-Four",
+   "version": "1.6",
+   "estado": "inactive"
+  },
+  {
+   "tema": "twentytwentyone",
+   "nombre": "Twenty Twenty-One",
+   "version": "2.9",
+   "estado": "inactive"
+  },
+  {
+   "tema": "twentytwentythree",
+   "nombre": "Twenty Twenty-Three",
+   "version": "1.7",
+   "estado": "inactive"
+  },
+  {
+   "tema": "twentytwentytwo",
+   "nombre": "Twenty Twenty-Two",
+   "version": "2.2",
+   "estado": "inactive"
+  }
+ ],
+ "categorias": [
+  {
+   "id": 181,
+   "count": 529,
+   "name": "Noticias",
+   "slug": "noticias",
+   "parent": 0
+  },
+  {
+   "id": 199,
+   "count": 359,
+   "name": "Videojuegos",
+   "slug": "videojuegos",
+   "parent": 181
+  },
+  {
+   "id": 149,
+   "count": 157,
+   "name": "Esports",
+   "slug": "esports",
+   "parent": 181
+  },
+  {
+   "id": 194,
+   "count": 156,
+   "name": "La industria",
+   "slug": "la-industria",
+   "parent": 168
+  },
+  {
+   "id": 159,
+   "count": 101,
+   "name": "Eventos",
+   "slug": "eventos",
+   "parent": 149
+  },
+  {
+   "id": 878,
+   "count": 94,
+   "name": "Guias",
+   "slug": "guias",
+   "parent": 199
+  },
+  {
+   "id": 1,
+   "count": 81,
+   "name": "Uncategorized",
+   "slug": "uncategorized",
+   "parent": 0
+  },
+  {
+   "id": 168,
+   "count": 64,
+   "name": "Entretenimiento",
+   "slug": "entretenimiento",
+   "parent": 181
+  },
+  {
+   "id": 355,
+   "count": 21,
+   "name": "Opinión Gamer",
+   "slug": "opinion-gamer",
+   "parent": 0
+  },
+  {
+   "id": 172,
+   "count": 8,
+   "name": "Entrevista",
+   "slug": "entrevista",
+   "parent": 168
+  },
+  {
+   "id": 1092,
+   "count": 4,
+   "name": "Nintendo Switch 2",
+   "slug": "nintendo-switch-2",
+   "parent": 0
+  },
+  {
+   "id": 170,
+   "count": 4,
+   "name": "Streamers",
+   "slug": "streamers",
+   "parent": 168
+  },
+  {
+   "id": 1094,
+   "count": 1,
+   "name": "Gaming Retro",
+   "slug": "gaming-retro",
+   "parent": 0
+  }
+ ],
+ "estados": {
+  "publish": 1164,
+  "draft": 27,
+  "pending": 0,
+  "future": 0,
+  "private": 0,
+  "trash": 9
+ },
+ "notas": {
+  "publicadas": 1164,
+  "por_mes": {
+   "2025-11": 18,
+   "2025-12": 16,
+   "2026-01": 24,
+   "2026-02": 20,
+   "2026-03": 20,
+   "2026-04": 10,
+   "2026-05": 45,
+   "2026-06": 61,
+   "2026-07": 59,
+   "2026-08": 49,
+   "2026-09": 60,
+   "2026-10": 2,
+   "2026-11": 9,
+   "2026-12": 5
+  },
+  "sin_categoria_o_solo_uncategorized": 76,
+  "huerfanas_sin_enlaces_entrantes": 867,
+  "sin_enlaces_internos_salientes": 641,
+  "sin_subtitulos_h2": 476,
+  "sin_imagen_en_el_cuerpo": 214,
+  "ultima": "2026-12-04T12:31:43",
+  "muestra_huerfanas": [
+   {
+    "id": 22513,
+    "titulo": "Nuevo CEO de Twitch: Stephen Gillett reemplaza a Dan Clancy en enero",
+    "link": "https://npclatino.com/noticias/2026/nuevo-ceo-de-twitch-2/"
+   },
+   {
+    "id": 22514,
+    "titulo": "Guilty Gear Strive NEXUS: controles simplificados llegan el 11 de diciembre",
+    "link": "https://npclatino.com/noticias/2026/guilty-gear-strive-nexus-2/"
+   },
+   {
+    "id": 22520,
+    "titulo": "Roster de Movistar KOI para 2027: BrokenBlade y Carzzy completan el equipo",
+    "link": "https://npclatino.com/noticias/esports/2026/roster-de-movistar-koi-2/"
+   },
+   {
+    "id": 22515,
+    "titulo": "Dispatch Season 2 es oficial: Robert vuelve y tus decisiones cuentan",
+    "link": "https://npclatino.com/noticias/2026/dispatch-season-2-2/"
+   },
+   {
+    "id": 22473,
+    "titulo": "GTA 6: Rockstar prepara el mapa para futuras expansiones",
+    "link": "https://npclatino.com/noticias/2026/mapa-de-gta-6/"
+   },
+   {
+    "id": 22465,
+    "titulo": "Street Fighter Duel anuncia su cierre definitivo para marzo de 2027",
+    "link": "https://npclatino.com/noticias/2026/cierre-street-fighter-duel/"
+   },
+   {
+    "id": 22419,
+    "titulo": "Sable de Darth Vader rompe récord de Star Wars: US$4.8 millones.",
+    "link": "https://npclatino.com/noticias/2026/sable-darth-vader-record-subasta-star-wars/"
+   },
+   {
+    "id": 22422,
+    "titulo": "Super Smash Bros.: Sakurai revela por qué fue difícil explicar el juego",
+    "link": "https://npclatino.com/noticias/2026/super-smash-bros-sakurai-origen-combate/"
+   },
+   {
+    "id": 22389,
+    "titulo": "Bungie confirma que el futuro de Destiny no depende de Marathon.",
+    "link": "https://npclatino.com/noticias/2026/bungie-destiny-no-depende-de-marathon/"
+   },
+   {
+    "id": 22397,
+    "titulo": "Sony deja de vender su último reproductor Blu-ray 4K en Japón",
+    "link": "https://npclatino.com/noticias/2026/sony-deja-vender-reproductores-blu-ray-4k-japon/"
+   },
+   {
+    "id": 22373,
+    "titulo": "Best Buy apuesta por LEGO Pokémon para el Black Friday 2026",
+    "link": "https://npclatino.com/noticias/2026/lego-pokemon-best-buy-black-friday-2026/"
+   },
+   {
+    "id": 22387,
+    "titulo": "One Piece invade Fortnite con poderes de Luffy y Zoro",
+    "link": "https://npclatino.com/noticias/2026/one-piece-llega-a-fortnite-skins-fechas/"
+   },
+   {
+    "id": 22391,
+    "titulo": "Dragon Ball Xenoverse 3 llegará a finales de 2027",
+    "link": "https://npclatino.com/noticias/2026/dragon-ball-xenoverse-3-lanzamiento-2027/"
+   },
+   {
+    "id": 22395,
+    "titulo": "Pokémon GO recibe al mejor atacante de tipo Fantasma",
+    "link": "https://npclatino.com/noticias/2026/mega-chandelure-pokemon-go-ataques-novedades/"
+   },
+   {
+    "id": 22278,
+    "titulo": "Fin del juego: Nintendo apaga Mario Kart Tour en móviles",
+    "link": "https://npclatino.com/noticias/2026/fin-del-juego-nintendo-apaga-mario-kart-tour-en-moviles/"
+   }
+  ]
+ },
+ "paginas": [
+  {
+   "id": 22286,
+   "titulo": "NPC Forum",
+   "slug": "npc-forum",
+   "estado": "publish",
+   "plantilla": ""
+  },
+  {
+   "id": 21155,
+   "titulo": "Votaciones de la comunidad",
+   "slug": "votaciones-de-la-comunidad",
+   "estado": "publish",
+   "plantilla": ""
+  },
+  {
+   "id": 10096,
+   "titulo": "Entrevistas",
+   "slug": "entrevistas",
+   "estado": "publish",
+   "plantilla": ""
+  },
+  {
+   "id": 10085,
+   "titulo": "Steam",
+   "slug": "steam",
+   "estado": "publish",
+   "plantilla": ""
+  },
+  {
+   "id": 10060,
+   "titulo": "Xbox",
+   "slug": "xbox-2",
+   "estado": "publish",
+   "plantilla": ""
+  },
+  {
+   "id": 10049,
+   "titulo": "Play Station",
+   "slug": "play-station",
+   "estado": "publish",
+   "plantilla": ""
+  },
+  {
+   "id": 10040,
+   "titulo": "Nintendo",
+   "slug": "nintendo-2",
+   "estado": "publish",
+   "plantilla": ""
+  },
+  {
+   "id": 10031,
+   "titulo": "Guia Final Fantasy VII Rebirth ",
+   "slug": "guia-final-fantasy-vii-rebirth",
+   "estado": "publish",
+   "plantilla": ""
+  },
+  {
+   "id": 10018,
+   "titulo": "Indiana Jones and the Great Circle &#8211; Guia",
+   "slug": "indiana-jones-and-the-great-circle-guia",
+   "estado": "publish",
+   "plantilla": ""
+  },
+  {
+   "id": 9953,
+   "titulo": "Contactos",
+   "slug": "contactos",
+   "estado": "publish",
+   "plantilla": "blank-builder.php"
+  },
+  {
+   "id": 9950,
+   "titulo": "Terminos y condiciones",
+   "slug": "terminos-y-condiciones",
+   "estado": "publish",
+   "plantilla": ""
+  },
+  {
+   "id": 9281,
+   "titulo": "test",
+   "slug": "test",
+   "estado": "publish",
+   "plantilla": ""
+  },
+  {
+   "id": 6904,
+   "titulo": "Valorant &#8211; 5v5",
+   "slug": "valorant-5v5",
+   "estado": "publish",
+   "plantilla": ""
+  },
+  {
+   "id": 6761,
+   "titulo": "Fortnite &#8211; 2v2 Kill Race",
+   "slug": "fortnite-2v2-kill-race",
+   "estado": "publish",
+   "plantilla": ""
+  },
+  {
+   "id": 6644,
+   "titulo": "Equipo",
+   "slug": "equipo",
+   "estado": "publish",
+   "plantilla": ""
+  },
+  {
+   "id": 5952,
+   "titulo": "Blink Respawn 2024| Todo lo vivido",
+   "slug": "blink-respawn-2024",
+   "estado": "publish",
+   "plantilla": "elementor_header_footer"
+  },
+  {
+   "id": 4461,
+   "titulo": "Zona Gamer",
+   "slug": "zona-gamer",
+   "estado": "publish",
+   "plantilla": ""
+  },
+  {
+   "id": 4186,
+   "titulo": "Opinión Gamer",
+   "slug": "opinion-gamer",
+   "estado": "publish",
+   "plantilla": ""
+  },
+  {
+   "id": 3766,
+   "titulo": "Sobre NPC Latino",
+   "slug": "elementor-3766",
+   "estado": "publish",
+   "plantilla": ""
+  },
+  {
+   "id": 3128,
+   "titulo": "Opt-out preferences",
+   "slug": "opt-out-preferences",
+   "estado": "publish",
+   "plantilla": ""
+  },
+  {
+   "id": 3104,
+   "titulo": "Política de privacidad",
+   "slug": "politica-de-privacidad",
+   "estado": "publish",
+   "plantilla": ""
+  },
+  {
+   "id": 2413,
+   "titulo": "Estadisticas equipos dominicanos en LOL",
+   "slug": "estadisticas-equipos-dominicanos-en-lol",
+   "estado": "publish",
+   "plantilla": ""
+  },
+  {
+   "id": 2136,
+   "titulo": "Estadisticas",
+   "slug": "estadisticas",
+   "estado": "publish",
+   "plantilla": ""
+  },
+  {
+   "id": 15,
+   "titulo": "My account",
+   "slug": "my-account",
+   "estado": "publish",
+   "plantilla": ""
+  },
+  {
+   "id": 1505,
+   "titulo": "Games Home",
+   "slug": "games-home",
+   "estado": "publish",
+   "plantilla": "blank-builder.php"
+  },
+  {
+   "id": 931,
+   "titulo": "Home",
+   "slug": "home",
+   "estado": "publish",
+   "plantilla": ""
+  },
+  {
+   "id": 1513,
+   "titulo": "Home",
+   "slug": "home-2",
+   "estado": "publish",
+   "plantilla": "blank-builder.php"
+  }
+ ],
+ "menus": [
+  {
+   "menu": "Enlaces footer",
+   "ubicaciones": [],
+   "items": [
+    {
+     "titulo": "Sobre NPC Latino",
+     "url": "https://npclatino.com/elementor-3766/",
+     "padre": 0
+    },
+    {
+     "titulo": "Política de privacidad",
+     "url": "https://npclatino.com/politica-de-privacidad/",
+     "padre": 0
+    },
+    {
+     "titulo": "Terminos y condiciones",
+     "url": "https://npclatino.com/terminos-y-condiciones/",
+     "padre": 0
+    },
+    {
+     "titulo": "Opt-out preferences",
+     "url": "https://npclatino.com/opt-out-preferences/",
+     "padre": 0
+    },
+    {
+     "titulo": "Contactos",
+     "url": "https://npclatino.com/contactos/",
+     "padre": 0
+    }
+   ]
+  },
+  {
+   "menu": "Menu 1",
+   "ubicaciones": [],
+   "items": [
+    {
+     "titulo": "Home",
+     "url": "https://npclatino.com/",
+     "padre": 0
+    },
+    {
+     "titulo": "Home",
+     "url": "https://npclatino.com/home-2/",
+     "padre": 0
+    },
+    {
+     "titulo": "Home Original",
+     "url": "https://newzin.themescamp.com/original/",
+     "padre": 905
+    },
+    {
+     "titulo": "Home technology",
+     "url": "https://newzin.smartinnovates.com/tech/",
+     "padre": 913
+    },
+    {
+     "titulo": "Home Technology",
+     "url": "https://newzin.themescamp.com/tech/",
+     "padre": 905
+    },
+    {
+     "titulo": "Home Games",
+     "url": "https://newzin.smartinnovates.com/games/",
+     "padre": 913
+    },
+    {
+     "titulo": "Home Games",
+     "url": "https://newzin.themescamp.com/games/",
+     "padre": 905
+    },
+    {
+     "titulo": "Home Sport",
+     "url": "https://newzin.smartinnovates.com/sport/",
+     "padre": 913
+    },
+    {
+     "titulo": "Home Sport",
+     "url": "https://newzin.themescamp.com/sport/",
+     "padre": 905
+    },
+    {
+     "titulo": "Home Food",
+     "url": "https://newzin.themescamp.com/food/",
+     "padre": 905
+    },
+    {
+     "titulo": "Home Business",
+     "url": "https://newzin.themescamp.com/business/",
+     "padre": 905
+    },
+    {
+     "titulo": "Home Main",
+     "url": "https://newzin.themescamp.com/main/",
+     "padre": 905
+    },
+    {
+     "titulo": "Home Politics",
+     "url": "https://newzin.themescamp.com/politics/",
+     "padre": 905
+    },
+    {
+     "titulo": "Home NFT",
+     "url": "https://newzin.themescamp.com/nft/",
+     "padre": 905
+    },
+    {
+     "titulo": "Posts Layout",
+     "url": "#0",
+     "padre": 0
+    },
+    {
+     "titulo": "Post Style 1",
+     "url": "https://newzin.themescamp.com/nft/2022/08/17/the-history-of-nfts-and-the-future-of-art/",
+     "padre": 907
+    },
+    {
+     "titulo": "Post Style 2",
+     "url": "https://newzin.themescamp.com/nft/2022/08/17/louis-vuitton-to-budweiser/",
+     "padre": 907
+    },
+    {
+     "titulo": "Post Style 3",
+     "url": "https://newzin.themescamp.com/nft/2022/08/17/creating-the-hippos-an-interview-with-brigitte-cronje/",
+     "padre": 907
+    },
+    {
+     "titulo": "Post Style 4",
+     "url": "https://newzin.themescamp.com/nft/2022/08/17/10-artists-every-nft-collectors-should-know/",
+     "padre": 907
+    },
+    {
+     "titulo": "Post Style 5",
+     "url": "https://newzin.themescamp.com/nft/2022/08/17/dissapointed-with-apple-watch-gen-6/",
+     "padre": 907
+    },
+    {
+     "titulo": "Pages",
+     "url": "#0",
+     "padre": 0
+    },
+    {
+     "titulo": "Search",
+     "url": "https://newzin.themescamp.com/nft/?s=test",
+     "padre": 906
+    },
+    {
+     "titulo": "Error 404",
+     "url": "https://newzin.themescamp.com/nft/404",
+     "padre": 906
+    },
+    {
+     "titulo": "Blog",
+     "url": "#0",
+     "padre": 0
+    },
+    {
+     "titulo": "Author posts",
+     "url": "https://newzin.themescamp.com/nft/author/admin2/",
+     "padre": 908
+    },
+    {
+     "titulo": "Collectibles",
+     "url": "https://newzin.themescamp.com/nft/category/collectibles/",
+     "padre": 0
+    },
+    {
+     "titulo": "NFT",
+     "url": "https://newzin.themescamp.com/nft/category/nft/",
+     "padre": 0
+    }
+   ]
+  },
+  {
+   "menu": "Menú header",
+   "ubicaciones": [
+    "primary_menu"
+   ],
+   "items": [
+    {
+     "titulo": "Home",
+     "url": "https://npclatino.com/",
+     "padre": 0
+    },
+    {
+     "titulo": "Noticias",
+     "url": "https://npclatino.com/noticias/",
+     "padre": 0
+    },
+    {
+     "titulo": "Esports",
+     "url": "https://npclatino.com/noticias/esports/",
+     "padre": 0
+    },
+    {
+     "titulo": "Consolas y Videojuegos",
+     "url": "#",
+     "padre": 0
+    },
+    {
+     "titulo": "PlayStation",
+     "url": "https://npclatino.com/play-station/",
+     "padre": 10091
+    },
+    {
+     "titulo": "Nintendo",
+     "url": "https://npclatino.com/nintendo-2/",
+     "padre": 10091
+    },
+    {
+     "titulo": "Xbox",
+     "url": "https://npclatino.com/xbox-2/",
+     "padre": 10091
+    },
+    {
+     "titulo": "Steam",
+     "url": "https://npclatino.com/steam/",
+     "padre": 10091
+    },
+    {
+     "titulo": "Guias",
+     "url": "https://npclatino.com/noticias/videojuegos/guias/",
+     "padre": 0
+    },
+    {
+     "titulo": "Guia Final Fantasy VII Rebirth ",
+     "url": "https://npclatino.com/guia-final-fantasy-vii-rebirth/",
+     "padre": 10016
+    },
+    {
+     "titulo": "Indiana Jones and the Great Circle – Guia",
+     "url": "https://npclatino.com/indiana-jones-and-the-great-circle-guia/",
+     "padre": 10016
+    },
+    {
+     "titulo": "Eventos",
+     "url": "https://npclatino.com/evento/",
+     "padre": 10027
+    },
+    {
+     "titulo": "Opinión Gamer",
+     "url": "https://npclatino.com/opinion-gamer/",
+     "padre": 0
+    }
+   ]
+  }
+ ],
+ "portada": {
+  "http": 200,
+  "segundos_html": 1.49,
+  "kb_html": 259,
+  "ttfb_aprox": 1.36,
+  "scripts_externos": 61,
+  "scripts_en_linea": 19,
+  "hojas_de_estilo": 84,
+  "imagenes": 72,
+  "dominios_de_recursos": {
+   "npclatino.com": 139,
+   "fonts.googleapis.com": 3,
+   "www.googletagmanager.com": 1,
+   "pagead2.googlesyndication.com": 1,
+   "wlcdn.cstmapp.com": 1
+  },
+  "h1": [],
+  "title": "NPC Latino - noticias y análisis sobre esports",
+  "meta_description": "Portal de noticias sobre los esports en República Dominicana. Fortaleciendo la cultura gamer de República Dominicana.",
+  "cabeceras": {
+   "Server": "Apache",
+   "Cache-Control": "max-age=7200",
+   "Content-Encoding": "gzip"
+  }
+ },
+ "pagespeed": {
+  "mobile": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'pagespeedonline.goog",
+  "desktop": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'pagespeedonline.goog"
+ }
+}
