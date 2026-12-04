@@ -6891,5 +6891,40 @@
   "links": [
    "https://www.eventhubs.com/news/2026/dec/03/sf6-artwork-ed-lily-outfit4/"
   ]
+ },
+ "3cb52e95a1": {
+  "puntaje": 9.4,
+  "titular": "Resident Evil Requiem producer says story DLC is going smoothly as it picks up a PlayStation Partner Award",
+  "motivo": "2 fuentes · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "VGC News",
+    "titulo": "Resident Evil Requiem producer says story DLC is going smoothly as it picks up a PlayStation Partner Award",
+    "link": "https://www.videogameschronicle.com/news/resident-evil-requiem-producer-says-story-dlc-is-going-smoothly-as-it-picks-up-a-playstation-partner-award/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-03T14:33+00:00",
+    "resumen": "The game was one of three to receive the Grand Award from Sony for third-party PS5 sales",
+    "imagen": "https://www.videogameschronicle.com/files/2025/09/resident-evil-requiem-pic7.jpg"
+   },
+   {
+    "fuente": "Destructoid",
+    "titulo": "Resident Evil Requiem DLC is ‘proceeding smoothly,’ Capcom producer says",
+    "link": "https://www.destructoid.com/resident-evil-requiem-dlc-new-information/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-03T18:32+00:00",
+    "resumen": "The DLC is happening. Eventually. The post Resident Evil Requiem DLC is ‘proceeding smoothly,’ Capcom producer says appeared first on Destructoid .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 7.0,
+  "id": "3cb52e95a1",
+  "creada": "2026-12-04T01:30+00:00",
+  "links": [
+   "https://www.videogameschronicle.com/news/resident-evil-requiem-producer-says-story-dlc-is-going-smoothly-as-it-picks-up-a-playstation-partner-award/",
+   "https://www.destructoid.com/resident-evil-requiem-dlc-new-information/"
+  ]
  }
 }
