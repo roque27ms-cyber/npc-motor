@@ -198,7 +198,7 @@ def _degradado(im, y0, y1, color, a0, a1):
     d = ImageDraw.Draw(capa)
     for y in range(y0, y1):
         t = (y - y0) / max(1, y1 - y0)
-        a = int(a0 + (a1 - a0) * (t ** 1.4))
+        a = int(a0 + (a1 - a0) * (t ** 0.9))
         d.line([(0, y), (W, y)], fill=color + (a,))
     im.paste(capa, (0, 0), capa)
 
@@ -237,7 +237,8 @@ def _envolver(d, palabras, f, ancho_max):
 def pieza_impacto(foto, naranja, blanco, etiqueta="NOTICIAS"):
     im = _cubrir(foto, (W, H))
     _degradado(im, 0, 300, NAVY, 170, 0)          # arriba, para que se lea el logo
-    _degradado(im, 430, H, NAVY, 0, 250)          # abajo, para el titular
+    _degradado(im, 360, 900, NAVY, 0, 238)        # abajo, para el titular (se lee aunque la foto sea clara)
+    _degradado(im, 900, H, NAVY, 238, 250)
     _logo_en(im, 56, 48, 132)
     _pildora(im, etiqueta, W - 56, 64)
     d = ImageDraw.Draw(im)
@@ -253,7 +254,7 @@ def pieza_impacto(foto, naranja, blanco, etiqueta="NOTICIAS"):
     for linea in lineas:
         x = 64
         for w, c, lw in linea:
-            d.text((x, y), w, font=f, fill=c, anchor="lt")
+            d.text((x, y + tam * 0.8), w, font=f, fill=c, anchor="ls")
             x += lw + esp
         y += alto_linea
     fp = fuente(INTER["b"], 26)
@@ -292,7 +293,7 @@ def pieza_post(foto, titulo, etiqueta="NOTICIAS"):
     foto_w = x1 - x0 - 2 * pad
     foto_h = 560 if len(lineas) <= 3 else 500
     cab = 112
-    alto_card = pad + cab + 26 + alto_txt + 28 + foto_h + 30 + 40 + pad
+    alto_card = pad + cab + 26 + alto_txt + 40 + foto_h + 30 + 40 + pad
     y0 = max(70, (H - 80 - alto_card) / 2)
     y1 = y0 + alto_card
     sombra = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -318,11 +319,11 @@ def pieza_post(foto, titulo, etiqueta="NOTICIAS"):
     for linea in lineas:
         x = x0 + pad
         for w, c, lw_ in linea:
-            d.text((x, y), w, font=f, fill=c, anchor="lt")
+            d.text((x, y + tam), w, font=f, fill=c, anchor="ls")  # misma línea base para todas las palabras
             x += lw_ + esp
         y += tam * 1.28
     # foto
-    y += 28 - tam * 0.28
+    y += 40 - tam * 0.05
     ph = _cubrir(foto, (int(foto_w), int(foto_h)), (0.5, 0.4))
     m = Image.new("L", ph.size, 0)
     ImageDraw.Draw(m).rounded_rectangle([0, 0, ph.size[0] - 1, ph.size[1] - 1], 28, fill=255)
