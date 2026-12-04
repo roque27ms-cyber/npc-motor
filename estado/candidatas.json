@@ -7510,5 +7510,53 @@
   "links": [
    "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified"
   ]
+ },
+ "ab49039a39": {
+  "puntaje": 13.4,
+  "titular": "Third place CEO 2026 finalist releases new tier list for Invincible Vs",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "EventHubs (Street Fighter)",
+    "titulo": "Third place CEO 2026 finalist releases new tier list for Invincible Vs",
+    "link": "https://www.eventhubs.com/news/2026/dec/04/sneezelord93-invincible-vs-tier-rankings/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-04T15:03+00:00",
+    "resumen": "SneezeLord93 was able to achieve third place at the Invincible Vs tournament that was held at CEO 2026 using Conquest, Omni-Man and Robot. He recently decided to release an ordered tier list for the game. According to SneezeLord93, Rex Splode is the overall strongest character in the game right now. He's joined by Conquest, Omni-Man, Invincible, Robot and Immortal in the S tier category.",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.5,
+  "id": "ab49039a39",
+  "creada": "2026-12-04T15:30+00:00",
+  "links": [
+   "https://www.eventhubs.com/news/2026/dec/04/sneezelord93-invincible-vs-tier-rankings/"
+  ]
+ },
+ "979ab8ba7a": {
+  "puntaje": 10.0,
+  "titular": "Grand Theft Auto VI is a New Kind of Empathy Machine",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "This Week in Videogames",
+    "titulo": "Grand Theft Auto VI is a New Kind of Empathy Machine",
+    "link": "https://thisweekinvideogames.com/feature/grand-theft-auto-vi-is-a-new-kind-of-empathy-machine/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-04T13:00+00:00",
+    "resumen": "Grand Theft Auto VI’s warring commitments to player agency and empathic storytelling find the game in uncharted emotional waters The post Grand Theft Auto VI is a New Kind of Empathy Machine appeared first on This Week in Videogames - TWIV .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 2.5,
+  "id": "979ab8ba7a",
+  "creada": "2026-12-04T15:30+00:00",
+  "links": [
+   "https://thisweekinvideogames.com/feature/grand-theft-auto-vi-is-a-new-kind-of-empathy-machine/"
+  ]
  }
 }
