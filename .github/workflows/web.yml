@@ -1,0 +1,40 @@
+name: Web NPC Latino
+
+# Tareas sobre npclatino.com por la API de WordPress. Corre cuando se sube un script a web/ (o a mano).
+on:
+  push:
+    branches: [main]
+    paths: ["web/*.py", "web/correr.txt"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: web
+  cancel-in-progress: false
+
+jobs:
+  correr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4
+      - name: Correr la tarea indicada en web/correr.txt
+        env:
+          NPC_WP_USUARIO: ${{ secrets.NPC_WP_USUARIO }}
+          NPC_WP_CLAVE: ${{ secrets.NPC_WP_CLAVE }}
+        run: python "web/$(head -1 web/correr.txt | tr -d '[:space:]')"
+      - name: Guardar el informe
+        if: always()
+        run: |
+          git config user.name "NPC Latino web"
+          git config user.email "motor@npclatino.com"
+          git add web/informes || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "web: informe $(TZ=America/Santo_Domingo date '+%Y-%m-%d %H:%M') (hora RD)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
