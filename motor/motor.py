@@ -238,9 +238,32 @@ def _foto_original(url):
     return buf.getvalue(), "image/jpeg"
 
 
+def nota_manual(c):
+    """Texto escrito por el editor (Claude) en estado/manual/<id>.json. Si existe, se usa en vez de la IA.
+    Devuelve (nota, foto_url, modelo) o None si no hay texto manual para esa fila."""
+    n = cargar(f"manual/{c['id']}.json", None)
+    if not n:
+        return None
+    kw = n["frase_clave"].strip()
+    n["slug"] = n.get("slug") or redactor._slug(kw)
+    n["alt_imagen"] = n.get("alt_imagen") or f"{kw}: {n['titulo']}"[:120]
+    n["extracto"] = n.get("meta_descripcion") or n.get("extracto", "")
+    n["etiqueta"] = "ESPORTS" if str(n.get("etiqueta", "")).strip().upper() == "ESPORTS" else "NOTICIAS"
+    n["es_esports"] = n["etiqueta"] == "ESPORTS"
+    n["hashtags"] = [h if h.startswith("#") else "#" + h for h in (n.get("hashtags") or [])][:10]
+    if "#NPCLatino" not in n["hashtags"]:
+        n["hashtags"].insert(0, "#NPCLatino")
+    n.setdefault("fuentes", [])
+    n.setdefault("fuentes_material", [{"fuente": f["fuente"], "link": f["link"]} for f in c["fuentes"][:8]])
+    n.setdefault("videos", [])
+    n["avisos_yoast"] = redactor.revisar_yoast(n)
+    foto = n.pop("foto", None) or next((f["imagen"] for f in c["fuentes"] if captar.imagen_valida(f.get("imagen"))), None)
+    return n, foto, "claude (texto del editor)"
+
+
 def producir(c):
     """Redacta, genera la imagen y deja el borrador. Devuelve los campos para la bandeja."""
-    nota, foto_url, modelo = redactor.redactar(c)
+    nota, foto_url, modelo = nota_manual(c) or redactor.redactar(c)
     if not nota:
         return {"Estado": f"No se redactó: {modelo}"[:300]}
     guardar(f"notas/{c['id']}.json", {**nota, "modelo": modelo, "foto": foto_url})
