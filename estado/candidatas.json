@@ -7558,5 +7558,53 @@
   "links": [
    "https://thisweekinvideogames.com/feature/grand-theft-auto-vi-is-a-new-kind-of-empathy-machine/"
   ]
+ },
+ "03cae66281": {
+  "puntaje": 12.4,
+  "titular": "Nuevos detalles del Campeonato Internacional de Europa Pokémon 2027",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Nintenderos",
+    "titulo": "Nuevos detalles del Campeonato Internacional de Europa Pokémon 2027",
+    "link": "https://www.nintenderos.com/2026/12/nuevos-detalles-del-campeonato-internacional-de-europa-pokemon-2027/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-04T16:15+00:00",
+    "resumen": "Esta franquicia no deja de darnos actualidad. Tras conocer un estudio actualizado de los Pokémon más populares en cada país, ahora tenemos noticias de su competitivo. Hablamos del Campeonato Internacional de Europa Pokémon 2027, que ha confirmado estos detalles: Fechas: del 19 al 21 de febrero de 2027 – Lugar: ExCeL de Londres (Reino Unido). […]",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "03cae66281",
+  "creada": "2026-12-04T16:30+00:00",
+  "links": [
+   "https://www.nintenderos.com/2026/12/nuevos-detalles-del-campeonato-internacional-de-europa-pokemon-2027/"
+  ]
+ },
+ "660ba0fa50": {
+  "puntaje": 10.2,
+  "titular": "Next Week on XBOX: New Games for December 7 to 11",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Xbox Wire",
+    "titulo": "Next Week on XBOX: New Games for December 7 to 11",
+    "link": "https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-04T15:00+00:00",
+    "resumen": "Welcome to Next Week on XBOX! In this weekly feature we cover all the games coming soon to XBOX Series X|S, XBOX One, XBOX on PC, and Game Pass! Get more details on these upcoming games below and click their profiles for further info (release dates subject to change). Let’s jump in! Attack on Titan […] The post Next Week on XBOX: New Games for December 7 to 11 appeared first on XBOX Wire .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.5,
+  "id": "660ba0fa50",
+  "creada": "2026-12-04T16:30+00:00",
+  "links": [
+   "https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/"
+  ]
  }
 }
