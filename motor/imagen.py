@@ -234,7 +234,7 @@ def _envolver(d, palabras, f, ancho_max):
     return lineas, esp
 
 
-def pieza_impacto(foto, naranja, blanco, etiqueta="NOTICIAS"):
+def pieza_impacto(foto, naranja, blanco, etiqueta="NOTICIAS", desliza=False):
     im = _cubrir(foto, (W, H))
     _degradado(im, 0, 300, NAVY, 170, 0)          # arriba, para que se lea el logo
     _degradado(im, 360, 900, NAVY, 0, 238)        # abajo, para el titular (se lee aunque la foto sea clara)
@@ -259,8 +259,11 @@ def pieza_impacto(foto, naranja, blanco, etiqueta="NOTICIAS"):
         y += alto_linea
     fp = fuente(INTER["b"], 26)
     d.text((64, 1262), "NPCLATINO.COM", font=fp, fill=NARANJA, anchor="lm")
-    d.text((W - 64, 1262), "Nota completa en el link de la bio", font=fuente(INTER["m"], 26),
-           fill=(225, 231, 242), anchor="rm")
+    if desliza:  # portada de carrusel: invita a pasar a la siguiente lámina
+        _pildora(im, "Desliza  >", W - 64, 1238, fondo=BLANCO, color=NAVY, tam=22)
+    else:
+        d.text((W - 64, 1262), "Nota completa en el link de la bio", font=fuente(INTER["m"], 26),
+               fill=(225, 231, 242), anchor="rm")
     return im
 
 
@@ -348,3 +351,93 @@ def pieza_con(plantilla, foto, nota):
     if plantilla == "post":
         return _png(pieza_post(foto, nota.get("titulo") or f"{nota['titular_naranja']} {nota['titular_blanco']}", et))
     return pieza(foto, nota["titular_naranja"], nota["titular_blanco"], etiqueta=et, seccion=et)
+
+
+# ======================= Carrusel (portada impacto + 3 claves + pregunta) =======================
+def _fondo_oscuro(foto, alfa=215):
+    """Fondo de las láminas interiores: la misma foto, desenfocada y oscurecida con el azul de la marca."""
+    im = _cubrir(foto, (W, H)).filter(ImageFilter.GaussianBlur(28))
+    capa = Image.new("RGBA", (W, H), NAVY + (alfa,))
+    im.paste(capa, (0, 0), capa)
+    return im
+
+
+def _puntos(im, activo, total=3):
+    d = ImageDraw.Draw(im)
+    x = W / 2 - (total - 1) * 16
+    for i in range(total):
+        r = 7 if i == activo else 5
+        d.ellipse([x - r, 1290 - r, x + r, 1290 + r], fill=NARANJA if i == activo else (120, 135, 165))
+        x += 32
+
+
+def _lineas_texto(d, texto, f, ancho):
+    lineas, esp = _envolver(d, [(w, BLANCO) for w in texto.split()], f, ancho)
+    return [" ".join(w for w, _, _ in l) for l in lineas]
+
+
+def lamina_claves(foto, claves, etiqueta="NOTICIAS"):
+    im = _fondo_oscuro(foto)
+    d = ImageDraw.Draw(im)
+    _logo_en(im, 56, 48, 120)
+    _pildora(im, etiqueta, W - 56, 60)
+    d.text((64, 200), "LO QUE TIENES", font=fuente(TITULAR, 64), fill=BLANCO, anchor="ls")
+    d.text((64, 272), "QUE SABER", font=fuente(TITULAR, 64), fill=NARANJA, anchor="ls")
+    claves = [c.strip() for c in claves if c.strip()][:3]
+    for tam in range(44, 30, -2):  # el texto de las claves se ajusta para que quepan las tres
+        f = fuente(INTER["m"], tam)
+        bloques = [_lineas_texto(d, c, f, W - 64 - 236) for c in claves]
+        alto = sum(len(b) * tam * 1.3 for b in bloques) + 70 * (len(bloques) - 1)
+        if alto <= 860:
+            break
+    y = 360 + min(80, (880 - alto) / 3)
+    for n, bloque in enumerate(bloques, 1):
+        d.text((64, y - 6), f"0{n}", font=fuente(TITULAR, 88), fill=NARANJA, anchor="lt")
+        yy = y
+        for linea in bloque:
+            d.text((236, yy + tam), linea, font=f, fill=BLANCO, anchor="ls")
+            yy += tam * 1.3
+        y = max(yy, y + 96) + 70
+    _puntos(im, 1)
+    return im
+
+
+def lamina_pregunta(foto, pregunta):
+    im = _fondo_oscuro(foto, 230)
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, W, 14], fill=NARANJA)
+    for tam in range(92, 50, -4):
+        f = fuente(TITULAR, tam)
+        lineas = _lineas_texto(d, pregunta.upper(), f, W - 160)
+        if len(lineas) <= 5:
+            break
+    alto = len(lineas) * tam * 1.08
+    y = 560 - alto / 2
+    d.text((W / 2, y - 70), "Y TÚ, ¿QUÉ OPINAS?", font=fuente(INTER["b"], 30), fill=NARANJA, anchor="ms")
+    for linea in lineas:
+        d.text((W / 2, y + tam * 0.82), linea, font=f, fill=BLANCO, anchor="ms")
+        y += tam * 1.08
+    d.text((W / 2, y + 90), "Te leemos en los comentarios", font=fuente(INTER["m"], 36), fill=(225, 231, 242), anchor="ms")
+    ancho_logo = 190
+    _logo_en(im, (W - ancho_logo) // 2, 1010, ancho_logo)
+    d.text((W / 2, 1210), "Nota completa en npclatino.com · link en la bio", font=fuente(INTER["m"], 28),
+           fill=(200, 210, 228), anchor="ms")
+    _puntos(im, 2)
+    return im
+
+
+def pregunta_de(nota):
+    """La pregunta del carrusel: la de la nota, o la del texto de Instagram, o una genérica."""
+    if nota.get("pregunta"):
+        return nota["pregunta"].strip()
+    import re
+    m = re.findall(r"¿[^?]{8,140}\?", nota.get("caption", ""))
+    return m[-1] if m else "¿Qué te parece esta noticia?"
+
+
+def carrusel(foto, nota):
+    """Devuelve las 3 láminas (PNG) del carrusel. Requiere nota['claves'] con al menos 3 puntos."""
+    et = nota.get("etiqueta", "NOTICIAS")
+    portada = pieza_impacto(foto, nota["titular_naranja"], nota["titular_blanco"], et, desliza=True)
+    _puntos(portada, 0)
+    return [_png(portada), _png(lamina_claves(foto, nota["claves"], et)), _png(lamina_pregunta(foto, pregunta_de(nota)))]

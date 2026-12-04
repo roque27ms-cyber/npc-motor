@@ -64,5 +64,11 @@
   "usa palabras de transición en al menos 3 de cada 10 frases"
  ],
  "modelo": "claude (texto del editor)",
- "foto": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/leviatan_valorant_2027_lineup_c4f1ce8fb8.jpg"
+ "foto": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/leviatan_valorant_2027_lineup_c4f1ce8fb8.jpg",
+ "claves": [
+  "Leviatán ficha a erde y lukxo, los campeones del mundo con LOUD en Champions Shanghai.",
+  "erde fue el MVP más joven en la historia de Champions; se une a Neon, blowz y spikeziN, la base que ganó Masters London.",
+  "El nuevo roster debuta del 6 al 12 de diciembre en Xiamen, China, contra Vitality y Gen.G, entre otros."
+ ],
+ "pregunta": "¿Este Leviatán es el favorito para ganar Américas en 2027?"
 }

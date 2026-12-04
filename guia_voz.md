@@ -53,3 +53,9 @@ El motor lee esta guía antes de escribir cada nota. Solo entra aquí lo que Roq
 - La imagen destacada es la **foto original** de la noticia (de la fuente oficial si la hay), nunca la pieza de Instagram.
 - Dentro del artículo va esa foto después del primer párrafo y, si las fuentes traen un video de YouTube, el video insertado.
 - La pieza de Instagram (plantilla) se arma **solo cuando la nota se aprueba para la web**.
+
+## Instagram: claves y pregunta (para el carrusel)
+Cada nota lleva, además del texto de Instagram:
+- `claves`: 3 frases cortas (máx. ~110 caracteres cada una) con lo esencial de la noticia, en orden de importancia. Solo datos confirmados en las fuentes, sin relleno ni opinión. Se usan en la lámina «Lo que tienes que saber» del carrusel.
+- `pregunta`: una pregunta abierta para la comunidad (la misma idea con la que cierra el texto de Instagram). Va en la última lámina.
+Si la nota no trae `claves`, el motor no hace carrusel y usa una plantilla de una sola imagen.

@@ -51,6 +51,34 @@ def publicar(image_url, caption):
         return media
 
 
+def _esperar(cont):
+    for _ in range(25):
+        estado = _req("get", cont, fields="status_code").get("status_code")
+        if estado == "FINISHED":
+            return
+        if estado in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Instagram no procesó la imagen ({estado})")
+        time.sleep(3)
+
+
+def publicar_carrusel(urls, caption):
+    """Publica un carrusel (2 a 10 imágenes JPEG públicas). Devuelve el enlace permanente."""
+    if not 2 <= len(urls) <= 10:
+        raise RuntimeError("un carrusel lleva de 2 a 10 imágenes")
+    hijos = []
+    for u in urls:
+        c = _req("post", f"{IG_ID}/media", image_url=u, is_carousel_item="true")["id"]
+        _esperar(c)
+        hijos.append(c)
+    cont = _req("post", f"{IG_ID}/media", media_type="CAROUSEL", children=",".join(hijos), caption=caption[:2200])["id"]
+    _esperar(cont)
+    media = _req("post", f"{IG_ID}/media_publish", creation_id=cont)["id"]
+    try:
+        return _req("get", media, fields="permalink").get("permalink") or media
+    except Exception:
+        return media
+
+
 def limite():
     """Publicaciones usadas en las últimas 24 h (Meta permite 50 por API)."""
     try:

@@ -62,5 +62,11 @@
  "es_esports": true,
  "avisos_yoast": [],
  "modelo": "claude (texto del editor)",
- "foto": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/mobile/esports/2026/common/codm_champs26_banner.webp"
+ "foto": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/mobile/esports/2026/common/codm_champs26_banner.webp",
+ "claves": [
+  "El mundial de CoD Mobile se juega del 4 al 6 de diciembre en Ciudad de México, por primera vez en Latinoamérica.",
+  "Son 16 equipos y una bolsa de 500 mil dólares; Qing Jiu Club defiende el título que ganó en Katowice.",
+  "Latinoamérica tiene dos cupos y compite en casa. Se transmite por el canal oficial de CoD Mobile Esports en YouTube."
+ ],
+ "pregunta": "¿Ves a un equipo latino en el top 4?"
 }

@@ -129,13 +129,36 @@ def pieza_instagram(f):
     turno = cargar("plantilla_turno.json", {"i": 0})
     plantilla = nota.get("plantilla") if nota.get("plantilla") in imagen.PLANTILLAS else \
         imagen.PLANTILLAS[turno["i"] % len(imagen.PLANTILLAS)]
+    laminas = []
     try:
-        png = imagen.pieza_con(plantilla, imagen.bajar_foto(foto), nota)
+        foto_img = imagen.bajar_foto(foto)
+        if plantilla == "impacto" and len([c for c in nota.get("claves", []) if c.strip()]) >= 3:
+            laminas = imagen.carrusel(foto_img, nota)  # portada impacto + 3 claves + pregunta
+            png = laminas[0]
+            plantilla = "carrusel"
+        else:
+            png = imagen.pieza_con(plantilla, foto_img, nota)
         if not nota.get("plantilla"):
             guardar("plantilla_turno.json", {"i": turno["i"] + 1})
         print(f"{f['id']}: pieza de Instagram con la plantilla «{plantilla}»")
     except Exception as e:
         return None, f"Sin pieza de Instagram ({e.__class__.__name__})"
+    if laminas:  # el carrusel se sube ya en JPEG para que Instagram lo pueda descargar al publicar
+        import io
+        from PIL import Image
+        urls = []
+        for k, lam in enumerate(laminas, 1):
+            os.makedirs(os.path.join(ESTADO, "piezas"), exist_ok=True)
+            open(os.path.join(ESTADO, "piezas", f"{f['id']}{'' if k == 1 else f'-{k}'}.png"), "wb").write(lam)
+            buf = io.BytesIO()
+            Image.open(io.BytesIO(lam)).convert("RGB").save(buf, "JPEG", quality=92)
+            try:
+                _, src = wordpress.subir_imagen(buf.getvalue(), f"{f['id']}-ig-{k}.jpg", nota.get("titulo", ""), tipo="image/jpeg")
+            except Exception as e:
+                return None, f"No pude subir el carrusel ({e.__class__.__name__})"
+            urls.append(src)
+        guardar(f"carruseles/{f['id']}.json", {"urls": urls})
+        return urls[0], None
     os.makedirs(os.path.join(ESTADO, "piezas"), exist_ok=True)
     open(os.path.join(ESTADO, "piezas", f"{f['id']}.png"), "wb").write(png)
     try:
@@ -239,7 +262,11 @@ def publicar_instagram(filas, ahora):
             texto = (n.get("caption", "").strip() + "\n\n" + " ".join(n.get("hashtags", []))).strip()
         texto = _max_hashtags(texto)
         try:
-            link = instagram.publicar(_jpg_publico(f), texto)
+            car = cargar(f"carruseles/{f['id']}.json", {})
+            if car.get("urls"):
+                link = instagram.publicar_carrusel(car["urls"], texto)
+            else:
+                link = instagram.publicar(_jpg_publico(f), texto)
             bandeja.actualizar(f["id"], {"Instagram (estado)": "Publicada"})
             print(f"{f['id']}: Instagram {link}")
             return 1
