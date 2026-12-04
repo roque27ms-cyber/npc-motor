@@ -1,0 +1,120 @@
+[
+ {
+  "paso": "seguridad",
+  "accion": "desactivar plugin",
+  "plugin": "duplicator/duplicator",
+  "http": 200,
+  "deshacer": "activar de nuevo en Plugins"
+ },
+ {
+  "paso": "seguridad",
+  "accion": "desactivar plugin",
+  "plugin": "wp-graphql/wp-graphql",
+  "http": 200,
+  "deshacer": "activar de nuevo en Plugins"
+ },
+ {
+  "paso": "categorías",
+  "accion": "crear categoría",
+  "nombre": "Escena latina",
+  "id": 1101,
+  "http": 201
+ },
+ {
+  "paso": "categorías",
+  "accion": "reasignar notas",
+  "resumen": {
+   "escena": 181,
+   "industria": 156,
+   "entretenimiento": 64,
+   "sin_categoria": 76
+  },
+  "notas_cambiadas": 427,
+  "errores": 0
+ },
+ {
+  "paso": "categorías",
+  "accion": "borrar categoría fusionada",
+  "categoria": "la-industria",
+  "id": 194,
+  "http": 200
+ },
+ {
+  "paso": "categorías",
+  "accion": "redirección 301 en Yoast",
+  "origen": "/category/la-industria",
+  "http": 200,
+  "detalle": "{\"title\":\"Redirect not created.\",\"message\":\"You're redirecting to a target that returns a 301 HTTP code (permanently moved). Make sure the target you "
+ },
+ {
+  "paso": "categorías",
+  "accion": "borrar categoría fusionada",
+  "categoria": "entretenimiento",
+  "id": 168,
+  "http": 200
+ },
+ {
+  "paso": "categorías",
+  "accion": "redirección 301 en Yoast",
+  "origen": "/category/entretenimiento",
+  "http": 200,
+  "detalle": "{\"title\":\"Redirect not created.\",\"message\":\"You're redirecting to a target that returns a 301 HTTP code (permanently moved). Make sure the target you "
+ },
+ {
+  "paso": "menú",
+  "accion": "agregar al menú principal",
+  "item": "Escena latina",
+  "id": 22593,
+  "http": 201
+ },
+ {
+  "paso": "menú",
+  "accion": "agregar al menú principal",
+  "item": "Entrevistas",
+  "id": 22594,
+  "http": 201
+ },
+ {
+  "paso": "menú",
+  "accion": "reordenar",
+  "orden_primer_nivel": [
+   1857,
+   20857,
+   2680,
+   22593,
+   22594,
+   10091,
+   10016,
+   4203
+  ]
+ },
+ {
+  "paso": "limpieza",
+  "accion": "página a la papelera",
+  "titulo": "test",
+  "id": 9281,
+  "link": "https://npclatino.com/test/",
+  "http": 200,
+  "deshacer": "Páginas → Papelera → Restaurar"
+ },
+ {
+  "paso": "limpieza",
+  "accion": "página a la papelera",
+  "titulo": "Games Home",
+  "id": 1505,
+  "link": "https://npclatino.com/games-home/",
+  "http": 200,
+  "deshacer": "Páginas → Papelera → Restaurar"
+ },
+ {
+  "paso": "limpieza",
+  "accion": "borrar menú demo del tema",
+  "menu": "Menu 1",
+  "http": 200
+ },
+ {
+  "paso": "info",
+  "portada_id": 931,
+  "muestra_en_portada": "page"
+ }
+]
