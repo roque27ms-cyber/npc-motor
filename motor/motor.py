@@ -306,6 +306,7 @@ def producir_fila(f, previas, salud):
     if not c:
         bandeja.actualizar(f["id"], {"Estado": "No encuentro sus fuentes (más de 14 días)"})
         return
+    viejo = re.search(r"post=(\d+)", f.get("articulo", ""))  # borrador anterior de esta fila (si se rehace)
     bandeja.actualizar(f["id"], {"Estado": "Redactando…"})
     t0 = datetime.now(UTC)
     try:
@@ -316,6 +317,26 @@ def producir_fila(f, previas, salud):
         salud["errores"].append(f"{f['id']}: {e}")
     print(f"{f['id']}: {campos.get('Estado')} ({(datetime.now(UTC) - t0).seconds // 60} min)")
     bandeja.actualizar(f["id"], campos)
+    nuevo = re.search(r"post=(\d+)", campos.get("Artículo (WordPress)", ""))
+    if viejo and nuevo and viejo.group(1) != nuevo.group(1):
+        a_papelera([int(viejo.group(1))], salud)
+
+
+def a_papelera(ids, salud):
+    """Borradores viejos a la papelera de WordPress (solo borradores; lo publicado no se toca)."""
+    for pid in ids:
+        try:
+            print(f"post {pid}: {'a la papelera' if wordpress.a_papelera(pid) else 'no es borrador, se deja'}")
+        except Exception as e:
+            salud["errores"].append(f"papelera {pid}: {e}")
+
+
+def vaciar_papelera_pendiente(salud):
+    """estado/papelera.json: lista de ids de borradores viejos que hay que mandar a la papelera (una sola vez)."""
+    ids = cargar("papelera.json", [])
+    if ids and wordpress.disponible():
+        a_papelera(ids, salud)
+        guardar("papelera.json", [])
 
 
 def main():
@@ -338,6 +359,7 @@ def main():
             salud["errores"].append(f"bandeja: {e}")
         guardar("ultima_captura.json", {"t": ahora.isoformat()})
     filas = bandeja.leer()
+    vaciar_papelera_pendiente(salud)
     if instagram.disponible():
         try:
             c = instagram.cuenta()

@@ -157,3 +157,19 @@ def publicar(post_id):
         r = requests.post(f"{SITIO}/wp-json/wp/v2/posts/{post_id}", json={"status": "publish"}, headers=_auth(), timeout=60)
     r.raise_for_status()
     return r.json().get("link")
+
+
+def a_papelera(post_id):
+    """Manda a la papelera un BORRADOR viejo (nunca toca lo publicado). Devuelve True si lo movió.
+    La papelera de WordPress se puede restaurar durante 30 días."""
+    r = requests.get(f"{SITIO}/wp-json/wp/v2/posts/{post_id}", params={"context": "edit", "_fields": "id,status"},
+                     headers=_auth(), timeout=30)
+    if r.status_code == 404:
+        return True  # ya no existe
+    r.raise_for_status()
+    if r.json().get("status") not in ("draft", "pending", "auto-draft"):
+        return False
+    r = requests.delete(f"{SITIO}/wp-json/wp/v2/posts/{post_id}", headers=_auth(), timeout=30)
+    r.raise_for_status()
+    return True
+
