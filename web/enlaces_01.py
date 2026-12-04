@@ -6,6 +6,7 @@ import gzip, html, json, os, re, time
 from collections import Counter
 from comun import req, todos, guardar, OUT, SITIO
 
+RESPALDO = f"respaldo_enlaces_{time.strftime('%Y%m%d_%H%M')}.json.gz"
 MARCA_A, MARCA_B = "<!-- npc-sigue-leyendo -->", "<!-- /npc-sigue-leyendo -->"
 VACIAS = set("""de la el los las un una y o en a con por para del al que se su sus es son ya the of and to in for on with
 from as at by new nuevo nueva nuevos nuevas game games juego juegos videojuego videojuegos video gaming trailer tráiler
@@ -86,21 +87,31 @@ for s in fuentes:
     plan.append((s["id"], rel))
 print("notas a modificar:", len(plan))
 
-respaldo, hechos, errores = {}, [], []
+respaldo, hechos, errores, seguidos = {}, [], [], 0
 for n, (sid, rel) in enumerate(plan, 1):
     s = info[sid]
     lis = "".join(f'<li><a href="{info[t]["link"]}">{html.escape(info[t]["titulo"])}</a></li>' for t in rel)
     bloque = f'\n\n{MARCA_A}\n<div class="npc-sigue-leyendo"><h3>Sigue leyendo</h3><ul>{lis}</ul></div>\n{MARCA_B}'
     respaldo[sid] = s["crudo"]
     r = req("POST", f"/wp/v2/posts/{sid}", json={"content": s["crudo"].rstrip() + bloque})
-    (hechos if r.status_code == 200 else errores).append({"id": sid, "http": r.status_code, "enlaza_a": rel})
+    if r.status_code == 200:
+        hechos.append({"id": sid, "http": 200, "enlaza_a": rel}); seguidos = 0
+    else:
+        respaldo.pop(sid, None)
+        errores.append({"id": sid, "http": r.status_code, "detalle": r.text[:200], "enlaza_a": rel}); seguidos += 1
+        if seguidos >= 10:  # el servidor nos está frenando: paramos sin insistir y se sigue en otra corrida
+            print("10 errores seguidos: paro. Último:", r.status_code, r.text[:300])
+            break
+    time.sleep(2)  # sin prisa: el hosting frena si van muy seguidas
+    if n % 50 == 0:
+        time.sleep(60)
     if n % 100 == 0:
         print(f"tanda {n // 100}: {n} notas, {len(errores)} errores")
-        with gzip.open(os.path.join(OUT, "respaldo_enlaces_01.json.gz"), "wt", encoding="utf-8") as f:
+        with gzip.open(os.path.join(OUT, RESPALDO), "wt", encoding="utf-8") as f:
             json.dump(respaldo, f, ensure_ascii=False)
         time.sleep(10)
 
-with gzip.open(os.path.join(OUT, "respaldo_enlaces_01.json.gz"), "wt", encoding="utf-8") as f:
+with gzip.open(os.path.join(OUT, RESPALDO), "wt", encoding="utf-8") as f:
     json.dump(respaldo, f, ensure_ascii=False)
 huerfanas_despues = sum(1 for i in info if entrantes[i] == 0)
 resumen = {"notas": len(info), "huerfanas_antes": huerfanas_antes, "huerfanas_despues_estimado": huerfanas_despues,

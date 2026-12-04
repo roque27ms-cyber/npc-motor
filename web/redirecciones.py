@@ -2,7 +2,10 @@
 from urllib.parse import urlparse
 import requests
 from comun import req, guardar, SITIO
-noticias = req("GET", "/wp/v2/categories/181", params={"_fields": "link,slug"}).json()
+rr = req("GET", "/wp/v2/categories/181", params={"_fields": "link,slug"})
+if rr.status_code != 200:
+    raise SystemExit(f"La web no respondió bien ({rr.status_code}): {rr.text[:200]}")
+noticias = rr.json()
 destino = urlparse(noticias["link"]).path.strip("/")            # p. ej. «noticias» o «category/noticias»
 base = destino[: -len(noticias["slug"])]                         # «» o «category/»
 out = []
