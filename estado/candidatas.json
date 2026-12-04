@@ -6821,5 +6821,75 @@
    "https://doope.jp/2026/12173421.html",
    "https://www.gamespot.com/articles/thief-returns-with-a-new-much-different-type-of-game-from-its-original-creators/"
   ]
+ },
+ "fcd5bc08b8": {
+  "puntaje": 14.3,
+  "titular": "Activision Acquires New Studio to Make Halo Following Major Xbox Cuts At Halo Studios",
+  "motivo": "3 fuentes · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "This Week in Videogames",
+    "titulo": "Activision Acquires New Studio to Make Halo Following Major Xbox Cuts At Halo Studios",
+    "link": "https://thisweekinvideogames.com/news/activision-acquires-new-studio-to-make-halo-following-major-xbox-cuts-at-halo-studios/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-03T23:49+00:00",
+    "resumen": "Xbox announced that Activision would take over the Halo franchise as it made 268 layoffs in September 2026 The post Activision Acquires New Studio to Make Halo Following Major Xbox Cuts At Halo Studios appeared first on This Week in Videogames - TWIV .",
+    "imagen": null
+   },
+   {
+    "fuente": "Game Informer",
+    "titulo": "Activision Announces The Studio Making The Next Halo Game",
+    "link": "https://gameinformer.com/2026/12/03/activision-announces-the-studio-making-the-next-halo-game",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-03T17:53+00:00",
+    "resumen": "In September, Xbox completed another wave of layoffs that gutted Halo Studios, and the reins of the Halo franchise were handed to Activision. Today, Activision has revealed the studio responsible for creating the next Halo game. Meet Methodical Games, an internal Activision studio formed in 2022 that will build the next Halo. Based in Raleigh, North Carolina, Methodical Games’ staff includes veterans who have worked on shooter franchises such as Halo, Titanfall, Gears of War, Fortnite, Destiny, Call of Duty, and Apex Legends. A post on the studio’s website states that it is focused on making t",
+    "imagen": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/06/22/935bab9c/halomenu.jpg.webp"
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "After handing Halo over to Activision as part of devastating \"reset\", Microsoft acquires team of \"industry veterans\" to develop next Halo game",
+    "link": "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-03T18:18+00:00",
+    "resumen": "Following Microsoft's decision to hand the Halo series to Activision after it seemingly all but closed previous developer Halo Studios as part of Xbox CEO Asha Sharma's devastating business \"reset\", it's been announced that a newly acquired group of \"industry veterans\" will create the next Halo game. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/halo-infinite-master-chief.png?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.7,
+  "id": "fcd5bc08b8",
+  "creada": "2026-12-04T00:30+00:00",
+  "links": [
+   "https://thisweekinvideogames.com/news/activision-acquires-new-studio-to-make-halo-following-major-xbox-cuts-at-halo-studios/",
+   "https://gameinformer.com/2026/12/03/activision-announces-the-studio-making-the-next-halo-game",
+   "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games"
+  ]
+ },
+ "d48e333bec": {
+  "puntaje": 13.2,
+  "titular": "Here's the conceptual artwork behind Lily and Ed's Outfit 4 costumes for Street Fighter 6",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "EventHubs (Street Fighter)",
+    "titulo": "Here's the conceptual artwork behind Lily and Ed's Outfit 4 costumes for Street Fighter 6",
+    "link": "https://www.eventhubs.com/news/2026/dec/03/sf6-artwork-ed-lily-outfit4/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-03T23:36+00:00",
+    "resumen": "Outfit 4 costumes for Ed and Lily have recently been revealed. They'll be released in Street Fighter 6 on December 17, 2026. To commemorate this, the developers have released conceptual artwork for Outfit 4 for both characters on social media. This provides us with a good view of what was intended for the costumes.",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.9,
+  "id": "d48e333bec",
+  "creada": "2026-12-04T00:30+00:00",
+  "links": [
+   "https://www.eventhubs.com/news/2026/dec/03/sf6-artwork-ed-lily-outfit4/"
+  ]
  }
 }
