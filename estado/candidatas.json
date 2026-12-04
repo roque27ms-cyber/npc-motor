@@ -7486,5 +7486,29 @@
   "links": [
    "https://thisweekinvideogames.com/news/sony-has-put-refurbished-playstation-5-consoles-up-for-pre-order/"
   ]
+ },
+ "b8e396ef4d": {
+  "puntaje": 9.4,
+  "titular": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "Eurogamer",
+    "titulo": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
+    "link": "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-04T13:07+00:00",
+    "resumen": "Arc System Works has announced 'Nexus Controls' for Guilty Gear Strive , the brilliant fighting game that launched in 2021 and has been consistently and thoughtfully updated ever since. These new controls are similar to Street Fighter 6's controversial 'Modern Controls' : the new method sits alongside a 'Classic' input layout, but everything is simplified and much easier to pull off in the new-fangled setup. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/GGS-header.jpg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.4,
+  "id": "b8e396ef4d",
+  "creada": "2026-12-04T13:30+00:00",
+  "links": [
+   "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified"
+  ]
  }
 }
