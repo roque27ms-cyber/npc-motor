@@ -176,3 +176,174 @@ def pieza(foto, naranja, blanco, etiqueta="NOTICIAS", seccion="ESPORTS"):
     b = io.BytesIO()
     im.save(b, "PNG", optimize=True)
     return b.getvalue()
+
+
+# ======================= Plantillas alternas (se rotan con la clásica) =======================
+# «impacto»: foto a sangre con titular gigante abajo (estilo portada de medio deportivo / Dexerto).
+# «post»: tarjeta tipo publicación de red social de @npclatino con la foto debajo (formato muy compartido).
+PLANTILLAS = ["clasica", "impacto", "post"]
+NAVY = (7, 22, 52)
+TEXTO_OSCURO = (15, 20, 30)
+GRIS = (96, 104, 118)
+INTER = {"r": "Inter-Regular.otf", "m": "Inter-Medium.otf", "b": "Inter-Bold.otf"}
+
+
+def _cubrir(foto, size, centering=(0.5, 0.35)):
+    return ImageOps.fit(foto.convert("RGB"), size, Image.LANCZOS, centering=centering)
+
+
+def _degradado(im, y0, y1, color, a0, a1):
+    """Capa de color que va de opacidad a0 (en y0) a a1 (en y1)."""
+    capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(capa)
+    for y in range(y0, y1):
+        t = (y - y0) / max(1, y1 - y0)
+        a = int(a0 + (a1 - a0) * (t ** 1.4))
+        d.line([(0, y), (W, y)], fill=color + (a,))
+    im.paste(capa, (0, 0), capa)
+
+
+def _logo_en(im, x, y, ancho):
+    logo = Image.open(os.path.join(RAIZ, "logo.png")).convert("RGBA")
+    logo = logo.resize((ancho, round(logo.size[1] * ancho / logo.size[0])), Image.LANCZOS)
+    im.paste(logo, (x, y), logo)
+    return logo.size
+
+
+def _pildora(im, texto, x_der, y, fondo=NARANJA, color=BLANCO, tam=24):
+    d = ImageDraw.Draw(im)
+    f = fuente(TITULAR, tam)
+    t = " ".join(texto.upper())
+    ancho = d.textlength(t, font=f) + 56
+    d.rounded_rectangle([x_der - ancho, y, x_der, y + tam + 22], (tam + 22) // 2, fill=fondo)
+    d.text((x_der - ancho / 2, y + (tam + 22) / 2), t, font=f, fill=color, anchor="mm")
+
+
+def _envolver(d, palabras, f, ancho_max):
+    esp = d.textlength(" ", font=f)
+    lineas, actual, ancho = [], [], 0
+    for w, c in palabras:
+        lw = d.textlength(w, font=f)
+        if actual and ancho + esp + lw > ancho_max:
+            lineas.append(actual)
+            actual, ancho = [], 0
+        actual.append((w, c, lw))
+        ancho += (esp if len(actual) > 1 else 0) + lw
+    if actual:
+        lineas.append(actual)
+    return lineas, esp
+
+
+def pieza_impacto(foto, naranja, blanco, etiqueta="NOTICIAS"):
+    im = _cubrir(foto, (W, H))
+    _degradado(im, 0, 300, NAVY, 170, 0)          # arriba, para que se lea el logo
+    _degradado(im, 430, H, NAVY, 0, 250)          # abajo, para el titular
+    _logo_en(im, 56, 48, 132)
+    _pildora(im, etiqueta, W - 56, 64)
+    d = ImageDraw.Draw(im)
+    palabras = [(w, NARANJA) for w in naranja.upper().split()] + [(w, BLANCO) for w in blanco.upper().split()]
+    for tam in range(118, 58, -4):
+        f = fuente(TITULAR, tam)
+        lineas, esp = _envolver(d, palabras, f, W - 128)
+        if len(lineas) <= 4:
+            break
+    alto_linea = tam * 1.02
+    y = 1188 - alto_linea * len(lineas)
+    d.rectangle([64, y - 34, 184, y - 22], fill=NARANJA)  # acento sobre el titular
+    for linea in lineas:
+        x = 64
+        for w, c, lw in linea:
+            d.text((x, y), w, font=f, fill=c, anchor="lt")
+            x += lw + esp
+        y += alto_linea
+    fp = fuente(INTER["b"], 26)
+    d.text((64, 1262), "NPCLATINO.COM", font=fp, fill=NARANJA, anchor="lm")
+    d.text((W - 64, 1262), "Nota completa en el link de la bio", font=fuente(INTER["m"], 26),
+           fill=(225, 231, 242), anchor="rm")
+    return im
+
+
+def _palomita(d, cx, cy, r):
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=NARANJA)
+    d.line([(cx - r * 0.45, cy + r * 0.02), (cx - r * 0.1, cy + r * 0.38), (cx + r * 0.5, cy - r * 0.35)],
+           fill=BLANCO, width=max(3, r // 4), joint="curve")
+
+
+def pieza_post(foto, titulo, etiqueta="NOTICIAS"):
+    # fondo: la textura de la marca, oscurecida
+    if os.path.exists(os.path.join(RAIZ, "fondo.png")):
+        im = Image.open(os.path.join(RAIZ, "fondo.png")).convert("RGB").filter(ImageFilter.GaussianBlur(6))
+        capa = Image.new("RGBA", (W, H), NAVY + (205,))
+        im.paste(capa, (0, 0), capa)
+    else:
+        im = Image.new("RGB", (W, H), NAVY)
+    d = ImageDraw.Draw(im)
+    x0, x1 = 54, W - 54
+    pad = 48
+    ancho_txt = x1 - x0 - 2 * pad
+    # texto de la publicación (titular en tono de oración), se ajusta el tamaño para que quepa
+    palabras = [(w, TEXTO_OSCURO) for w in titulo.split()]
+    for tam in range(56, 36, -2):
+        f = fuente(INTER["m"], tam)
+        lineas, esp = _envolver(d, palabras, f, ancho_txt)
+        if len(lineas) <= 5:
+            break
+    alto_txt = len(lineas) * tam * 1.28
+    foto_w = x1 - x0 - 2 * pad
+    foto_h = 560 if len(lineas) <= 3 else 500
+    cab = 112
+    alto_card = pad + cab + 26 + alto_txt + 28 + foto_h + 30 + 40 + pad
+    y0 = max(70, (H - 80 - alto_card) / 2)
+    y1 = y0 + alto_card
+    sombra = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(sombra).rounded_rectangle([x0, y0 + 14, x1, y1 + 14], 44, fill=(0, 0, 0, 120))
+    sombra = sombra.filter(ImageFilter.GaussianBlur(18))
+    im.paste(sombra, (0, 0), sombra)
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([x0, y0, x1, y1], 44, fill=BLANCO)
+    # cabecera: avatar, nombre, palomita y usuario
+    ax, ay, ar = x0 + pad + 46, y0 + pad + 46, 46
+    d.ellipse([ax - ar, ay - ar, ax + ar, ay + ar], fill=AZUL)
+    logo = Image.open(os.path.join(RAIZ, "logo.png")).convert("RGBA")
+    lw = 70
+    logo = logo.resize((lw, round(logo.size[1] * lw / logo.size[0])), Image.LANCZOS)
+    im.paste(logo, (int(ax - lw / 2), int(ay - logo.size[1] / 2)), logo)
+    fn = fuente(INTER["b"], 38)
+    nx = ax + ar + 22
+    d.text((nx, ay - 20), "NPC Latino", font=fn, fill=TEXTO_OSCURO, anchor="lm")
+    _palomita(d, nx + d.textlength("NPC Latino", font=fn) + 26, ay - 20, 15)
+    d.text((nx, ay + 24), f"@npclatino · {etiqueta.capitalize()}", font=fuente(INTER["r"], 28), fill=GRIS, anchor="lm")
+    # texto
+    y = y0 + pad + cab + 26
+    for linea in lineas:
+        x = x0 + pad
+        for w, c, lw_ in linea:
+            d.text((x, y), w, font=f, fill=c, anchor="lt")
+            x += lw_ + esp
+        y += tam * 1.28
+    # foto
+    y += 28 - tam * 0.28
+    ph = _cubrir(foto, (int(foto_w), int(foto_h)), (0.5, 0.4))
+    m = Image.new("L", ph.size, 0)
+    ImageDraw.Draw(m).rounded_rectangle([0, 0, ph.size[0] - 1, ph.size[1] - 1], 28, fill=255)
+    im.paste(ph, (int(x0 + pad), int(y)), m)
+    y += foto_h + 30
+    d.text((x0 + pad, y + 20), "Nota completa en npclatino.com", font=fuente(INTER["m"], 28), fill=GRIS, anchor="lm")
+    d.text((x1 - pad, y + 20), "NPC LATINO", font=fuente(TITULAR, 24), fill=NARANJA, anchor="rm")
+    return im
+
+
+def _png(im):
+    b = io.BytesIO()
+    im.save(b, "PNG", optimize=True)
+    return b.getvalue()
+
+
+def pieza_con(plantilla, foto, nota):
+    """Arma la pieza con la plantilla indicada. nota: titular_naranja, titular_blanco, titulo, etiqueta."""
+    et = nota.get("etiqueta", "NOTICIAS")
+    if plantilla == "impacto":
+        return _png(pieza_impacto(foto, nota["titular_naranja"], nota["titular_blanco"], et))
+    if plantilla == "post":
+        return _png(pieza_post(foto, nota.get("titulo") or f"{nota['titular_naranja']} {nota['titular_blanco']}", et))
+    return pieza(foto, nota["titular_naranja"], nota["titular_blanco"], etiqueta=et, seccion=et)

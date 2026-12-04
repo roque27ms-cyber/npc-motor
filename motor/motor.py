@@ -124,9 +124,16 @@ def pieza_instagram(f):
     foto = nota.get("foto") or f.get("foto")
     if not nota or not foto:
         return None, "Sin foto para la pieza de Instagram"
+    # Las plantillas se turnan (clásica → impacto → post) para que el feed no se vea repetido.
+    # Una nota puede pedir una fija con "plantilla" en su JSON.
+    turno = cargar("plantilla_turno.json", {"i": 0})
+    plantilla = nota.get("plantilla") if nota.get("plantilla") in imagen.PLANTILLAS else \
+        imagen.PLANTILLAS[turno["i"] % len(imagen.PLANTILLAS)]
     try:
-        png = imagen.pieza(imagen.bajar_foto(foto), nota["titular_naranja"], nota["titular_blanco"],
-                           etiqueta=nota["etiqueta"], seccion=nota["etiqueta"])
+        png = imagen.pieza_con(plantilla, imagen.bajar_foto(foto), nota)
+        if not nota.get("plantilla"):
+            guardar("plantilla_turno.json", {"i": turno["i"] + 1})
+        print(f"{f['id']}: pieza de Instagram con la plantilla «{plantilla}»")
     except Exception as e:
         return None, f"Sin pieza de Instagram ({e.__class__.__name__})"
     os.makedirs(os.path.join(ESTADO, "piezas"), exist_ok=True)
