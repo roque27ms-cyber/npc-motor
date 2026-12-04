@@ -54,6 +54,17 @@ El motor lee esta guía antes de escribir cada nota. Solo entra aquí lo que Roq
 - Dentro del artículo va esa foto después del primer párrafo y, si las fuentes traen un video de YouTube, el video insertado.
 - La pieza de Instagram (plantilla) se arma **solo cuando la nota se aprueba para la web**.
 
+## Instagram: el texto (caption)
+El caption no es un resumen de una línea: cuenta la noticia para quien no va a abrir la web. Entre 600 y 1.100 caracteres (sin contar hashtags), en párrafos cortos separados por una línea en blanco:
+1. **Gancho** (1 línea): lo más fuerte de la noticia, directo. Puede llevar 1 emoji.
+2. **Qué pasó** (2–3 frases): el dato central con nombres, fechas y cifras confirmadas.
+3. **Contexto** (2–3 frases): por qué importa, qué vino antes o qué cambia para el jugador latino.
+4. **Detalle que suma** (1–2 frases): un dato concreto más de la nota (formato, horario, dónde verlo, precio, plataformas).
+5. **Pregunta** a la comunidad (1 línea).
+6. «Lee la nota completa en npclatino.com (link en la bio)».
+7. Máximo 5 hashtags, al final.
+Mismas reglas que la nota: solo datos de las fuentes, sin relleno ni muletillas fijas, sin nombrar a otros medios, y escrito como alguien del nicho.
+
 ## Instagram: claves y pregunta (para el carrusel)
 Cada nota lleva, además del texto de Instagram:
 - `claves`: 3 frases cortas (máx. ~110 caracteres cada una) con lo esencial de la noticia, en orden de importancia. Solo datos confirmados en las fuentes, sin relleno ni opinión. Se usan en la lámina «Lo que tienes que saber» del carrusel.

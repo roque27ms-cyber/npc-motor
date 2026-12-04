@@ -48,7 +48,7 @@ Responde SOLO con un objeto JSON válido, sin texto antes ni después:
  "titular_naranja": "la parte del titular de Instagram que va en naranja: el sujeto y lo que pasó (2 a 5 palabras)",
  "titular_blanco": "el resto del titular de Instagram (3 a 8 palabras); juntos no pasan de 12 palabras",
  "etiqueta": "NOTICIAS o ESPORTS, según la regla de categoría de la guía",
- "caption": "texto para Instagram: gancho de 1 línea, 2 o 3 frases de contexto, pregunta a la comunidad y «Lee la nota completa en npclatino.com (link en la bio)»",
+ "caption": "texto para Instagram de 600 a 1100 caracteres en párrafos cortos separados por línea en blanco: gancho de 1 línea; qué pasó (2-3 frases con nombres, fechas y cifras de las fuentes); contexto y por qué importa al jugador latino (2-3 frases); un detalle concreto más; pregunta a la comunidad; y «Lee la nota completa en npclatino.com (link en la bio)»",
  "hashtags": ["#NPCLatino", "#SoloParaGamers", "... 5 en total como máximo (límite de Instagram)"],
  "es_esports": true solo si la etiqueta es ESPORTS}"""
 
@@ -266,6 +266,10 @@ def redactar(candidata):
         enl = revisar_enlaces(j["cuerpo_html"], oficiales, internas)
         if enl:
             return "; ".join(enl)
+        largo_ig = len(re.sub(r"#\w+", "", j["caption"]).strip())
+        if largo_ig < 500:
+            return (f"el caption tiene {largo_ig} caracteres: cuenta más (600 a 1100), con gancho, qué pasó, "
+                    "contexto, un detalle más, pregunta y el aviso de la nota completa")
         medios_ig = sorted(set(MEDIOS.findall(j["caption"])))
         if medios_ig:
             return f"el caption no nombra medios, solo fuentes oficiales: quita {medios_ig[:4]}"
