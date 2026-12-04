@@ -187,17 +187,19 @@ def _jpg_publico(f):
     import requests
     from PIL import Image
     url = _url_publica(f.get("imagen"))
-    if not url.startswith("http") and os.path.exists(os.path.join(ESTADO, "piezas", f"{f['id']}.png")):
-        repo = os.environ.get("GITHUB_REPOSITORY", "roque27ms-cyber/npc-motor")
-        url = f"https://raw.githubusercontent.com/{repo}/main/estado/piezas/{f['id']}.png"
-    if not url.startswith("http"):
-        raise RuntimeError("la nota no tiene pieza de Instagram")
+    local = os.path.join(ESTADO, "piezas", f"{f['id']}.png")
     if url.lower().endswith((".jpg", ".jpeg")):
         return url
-    r = requests.get(url, timeout=60)
-    r.raise_for_status()
+    if url.startswith("http"):
+        r = requests.get(url, timeout=60)
+        r.raise_for_status()
+        datos = r.content
+    elif os.path.exists(local):  # la pieza recién hecha en esta corrida todavía no está subida al repo
+        datos = open(local, "rb").read()
+    else:
+        raise RuntimeError("la nota no tiene pieza de Instagram")
     buf = io.BytesIO()
-    Image.open(io.BytesIO(r.content)).convert("RGB").save(buf, "JPEG", quality=92)
+    Image.open(io.BytesIO(datos)).convert("RGB").save(buf, "JPEG", quality=92)
     _, src = wordpress.subir_imagen(buf.getvalue(), f"{f['id']}-instagram.jpg", f.get("tema", "NPC Latino"),
                                     tipo="image/jpeg")
     return src
