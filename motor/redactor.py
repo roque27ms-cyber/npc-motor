@@ -49,7 +49,7 @@ Responde SOLO con un objeto JSON válido, sin texto antes ni después:
  "titular_blanco": "el resto del titular de Instagram (3 a 8 palabras); juntos no pasan de 12 palabras",
  "etiqueta": "NOTICIAS o ESPORTS, según la regla de categoría de la guía",
  "caption": "texto para Instagram: gancho de 1 línea, 2 o 3 frases de contexto, pregunta a la comunidad y «Lee la nota completa en npclatino.com (link en la bio)»",
- "hashtags": ["#NPCLatino", "#SoloParaGamers", "... 6 a 10 en total"],
+ "hashtags": ["#NPCLatino", "#SoloParaGamers", "... 5 en total como máximo (límite de Instagram)"],
  "es_esports": true solo si la etiqueta es ESPORTS}"""
 
 GUIA = open(os.path.join(os.path.dirname(__file__), "..", "guia_voz.md"), encoding="utf-8").read()
@@ -295,9 +295,10 @@ def redactar(candidata):
         nota["es_esports"] = nota["etiqueta"] == "ESPORTS"
         nota["cuerpo_html"] = re.sub(r"[^.!?¡>]*link en la bio[^<]*", "", nota["cuerpo_html"], flags=re.I)
         nota["extracto"] = nota.get("meta_descripcion") or nota["extracto"]
-        nota["hashtags"] = [h if h.startswith("#") else "#" + h for h in (nota.get("hashtags") or [])][:10]
+        nota["hashtags"] = [h if h.startswith("#") else "#" + h for h in (nota.get("hashtags") or [])]
         if "#NPCLatino" not in nota["hashtags"]:
             nota["hashtags"].insert(0, "#NPCLatino")
+        nota["hashtags"] = nota["hashtags"][:5]  # Instagram permite máximo 5
         nota["fuentes"] = oficiales  # lo único que se cita en la web
         nota["fuentes_material"] = [{"fuente": f["fuente"], "link": f["link"]} for f in candidata["fuentes"][:8]]
         nota["videos"] = videos

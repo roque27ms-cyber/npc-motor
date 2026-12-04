@@ -203,6 +203,18 @@ def _jpg_publico(f):
     return src
 
 
+def _max_hashtags(texto, maximo=5):
+    """Instagram permite máximo 5 hashtags: se quedan los primeros 5."""
+    vistos = 0
+
+    def corta(m):
+        nonlocal vistos
+        vistos += 1
+        return m.group(0) if vistos <= maximo else ""
+    texto = re.sub(r"(?<!\w)#\w+", corta, texto)
+    return re.sub(r"[ \t]{2,}", " ", texto).strip()
+
+
 def publicar_instagram(filas, ahora):
     """Sale a Instagram lo que tiene su hora cumplida. Una por corrida, para no publicar seguidas."""
     if not instagram.disponible():
@@ -216,6 +228,7 @@ def publicar_instagram(filas, ahora):
         if not texto:
             n = cargar(f"notas/{f['id']}.json", {})
             texto = (n.get("caption", "").strip() + "\n\n" + " ".join(n.get("hashtags", []))).strip()
+        texto = _max_hashtags(texto)
         try:
             link = instagram.publicar(_jpg_publico(f), texto)
             bandeja.actualizar(f["id"], {"Instagram (estado)": "Publicada"})
@@ -250,9 +263,10 @@ def nota_manual(c):
     n["extracto"] = n.get("meta_descripcion") or n.get("extracto", "")
     n["etiqueta"] = "ESPORTS" if str(n.get("etiqueta", "")).strip().upper() == "ESPORTS" else "NOTICIAS"
     n["es_esports"] = n["etiqueta"] == "ESPORTS"
-    n["hashtags"] = [h if h.startswith("#") else "#" + h for h in (n.get("hashtags") or [])][:10]
+    n["hashtags"] = [h if h.startswith("#") else "#" + h for h in (n.get("hashtags") or [])]
     if "#NPCLatino" not in n["hashtags"]:
         n["hashtags"].insert(0, "#NPCLatino")
+    n["hashtags"] = n["hashtags"][:5]  # Instagram permite máximo 5
     n.setdefault("fuentes", [])
     n.setdefault("fuentes_material", [{"fuente": f["fuente"], "link": f["link"]} for f in c["fuentes"][:8]])
     n.setdefault("videos", [])
