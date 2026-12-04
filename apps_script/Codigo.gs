@@ -209,7 +209,10 @@ function grupo(f){
   if(f.estado==='Descartada'||f.producir==='No')return 'fuera';
   if(f.publicar==='Sí')return f.ig_estado==='Publicada'?'hechas':'cola';
   if(f.producir==='Sí'&&(!f.estado||/Redactando/.test(f.estado)))return 'produccion';
-  if(f.producir==='Sí')return 'revision';
+  // Revisión = solo lo que Claude ya verificó (OK) y espera tu aprobación.
+  if(f.producir==='Sí'&&/Borrador/.test(f.estado)&&/^OK/i.test(f.verificacion||''))return 'revision';
+  if(f.producir==='Sí'&&/Borrador/.test(f.estado)&&!f.verificacion)return 'produccion';
+  if(f.producir==='Sí')return 'fuera';
   return 'bandeja';
 }
 function cargar(){google.script.run.withSuccessHandler(d=>{D=d;pintar()}).withFailureHandler(e=>toast('Error: '+e.message)).mesaDatos()}
@@ -225,7 +228,7 @@ function tarjeta(f,g){
   let img=f.foto?'<img loading="lazy" src="'+esc(f.foto)+'" onerror="this.remove()">':'';
   let acc='', listo=/Borrador/.test(f.estado);
   if(g==='bandeja')acc='<button class="si" onclick="accion(\\''+f.id+'\\',\\'producir\\')">Producir</button><button class="no" onclick="accion(\\''+f.id+'\\',\\'descartar\\')">Descartar</button>';
-  if(g==='produccion')acc='<div class="sub">⏳ '+esc(f.estado||'En cola del motor')+'</div>';
+  if(g==='produccion')acc='<div class="sub">⏳ '+esc(/Borrador/.test(f.estado)?'Redactada: Claude la está verificando':(f.estado||'En cola del motor'))+'</div>';
   if(g==='revision'){if(listo)img='<img class="pieza" loading="lazy" src="'+pieza(f)+'" onerror="this.remove()">';
     acc=(listo?'<button class="si" onclick="accion(\\''+f.id+'\\',\\'publicar\\')">Publicar</button>':'')+'<button class="no" onclick="accion(\\''+f.id+'\\',\\'rehacer\\')">Rehacer</button><button class="no" onclick="accion(\\''+f.id+'\\',\\'quitar\\')">Descartar</button>';}
   if(g==='cola'||g==='hechas'){img='<img class="pieza" loading="lazy" src="'+pieza(f)+'" onerror="this.remove()">';acc=(f.web&&f.web.indexOf('http')===0?'<a class="ver" target="_blank" href="'+esc(f.web)+'">Ver en la web</a>':'<div class="sub">⏳ Publicando en la web…</div>');}
