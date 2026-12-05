@@ -138,7 +138,7 @@ function npc_segmento( $seg, $cat ) {
 		}
 		echo '<section class="seg seg-juegos wrap"><div class="cabeza-sec linea"><div><p class="mono kicker">Explora</p><h2 class="disp sec-t">Por juego</h2></div></div><div class="juegos-grid">';
 		foreach ( $juegos as $j ) {
-			printf( '<a class="juego-chip" href="%s"><span class="disp">%s</span><span class="mono">%d notas</span></a>', esc_url( $j['enlace'] ), esc_html( $j['nombre'] ), (int) $j['n'] );
+			printf( '<a class="juego-chip" href="%s"><span class="disp">%s</span><span class="mono">%s</span></a>', esc_url( $j['enlace'] ), esc_html( $j['nombre'] ), esc_html( sprintf( _n( '%s nota', '%s notas', (int) $j['n'], 'npc' ), number_format_i18n( (int) $j['n'] ) ) ) );
 		}
 		echo '</div></section>';
 		return;
