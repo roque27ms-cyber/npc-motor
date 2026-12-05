@@ -14,7 +14,10 @@
 			<p><?php echo esc_html( npc_opcion( 'npc_pie_texto' ) ); ?></p>
 		</div>
 		<div class="boletin">
-			<?php if ( function_exists( 'mc4wp_show_form' ) ) : ?>
+			<?php
+			$mc = get_option( 'mc4wp', array() );
+			if ( function_exists( 'mc4wp_show_form' ) && ! empty( $mc['api_key'] ) ) :
+				?>
 				<h2>Recibe lo más importante de la semana</h2>
 				<?php mc4wp_show_form(); ?>
 			<?php else : ?>
