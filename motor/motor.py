@@ -289,6 +289,18 @@ def colaboradores(id_, nota):
     return todos[:3], fijos
 
 
+def rehacer_piezas(filas):
+    """Si el editor borra la Imagen de una fila ya programada, la pieza se vuelve a armar (p. ej. tras corregir el foco)."""
+    n = 0
+    for f in filas:
+        if f.get("ig_estado") == "Programada" and not f.get("imagen", "").strip() and f.get("web", "").startswith("http"):
+            img, error = pieza_instagram(f)
+            bandeja.actualizar(f["id"], {"Imagen": img or error})
+            print(f"{f['id']}: pieza de Instagram rehecha · {img or error}")
+            n += 1
+    return n
+
+
 def publicar_instagram(filas, ahora):
     """Sale a Instagram lo que tiene su hora cumplida. Una por corrida, para no publicar seguidas."""
     if not instagram.disponible():
@@ -514,8 +526,10 @@ def main():
     print("Instagram:", salud.get("instagram", "sin token"))
     # 1) lo aprobado en la Mesa sale a la web y entra a la cola de Instagram
     salud["publicadas_web"] = publicar_aprobadas(filas, ahora)
-    # 2) lo que ya tiene su hora sale a Instagram
+    # 2) lo que ya tiene su hora sale a Instagram (antes, se rehacen las piezas que el editor pidió rehacer)
     try:
+        if rehacer_piezas(filas):
+            filas = bandeja.leer()
         salud["publicadas_ig"] = publicar_instagram(bandeja.leer() if salud["publicadas_web"] else filas, ahora)
     except Exception as e:
         salud["errores"].append(f"instagram: {e}")

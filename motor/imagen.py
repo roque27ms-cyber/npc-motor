@@ -234,8 +234,8 @@ def _envolver(d, palabras, f, ancho_max):
     return lineas, esp
 
 
-def pieza_impacto(foto, naranja, blanco, etiqueta="NOTICIAS", desliza=False):
-    im = _cubrir(foto, (W, H))
+def pieza_impacto(foto, naranja, blanco, etiqueta="NOTICIAS", desliza=False, foco=0.5):
+    im = _cubrir(foto, (W, H), (foco, 0.35))
     _degradado(im, 0, 300, NAVY, 170, 0)          # arriba, para que se lea el logo
     _degradado(im, 360, 900, NAVY, 0, 238)        # abajo, para el titular (se lee aunque la foto sea clara)
     _degradado(im, 900, H, NAVY, 238, 250)
@@ -347,7 +347,7 @@ def pieza_con(plantilla, foto, nota):
     """Arma la pieza con la plantilla indicada. nota: titular_naranja, titular_blanco, titulo, etiqueta."""
     et = nota.get("etiqueta", "NOTICIAS")
     if plantilla == "impacto":
-        return _png(pieza_impacto(foto, nota["titular_naranja"], nota["titular_blanco"], et))
+        return _png(pieza_impacto(foto, nota["titular_naranja"], nota["titular_blanco"], et, foco=float(nota.get("foco_x", 0.5))))
     if plantilla == "post":
         return _png(pieza_post(foto, nota.get("titulo") or f"{nota['titular_naranja']} {nota['titular_blanco']}", et))
     return pieza(foto, nota["titular_naranja"], nota["titular_blanco"], etiqueta=et, seccion=et)
@@ -438,6 +438,8 @@ def pregunta_de(nota):
 def carrusel(foto, nota):
     """Devuelve las 3 láminas (PNG) del carrusel. Requiere nota['claves'] con al menos 3 puntos."""
     et = nota.get("etiqueta", "NOTICIAS")
-    portada = pieza_impacto(foto, nota["titular_naranja"], nota["titular_blanco"], et, desliza=True)
+    # foco_x (0 = izquierda, 1 = derecha): dónde está la persona en la foto horizontal, para que no quede fuera del recorte vertical
+    portada = pieza_impacto(foto, nota["titular_naranja"], nota["titular_blanco"], et, desliza=True,
+                            foco=float(nota.get("foco_x", 0.5)))
     _puntos(portada, 0)
     return [_png(portada), _png(lamina_claves(foto, nota["claves"], et)), _png(lamina_pregunta(foto, pregunta_de(nota)))]
