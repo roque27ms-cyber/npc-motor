@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'NPC_VERSION', '1.0.6' );
+define( 'NPC_VERSION', '1.0.7' );
 
 require_once get_template_directory() . '/inc/ayudas.php';
 require_once get_template_directory() . '/inc/personalizar.php';
@@ -142,3 +142,36 @@ add_action( 'elementor/theme/register_locations', function ( $manager ) {
 	$manager->register_location( 'header' );
 	$manager->register_location( 'footer' );
 } );
+
+/**
+ * Fuera de las páginas hechas con Elementor, no se cargan los estilos ni scripts
+ * de los constructores y complementos del tema anterior: la web pesa mucho menos.
+ */
+function npc_es_vista_propia() {
+	if ( is_admin() ) {
+		return false;
+	}
+	return ( is_front_page() || is_singular( 'post' ) || is_archive() || is_search() || is_404() || is_home() );
+}
+
+function npc_limpiar_recursos() {
+	if ( ! npc_es_vista_propia() ) {
+		return;
+	}
+	$patron = '#/wp-content/(plugins/(elementor|elementor-pro|header-footer-elementor|newzin_plugin|the-post-grid|youtube-feed-pro|feeds-for-youtube|redux-framework|contact-form-7|advanced-post-queries)/|themes/newzin|uploads/elementor/)#';
+	foreach ( array( wp_styles(), wp_scripts() ) as $cola ) {
+		foreach ( (array) $cola->queue as $h ) {
+			$src = $cola->registered[ $h ]->src ?? '';
+			if ( $src && preg_match( $patron, $src ) ) {
+				$cola->dequeue( $h );
+			}
+		}
+	}
+	wp_dequeue_style( 'dashicons' );
+	if ( is_user_logged_in() ) {
+		wp_enqueue_style( 'dashicons' );
+	}
+}
+add_action( 'wp_enqueue_scripts', 'npc_limpiar_recursos', PHP_INT_MAX );
+add_action( 'wp_print_styles', 'npc_limpiar_recursos', PHP_INT_MAX );
+add_action( 'wp_print_footer_scripts', 'npc_limpiar_recursos', 1 );
