@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'NPC_VERSION', '1.0.0' );
+define( 'NPC_VERSION', '1.0.1' );
 
 require_once get_template_directory() . '/inc/ayudas.php';
 require_once get_template_directory() . '/inc/personalizar.php';
@@ -118,3 +118,8 @@ add_filter( 'template_include', function ( $t ) {
 	}
 	return $t;
 }, 999 );
+
+// El tema trae su propia cabecera y pie: se apagan los de Elementor (UAE) del tema anterior.
+add_filter( 'hfe_header_enabled', '__return_false', 99 );
+add_filter( 'hfe_footer_enabled', '__return_false', 99 );
+add_filter( 'hfe_before_footer_enabled', '__return_false', 99 );
