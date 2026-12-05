@@ -7,11 +7,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'NPC_VERSION', '1.0.15' );
+define( 'NPC_VERSION', '1.1.0' );
 
 require_once get_template_directory() . '/inc/ayudas.php';
 require_once get_template_directory() . '/inc/personalizar.php';
-require_once get_template_directory() . '/inc/compat-newzin.php';
+require_once get_template_directory() . '/inc/secciones.php';
 
 add_action( 'after_setup_theme', function () {
 	load_theme_textdomain( 'npc', get_template_directory() . '/languages' );
