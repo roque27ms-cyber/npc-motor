@@ -8595,5 +8595,40 @@
    "https://vandal.elespanol.com/noticia/2026338015/ya-disponible-el-animal-crossing-espacial-gratuito-de-los-creadores-de-genshin-impact/",
    "https://tierragamer.com/noticias/videojuegos/petit-planet-ya-disponible-pc-ios-android/"
   ]
+ },
+ "d78b52d409": {
+  "puntaje": 8.4,
+  "titular": "Vice City Dreamin’ llegará en marzo de 2027 con música de GTA VI",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "GTA 6 tendrá un álbum recopilatorio con la música de una de sus emisoras de radio en marzo de 2027",
+    "link": "https://vandal.elespanol.com/noticia/2026338034/gta-6-tendra-un-album-recopilatorio-con-la-musica-de-una-de-sus-emisoras-de-radio-en-marzo-de-2027/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-04T15:42+00:00",
+    "resumen": "Rockstar anuncia 'Vice City Dreamin'', un álbum que reunirá todas las canciones de CircoLoco Records Radio, una de las emisoras de GTA 6, centrada en la música electrónica. Rockstar Games ha anunciado el lanzamiento de Vice City Dreamin' , un nuevo álbum recopilatorio que reunirá todas las canciones que suenan en CircoLoco Records Radio , una de las emisoras de radio de Grand Theft Auto VI . El disco estará disponible en marzo de 2027 a través de CircoLoco Records, el sello discográfico de la propia compañía. Como adelanto, ya está disponible 'Addicted' , de Larry Latenight, en las principales",
+    "imagen": "https://media.vandal.net/m/12-2026/4/20261241629099_1.jpg"
+   },
+   {
+    "fuente": "TierraGamer",
+    "titulo": "Vice City Dreamin’ llegará en marzo de 2027 con música de GTA VI",
+    "link": "https://tierragamer.com/noticias/videojuegos/vice-city-dreamin-album-circoloco-records-marzo-2027/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-05T02:00+00:00",
+    "resumen": "Vice City Dreamin’ llegará en marzo de 2027 con los temas de CircoLoco Records Radio de GTA VI y artistas como Skream y PAWSA. La entrada Vice City Dreamin’ llegará en marzo de 2027 con música de GTA VI la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.5,
+  "id": "d78b52d409",
+  "creada": "2026-12-05T02:30+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026338034/gta-6-tendra-un-album-recopilatorio-con-la-musica-de-una-de-sus-emisoras-de-radio-en-marzo-de-2027/",
+   "https://tierragamer.com/noticias/videojuegos/vice-city-dreamin-album-circoloco-records-marzo-2027/"
+  ]
  }
 }
