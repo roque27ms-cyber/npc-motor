@@ -3,7 +3,7 @@ Theme Name: NPC Latino
 Theme URI: https://npclatino.com
 Author: NPC Latino
 Description: Tema propio y liviano de NPC Latino: portada, notas, secciones y búsqueda con la identidad de la marca (#SoloParaGamers). Sin constructores visuales.
-Version: 1.0.5
+Version: 1.0.6
 Requires at least: 6.4
 Requires PHP: 8.0
 Text Domain: npc
@@ -24,7 +24,7 @@ Text Domain: npc
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--fondo);color:var(--noche);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.5}
+body{margin:0;overflow-x:clip;background:var(--fondo);color:var(--noche);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.5}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--noche);text-decoration:none}
 a:hover{color:var(--azul);text-decoration:underline}
@@ -160,8 +160,8 @@ a:hover{color:var(--azul);text-decoration:underline}
 .bajada{margin:16px 0 0;font-size:21px;line-height:1.5;color:var(--texto-2)}
 .firma-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:22px;padding:14px 0;border-top:1px solid var(--linea);border-bottom:1px solid var(--linea)}
 .autor-mini{display:flex;align-items:center;gap:12px}
-.avatar{width:44px;height:44px;border-radius:999px;background:var(--azul);color:var(--blanco);display:flex;align-items:center;justify-content:center;font-weight:700;overflow:hidden;flex:0 0 auto}
-.avatar img{width:100%;height:100%;object-fit:cover}
+.avatar{position:relative;width:44px;height:44px;border-radius:999px;background:var(--azul);color:var(--blanco);display:flex;align-items:center;justify-content:center;font-weight:700;overflow:hidden;flex:0 0 auto}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .autor-mini strong{display:block;font-size:15px}
 .compartir{display:flex;gap:8px}
 .compartir a,.compartir button{border:1px solid #B7BFCD;background:transparent;border-radius:10px;min-width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;gap:8px;color:var(--noche);font-weight:700;font-size:14px;cursor:pointer;padding:0 12px;font-family:inherit}

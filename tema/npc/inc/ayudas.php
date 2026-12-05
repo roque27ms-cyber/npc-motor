@@ -149,9 +149,9 @@ function npc_avatar_html( $autor ) {
 	$ini = esc_html( npc_iniciales( $autor['nombre'] ) );
 	if ( $autor['avatar'] ) {
 		return sprintf(
-			'<span class="avatar" aria-hidden="true"><img src="%s" alt="" width="64" height="64" loading="lazy" onerror="this.remove()">%s</span>',
-			esc_url( $autor['avatar'] ),
-			'<span class="sr">' . $ini . '</span>'
+			'<span class="avatar" aria-hidden="true">%s<img src="%s" alt="" width="64" height="64" loading="lazy" onerror="this.remove()"></span>',
+			$ini,
+			esc_url( $autor['avatar'] )
 		);
 	}
 	return '<span class="avatar" aria-hidden="true">' . $ini . '</span>';
