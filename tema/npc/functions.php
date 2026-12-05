@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'NPC_VERSION', '1.0.4' );
+define( 'NPC_VERSION', '1.0.5' );
 
 require_once get_template_directory() . '/inc/ayudas.php';
 require_once get_template_directory() . '/inc/personalizar.php';
@@ -107,16 +107,29 @@ add_filter( 'body_class', function ( $c ) {
 	return $c;
 } );
 
-// La portada usa siempre front-page.php, aunque la página de inicio esté hecha con Elementor.
+// Portada, notas, archivos, búsqueda y 404 usan siempre las plantillas de este tema,
+// aunque Elementor Pro (Theme Builder) tenga plantillas asignadas del tema anterior.
 add_filter( 'template_include', function ( $t ) {
+	$dir     = get_template_directory();
+	$plantilla = '';
 	if ( is_front_page() && ! is_home() ) {
-		$propia = get_template_directory() . '/front-page.php';
-		if ( file_exists( $propia ) ) {
-			return $propia;
-		}
+		$plantilla = 'front-page.php';
+	} elseif ( is_singular( 'post' ) ) {
+		$plantilla = 'single.php';
+	} elseif ( is_search() ) {
+		$plantilla = 'search.php';
+	} elseif ( is_404() ) {
+		$plantilla = '404.php';
+	} elseif ( is_category() || is_tag() || is_author() || is_date() ) {
+		$plantilla = 'archive.php';
+	} elseif ( is_home() ) {
+		$plantilla = 'index.php';
+	}
+	if ( $plantilla && file_exists( $dir . '/' . $plantilla ) ) {
+		return $dir . '/' . $plantilla;
 	}
 	return $t;
-}, 999 );
+}, 9999 );
 
 // El tema trae su propia cabecera y pie: se apagan los de Elementor (UAE) del tema anterior.
 add_filter( 'hfe_header_enabled', '__return_false', 99 );
