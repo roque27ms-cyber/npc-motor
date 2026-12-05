@@ -34,7 +34,7 @@ if ( count( $laterales->posts ) < 3 ) {
 	<section class="wrap destacadas" aria-label="Destacadas">
 		<div class="rejilla">
 			<article class="principal">
-				<?php echo npc_imagen( $principal, 'npc-grande', 'prioridad' ); // phpcs:ignore ?>
+				<?php echo npc_imagen( $principal, 'large', 'prioridad' ); // phpcs:ignore ?>
 				<div class="cuerpo-card">
 					<?php echo npc_chip( $principal ); // phpcs:ignore ?>
 					<h2 class="disp"><a href="<?php echo esc_url( get_permalink( $principal ) ); ?>"><?php echo esc_html( get_the_title( $principal ) ); ?></a></h2>

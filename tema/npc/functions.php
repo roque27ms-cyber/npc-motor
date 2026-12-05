@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'NPC_VERSION', '1.0.2' );
+define( 'NPC_VERSION', '1.0.3' );
 
 require_once get_template_directory() . '/inc/ayudas.php';
 require_once get_template_directory() . '/inc/personalizar.php';
@@ -28,8 +28,6 @@ add_action( 'after_setup_theme', function () {
 		'pie'          => 'Menú del pie',
 	) );
 
-	add_image_size( 'npc-tarjeta', 640, 360, true );
-	add_image_size( 'npc-grande', 1280, 720, true );
 } );
 
 add_action( 'wp_enqueue_scripts', function () {

@@ -56,7 +56,7 @@ while ( have_posts() ) :
 				$pie = wp_get_attachment_caption( $thumb_id );
 				?>
 				<figure class="destacada">
-					<?php the_post_thumbnail( 'npc-grande', array( 'class' => 'npc-prioridad', 'alt' => esc_attr( $titulo ) ) ); ?>
+					<?php the_post_thumbnail( 'large', array( 'class' => 'npc-prioridad', 'alt' => esc_attr( $titulo ) ) ); ?>
 					<?php if ( $pie ) : ?><figcaption><?php echo esc_html( $pie ); ?></figcaption><?php endif; ?>
 				</figure>
 			<?php endif; ?>

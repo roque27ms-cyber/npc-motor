@@ -48,14 +48,14 @@ function npc_categoria( $post = null ) {
 	if ( ! $cats ) {
 		return null;
 	}
-	// Preferir la categoría hija o la que no sea la genérica «Noticias».
-	usort( $cats, function ( $a, $b ) {
-		$pa = ( 'noticias' === $a->slug ) ? 1 : 0;
-		$pb = ( 'noticias' === $b->slug ) ? 1 : 0;
-		if ( $pa !== $pb ) {
-			return $pa - $pb;
-		}
-		return (int) $b->parent - (int) $a->parent;
+	// Orden de preferencia: lo propio de NPC primero; «Noticias» al final.
+	$orden = array( 'escena-latina', 'entrevista', 'opinion-gamer', 'guias', 'esports', 'eventos', 'videojuegos', 'streamers' );
+	usort( $cats, function ( $a, $b ) use ( $orden ) {
+		$pa = array_search( $a->slug, $orden, true );
+		$pb = array_search( $b->slug, $orden, true );
+		$pa = ( false === $pa ) ? ( 'noticias' === $a->slug ? 99 : 50 ) : $pa;
+		$pb = ( false === $pb ) ? ( 'noticias' === $b->slug ? 99 : 50 ) : $pb;
+		return $pa - $pb;
 	} );
 	return $cats[0];
 }
@@ -77,7 +77,7 @@ function npc_contexto( $post = null ) {
 }
 
 /** Imagen destacada o un recuadro vacío del mismo tamaño. */
-function npc_imagen( $post = null, $size = 'npc-tarjeta', $clase = '', $enlace = true ) {
+function npc_imagen( $post = null, $size = 'medium_large', $clase = '', $enlace = true ) {
 	$post  = get_post( $post );
 	$html  = '';
 	$clase = trim( 'foto ' . $clase );
