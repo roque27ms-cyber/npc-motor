@@ -100,37 +100,31 @@ function npc_seccion_args( $args ) {
 	return $args;
 }
 
-/** Juegos (etiquetas) más usados dentro de una categoría, a partir de sus notas recientes. */
-function npc_juegos_de_categoria( $cat_id, $n = 10 ) {
-	$clave = 'npc_juegos2_cat_' . $cat_id;
+/** Juegos de la lista de Personalizar que tienen notas dentro de una categoría (con su cuenta). */
+function npc_juegos_de_categoria( $cat_id, $n = 12 ) {
+	$clave = 'npc_juegos3_cat_' . $cat_id . '_' . md5( npc_opcion( 'npc_juegos' ) );
 	$v     = get_transient( $clave );
 	if ( false !== $v ) {
 		return $v;
 	}
-	$ids    = get_posts( array( 'cat' => $cat_id, 'numberposts' => 150, 'fields' => 'ids', 'no_found_rows' => true ) );
-	$cuenta = array();
-	foreach ( $ids as $id ) {
-		foreach ( (array) get_the_tags( $id ) as $t ) {
-			if ( $t && ! is_wp_error( $t ) ) {
-				$cuenta[ $t->term_id ] = ( $cuenta[ $t->term_id ] ?? 0 ) + 1;
-			}
-		}
-	}
-	arsort( $cuenta );
 	$v = array();
-	foreach ( array_slice( array_keys( $cuenta ), 0, $n + 8 ) as $tid ) {
-		if ( count( $v ) >= $n ) {
-			break;
+	foreach ( array_filter( array_map( 'trim', explode( ',', npc_opcion( 'npc_juegos' ) ) ) ) as $nombre ) {
+		$t = get_term_by( 'name', $nombre, 'post_tag' );
+		if ( ! $t ) {
+			$t = get_term_by( 'slug', sanitize_title( $nombre ), 'post_tag' );
 		}
-		$t = get_term( $tid, 'post_tag' );
-		$genericas = array( 'esports', 'e-sports', 'videojuegos', 'videojuego', 'gamers', 'gamer', 'gaming', 'eventos', 'evento', 'noticias', 'juegos', 'torneos', 'torneo', 'guias', 'guia', 'entrevista', 'entrevistas' );
-		if ( $t && ! is_wp_error( $t ) && in_array( sanitize_title( remove_accents( $t->name ) ), $genericas, true ) ) {
+		if ( ! $t || is_wp_error( $t ) ) {
 			continue;
 		}
-		if ( $t && ! is_wp_error( $t ) && $cuenta[ $tid ] >= 2 ) {
-			$v[] = array( 'nombre' => $t->name, 'enlace' => get_tag_link( $t ), 'n' => $cuenta[ $tid ] );
+		$q = new WP_Query( array( 'cat' => $cat_id, 'tag_id' => $t->term_id, 'posts_per_page' => 1, 'fields' => 'ids' ) );
+		if ( $q->found_posts > 0 ) {
+			$v[] = array( 'nombre' => $nombre, 'enlace' => get_tag_link( $t ), 'n' => (int) $q->found_posts );
 		}
 	}
+	usort( $v, function ( $a, $b ) {
+		return $b['n'] - $a['n'];
+	} );
+	$v = array_slice( $v, 0, $n );
 	set_transient( $clave, $v, 6 * HOUR_IN_SECONDS );
 	return $v;
 }

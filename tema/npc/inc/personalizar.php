@@ -11,7 +11,7 @@ function npc_opciones_por_defecto() {
 	return array(
 		'npc_logo_url'      => 'https://npclatino.com/wp-content/uploads/2024/02/Asset-2.png',
 		'npc_lema_h1'       => 'Noticias de videojuegos y esports en Latinoamérica',
-		'npc_juegos'        => 'Street Fighter 6, Tekken 8, Smash Bros., League of Legends, Valorant, Free Fire, CoD Mobile, Fortnite',
+		'npc_juegos'        => 'Street Fighter 6, Tekken 8, Smash Bros., League of Legends, Valorant, Free Fire, CoD Mobile, Fortnite, Pokémon GO, GTA 6, Counter-Strike 2, Minecraft, Roblox, EA Sports FC',
 		'npc_instagram'     => 'https://www.instagram.com/npclatino/',
 		'npc_yt_fuente'     => 'UCVvGRyxEO5E86rmUKCzcm5g',
 		'npc_yt_canal'      => 'https://www.youtube.com/channel/UCVvGRyxEO5E86rmUKCzcm5g',
