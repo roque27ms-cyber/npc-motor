@@ -366,7 +366,7 @@ add_shortcode( 'npc_equipo', function () {
 			$p['avatar'] = $p['avatar']['url'] ?? '';
 		}
 		$h .= '<a class="persona" href="' . esc_url( $p['enlace'] ) . '">' . npc_avatar_html( $p ) . '<strong>' . esc_html( $p['nombre'] ) . '</strong>';
-		$h .= $p['bio'] ? '<span>' . esc_html( wp_trim_words( $p['bio'], 24 ) ) . '</span>' : '<span>Ver sus notas →</span>';
+		$h .= ( $p['bio'] && false === stripos( $p['bio'], 'lorem ipsum' ) ) ? '<span>' . esc_html( wp_trim_words( $p['bio'], 24 ) ) . '</span>' : '<span>Ver sus notas →</span>';
 		$h .= '</a>';
 	}
 	return $h . '</div>';

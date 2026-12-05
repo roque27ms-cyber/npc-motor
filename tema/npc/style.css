@@ -3,7 +3,7 @@ Theme Name: NPC Latino
 Theme URI: https://npclatino.com
 Author: NPC Latino
 Description: Tema propio y liviano de NPC Latino: portada, notas, secciones y búsqueda con la identidad de la marca (#SoloParaGamers). Sin constructores visuales.
-Version: 1.0.10
+Version: 1.0.11
 Requires at least: 6.4
 Requires PHP: 8.0
 Text Domain: npc
@@ -260,3 +260,6 @@ a:hover{color:var(--azul);text-decoration:underline}
 .contenido .wpcf7 input:not([type=submit]),.contenido .wpcf7 textarea{width:100%;min-height:46px;border-radius:10px;border:1.5px solid var(--linea);padding:10px 14px;font:inherit;background:var(--blanco)}
 .contenido .wpcf7 input[type=submit]{min-height:46px;border-radius:10px;border:none;background:var(--naranja);color:var(--noche);font-weight:700;padding:0 22px;cursor:pointer;font:inherit;font-weight:700}
 .contenido .caja-dato{background:var(--blanco);border:2px solid var(--noche);border-radius:16px;padding:20px 24px;margin:24px 0}
+.contenido .persona,.contenido .persona *{text-decoration:none;color:var(--noche)}
+.contenido .persona span:last-child{color:var(--texto-2)}
+.contenido .bajada{font-size:21px;color:var(--texto-2)}
