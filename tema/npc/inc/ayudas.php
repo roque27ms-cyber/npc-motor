@@ -292,7 +292,7 @@ function npc_para_jugar( $n = 4, $excluir = array(), $etiqueta_titulo = 'h2', $i
 		'posts_per_page'      => $n,
 		'no_found_rows'       => true,
 		'ignore_sticky_posts' => true,
-		'post__not_in'        => $excluir,
+		'post__not_in'        => is_singular() ? array( get_the_ID() ) : array(),
 		'meta_key'            => 'npc_fecha_evento',
 		'orderby'             => 'meta_value',
 		'order'               => 'ASC',
