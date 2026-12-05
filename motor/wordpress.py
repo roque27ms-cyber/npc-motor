@@ -188,11 +188,12 @@ def crear_entrada(nota, media_id=None, foto_src=None):
         autor, termino = AUTOR_ID, AUTOR_TERMINO
     for slug in nota.get("categorias_extra") or []:  # p. ej. ["entrevista", "escena-latina"]
         try:
-            c = _web.get(f"{SITIO}/wp-json/wp/v2/categories", params={"slug": slug, "_fields": "id"}, timeout=30).json()
+            c = _web.get(f"{SITIO}/wp-json/wp/v2/categories", params={"slug": slug, "_fields": "id"},
+                         headers=_auth(), timeout=30).json()
             if c and c[0]["id"] not in cats:
                 cats.append(c[0]["id"])
         except Exception as e:
-            print(f"categoría {slug}: {e}")
+            print(f"categoría {slug}: no pude agregarla ({e})")
     fuentes = "".join(f'<li><a href="{f["link"]}" rel="noopener" target="_blank">{f["fuente"]}</a></li>'
                       for f in nota.get("fuentes", []))
     interno = ""
