@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'NPC_VERSION', '1.0.9' );
+define( 'NPC_VERSION', '1.0.10' );
 
 require_once get_template_directory() . '/inc/ayudas.php';
 require_once get_template_directory() . '/inc/personalizar.php';
@@ -124,6 +124,8 @@ add_filter( 'template_include', function ( $t ) {
 		$plantilla = 'archive.php';
 	} elseif ( is_home() ) {
 		$plantilla = 'index.php';
+	} elseif ( is_page() && 'builder' !== get_post_meta( get_queried_object_id(), '_elementor_edit_mode', true ) ) {
+		$plantilla = 'page.php';
 	}
 	if ( $plantilla && file_exists( $dir . '/' . $plantilla ) ) {
 		return $dir . '/' . $plantilla;
