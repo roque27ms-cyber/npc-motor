@@ -125,13 +125,12 @@ def ficha(wiki, titulo):
         print(f"Liquipedia: sin ficha de {wiki}/{titulo}: {e}")
         return ""
     i = txt.find("{{Infobox")
-    info = txt[i:i + 2500] if i >= 0 else ""
-    fin = info.find("\n}}")
-    info = info[:fin] if fin > 0 else info
+    fin = txt.find("\n}}", i) if i >= 0 else -1
+    info = txt[i:fin] if fin > 0 else (txt[i:i + 2500] if i >= 0 else "")
+    resto = txt[fin + 3:] if fin > 0 else txt
     quitar = re.compile(r"\|(image|caption|youtube|twitter|facebook|twitch\d?|instagram|startgg|bilibili|tlprofile|"
                         r"reddit|playlist|website|tlstream|stream|metafy|gplus)=")
     info = "\n".join(l for l in info.splitlines() if not quitar.match(l))
-    resto = txt[i + len(info):] if i >= 0 else txt
     parrafo = next((l for l in resto.splitlines() if l.strip() and not l.startswith(("{", "|", "=", "}", "<"))), "")
     limpio = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", info + "\n" + parrafo)
     limpio = re.sub(r"<ref[^>]*>.*?</ref>|<ref[^/]*/>", "", limpio).replace("'''", "").replace("''", "")
