@@ -33,7 +33,7 @@ add_action( 'init', function () {
 		'rewrite'       => array( 'slug' => 'agenda', 'with_front' => false ),
 		'menu_icon'     => 'dashicons-calendar-alt',
 		'menu_position' => 6,
-		'supports'      => array( 'title', 'excerpt', 'thumbnail' ),
+		'supports'      => array( 'title', 'excerpt', 'thumbnail', 'custom-fields' ),
 		'show_in_rest'  => true,
 		'rest_base'     => 'eventos',
 	) );
