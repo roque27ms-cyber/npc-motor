@@ -1,1 +1,1 @@
-notas_plan.py
+leer_notas.py
