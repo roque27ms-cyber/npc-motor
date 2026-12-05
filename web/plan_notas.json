@@ -1,12 +1,12 @@
 {
- "modo": "prueba",
+ "modo": "aplicar",
  "notas": [
   {
    "id": 22473,
    "slug": "mapa-de-gta-6",
    "accion": "Unir",
    "grupo": "GTA 6",
-   "destino": "prefijo:por-fin-se-confirma-la-fecha-del-lanzami"
+   "destino": "base"
   },
   {
    "id": 11019,
@@ -112,7 +112,7 @@
    "slug": "el-joker-de-florida-y-gta-6-de-amenazas-a-propuestas-de-colaboracion",
    "accion": "Unir",
    "grupo": "GTA 6",
-   "destino": "prefijo:por-fin-se-confirma-la-fecha-del-lanzami"
+   "destino": "base"
   },
   {
    "id": 4033,
@@ -312,7 +312,7 @@
    "slug": "gta-vi-fecha-de-lanzamiento-oficial",
    "accion": "Unir",
    "grupo": "GTA 6",
-   "destino": "prefijo:por-fin-se-confirma-la-fecha-del-lanzami"
+   "destino": "base"
   },
   {
    "id": 4909,
@@ -426,7 +426,7 @@
    "slug": "gta-6-destapa-su-soundtrack-precios-y-fecha-de-estreno",
    "accion": "Unir",
    "grupo": "GTA 6",
-   "destino": "prefijo:por-fin-se-confirma-la-fecha-del-lanzami"
+   "base": true
   },
   {
    "id": 5798,
@@ -493,7 +493,7 @@
    "slug": "gta-6-desata-la-locura-pero-tambien-hay-dudas",
    "accion": "Unir",
    "grupo": "GTA 6",
-   "destino": "prefijo:por-fin-se-confirma-la-fecha-del-lanzami"
+   "destino": "base"
   },
   {
    "id": 6233,
@@ -555,7 +555,7 @@
    "slug": "gta-vi-y-switch-2-impulsan-crecimiento-de-los-videojuegos",
    "accion": "Unir",
    "grupo": "GTA 6",
-   "destino": "prefijo:por-fin-se-confirma-la-fecha-del-lanzami"
+   "destino": "base"
   },
   {
    "id": 8563,
@@ -615,7 +615,7 @@
    "slug": "rockstar-games-lanza-segundo-trailer-de-grand-theft-auto-vi",
    "accion": "Unir",
    "grupo": "GTA 6",
-   "destino": "prefijo:por-fin-se-confirma-la-fecha-del-lanzami"
+   "destino": "base"
   },
   {
    "id": 21877,
@@ -1158,7 +1158,7 @@
    "slug": "rockstar-suelta-las-fechas-de-gta-6",
    "accion": "Unir",
    "grupo": "GTA 6",
-   "destino": "prefijo:por-fin-se-confirma-la-fecha-del-lanzami"
+   "destino": "base"
   },
   {
    "id": 2758,
@@ -1751,7 +1751,7 @@
    "slug": "usp-se-filtra-horas-antes-d-trailer-de-gta-6",
    "accion": "Unir",
    "grupo": "GTA 6",
-   "destino": "prefijo:por-fin-se-confirma-la-fecha-del-lanzami"
+   "destino": "base"
   },
   {
    "id": 8498,
