@@ -75,3 +75,7 @@ Si la nota no trae `claves`, el motor no hace carrusel y usa una plantilla de un
 - Son las únicas que firma Roque Martinez; todas las demás salen como «NPC».
 - En la nota se marca `"tipo": "opinion"` (también vale "editorial"). El motor la pone en la categoría Opinión Gamer y con Roque como autor.
 - Se escriben en primera persona, con la postura de Roque, a partir de lo que él diga; Claude no inventa opiniones por él. Pasan por su aprobación como cualquier nota.
+
+## Fecha de evento (caja «Para jugar» de la web)
+- Si la nota anuncia algo con fecha concreta y futura para el jugador (lanzamiento, evento en vivo, torneo, actualización, temporada), se llena `"fecha_evento": "AAAA-MM-DD"` con la fecha del evento, no la de publicación.
+- Si no hay fecha concreta o ya pasó, va vacío. La web solo muestra en la agenda los eventos de hoy en adelante.

@@ -50,7 +50,8 @@ Responde SOLO con un objeto JSON válido, sin texto antes ni después:
  "etiqueta": "NOTICIAS o ESPORTS, según la regla de categoría de la guía",
  "caption": "texto para Instagram de 600 a 1100 caracteres en párrafos cortos separados por línea en blanco: gancho de 1 línea; qué pasó (2-3 frases con nombres, fechas y cifras de las fuentes); contexto y por qué importa al jugador latino (2-3 frases); un detalle concreto más; pregunta a la comunidad; y «Lee la nota completa en npclatino.com (link en la bio)»",
  "hashtags": ["#NPCLatino", "#SoloParaGamers", "... 5 en total como máximo (límite de Instagram)"],
- "es_esports": true solo si la etiqueta es ESPORTS}"""
+ "es_esports": true solo si la etiqueta es ESPORTS,
+ "fecha_evento": "AAAA-MM-DD solo si la nota anuncia algo con fecha concreta y futura para el jugador (lanzamiento, evento en vivo, torneo, actualización, temporada); si no, cadena vacía"}"""
 
 GUIA = open(os.path.join(os.path.dirname(__file__), "..", "guia_voz.md"), encoding="utf-8").read()
 SISTEMA = SISTEMA + "\n\nGUÍA DE VOZ:\n" + GUIA

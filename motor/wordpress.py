@@ -200,6 +200,8 @@ def crear_entrada(nota, media_id=None, foto_src=None):
              "meta": {"_yoast_wpseo_focuskw": nota.get("frase_clave", ""),
                       "_yoast_wpseo_title": nota.get("titulo_seo", ""),
                       "_yoast_wpseo_metadesc": nota.get("meta_descripcion", "")}}
+    if re.match(r"^\d{4}-\d{2}-\d{2}$", str(nota.get("fecha_evento") or "")):
+        datos["meta"]["npc_fecha_evento"] = nota["fecha_evento"]
     if media_id:
         datos["featured_media"] = media_id
     r = _web.post(f"{SITIO}/wp-json/wp/v2/posts", json=datos, headers=_auth(), timeout=60)
