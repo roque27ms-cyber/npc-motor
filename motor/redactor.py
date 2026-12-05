@@ -247,6 +247,62 @@ def revisar_enlaces(html, fuentes, internas):
     return f
 
 
+# ======================= Verificación de hechos (anti-alucinaciones) =======================
+COMUNES = set("""npc latino npclatino república dominicana rd latinoamérica latam lectura fuentes oficiales te puede interesar
+enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre lunes martes miércoles jueves
+viernes sábado domingo pc playstation xbox nintendo switch steam ps5 ps4 series méxico colombia argentina chile perú
+estados unidos españa japón youtube twitch instagram tiktok x discord""".split())
+
+
+def nombres_sin_fuente(html, mat):
+    """Nombres propios del texto (palabras con mayúscula que no abren frase) que no aparecen en el material."""
+    texto = re.sub(r"<[^>]+>", " ", html)
+    base = _plano(mat)
+    sueltos = set()
+    for frase in re.split(r"(?<=[.!?:¿¡«])\s+|\n", texto):
+        palabras = re.findall(r"[A-ZÁÉÍÓÚÑ][\w'’\-]+", frase)
+        for w in palabras[1:] if frase.strip()[:1].isupper() else palabras:
+            pw = _plano(w)
+            if len(pw) > 2 and pw not in COMUNES and pw not in base:
+                sueltos.add(w)
+    return sorted(sueltos)
+
+
+VERIFICADOR = """Eres el verificador de hechos de NPC Latino. Recibes el MATERIAL (las fuentes) y una NOTA escrita a partir de él.
+Revisa cada afirmación de hecho de la nota: nombres, cargos, fechas, cifras, resultados, quién dijo qué y relaciones causa-efecto.
+Una afirmación está respaldada si el material la dice o la implica claramente. La opinión marcada como de NPC («En nuestra opinión»)
+y el contexto general muy conocido (qué es un juego o una saga) no cuentan como dudas.
+Responde SOLO JSON: {"dudas": [{"frase": "fragmento exacto de la nota", "motivo": "qué no está en el material o qué lo contradice"}]}
+Lista vacía si todo está respaldado. No inventes dudas para parecer riguroso."""
+
+
+def verificar(nota, mat):
+    """Segunda IA que compara la nota con el material. Devuelve la lista de dudas (vacía = todo respaldado)."""
+    texto = re.sub(r"<[^>]+>", " ", nota.get("titulo", "") + "\n" + nota.get("cuerpo_html", "") + "\n" + nota.get("caption", ""))
+    msg = f"MATERIAL:\n{mat[:24000]}\n\nNOTA:\n{texto}"
+    def ok(j):
+        return None if isinstance(j, dict) and isinstance(j.get("dudas"), list) else "falta la lista dudas"
+    try:
+        j, _ = ia.chat_json(VERIFICADOR, msg, ok, max_tokens=2000, temperatura=0.1)
+    except Exception as e:
+        return [{"frase": "", "motivo": f"no se pudo verificar ({e.__class__.__name__})"}]
+    if not j:
+        return [{"frase": "", "motivo": "no se pudo verificar (sin respuesta de la IA)"}]
+    return [d for d in j["dudas"] if isinstance(d, dict)][:8]
+
+
+def resumen_verificacion(nota):
+    """Texto para la columna Verificación. Nunca empieza con «OK»: la aprobación final la da Claude/el editor."""
+    dudas = nota.get("dudas") or []
+    sueltos = nota.get("nombres_sin_fuente") or []
+    if not dudas and not sueltos:
+        return "Chequeo automático limpio: todo respaldado por las fuentes (falta revisión del editor)"
+    partes = [f"«{d.get('frase','')[:80]}» → {d.get('motivo','')[:120]}" for d in dudas]
+    if sueltos:
+        partes.append("nombres que no están en las fuentes: " + ", ".join(sueltos[:8]))
+    return "DUDAS del chequeo automático: " + " | ".join(partes)
+
+
 MIN_TEXTO = 700  # caracteres de texto real de las fuentes; con menos, la IA rellenaría inventando
 
 
@@ -293,6 +349,8 @@ def redactar(candidata):
                f"y enlazan):\n{lista_of}\n\nNOTAS DE NPC LATINO (para enlaces internos):\n{lista_int}")
     nota, modelo = ia.chat_json(SISTEMA, mensaje, validar)
     if nota:
+        nota["nombres_sin_fuente"] = nombres_sin_fuente(nota["titulo"] + ". " + nota["cuerpo_html"], mat + " " + candidata["titular"])
+        nota["dudas"] = verificar(nota, mat)
         con_seo, avisos = pase_seo(nota, oficiales, internas, mat)
         if con_seo:
             con_seo["copia_pct"] = round(100 * copia(con_seo["cuerpo_html"], mat), 1)

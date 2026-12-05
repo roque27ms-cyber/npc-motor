@@ -409,6 +409,8 @@ def producir(c):
         if agenda:
             print(f"{c['id']}: agenda gamer ← {', '.join(agenda)}")
         campos["Estado"] = "Borrador listo: revisar y publicar" if wordpress.ESTADO == "draft" else "Publicada"
+        if "dudas" in nota or "nombres_sin_fuente" in nota:  # notas de la IA: resultado del chequeo de hechos
+            campos["Verificación"] = redactor.resumen_verificacion(nota)
         if nota.get("avisos_yoast"):
             campos["Estado"] += " · Yoast (legibilidad): " + "; ".join(nota["avisos_yoast"])
     except Exception as e:
