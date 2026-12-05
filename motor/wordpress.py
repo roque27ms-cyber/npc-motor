@@ -9,7 +9,7 @@ SITIO = os.environ.get("NPC_WP_URL", "https://npclatino.com").rstrip("/")
 USUARIO = os.environ.get("NPC_WP_USUARIO", "").strip()
 CLAVE = os.environ.get("NPC_WP_CLAVE", "").strip()
 ESTADO = os.environ.get("NPC_WP_ESTADO", "draft")  # draft = borrador para que lo revises; publish = directo
-CATEGORIAS = {"noticias": 181, "esports": 149}
+CATEGORIAS = {"noticias": 181, "esports": 149, "opinion": 355}
 UA = {"User-Agent": "NPC Latino motor"}
 
 
@@ -164,15 +164,27 @@ def _insertar_recursos(html, foto_src=None, alt="", videos=()):
     return html
 
 
-# Autor de todas las notas del motor: usuario «NPC» (id 4) y su perfil en PublishPress Authors (término 662).
+# Autor: las noticias salen firmadas por «NPC» (usuario 4, término PublishPress 662);
+# las de opinión/editorial (nota["tipo"] == "opinion"), por Roque Martinez (usuario 1, término 657).
 AUTOR_ID = 4
 AUTOR_TERMINO = 662
+AUTOR_OPINION_ID = 1
+AUTOR_OPINION_TERMINO = 657
+
+
+def es_opinion(nota):
+    return str(nota.get("tipo", "")).lower() in ("opinion", "opinión", "editorial")
 
 
 def crear_entrada(nota, media_id=None, foto_src=None):
     """Borrador en WordPress. media_id = foto original de la noticia (destacada, nunca la pieza de Instagram);
     foto_src = su URL para ponerla también dentro del artículo. Solo se citan las fuentes oficiales."""
-    cats = [CATEGORIAS["noticias"]] + ([CATEGORIAS["esports"]] if nota.get("es_esports") else [])
+    if es_opinion(nota):
+        cats = [CATEGORIAS["opinion"]]
+        autor, termino = AUTOR_OPINION_ID, AUTOR_OPINION_TERMINO
+    else:
+        cats = [CATEGORIAS["noticias"]] + ([CATEGORIAS["esports"]] if nota.get("es_esports") else [])
+        autor, termino = AUTOR_ID, AUTOR_TERMINO
     fuentes = "".join(f'<li><a href="{f["link"]}" rel="noopener" target="_blank">{f["fuente"]}</a></li>'
                       for f in nota.get("fuentes", []))
     interno = ""
@@ -184,7 +196,7 @@ def crear_entrada(nota, media_id=None, foto_src=None):
     cuerpo = cuerpo + interno + (f"<h2>Fuentes oficiales</h2><ul>{fuentes}</ul>" if fuentes else "")
     datos = {"title": nota["titulo"], "slug": nota.get("slug") or None, "content": cuerpo,
              "excerpt": nota["extracto"], "status": ESTADO, "categories": cats,
-             "author": AUTOR_ID, "ppma_author": [AUTOR_TERMINO],
+             "author": autor, "ppma_author": [termino],
              "meta": {"_yoast_wpseo_focuskw": nota.get("frase_clave", ""),
                       "_yoast_wpseo_title": nota.get("titulo_seo", ""),
                       "_yoast_wpseo_metadesc": nota.get("meta_descripcion", "")}}

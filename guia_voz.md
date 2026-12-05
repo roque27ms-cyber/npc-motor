@@ -70,3 +70,8 @@ Cada nota lleva, además del texto de Instagram:
 - `claves`: 3 frases cortas (máx. ~110 caracteres cada una) con lo esencial de la noticia, en orden de importancia. Solo datos confirmados en las fuentes, sin relleno ni opinión. Se usan en la lámina «Lo que tienes que saber» del carrusel.
 - `pregunta`: una pregunta abierta para la comunidad (la misma idea con la que cierra el texto de Instagram). Va en la última lámina.
 Si la nota no trae `claves`, el motor no hace carrusel y usa una plantilla de una sola imagen.
+
+## Notas de opinión (editorial)
+- Son las únicas que firma Roque Martinez; todas las demás salen como «NPC».
+- En la nota se marca `"tipo": "opinion"` (también vale "editorial"). El motor la pone en la categoría Opinión Gamer y con Roque como autor.
+- Se escriben en primera persona, con la postura de Roque, a partir de lo que él diga; Claude no inventa opiniones por él. Pasan por su aprobación como cualquier nota.
