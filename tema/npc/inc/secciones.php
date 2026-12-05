@@ -102,7 +102,7 @@ function npc_seccion_args( $args ) {
 
 /** Juegos (etiquetas) más usados dentro de una categoría, a partir de sus notas recientes. */
 function npc_juegos_de_categoria( $cat_id, $n = 10 ) {
-	$clave = 'npc_juegos_cat_' . $cat_id;
+	$clave = 'npc_juegos2_cat_' . $cat_id;
 	$v     = get_transient( $clave );
 	if ( false !== $v ) {
 		return $v;
@@ -118,8 +118,15 @@ function npc_juegos_de_categoria( $cat_id, $n = 10 ) {
 	}
 	arsort( $cuenta );
 	$v = array();
-	foreach ( array_slice( array_keys( $cuenta ), 0, $n ) as $tid ) {
+	foreach ( array_slice( array_keys( $cuenta ), 0, $n + 8 ) as $tid ) {
+		if ( count( $v ) >= $n ) {
+			break;
+		}
 		$t = get_term( $tid, 'post_tag' );
+		$genericas = array( 'esports', 'e-sports', 'videojuegos', 'videojuego', 'gamers', 'gamer', 'gaming', 'eventos', 'evento', 'noticias', 'juegos', 'torneos', 'torneo', 'guias', 'guia', 'entrevista', 'entrevistas' );
+		if ( $t && ! is_wp_error( $t ) && in_array( sanitize_title( remove_accents( $t->name ) ), $genericas, true ) ) {
+			continue;
+		}
 		if ( $t && ! is_wp_error( $t ) && $cuenta[ $tid ] >= 2 ) {
 			$v[] = array( 'nombre' => $t->name, 'enlace' => get_tag_link( $t ), 'n' => $cuenta[ $tid ] );
 		}
@@ -195,3 +202,11 @@ function npc_ruta_archivo() {
 	}
 	return $h . '</nav>';
 }
+
+// Título del navegador en secciones y juegos cuando Yoast no trae plantilla.
+add_filter( 'wpseo_title', function ( $t ) {
+	if ( ( is_category() || is_tag() ) && ( '' === trim( $t ) || 0 === strpos( trim( $t ), '-' ) ) ) {
+		return single_term_title( '', false ) . ' - NPC Latino';
+	}
+	return $t;
+}, 20 );
