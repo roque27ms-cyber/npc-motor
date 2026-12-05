@@ -1,1 +1,1 @@
-casinos.py
+prueba_liquipedia.py
