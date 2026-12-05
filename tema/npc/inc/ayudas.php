@@ -292,6 +292,7 @@ function npc_para_jugar( $n = 4, $excluir = array() ) {
 	if ( ! $q->have_posts() ) {
 		return;
 	}
+	npc_marcar( wp_list_pluck( $q->posts, 'ID' ) );
 	echo '<ul>';
 	foreach ( $q->posts as $p ) {
 		$ts = get_post_timestamp( $p );

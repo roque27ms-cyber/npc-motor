@@ -56,6 +56,78 @@ if ( count( $laterales->posts ) < 3 ) {
 	</section>
 	<?php endif; ?>
 
+	<?php $ult = npc_notas( array( 'posts_per_page' => 8 ) ); ?>
+	<section class="wrap" aria-labelledby="t-noticias" style="padding-bottom:56px">
+		<p class="mono kicker" style="color:var(--naranja-texto)">Lo de hoy</p>
+		<div class="cabeza-sec linea">
+			<h2 id="t-noticias" class="disp sec-t">Últimas noticias</h2>
+			<a class="ver" href="<?php echo esc_url( npc_cat_enlace( 'noticias' ) ); ?>">Ver todas →</a>
+		</div>
+		<div class="lista-noticias">
+			<?php foreach ( $ult->posts as $p ) { npc_fila( $p ); } ?>
+		</div>
+		<p style="margin:28px 0 0"><a class="btn-ig" href="<?php echo esc_url( npc_cat_enlace( 'noticias' ) ); ?>">Ver todas las noticias</a></p>
+	</section>
+
+	<?php $escena = npc_notas( array( 'posts_per_page' => 4, 'cat' => npc_cat_id( 'escena-latina' ) ) ); ?>
+	<?php if ( $escena->have_posts() ) : ?>
+	<section class="escena" aria-labelledby="t-escena">
+		<div class="wrap">
+			<div class="cabeza-sec">
+				<div>
+					<p class="mono kicker">RD y Latinoamérica</p>
+					<h2 id="t-escena" class="disp sec-t">Escena latina</h2>
+				</div>
+				<a class="ver" href="<?php echo esc_url( npc_cat_enlace( 'escena-latina' ) ); ?>">Todo de la escena →</a>
+			</div>
+			<div class="cuatro">
+				<?php foreach ( $escena->posts as $p ) { npc_tarjeta( $p ); } ?>
+			</div>
+		</div>
+	</section>
+	<?php endif; ?>
+
+	<section class="wrap dos-col">
+		<div class="rejilla">
+			<?php $esp = npc_notas( array( 'posts_per_page' => 4, 'cat' => npc_cat_id( 'esports' ) ) ); ?>
+			<div>
+				<div class="cabeza-sec linea">
+					<h2 class="disp sec-t">Esports</h2>
+					<a class="ver" href="<?php echo esc_url( npc_cat_enlace( 'esports' ) ); ?>">Ver todo →</a>
+				</div>
+				<ol class="ranking">
+					<?php foreach ( $esp->posts as $i => $p ) : ?>
+					<li><span class="disp" aria-hidden="true"><?php echo esc_html( sprintf( '%02d', $i + 1 ) ); ?></span><div><h3><a href="<?php echo esc_url( get_permalink( $p ) ); ?>"><?php echo esc_html( get_the_title( $p ) ); ?></a></h3><span class="meta"><?php echo esc_html( npc_contexto( $p ) ); ?></span></div></li>
+					<?php endforeach; ?>
+				</ol>
+			</div>
+			<aside class="util" aria-labelledby="t-util">
+				<p class="mono kicker">Fechas, horarios y qué cambia</p>
+				<h2 id="t-util" class="disp sec-t" style="margin-bottom:18px">Para jugar</h2>
+				<?php npc_para_jugar( 4, $GLOBALS['npc_mostradas'] ); ?>
+				<a class="ver" href="<?php echo esc_url( npc_cat_enlace( 'guias' ) ); ?>">Todas las guías →</a>
+			</aside>
+		</div>
+	</section>
+
+	<?php $vj = npc_notas( array( 'posts_per_page' => 4, 'cat' => npc_cat_id( 'videojuegos' ) ) ); ?>
+	<?php if ( $vj->have_posts() ) : ?>
+	<section class="escena" aria-labelledby="t-vj" style="border-top-color:var(--azul)">
+		<div class="wrap">
+			<div class="cabeza-sec">
+				<div>
+					<p class="mono kicker" style="color:var(--azul)">Lanzamientos, consolas y novedades</p>
+					<h2 id="t-vj" class="disp sec-t">Videojuegos</h2>
+				</div>
+				<a class="ver" href="<?php echo esc_url( npc_cat_enlace( 'videojuegos' ) ); ?>">Todo de videojuegos →</a>
+			</div>
+			<div class="cuatro">
+				<?php foreach ( $vj->posts as $p ) { npc_tarjeta( $p ); } ?>
+			</div>
+		</div>
+	</section>
+	<?php endif; ?>
+
 	<?php $video = npc_youtube_ultimo( npc_opcion( 'npc_yt_fuente' ) ); ?>
 	<section class="video" aria-labelledby="t-video">
 		<div class="wrap">
@@ -102,57 +174,21 @@ if ( count( $laterales->posts ) < 3 ) {
 		</div>
 	</section>
 
-	<?php $escena = npc_notas( array( 'posts_per_page' => 4, 'cat' => npc_cat_id( 'escena-latina' ) ) ); ?>
-	<?php if ( $escena->have_posts() ) : ?>
-	<section class="escena" aria-labelledby="t-escena">
-		<div class="wrap">
-			<div class="cabeza-sec">
-				<div>
-					<p class="mono kicker">RD y Latinoamérica</p>
-					<h2 id="t-escena" class="disp sec-t">Escena latina</h2>
-				</div>
-				<a class="ver" href="<?php echo esc_url( npc_cat_enlace( 'escena-latina' ) ); ?>">Todo de la escena →</a>
+	<?php $gu = npc_notas( array( 'posts_per_page' => 3, 'cat' => npc_cat_id( 'guias' ) ) ); ?>
+	<?php if ( $gu->have_posts() ) : ?>
+	<section class="wrap entrevistas" aria-labelledby="t-guias">
+		<div class="cabeza-sec linea">
+			<div>
+				<p class="mono kicker" style="color:var(--azul)">Paso a paso</p>
+				<h2 id="t-guias" class="disp sec-t">Guías</h2>
 			</div>
-			<div class="cuatro">
-				<?php foreach ( $escena->posts as $p ) { npc_tarjeta( $p ); } ?>
-			</div>
+			<a class="ver" href="<?php echo esc_url( npc_cat_enlace( 'guias' ) ); ?>">Todas las guías →</a>
+		</div>
+		<div class="tres">
+			<?php foreach ( $gu->posts as $p ) { npc_tarjeta( $p ); } ?>
 		</div>
 	</section>
 	<?php endif; ?>
-
-	<section class="wrap dos-col">
-		<div class="rejilla">
-			<?php $esp = npc_notas( array( 'posts_per_page' => 4, 'cat' => npc_cat_id( 'esports' ) ) ); ?>
-			<div>
-				<div class="cabeza-sec linea">
-					<h2 class="disp sec-t">Esports</h2>
-					<a class="ver" href="<?php echo esc_url( npc_cat_enlace( 'esports' ) ); ?>">Ver todo →</a>
-				</div>
-				<ol class="ranking">
-					<?php foreach ( $esp->posts as $i => $p ) : ?>
-					<li><span class="disp" aria-hidden="true"><?php echo esc_html( sprintf( '%02d', $i + 1 ) ); ?></span><div><h3><a href="<?php echo esc_url( get_permalink( $p ) ); ?>"><?php echo esc_html( get_the_title( $p ) ); ?></a></h3><span class="meta"><?php echo esc_html( npc_contexto( $p ) ); ?></span></div></li>
-					<?php endforeach; ?>
-				</ol>
-			</div>
-			<aside class="util" aria-labelledby="t-util">
-				<p class="mono kicker">Fechas, horarios y qué cambia</p>
-				<h2 id="t-util" class="disp sec-t" style="margin-bottom:18px">Para jugar</h2>
-				<?php npc_para_jugar( 4, $GLOBALS['npc_mostradas'] ); ?>
-				<a class="ver" href="<?php echo esc_url( npc_cat_enlace( 'guias' ) ); ?>">Todas las guías →</a>
-			</aside>
-		</div>
-	</section>
-
-	<?php $ult = npc_notas( array( 'posts_per_page' => 6 ) ); ?>
-	<section class="wrap" aria-labelledby="t-noticias" style="padding-bottom:56px">
-		<div class="cabeza-sec linea">
-			<h2 id="t-noticias" class="disp sec-t">Últimas noticias</h2>
-			<a class="ver" href="<?php echo esc_url( npc_cat_enlace( 'noticias' ) ); ?>">Ver todas →</a>
-		</div>
-		<div class="lista-noticias">
-			<?php foreach ( $ult->posts as $p ) { npc_fila( $p ); } ?>
-		</div>
-	</section>
 
 	<?php $ent = npc_notas( array( 'posts_per_page' => 3, 'cat' => npc_cat_id( 'entrevista' ) ) ); ?>
 	<?php if ( $ent->have_posts() ) : ?>
