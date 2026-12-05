@@ -9185,5 +9185,40 @@
   "links": [
    "https://esportsinsider.com/2026/12/fut-beat-spirit-to-join-furia-as-first-teams-into-pgl-major-singapore-playoffs"
   ]
+ },
+ "b7fe2ea0f8": {
+  "puntaje": 10.7,
+  "titular": "Frostrail llegará a Steam y PC Game Pass el 21 de enero de 2027",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial · Japón se adelantó",
+  "fuentes": [
+   {
+    "fuente": "Dekazeta",
+    "titulo": "Frostrail llegará a Steam y PC Game Pass el 21 de enero de 2027",
+    "link": "https://www.dekazeta.net/frostrail-llegara-a-steam-y-pc-game-pass-el-21-de-enero-de-2027/",
+    "tipo": "primaria",
+    "idioma": "es",
+    "fecha": "2026-12-05T09:07+00:00",
+    "resumen": "Frostrail, el nuevo FPS de supervivencia de los creadores de Barotrauma, llegará a Steam y PC Game Pass el 21 de enero de 2027.",
+    "imagen": "https://www.dekazeta.net/wp-content/uploads/2026/12/Frostrail-300x195.webp"
+   },
+   {
+    "fuente": "4Gamer",
+    "titulo": "凍てつき，荒廃した世界を列車に乗って巡るサバイバルFPS「Frostrail」，早期アクセス版の配信日が2027年1月21日に決定",
+    "link": "https://www.4gamer.net/games/900/G090034/20261204062/",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-04T12:02+00:00",
+    "resumen": "FakeFishは本日（2026年12月4日），開発中の新作タイトル「Frostrail」の早期アクセス版を2027年1月21日にリリースすると発表した。本作は，氷に閉ざされた不毛の地を舞台に，装甲蒸気機関車に乗り込んで呪われた土地を浄化するマルチプレイ対応のオープンワールドサバイバルFPSだ。",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 3.4,
+  "id": "b7fe2ea0f8",
+  "creada": "2026-12-05T12:30+00:00",
+  "links": [
+   "https://www.dekazeta.net/frostrail-llegara-a-steam-y-pc-game-pass-el-21-de-enero-de-2027/",
+   "https://www.4gamer.net/games/900/G090034/20261204062/"
+  ]
  }
 }
