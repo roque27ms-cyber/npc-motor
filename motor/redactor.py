@@ -109,7 +109,10 @@ def revisar_yoast_todo(j):
     dens = 100 * veces / max(palabras, 1)  # como Yoast: apariciones por cada 100 palabras
     if not (0.5 <= dens <= 3.0):
         f.append(f"densidad de la frase clave {dens:.1f} % (debe estar entre 0.5 % y 3 %; hoy aparece {veces} veces)")
-    frases = [x for x in re.split(r"(?<=[.!?])\s+", re.sub(r"<[^>]+>", " ", html)) if len(x.split()) > 2]
+    # Como Yoast: cada bloque (párrafo, subtítulo, elemento de lista) se divide en frases por separado.
+    bloques = re.split(r"(?i)</?(?:p|h[1-6]|li|ul|ol|blockquote|figure|figcaption)[^>]*>", html)
+    frases = [x for b in bloques for x in re.split(r"(?<=[.!?])\s+", re.sub(r"<[^>]+>", " ", b).strip())
+              if len(x.split()) > 2]
     largas = sum(1 for x in frases if len(x.split()) > 20)
     if frases and largas / len(frases) > 0.25:
         f.append(f"{largas} de {len(frases)} frases pasan de 20 palabras (máx. 25 %)")
