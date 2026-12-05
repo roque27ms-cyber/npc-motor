@@ -1,10 +1,10 @@
 {
  "resumen": {
-  "modo": "prueba",
-  "quitadas": 239,
+  "modo": "aplicar",
+  "quitadas": 238,
   "por_accion": {
    "Quitar": 174,
-   "Unir": 65
+   "Unir": 64
   },
   "sigue_leyendo": 346,
   "indices": [
@@ -19,7 +19,10 @@
   ],
   "uncategorized": 9,
   "zelda": true,
-  "problemas": 0
+  "problemas": 0,
+  "papelera_ok": 238,
+  "redirecciones_ok": 247,
+  "bloques_ok": 346
  },
  "problemas": [],
  "plan": [
@@ -28,7 +31,7 @@
    "accion": "Unir",
    "grupo": "GTA 6",
    "origen": "https://npclatino.com/noticias/2026/mapa-de-gta-6/",
-   "destino": "https://npclatino.com/noticias/2025/por-fin-se-confirma-la-fecha-del-lanzamiento-global-de-sonic-rumble-llegara-el-8-de-mayo/",
+   "destino": "https://npclatino.com/noticias/videojuegos/2026/gta-6-destapa-su-soundtrack-precios-y-fecha-de-estreno/",
    "titulo": "GTA 6: Rockstar prepara el mapa para futuras expansiones"
   },
   {
@@ -92,7 +95,7 @@
    "accion": "Unir",
    "grupo": "GTA 6",
    "origen": "https://npclatino.com/noticias/entretenimiento/2024/el-joker-de-florida-y-gta-6-de-amenazas-a-propuestas-de-colaboracion/",
-   "destino": "https://npclatino.com/noticias/2025/por-fin-se-confirma-la-fecha-del-lanzamiento-global-de-sonic-rumble-llegara-el-8-de-mayo/",
+   "destino": "https://npclatino.com/noticias/videojuegos/2026/gta-6-destapa-su-soundtrack-precios-y-fecha-de-estreno/",
    "titulo": "El Joker de Florida y GTA 6: de amenazas a propuestas de colaboración"
   },
   {
@@ -300,7 +303,7 @@
    "accion": "Unir",
    "grupo": "GTA 6",
    "origen": "https://npclatino.com/noticias/2026/gta-vi-fecha-de-lanzamiento-oficial/",
-   "destino": "https://npclatino.com/noticias/2025/por-fin-se-confirma-la-fecha-del-lanzamiento-global-de-sonic-rumble-llegara-el-8-de-mayo/",
+   "destino": "https://npclatino.com/noticias/videojuegos/2026/gta-6-destapa-su-soundtrack-precios-y-fecha-de-estreno/",
    "titulo": "GTA VI fecha de lanzamiento: Rockstar confirma cuándo llegará"
   },
   {
@@ -392,14 +395,6 @@
    "titulo": "Rumor apunta al desarrollo de un nuevo Crash Bandicoot tras el anuncio de Spyro"
   },
   {
-   "id": 22137,
-   "accion": "Unir",
-   "grupo": "GTA 6",
-   "origen": "https://npclatino.com/noticias/videojuegos/2026/gta-6-destapa-su-soundtrack-precios-y-fecha-de-estreno/",
-   "destino": "https://npclatino.com/noticias/2025/por-fin-se-confirma-la-fecha-del-lanzamiento-global-de-sonic-rumble-llegara-el-8-de-mayo/",
-   "titulo": "GTA 6 revela su soundtrack con Travis Scott entre sus artistas"
-  },
-  {
    "id": 5798,
    "accion": "Quitar",
    "grupo": "Noticia caducada",
@@ -452,7 +447,7 @@
    "accion": "Unir",
    "grupo": "GTA 6",
    "origen": "https://npclatino.com/noticias/2026/gta-6-desata-la-locura-pero-tambien-hay-dudas/",
-   "destino": "https://npclatino.com/noticias/2025/por-fin-se-confirma-la-fecha-del-lanzamiento-global-de-sonic-rumble-llegara-el-8-de-mayo/",
+   "destino": "https://npclatino.com/noticias/videojuegos/2026/gta-6-destapa-su-soundtrack-precios-y-fecha-de-estreno/",
    "titulo": "GTA 6 sorprende con su jugabilidad, pero divide a los jugadores"
   },
   {
@@ -516,7 +511,7 @@
    "accion": "Unir",
    "grupo": "GTA 6",
    "origen": "https://npclatino.com/noticias/2025/gta-vi-y-switch-2-impulsan-crecimiento-de-los-videojuegos/",
-   "destino": "https://npclatino.com/noticias/2025/por-fin-se-confirma-la-fecha-del-lanzamiento-global-de-sonic-rumble-llegara-el-8-de-mayo/",
+   "destino": "https://npclatino.com/noticias/videojuegos/2026/gta-6-destapa-su-soundtrack-precios-y-fecha-de-estreno/",
    "titulo": "GTA VI y Switch 2 Impulsan Crecimiento de los Videojuegos"
   },
   {
@@ -556,7 +551,7 @@
    "accion": "Unir",
    "grupo": "GTA 6",
    "origen": "https://npclatino.com/noticias/entretenimiento/la-industria/2025/rockstar-games-lanza-segundo-trailer-de-grand-theft-auto-vi/",
-   "destino": "https://npclatino.com/noticias/2025/por-fin-se-confirma-la-fecha-del-lanzamiento-global-de-sonic-rumble-llegara-el-8-de-mayo/",
+   "destino": "https://npclatino.com/noticias/videojuegos/2026/gta-6-destapa-su-soundtrack-precios-y-fecha-de-estreno/",
    "titulo": "Rockstar Games lanza segundo tráiler de Grand Theft Auto VI"
   },
   {
@@ -980,7 +975,7 @@
    "accion": "Unir",
    "grupo": "GTA 6",
    "origen": "https://npclatino.com/noticias/2026/rockstar-suelta-las-fechas-de-gta-6/",
-   "destino": "https://npclatino.com/noticias/2025/por-fin-se-confirma-la-fecha-del-lanzamiento-global-de-sonic-rumble-llegara-el-8-de-mayo/",
+   "destino": "https://npclatino.com/noticias/videojuegos/2026/gta-6-destapa-su-soundtrack-precios-y-fecha-de-estreno/",
    "titulo": "Rockstar suelta las fechas de GTA 6 y muestra la portada oficial de GTA 6"
   },
   {
@@ -1532,7 +1527,7 @@
    "accion": "Unir",
    "grupo": "GTA 6",
    "origen": "https://npclatino.com/noticias/videojuegos/2023/usp-se-filtra-horas-antes-d-trailer-de-gta-6/",
-   "destino": "https://npclatino.com/noticias/2025/por-fin-se-confirma-la-fecha-del-lanzamiento-global-de-sonic-rumble-llegara-el-8-de-mayo/",
+   "destino": "https://npclatino.com/noticias/videojuegos/2026/gta-6-destapa-su-soundtrack-precios-y-fecha-de-estreno/",
    "titulo": "Usp! Tráiler de GTA VI se filtra horas antes de ser publicado oficialmente por Rockstar Games"
   },
   {
@@ -2055,11 +2050,4446 @@
   "nuevo_slug": "nuevo-zelda-anunciado-nintendo-hyrule"
  },
  "resultado": {
-  "bloques": [],
-  "indices": [],
-  "papelera": [],
-  "redirecciones": [],
-  "uncategorized": [],
-  "zelda": null
+  "bloques": [
+   {
+    "id": 22514,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 22520,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 22419,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 22397,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 22387,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 22391,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 22276,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 22278,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 22253,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 22237,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 22225,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 22213,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 22211,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 22135,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 22128,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 22098,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 22096,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 22091,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 22085,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 22070,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 22061,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 22054,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 22025,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 22021,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 22008,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21991,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21986,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21977,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21967,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 21950,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21938,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 21928,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21917,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21879,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 21873,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 21871,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21825,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21814,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21806,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21786,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21782,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21757,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21752,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21748,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21688,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21706,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21700,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 21693,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 21670,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 21672,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21655,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21648,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21621,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21623,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21571,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21564,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21538,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 21553,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21531,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21517,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21467,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21458,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21423,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21415,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21407,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21379,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21375,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 21361,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21354,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21337,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21331,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21328,
+    "enlaces": 3,
+    "http": 200
+   },
+   {
+    "id": 21316,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 21281,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21243,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21213,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21203,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21195,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21143,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21121,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21085,
+    "enlaces": 3,
+    "http": 200
+   },
+   {
+    "id": 21057,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 21019,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 20989,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 20957,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 20935,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 20928,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 20903,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 20861,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 20849,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 20844,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 20761,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 20752,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 20746,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 20742,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 20729,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 20731,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 20725,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 20703,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 20691,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 20672,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 20664,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 20649,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 20632,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 20623,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 20614,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 20561,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 20542,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 20536,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 20529,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 20521,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 13180,
+    "enlaces": 3,
+    "http": 200
+   },
+   {
+    "id": 13011,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 12983,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 12974,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 12968,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12961,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12926,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12879,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12867,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12809,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 12757,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12744,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12716,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12665,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12639,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12603,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12584,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12570,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12534,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12521,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12480,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12454,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 12437,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 12433,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 12408,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12403,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 12392,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12342,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12299,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12292,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12276,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12139,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12119,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12042,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 12029,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 12007,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 11969,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 11917,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 11941,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 11806,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 11808,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 11798,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 11784,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 11771,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 11752,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 11744,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 11678,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 11635,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 11618,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 11592,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 11583,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 11578,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 11522,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 11387,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 11350,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 11338,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 11272,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 11245,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 11227,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 11141,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 11101,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 11059,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 10984,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 10977,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 10968,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 10951,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 10900,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 10897,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 10869,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 10858,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 10848,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 10843,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 10772,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 10729,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 10712,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 10679,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 10660,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 10583,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 10490,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 10475,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 10354,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 10340,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 10296,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 10284,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 10138,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 9906,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 9901,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 9839,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 9834,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 9830,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 9809,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 9800,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 9747,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 9726,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 9706,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 9623,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 9615,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 9419,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 9411,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 9363,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 9356,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 9216,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 9189,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 9123,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 9070,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 9048,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 9030,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 8988,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 8917,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 8911,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 8861,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 8854,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 8827,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 8814,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 8728,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 8785,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 8709,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 8676,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 8592,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 8569,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 8515,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 8448,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 8422,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 8414,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 8271,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 8249,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 7984,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 7810,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 7730,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 7644,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 7588,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 7545,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 7473,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 7458,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 7448,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 7438,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 7423,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 7389,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 7370,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 7338,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 7336,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 7323,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 7319,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 7312,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 7308,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 7292,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 7266,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 7260,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 7256,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 7138,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 7060,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 7042,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 7037,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 7021,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 7013,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 7007,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 6748,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 6721,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 6706,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 6694,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 6660,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 6663,
+    "enlaces": 3,
+    "http": 200
+   },
+   {
+    "id": 6623,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 6579,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 6576,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 6557,
+    "enlaces": 3,
+    "http": 200
+   },
+   {
+    "id": 6567,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 6552,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 6537,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 6504,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 6482,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 6454,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 6436,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 6431,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 6374,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 6357,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 6246,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 6220,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 6202,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 6166,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 6116,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 6096,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 6037,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 6046,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 6027,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 6001,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 5909,
+    "enlaces": 3,
+    "http": 200
+   },
+   {
+    "id": 5892,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 5881,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 5825,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 5843,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 5839,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 5833,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 5808,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 5786,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 5780,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 5745,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 5739,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 5723,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 5753,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 5655,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 5620,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 5608,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 5602,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 5587,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 5568,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 5465,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 5381,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 5298,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 5196,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 5022,
+    "enlaces": 3,
+    "http": 200
+   },
+   {
+    "id": 5015,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 4932,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 4889,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 4705,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 4661,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 4565,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 4556,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 4490,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 4487,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 4483,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 4326,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 4310,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 4281,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 3703,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 3050,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 3424,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 3394,
+    "enlaces": 3,
+    "http": 200
+   },
+   {
+    "id": 3373,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 3179,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 2902,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 2802,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 1996,
+    "enlaces": 1,
+    "http": 200
+   },
+   {
+    "id": 1987,
+    "enlaces": 2,
+    "http": 200
+   },
+   {
+    "id": 1849,
+    "enlaces": 2,
+    "http": 200
+   }
+  ],
+  "indices": [
+   {
+    "indice": "https://npclatino.com/noticias/videojuegos/2025/guia-indiana-jones/",
+    "anadidas": 38,
+    "http": 200
+   },
+   {
+    "indice": "https://npclatino.com/guia-final-fantasy-vii-rebirth-completa/",
+    "anadidas": 25,
+    "http": 200
+   }
+  ],
+  "papelera": [
+   {
+    "id": 22473,
+    "http": 200
+   },
+   {
+    "id": 4786,
+    "http": 200
+   },
+   {
+    "id": 10132,
+    "http": 200
+   },
+   {
+    "id": 5645,
+    "http": 200
+   },
+   {
+    "id": 10544,
+    "http": 200
+   },
+   {
+    "id": 3952,
+    "http": 200
+   },
+   {
+    "id": 21512,
+    "http": 200
+   },
+   {
+    "id": 12178,
+    "http": 200
+   },
+   {
+    "id": 4183,
+    "http": 200
+   },
+   {
+    "id": 4033,
+    "http": 200
+   },
+   {
+    "id": 1839,
+    "http": 200
+   },
+   {
+    "id": 21083,
+    "http": 200
+   },
+   {
+    "id": 12218,
+    "http": 200
+   },
+   {
+    "id": 20978,
+    "http": 200
+   },
+   {
+    "id": 21384,
+    "http": 200
+   },
+   {
+    "id": 9738,
+    "http": 200
+   },
+   {
+    "id": 13172,
+    "http": 200
+   },
+   {
+    "id": 6133,
+    "http": 200
+   },
+   {
+    "id": 6515,
+    "http": 200
+   },
+   {
+    "id": 6526,
+    "http": 200
+   },
+   {
+    "id": 6649,
+    "http": 200
+   },
+   {
+    "id": 6533,
+    "http": 200
+   },
+   {
+    "id": 4171,
+    "http": 200
+   },
+   {
+    "id": 5169,
+    "http": 200
+   },
+   {
+    "id": 7325,
+    "http": 200
+   },
+   {
+    "id": 6728,
+    "http": 200
+   },
+   {
+    "id": 4632,
+    "http": 200
+   },
+   {
+    "id": 7418,
+    "http": 200
+   },
+   {
+    "id": 21625,
+    "http": 200
+   },
+   {
+    "id": 3364,
+    "http": 200
+   },
+   {
+    "id": 21425,
+    "http": 200
+   },
+   {
+    "id": 21145,
+    "http": 200
+   },
+   {
+    "id": 8279,
+    "http": 200
+   },
+   {
+    "id": 5073,
+    "http": 200
+   },
+   {
+    "id": 20833,
+    "http": 200
+   },
+   {
+    "id": 4649,
+    "http": 200
+   },
+   {
+    "id": 12513,
+    "http": 200
+   },
+   {
+    "id": 10840,
+    "http": 200
+   },
+   {
+    "id": 9344,
+    "http": 200
+   },
+   {
+    "id": 8714,
+    "http": 200
+   },
+   {
+    "id": 10386,
+    "http": 200
+   },
+   {
+    "id": 4240,
+    "http": 200
+   },
+   {
+    "id": 6461,
+    "http": 200
+   },
+   {
+    "id": 12016,
+    "http": 200
+   },
+   {
+    "id": 9864,
+    "http": 200
+   },
+   {
+    "id": 21026,
+    "http": 200
+   },
+   {
+    "id": 5798,
+    "http": 200
+   },
+   {
+    "id": 7976,
+    "http": 200
+   },
+   {
+    "id": 21581,
+    "http": 200
+   },
+   {
+    "id": 8179,
+    "http": 200
+   },
+   {
+    "id": 7521,
+    "http": 200
+   },
+   {
+    "id": 8782,
+    "http": 200
+   },
+   {
+    "id": 21972,
+    "http": 200
+   },
+   {
+    "id": 6233,
+    "http": 200
+   },
+   {
+    "id": 4238,
+    "http": 200
+   },
+   {
+    "id": 4133,
+    "http": 200
+   },
+   {
+    "id": 7628,
+    "http": 200
+   },
+   {
+    "id": 10444,
+    "http": 200
+   },
+   {
+    "id": 9160,
+    "http": 200
+   },
+   {
+    "id": 3951,
+    "http": 200
+   },
+   {
+    "id": 9894,
+    "http": 200
+   },
+   {
+    "id": 8563,
+    "http": 200
+   },
+   {
+    "id": 7801,
+    "http": 200
+   },
+   {
+    "id": 22078,
+    "http": 200
+   },
+   {
+    "id": 11202,
+    "http": 200
+   },
+   {
+    "id": 10525,
+    "http": 200
+   },
+   {
+    "id": 21877,
+    "http": 200
+   },
+   {
+    "id": 21797,
+    "http": 200
+   },
+   {
+    "id": 4600,
+    "http": 200
+   },
+   {
+    "id": 3557,
+    "http": 200
+   },
+   {
+    "id": 10537,
+    "http": 200
+   },
+   {
+    "id": 21740,
+    "http": 200
+   },
+   {
+    "id": 12775,
+    "http": 200
+   },
+   {
+    "id": 21761,
+    "http": 200
+   },
+   {
+    "id": 10288,
+    "http": 200
+   },
+   {
+    "id": 21123,
+    "http": 200
+   },
+   {
+    "id": 6516,
+    "http": 200
+   },
+   {
+    "id": 6828,
+    "http": 200
+   },
+   {
+    "id": 10496,
+    "http": 200
+   },
+   {
+    "id": 21710,
+    "http": 200
+   },
+   {
+    "id": 8689,
+    "http": 200
+   },
+   {
+    "id": 21733,
+    "http": 200
+   },
+   {
+    "id": 5734,
+    "http": 200
+   },
+   {
+    "id": 8214,
+    "http": 200
+   },
+   {
+    "id": 21187,
+    "http": 200
+   },
+   {
+    "id": 3181,
+    "http": 200
+   },
+   {
+    "id": 21686,
+    "http": 200
+   },
+   {
+    "id": 6541,
+    "http": 200
+   },
+   {
+    "id": 7402,
+    "http": 200
+   },
+   {
+    "id": 4928,
+    "http": 200
+   },
+   {
+    "id": 10506,
+    "http": 200
+   },
+   {
+    "id": 4744,
+    "http": 200
+   },
+   {
+    "id": 3079,
+    "http": 200
+   },
+   {
+    "id": 9682,
+    "http": 200
+   },
+   {
+    "id": 7443,
+    "http": 200
+   },
+   {
+    "id": 8865,
+    "http": 200
+   },
+   {
+    "id": 5317,
+    "http": 200
+   },
+   {
+    "id": 6062,
+    "http": 200
+   },
+   {
+    "id": 6300,
+    "http": 200
+   },
+   {
+    "id": 4204,
+    "http": 200
+   },
+   {
+    "id": 6249,
+    "http": 200
+   },
+   {
+    "id": 20934,
+    "http": 200
+   },
+   {
+    "id": 3033,
+    "http": 200
+   },
+   {
+    "id": 6574,
+    "http": 200
+   },
+   {
+    "id": 5771,
+    "http": 200
+   },
+   {
+    "id": 12463,
+    "http": 200
+   },
+   {
+    "id": 7351,
+    "http": 200
+   },
+   {
+    "id": 12503,
+    "http": 200
+   },
+   {
+    "id": 21326,
+    "http": 200
+   },
+   {
+    "id": 9885,
+    "http": 200
+   },
+   {
+    "id": 21052,
+    "http": 200
+   },
+   {
+    "id": 4105,
+    "http": 200
+   },
+   {
+    "id": 5566,
+    "http": 200
+   },
+   {
+    "id": 6074,
+    "http": 200
+   },
+   {
+    "id": 21542,
+    "http": 200
+   },
+   {
+    "id": 11705,
+    "http": 200
+   },
+   {
+    "id": 11672,
+    "http": 200
+   },
+   {
+    "id": 7046,
+    "http": 200
+   },
+   {
+    "id": 21126,
+    "http": 200
+   },
+   {
+    "id": 2758,
+    "http": 200
+   },
+   {
+    "id": 12655,
+    "http": 200
+   },
+   {
+    "id": 5667,
+    "http": 200
+   },
+   {
+    "id": 6585,
+    "http": 200
+   },
+   {
+    "id": 9211,
+    "http": 200
+   },
+   {
+    "id": 8846,
+    "http": 200
+   },
+   {
+    "id": 5794,
+    "http": 200
+   },
+   {
+    "id": 3009,
+    "http": 200
+   },
+   {
+    "id": 2421,
+    "http": 200
+   },
+   {
+    "id": 7469,
+    "http": 200
+   },
+   {
+    "id": 6425,
+    "http": 200
+   },
+   {
+    "id": 3216,
+    "http": 200
+   },
+   {
+    "id": 4827,
+    "http": 200
+   },
+   {
+    "id": 2454,
+    "http": 200
+   },
+   {
+    "id": 7296,
+    "http": 200
+   },
+   {
+    "id": 6017,
+    "http": 200
+   },
+   {
+    "id": 5730,
+    "http": 200
+   },
+   {
+    "id": 7303,
+    "http": 200
+   },
+   {
+    "id": 6397,
+    "http": 200
+   },
+   {
+    "id": 20548,
+    "http": 200
+   },
+   {
+    "id": 2457,
+    "http": 200
+   },
+   {
+    "id": 10324,
+    "http": 200
+   },
+   {
+    "id": 12678,
+    "http": 200
+   },
+   {
+    "id": 10723,
+    "http": 200
+   },
+   {
+    "id": 21484,
+    "http": 200
+   },
+   {
+    "id": 12303,
+    "http": 200
+   },
+   {
+    "id": 12611,
+    "http": 200
+   },
+   {
+    "id": 21099,
+    "http": 200
+   },
+   {
+    "id": 21141,
+    "http": 200
+   },
+   {
+    "id": 6646,
+    "http": 200
+   },
+   {
+    "id": 21073,
+    "http": 200
+   },
+   {
+    "id": 12661,
+    "http": 200
+   },
+   {
+    "id": 6128,
+    "http": 200
+   },
+   {
+    "id": 7059,
+    "http": 200
+   },
+   {
+    "id": 9498,
+    "http": 200
+   },
+   {
+    "id": 5191,
+    "http": 200
+   },
+   {
+    "id": 10470,
+    "http": 200
+   },
+   {
+    "id": 20883,
+    "http": 200
+   },
+   {
+    "id": 8085,
+    "http": 200
+   },
+   {
+    "id": 12425,
+    "http": 200
+   },
+   {
+    "id": 6007,
+    "http": 200
+   },
+   {
+    "id": 6293,
+    "http": 200
+   },
+   {
+    "id": 5275,
+    "http": 200
+   },
+   {
+    "id": 20792,
+    "http": 200
+   },
+   {
+    "id": 6494,
+    "http": 200
+   },
+   {
+    "id": 20758,
+    "http": 200
+   },
+   {
+    "id": 9181,
+    "http": 200
+   },
+   {
+    "id": 4115,
+    "http": 200
+   },
+   {
+    "id": 11821,
+    "http": 200
+   },
+   {
+    "id": 3430,
+    "http": 200
+   },
+   {
+    "id": 21045,
+    "http": 200
+   },
+   {
+    "id": 3062,
+    "http": 200
+   },
+   {
+    "id": 20943,
+    "http": 200
+   },
+   {
+    "id": 4320,
+    "http": 200
+   },
+   {
+    "id": 12083,
+    "http": 200
+   },
+   {
+    "id": 9569,
+    "http": 200
+   },
+   {
+    "id": 3260,
+    "http": 200
+   },
+   {
+    "id": 6708,
+    "http": 200
+   },
+   {
+    "id": 11974,
+    "http": 200
+   },
+   {
+    "id": 20644,
+    "http": 200
+   },
+   {
+    "id": 6056,
+    "http": 200
+   },
+   {
+    "id": 11575,
+    "http": 200
+   },
+   {
+    "id": 6889,
+    "http": 200
+   },
+   {
+    "id": 11829,
+    "http": 200
+   },
+   {
+    "id": 12947,
+    "http": 200
+   },
+   {
+    "id": 20923,
+    "http": 200
+   },
+   {
+    "id": 20711,
+    "http": 200
+   },
+   {
+    "id": 10426,
+    "http": 200
+   },
+   {
+    "id": 2946,
+    "http": 200
+   },
+   {
+    "id": 8498,
+    "http": 200
+   },
+   {
+    "id": 9206,
+    "http": 200
+   },
+   {
+    "id": 7608,
+    "http": 200
+   },
+   {
+    "id": 9889,
+    "http": 200
+   },
+   {
+    "id": 5348,
+    "http": 200
+   },
+   {
+    "id": 12529,
+    "http": 200
+   },
+   {
+    "id": 20824,
+    "http": 200
+   },
+   {
+    "id": 7591,
+    "http": 200
+   },
+   {
+    "id": 2451,
+    "http": 200
+   },
+   {
+    "id": 9336,
+    "http": 200
+   },
+   {
+    "id": 8353,
+    "http": 200
+   },
+   {
+    "id": 11760,
+    "http": 200
+   },
+   {
+    "id": 6564,
+    "http": 200
+   },
+   {
+    "id": 5789,
+    "http": 200
+   },
+   {
+    "id": 4823,
+    "http": 200
+   },
+   {
+    "id": 20932,
+    "http": 200
+   },
+   {
+    "id": 10768,
+    "http": 200
+   },
+   {
+    "id": 5830,
+    "http": 200
+   },
+   {
+    "id": 4526,
+    "http": 200
+   },
+   {
+    "id": 7364,
+    "http": 200
+   },
+   {
+    "id": 21015,
+    "http": 200
+   },
+   {
+    "id": 5929,
+    "http": 200
+   },
+   {
+    "id": 7572,
+    "http": 200
+   },
+   {
+    "id": 9646,
+    "http": 200
+   },
+   {
+    "id": 3272,
+    "http": 200
+   },
+   {
+    "id": 6080,
+    "http": 200
+   },
+   {
+    "id": 21262,
+    "http": 200
+   },
+   {
+    "id": 4519,
+    "http": 200
+   },
+   {
+    "id": 3704,
+    "http": 200
+   },
+   {
+    "id": 3313,
+    "http": 200
+   },
+   {
+    "id": 5687,
+    "http": 200
+   },
+   {
+    "id": 8597,
+    "http": 200
+   },
+   {
+    "id": 3066,
+    "http": 200
+   },
+   {
+    "id": 2817,
+    "http": 200
+   },
+   {
+    "id": 7465,
+    "http": 200
+   },
+   {
+    "id": 5759,
+    "http": 200
+   },
+   {
+    "id": 5281,
+    "http": 200
+   },
+   {
+    "id": 11031,
+    "http": 200
+   },
+   {
+    "id": 11147,
+    "http": 200
+   },
+   {
+    "id": 11314,
+    "http": 200
+   },
+   {
+    "id": 20641,
+    "http": 200
+   },
+   {
+    "id": 10891,
+    "http": 200
+   },
+   {
+    "id": 4091,
+    "http": 200
+   },
+   {
+    "id": 8325,
+    "http": 200
+   },
+   {
+    "id": 20937,
+    "http": 200
+   },
+   {
+    "id": 20796,
+    "http": 200
+   },
+   {
+    "id": 12211,
+    "http": 200
+   },
+   {
+    "id": 10601,
+    "http": 200
+   },
+   {
+    "id": 4334,
+    "http": 200
+   },
+   {
+    "id": 5783,
+    "http": 200
+   }
+  ],
+  "redirecciones": [
+   {
+    "origen": "noticias/2026/mapa-de-gta-6",
+    "destino": "noticias/videojuegos/2026/gta-6-destapa-su-soundtrack-precios-y-fecha-de-estreno",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/que-es-lo-nuevo-que-trae-pokemon-legends-za",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/la-industria/2025/nintendo-confirma-edicion-switch-2-de-zelda-breath-of-the-wild-no-incluira-dlc-del-pase-de-expansion",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/la-industria/2024/lego-horizon-adventures-una-nueva-perspectiva-del-mundo-de-aloy",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "opinion-gamer/2025/una-pelicula-de-minecraft-llega-al-streaming-el-proximo-martes",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/esports/2024/el-prometedor-futuro-de-arabia-saudita-en-los-esports",
+    "destino": "noticias/esports",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/play-station-summer-sale-ofertas-que-queman-la-cartera",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2025/donkey-kong-bananza-caza-de-esmeraldas-eventos",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/2024/el-joker-de-florida-y-gta-6-de-amenazas-a-propuestas-de-colaboracion",
+    "destino": "noticias/videojuegos/2026/gta-6-destapa-su-soundtrack-precios-y-fecha-de-estreno",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/entretenimiento/2024/apple-continua-revolucionando-el-mercado-de-la-tecnologia-esta-vez-con-las-apple-vision-pro",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2023/esto-esta-en-candela-epic-games-sigue-regalando-juegos-en-el-2024",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/steam-juegazos-por-menos-de-5-euros",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2025/call-of-duty-black-ops-7-cae-popularidad-steam",
+    "destino": "noticias/2024/call-of-duty-mobile-todo-lo-que-traera-la-temporada-11-winter-war-2",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/videojuegos/2026/remake-zelda-ocarina-of-time-opiniones",
+    "destino": "nintendo-switch-2/2026/zelda-ocarina-of-time-remake-ya-tiene-fecha-y-nuevos-amiibo",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2026/nintendo-switch-online-recibe-nuevos-iconos-de-super-mario-y-animal-crossing",
+    "destino": "noticias/entretenimiento/la-industria/2025/presentan-nuevos-sets-de-super-mario-wario-captain-toad-y-animal-crossing",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2025/hollow-knight-silksong-vuelve-a-ser-el-juego-mas-esperado-en-steam",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2026/crimson-desert-ventas-primer-dia-supera-los-2-millones-y-promete-mejoras",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2024/doble-emocion-en-nintendo-direct-este-27-de-agosto",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/nuevas-pieles-de-villanos-de-disney-llegan-a-fortnite",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/explora-la-vespers-host-tabla-de-botin-y-recompensas-en-destiny-2",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/vampire-survivors-se-viste-de-halloween-con-un-dlc-de-castlevania",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2024/xbox-anuncia-pruebas-de-streaming-para-juegos-propios-en-game-pass",
+    "destino": "noticias/entretenimiento/la-industria/2025/xbox-game-pass-anadira-nuevos-juegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/2024/que-sabemos-del-nintendo-switch-2-rumores-expectativas-y-posibles-caracteristicas",
+    "destino": "noticias/2025/nintendo-cobrara-por-utilizar-el-boton-c-en-la-nueva-switch-2",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2024/videojuegos-vulnerables-en-la-mira-de-la-ciberdelincuencia",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/black-ops-6-fecha-de-lanzamiento-y-novedades-de-la-actualizacion-season-one-reloaded",
+    "destino": "noticias/2024/call-of-duty-mobile-todo-lo-que-traera-la-temporada-11-winter-war-2",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/lanzamientos-llenos-de-aventura-trae-noviembre",
+    "destino": "noticias/videojuegos/2024/junio-lanzamientos-inolvidables",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/esports/2024/menard-avanza-al-top-16-de-la-capcom-cup-x-en-busca-de-la-tercera-corona",
+    "destino": "noticias/esports/2024/capcom-cup-x-el-desafio-de-menard-y-caba",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2024/nuevos-heroes-y-villanos-en-marvel-rivals-todos-los-personajes-filtrados-y-los-proximos-lanzamientos",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/los-shooters-que-estan-cambiando-las-reglas-del-juego",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/2024/enterate-de-las-tendencias-de-videojuegos-para-2024",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2026/nintendo-apaga-mario-kart-tour-y-borra-tu-progreso",
+    "destino": "noticias/2026/fin-del-juego-nintendo-apaga-mario-kart-tour-en-moviles",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2026/gta-v-el-salto-a-ps-5-y-series-x-s-ahora-es-gratis",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2025/nintendo-y-lego-sorprenden-game-boy-de-bloques-llegara-en-octubre-de-2025",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/aventuras-emocion-y-accion-en-los-lanzamientos-de-abril",
+    "destino": "noticias/videojuegos/2024/junio-lanzamientos-inolvidables",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2026/gta-vi-fecha-de-lanzamiento-oficial",
+    "destino": "noticias/videojuegos/2026/gta-6-destapa-su-soundtrack-precios-y-fecha-de-estreno",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/esports/2024/caba-queda-fuera-de-la-capcom-cup-x",
+    "destino": "noticias/esports/2024/capcom-cup-x-el-desafio-de-menard-y-caba",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2025/hollow-knight-switch-2-edicion-mejorada",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2025/la-temporada-4-de-call-of-duty-llego-recargada-de-accion",
+    "destino": "noticias/2024/call-of-duty-mobile-todo-lo-que-traera-la-temporada-11-winter-war-2",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/videojuegos/2025/fin-de-semana-de-accion-y-grandes-premios-en-call-of-duty-mobile",
+    "destino": "noticias/2024/call-of-duty-mobile-todo-lo-que-traera-la-temporada-11-winter-war-2",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/entretenimiento/la-industria/2025/playstation-state-of-play-que-nos-espera-en-la-proxima-presentacion",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/la-industria/2025/grandes-descuentos-en-playstation-store-por-el-dia-del-nino-2025",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/helldivers-ii-bate-records-en-play-station-y-pc",
+    "destino": "noticias/videojuegos/2024/helldivers-2-director-insta-a-esperar-por-mejoras-en-servidores-antes-de-comprar",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2024/se-acabaron-los-dlc-kameos-en-mortal-kombat-1",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2025/forza-horizon-6-filtrado-por-error-llegara-en-2026",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2025/juegos-que-llegan-a-playstation-plus-extra-y-premium-en-abril-de-2025",
+    "destino": "noticias/2025/los-10-juegos-mas-jugados-en-playstation-plus",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/videojuegos/2026/nuevo-crash-bandicoot-podria-estar-en-desarrollo-segun-una-fuente-que-adelanto-el-regreso-de-spyro",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/posible-adaptacion-cinematografica-de-elden-ring",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/la-industria/2025/el-misterio-detras-del-retraso-de-black-myth-wukong-en-xbox",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2026/este-plataformero-3-d-se-juega-con-ritmo-musical-2",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2025/videojuegos-imperdibles-en-playstation-plus",
+    "destino": "noticias/2025/los-10-juegos-mas-jugados-en-playstation-plus",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2024/anuncios-y-avances-asombrosos-en-the-game-awards-2024",
+    "destino": "noticias/entretenimiento/la-industria/2024/the-game-awards-2024-conoce-los-nominados-y-como-votar-por-tu-favorito",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2025/apex-legends-breakout-llega-el-11-de-febrero-con-contenido-creado-por-la-comunidad",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/gta-6-desata-la-locura-pero-tambien-hay-dudas",
+    "destino": "noticias/videojuegos/2026/gta-6-destapa-su-soundtrack-precios-y-fecha-de-estreno",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2024/top-10-consolas-con-ventas-records-en-la-industria",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/la-industria/2024/bajen-las-antorchas-microsoft-no-dejara-de-fabricar-consolas",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/xbox-da-voz-a-sus-seguidores-y-anuncia-evento-de-revelacion",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/la-industria/2024/ofertas-navidenas-en-nintendo-switch-descuentos-imperdibles-hasta-el-12-de-enero",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/esports/eventos/2025/ultimate-gaiden-smash-at-shots-un-torneo-epico",
+    "destino": "noticias/esports/eventos/2025/ultimate-gaiden-smash-en-shots-bar",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/esports/eventos/2025/astro-bot-y-senuas-saga-los-mas-nominados-en-bafta-2025",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/esports/2024/capcom-cup-x-uno-de-los-esports-con-mayor-visibilidad-internacional",
+    "destino": "noticias/esports/2024/capcom-cup-x-el-desafio-de-menard-y-caba",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2025/gta-vi-y-switch-2-impulsan-crecimiento-de-los-videojuegos",
+    "destino": "noticias/videojuegos/2026/gta-6-destapa-su-soundtrack-precios-y-fecha-de-estreno",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2025/nintendo-switch-2-lo-que-sabemos-sobre-la-nueva-consola",
+    "destino": "noticias/2025/nintendo-cobrara-por-utilizar-el-boton-c-en-la-nueva-switch-2",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2024/lo-mejor-del-2024-segun-playstation",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/modo-pausa-rayman-legends-retold-se-retrasa-hasta-diciembre",
+    "destino": "noticias/2026/rayman-legends-retold-tu-pc-sobrevive-salvo-en-4k",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2025/ventas-record-del-nintendo-switch-2",
+    "destino": "noticias/2025/nintendo-cobrara-por-utilizar-el-boton-c-en-la-nueva-switch-2",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/entretenimiento/la-industria/2025/rockstar-games-lanza-segundo-trailer-de-grand-theft-auto-vi",
+    "destino": "noticias/videojuegos/2026/gta-6-destapa-su-soundtrack-precios-y-fecha-de-estreno",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2026/geralt-se-despide-asi-conectara-con-the-witcher-4",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/subnautica-2-estrena-buddy-system-y-mejora-por-completo-la-experiencia-cooperativa",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/esports/eventos/2024/capcom-cup-x-crossover-descalificado-del-group-stage-elimination",
+    "destino": "noticias/esports/2024/capcom-cup-x-el-desafio-de-menard-y-caba",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/entretenimiento/2024/sony-maneja-auto-electrico-con-un-control-de-playstation",
+    "destino": "noticias/2026/sony-planea-un-control-de-play-station-totalmente-armable",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2025/death-stranding-2-on-the-beach-adelanta-su-lanzamiento-para-esquivar-el-impacto-de-gta-6",
+    "destino": "noticias/2025/death-stranding-2-en-ps5",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/animal-crossing-por-que-perdio-su-magia",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/labo-vr-no-soportara-virtual-boy",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/modern-warfare-4-convierte-paris-en-zona-de-guerra",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/la-industria/2025/nintendo-sube-el-precio-de-accesorios-de-switch-2-en-usa-por-aranceles-mantiene-el-precio-de-la-consola",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/laptops-con-doble-pantalla-el-futuro-del-gaming-en-serio",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2024/vuelve-nuketown-a-call-of-duty-black-ops-6",
+    "destino": "noticias/2024/call-of-duty-mobile-todo-lo-que-traera-la-temporada-11-winter-war-2",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2024/este-fin-de-semana-vive-la-emocion-del-blink-respawn-2024",
+    "destino": "noticias/2024/resumen-del-primer-dia-de-competencia-en-blinkrespawn-2024-intensa-batalla-de-street-fighter",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/videojuegos/guias/2025/assassins-creed-shadows-introduccion-a-la-guia",
+    "destino": "noticias/videojuegos/guias/2025/como-configurar-assassins-creed-shadows",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2026/diablo-4-en-switch-2-filtran-fecha-y-detalles",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/la-industria/2025/los-juegos-mas-esperados-de-febrero-2025",
+    "destino": "noticias/videojuegos/2024/junio-lanzamientos-inolvidables",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2026/battlefield-6-470-horas-y-steam-le-devuelve-todo",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/lanzamiento-de-the-last-of-us-part-ii-en-pc-y-segunda-temporada-de-la-serie",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2025/grandioso-anuncian-que-playstation-6-llegara-entre-2027-y-2028",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2026/portada-de-kingdom-hearts-collection",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/2024/mickey-mouse-juego-terror",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/the-walking-dead-se-lanza-al-ring-con-nuevo-juego",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2024/steam-next-fest-de-octubre-2024-descubre-nuevas-demos",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2024/indiana-jones-and-the-great-circle-tu-pc-esta-lista-para-la-ultima-aventura-de-indy",
+    "destino": "noticias/2024/indiana-jones-y-el-gran-circulo-la-aventura-definitiva-de-xbox-y-bethesda-llega-a-final-de-ano",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/overwatch-2-se-desvanecen-las-misiones-de-historia",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/esports/eventos/2025/ytecz-es-el-nuevo-campeon-de-mortal-kombat-1-pro-kompetition",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/rocket-league-temporada-13-nuevas-recompensas-sincronizadas-con-el-ritmo",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/esports/eventos/2023/conoce-todo-lo-que-paso-en-el-episodio-de-la-semana-8-de-la-sfl-2023",
+    "destino": "noticias/esports",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2025/nintendo-lanza-una-nueva-app-para-noticias-diarias-sobre-switch-2",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2024/consigue-gratis-lego-star-wars-la-saga-skywalker-y-bus-simulator-21-next-stop-en-epic-games-store",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/guias/2025/introduccion-a-la-guia-de-final-fantasy-vii-rebirth",
+    "destino": "guia-final-fantasy-vii-rebirth-completa",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect not created.\",\"message\":\"You're redirecting to a target that returns a 301 HTTP code (permanently mov",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/ya-conoces-lo-nuevo-de-nintendo-nes-edition-para-switch",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/delta-force-hawk-ops-es-el-nuevo-shooter-free-to-play-del-momento",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2024/revelan-detalles-del-playstation-5-pro",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/esports/2024/japon-el-escenario-futuro-de-los-juegos-olimpicos-de-esports-en-2026",
+    "destino": "noticias/esports",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2024/septiembre-con-explosivos-lanzamientos",
+    "destino": "noticias/videojuegos/2024/junio-lanzamientos-inolvidables",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2026/crimson-desert-revela-su-futuro-dlc-y-muchas-mejoras",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/2023/ohh-interesante-un-estudio-revela-que-los-juegos-pueden-ayudar-a-promover-cualidades-que-nos-ayudan-a-ser-mejores-personas",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/playstation-en-concierto-una-experiencia-epica-con-la-musica-de-god-of-war-the-last-of-us-y-mas",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/la-industria/2024/valorant-debuta-en-consolas-beta-abierta-para-xbox-series-x-s-y-playstation-5",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2025/splintered-fate-switch-2",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2024/hacia-donde-se-dirige-la-franquicia-de-mortal-kombat-despues-de-mortal-kombat-1",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/esports/eventos/2025/the-game-awards-2025-anuncio",
+    "destino": "noticias/entretenimiento/la-industria/2024/the-game-awards-2024-conoce-los-nominados-y-como-votar-por-tu-favorito",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2026/remake-de-ocarina-nintendo-le-da-un-respiro-al-bolsillo",
+    "destino": "nintendo-switch-2/2026/zelda-ocarina-of-time-remake-ya-tiene-fecha-y-nuevos-amiibo",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2025/xbox-confirma-su-evento-veraniego-para-el-8-de-junio-justo-antes-del-summer-game-fest-2025",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/pinhead-ataca-anuncian-hellraiser-revival",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/llueven-criticas-para-suicide-squad-kill-the-justice-league-por-muerte-de-batman",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/streamers/2024/mrbeast-presenta-el-elenco-estelar-de-su-mejor-video-de-la-historia",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/la-industria/2024/descubre-lo-nuevo-en-el-catalogo-de-juegos-de-playstation-plus",
+    "destino": "noticias/2025/los-10-juegos-mas-jugados-en-playstation-plus",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2026/xbox-revive-sus-joyas-clasicas-en-pc-2",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/esports/2025/primera-copa-de-naciones-de-esports-se-celebrara-en-noviembre-2026",
+    "destino": "noticias/esports",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2025/the-outer-worlds-2-release-date",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/winners-final-super-smash-ultimate-capitancito-se-impone-a-aor-chag-en-un-enfrentamiento-epico",
+    "destino": "noticias/2024/capitancito-vence-a-chag-en-la-gran-final-de-blink-respawn-2024-una-revancha-epica",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2026/rockstar-suelta-las-fechas-de-gta-6",
+    "destino": "noticias/videojuegos/2026/gta-6-destapa-su-soundtrack-precios-y-fecha-de-estreno",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/esports/eventos/2023/ultimo-dia-blink-respawn",
+    "destino": "noticias/2024/resumen-del-primer-dia-de-competencia-en-blinkrespawn-2024-intensa-batalla-de-street-fighter",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2026/ryan-hurst-dara-vida-a-kratos-en-la-serie-de-god-of-war",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2024/videjuegos-y-calidad-de-vida",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "uncategorized/2024/shopify-rebellion-se-impone-30-10-sobre-bandits-gaming-en-la-primera-jornada-de-la-street-fighter-league-2024",
+    "destino": "noticias/esports/2025/bandits-gaming-campeones-street-fighter-league-2025",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/entretenimiento/la-industria/2025/sony-se-queda-con-el-reboot-de-resident-evil-y-ya-tiene-fecha-de-estreno",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2025/el-futuro-de-la-industria-global-del-gaming-oportunidades-en-medio-de-los-desafios-del-sector",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2024/palworld-y-las-comparaciones-con-pokemon-desarrollador-niega-demandas",
+    "destino": "noticias/videojuegos/2024/palworld-controversia-innovacion",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/entretenimiento/2023/renida-y-emocionante-fue-la-premiacion-de-este-ano-the-game-award-2023",
+    "destino": "noticias/entretenimiento/la-industria/2024/the-game-awards-2024-conoce-los-nominados-y-como-votar-por-tu-favorito",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/esports/2023/csgo-vs-valorant-batalla-de-audiencias-en-el-mundo-gamer",
+    "destino": "noticias/esports",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2024/astro-bot-se-viste-de-navidad-con-la-magica-actualizacion-maravilla-invernal",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2024/nintendo-y-the-pokemon-company-toman-acciones-legales-contra-desarrollador-de-palworld",
+    "destino": "noticias/videojuegos/2024/palworld-controversia-innovacion",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/entretenimiento/2024/insolito-solo-tiene-13-anos-el-vencedor-del-juego",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/la-industria/2024/descubre-la-emocion-de-los-juegos-de-xbox-en-pc-con-boosteroid",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/2023/fortnite-revive-la-pasion-gamer-regresa-la-campana-de-reinicios",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/s-t-a-l-k-e-r-2-heart-of-chornobyl-se-posiciona-entre-los-grandes-en-steam-y-promete-mejoras",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/star-wars-outlaws-saldra-el-30-de-agosto-y-estara-disponible-para-ps5-xbox-y-pc",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/la-nueva-estrategia-de-activision-black-ops-6-y-la-democratizacion-del-acceso-a-betas",
+    "destino": "noticias/2024/call-of-duty-mobile-todo-lo-que-traera-la-temporada-11-winter-war-2",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/dynasty-warriors-origins-lanza-su-demo-y-redefine-la-accion-tactica",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/la-industria/2024/expresidente-de-nintendo-exhibe-su-coleccion-de-n64-la-pone-a-la-venta-y-promete-entregar-los-juegos-firmados",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2026/splatoon-raiders-23-julio-2026-switch-2",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/2023/counter-strike-2-y-la-actualizacion-con-steam-workshop",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/2025/alcanzar-el-alto-nivel-en-esports-y-construir-una-carrera-en-gaming",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/pelicula-de-zelda-netflix-sony",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2025/nintendo-redisena-a-donkey-kong-para-hacerlo-mas-expresivo",
+    "destino": "noticias/2026/dk-challenge-de-nintendo-el-nuevo-reto-de-donkey-kong-para-los-fans",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/pokemon-pokopia-evento-de-zorua-y-mas-novedades",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2025/diancie-y-megadiancie-en-leyendas-pokemon-za",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/clasicos-gamecube-nintendo-switch-2",
+    "destino": "noticias/2026/juegos-gamecube-nintendo-switch-online-switch-2-filtracion",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/sony-ha-patentado-un-mando-de-play-station-con-botones-que-pueden-alterar-su-dureza-para-simular-un-agarre-de-los-dedos-del-jugador",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/nintendo-actualiza-la-switch-y-mejora-la-e-shop",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/silent-hill-2-remake-una-actualizacion-que-eleva-el-terror",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/estudio-de-life-is-strange-en-la-cuerda-floja-2",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/juegos-mas-descargados-de-playstation-store-en-2025",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/empresas-en-china-ofrecen-copias-gratis-de-black-myth-wukong",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2024/epic-scores-en-blink-respawn-concierto-que-revivio-clasicos-del-gamer",
+    "destino": "noticias/2024/resumen-del-primer-dia-de-competencia-en-blinkrespawn-2024-intensa-batalla-de-street-fighter",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2025/call-of-duty-mobile-revoluciona-el-juego-con-los-comodines-en-la-temporada-3-cyber-mirage",
+    "destino": "noticias/2024/call-of-duty-mobile-todo-lo-que-traera-la-temporada-11-winter-war-2",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2024/juega-seguro-con-estas-consejos",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "uncategorized/2025/dragon-ball-sparking-zero-podria-llegar-a-nintendo-switch-2-tras-ser-clasificado-por-edades",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/stray-en-switch-2-y-el-upgrade-gratis-annapurna-responde-al-problema-en-la-e-shop",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2025/juegos-gratis-en-ps-plus-2025-accion-y-aventura",
+    "destino": "noticias/2025/los-10-juegos-mas-jugados-en-playstation-plus",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2025/remake-zelda-ocarina-of-time",
+    "destino": "nintendo-switch-2/2026/zelda-ocarina-of-time-remake-ya-tiene-fecha-y-nuevos-amiibo",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/entretenimiento/la-industria/2024/xbox-llevara-la-emocion-de-gamescom-2024-a-tu-pantalla-con-transmisiones-en-vivo-de-tres-dias",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/la-industria/2024/amazon-celebra-la-2da-temporada-de-los-anillos-de-poder-con-juegos-gratis-de-el-senor-de-los-anillos",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2024/videojuegos-influencia-en-el-lider-de-tesla",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/f1-25-2026-season-pack-audi-cadillac-madring",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2024/mark-zuckerberg-dice-ser-el-mejor-jugador-de-civilization-del-mundo",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/sony-exclusivos-ps5-estrategia",
+    "destino": "noticias/2026/playstation-y-xbox-vuelven-a-la-guerra-de-exclusivas",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/la-industria/2025/xbox-game-pass-en-marzo-de-2025-juegos-imperdibles-este-mes",
+    "destino": "noticias/entretenimiento/la-industria/2025/xbox-game-pass-anadira-nuevos-juegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/2024/nueva-era-en-el-entretenimiento-disney-y-epic-games-crean-universo-conectado-a-fortnite",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2025/dragon-ball-gekishin-squadra-moba-gratis",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/2024/lanny-smoot-el-cerebro-detras-de-la-magia-de-disney-asciende-al-salon-de-la-fama",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/clasicos-de-snes-que-el-tiempo-no-perdono",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2023/netflix-acelera-en-el-mundo-gaming-grand-theft-auto-the-trilogy-se-une-a-la-fiesta",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/nintendo-music-version-1-6-0",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/esports/2024/comunidad-de-street-fighter-expresa-descontento-por-sistema-de-brackets-en-capcom-cup-x",
+    "destino": "noticias/esports/2024/capcom-cup-x-el-desafio-de-menard-y-caba",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2025/paquete-fisico-final-fantasy-vii-remake-y-rebirth",
+    "destino": "noticias/videojuegos/guias/2025/que-es-la-interactividad-de-combate-en-final-fantasy-vii-rebirth",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2025/netflix-revoluciona-los-videojuegos-con-acceso-instantaneo",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/esports/2024/premios-esland-2024-conoce-los-nominados",
+    "destino": "noticias/esports",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "opinion-gamer/2024/la-expansion-de-marvels-spider-man-2-al-pc-una-apuesta-estrategica-de-sony",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2025/call-of-duty-black-ops-7-presenta-su-nuevo-modo-zombis",
+    "destino": "noticias/2024/call-of-duty-mobile-todo-lo-que-traera-la-temporada-11-winter-war-2",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2026/werewolf-the-apocalypse-rageborn-llegara-en-2027-como-metroidvania",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/el-juego-original-sonic-generations-dejara-de-venderse-de-forma-independiente",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "uncategorized/2025/indie-world-nintendo-agosto-2025-la-nueva-vitrina-de-juegos-indie-para-switch-y-switch-2",
+    "destino": "noticias/videojuegos/2025/juegos-de-lanzamiento-para-nintendo-switch-2",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/esports/eventos/2024/momentos-clave-de-la-primera-competencia-en-vivo-de-knock-off-en-blinkrespawn-2024",
+    "destino": "noticias/2024/resumen-del-primer-dia-de-competencia-en-blinkrespawn-2024-intensa-batalla-de-street-fighter",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/esports/2025/shotcall-debuta-en-valorant-champions",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/kirby-air-riders-amiibo-nintendo-confirma-nuevas-figuras",
+    "destino": "noticias/videojuegos/2026/amiibo-chef-kawasaki",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2026/nuevo-juego-de-naruto-2027",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/indiana-jones-gran-circulo-switch-2",
+    "destino": "noticias/2024/indiana-jones-y-el-gran-circulo-la-aventura-definitiva-de-xbox-y-bethesda-llega-a-final-de-ano",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2025/indiana-jones-y-el-gran-circulo-en-ps5-supera-todas-las-expectativas-de-ventas",
+    "destino": "noticias/2024/indiana-jones-y-el-gran-circulo-la-aventura-definitiva-de-xbox-y-bethesda-llega-a-final-de-ano",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/videojuegos/2023/usp-se-filtra-horas-antes-d-trailer-de-gta-6",
+    "destino": "noticias/videojuegos/2026/gta-6-destapa-su-soundtrack-precios-y-fecha-de-estreno",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2025/donkey-kong-sorprende-con-nuevo-look-en-mario-kart-del-nintendo-switch-2",
+    "destino": "noticias/videojuegos/2025/lo-que-debes-saber-sobre-donkey-kong-bananza-en-nintendo-switch-2",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/la-industria/2025/clasicos-de-game-boy-regresan-a-nintendo-switch-online-marios-picross-y-donkey-kong-94-ya-estan-disponibles",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2024/shadow-of-the-road-magia-demonios-y-steampunk-en-un-japon-alternativo",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2025/nintendo-no-descarta-lanzar-the-legend-of-zelda-the-wind-waker-hd-en-switch-2",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2024/mark-hamill-vuelve-como-el-joker-en-multiversus",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/esports/2025/nuevo-fifa-en-netflix-mundial-2026",
+    "destino": "noticias/esports",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/pokemon-tcg-pocket-200-millones-de-descargas-marca-un-nuevo-record",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2024/assassins-creed-shadows-detalla-su-sistema-de-combate",
+    "destino": "noticias/videojuegos/guias/2025/como-configurar-assassins-creed-shadows",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/esports/2023/cambio-de-rumbos-en-el-mundo-de-los-esports-infinite-reality-y-koi-deciden-separarse-amistosamente",
+    "destino": "noticias/esports",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2025/samsung-lanza-the-mind-guardian-un-videojuego-para-detectar-el-deterioro-cognitivo",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2025/posibles-filtraciones-asi-podria-lucir-la-nintendo-switch-2",
+    "destino": "noticias/2025/nintendo-cobrara-por-utilizar-el-boton-c-en-la-nueva-switch-2",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/videojuegos/2025/xbox-game-pass-septiembre-silksong",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2024/regresa-el-pgl-wallachia-en-2025",
+    "destino": "noticias/esports",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/luigis-mansion-2-hd-un-remake-con-buenas-resenas-y-disponible-en-nintendo-switch",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/2024/despedida-a-un-guerrero-z-akira-toriyama-fallece-a-los-68",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/steam-suelta-3-juegos-gratis-dos-vuelan-rapido",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/la-industria/2025/camaras-usb-c-compatibles-con-switch-2",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/controversia-de-assassins-creed-shadows-y-la-peticion-de-cancelacion",
+    "destino": "noticias/videojuegos/guias/2025/como-configurar-assassins-creed-shadows",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/esports/2024/crossover-triunfa-ante-gghalibel-en-una-batalla-de-defensas-en-capcom-cup-x",
+    "destino": "noticias/esports/2024/capcom-cup-x-el-desafio-de-menard-y-caba",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2024/final-fantasy-14-y-el-problema-de-las-trampas-en-ultimate-raids-un-pixel-que-desato-el-escandalo",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/one-piece-cambia-las-peleas-por-la-cocina",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/campeonato-mundial-de-nintendo-edicion-nes-un-viaje-retro-con-sabor-a-tiktok",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2024/ninja-gaiden-ragebound-llega-en-2025-con-el-sello-del-estudio-detras-de-blasphemous",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2025/que-pasara-con-the-last-of-us-si-no-hay-un-tercer-juego-neil-druckmann-responde",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/2024/arcane-teaser-2",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2024/call-of-duty-ya-no-agotara-tu-almacenamiento-confirman-medidas-para-optimizar-archivos-y-reducir-el-peso-de-los-juegos",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/project-007-para-switch-2-io-da-buenas-noticias",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/xbox-game-pass-anuncia-nuevas-adiciones-para-la-segunda-mitad-de-febrero-2024",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/esports/2024/la-inteligencia-artificial-ia-en-los-deportes-electronicos",
+    "destino": "noticias/esports",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/esports/2024/wao-bandits-nuevo-campeon-de-street-fighter-6",
+    "destino": "noticias/esports/2025/bandits-gaming-campeones-street-fighter-league-2025",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/esports/2024/el-coi-anuncia-los-primeros-juegos-olimpicos-de-deportes-electronicos",
+    "destino": "noticias/esports/eventos/2024/el-coi-anuncia-los-primeros-juegos-olimpicos-de-esports-en-arabia-saudita-para-2025",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2025/guilty-gear-strive-llega-a-nintendo-switch-la-lucha-definitiva-en-la-palma-de-tu-mano",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/esports/eventos/2023/semana-6-de-s-bandits-gaming-vs-nasr",
+    "destino": "noticias/esports/2025/bandits-gaming-campeones-street-fighter-league-2025",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2023/que-emocion-vuelve-the-game-awards",
+    "destino": "noticias/entretenimiento/la-industria/2024/the-game-awards-2024-conoce-los-nominados-y-como-votar-por-tu-favorito",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2024/valorant-todo-lo-que-trae-el-parche-9-11-nerfs-a-neon-y-cambios-en-vyse",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/esports/2024/emocionante-inicio-del-torneo-world-warrior-cae-luiman20-se-corona-campeon",
+    "destino": "noticias/esports/2024/luiman20-domina-el-world-warrior-centroamerica-este",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2024/mayo-electrizantes-lanzamientos",
+    "destino": "noticias/videojuegos/2024/junio-lanzamientos-inolvidables",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/2025/inteligencia-artificial-mario-kart-mas-dificil",
+    "destino": "noticias/videojuegos/2026/mario-kart-world-celebra-con-nuevo-parche",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2025/final-fantasy-16-podria-llegar-pronto-a-nintendo-switch-2",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2025/pelicula-de-donkey-kong-nintendo-y-universal-la-registran",
+    "destino": "noticias/2026/dk-challenge-de-nintendo-el-nuevo-reto-de-donkey-kong-para-los-fans",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/steam-controller-abre-reservas-tras-agotar-existencias",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/entretenimiento/la-industria/2025/nintendo-switch-2-ya-esta-disponible",
+    "destino": "noticias/2025/nintendo-cobrara-por-utilizar-el-boton-c-en-la-nueva-switch-2",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/la-fiesta-de-espuma-inicio-foamstars-disponible-en-ps",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2025/the-last-of-us-part-2-remastered-lo-que-necesitas-saber-antes-de-su-lanzamiento-en-pc",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/2026/rebirth-en-switch-2-un-milagro-con-letra-pequena",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2026/spellcasters-chronicles-cancelado-oficial",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/videojuegos/2025/battlefield-redsec-modo-gratuito-battle-royale",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/esports/eventos/2025/torneo-heart-of-games-1-from-the-shadows-conquista-santiago",
+    "destino": "noticias",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   },
+   {
+    "origen": "noticias/esports/2024/estos-son-los-jugadores-del-grupo-f-en-la-capcom-cup-x",
+    "destino": "noticias/esports/2024/capcom-cup-x-el-desafio-de-menard-y-caba",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Unir"
+   },
+   {
+    "origen": "noticias/videojuegos/2024/prime-gaming-regala-15-juegos-para-pc-por-el-prime-day-2024",
+    "destino": "noticias/videojuegos",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+    "accion": "Quitar"
+   }
+  ],
+  "uncategorized": [
+   {
+    "origen": "uncategorized/2026/barbie-rewind-rescata-un-juego-perdido",
+    "destino": "noticias/2026/barbie-rewind-rescata-un-juego-perdido",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}"
+   },
+   {
+    "origen": "uncategorized/2026/blink-showdown-mexico-bandits-vs-illicit-en-street-fighter-6",
+    "destino": "noticias/esports/2026/blink-showdown-mexico-bandits-vs-illicit-en-street-fighter-6",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}"
+   },
+   {
+    "origen": "uncategorized/2026/crossoverrd-alcanza-el-top-7-de-street-fighter-6-en-su-debut-en-evo-las-vegas-2026",
+    "destino": "noticias/esports/2026/crossoverrd-alcanza-el-top-7-de-street-fighter-6-en-su-debut-en-evo-las-vegas-2026",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}"
+   },
+   {
+    "origen": "uncategorized/2026/destiny-2-guia-para-las-efigies-secretas",
+    "destino": "noticias/videojuegos/guias/2026/destiny-2-guia-para-las-efigies-secretas",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}"
+   },
+   {
+    "origen": "uncategorized/2026/marathon-dualsense-edicion-limitada",
+    "destino": "noticias/2026/marathon-dualsense-edicion-limitada",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}"
+   },
+   {
+    "origen": "uncategorized/2026/mega-chandelure-pokemon-go-ataques-novedades",
+    "destino": "noticias/2026/mega-chandelure-pokemon-go-ataques-novedades",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}"
+   },
+   {
+    "origen": "uncategorized/2026/mlbb-prende-motores-para-su-mundial-de-2026",
+    "destino": "noticias/esports/2026/mlbb-prende-motores-para-su-mundial-de-2026",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}"
+   },
+   {
+    "origen": "uncategorized/2026/pokemon-go-30-aniversario-evento-especial",
+    "destino": "noticias/2026/pokemon-go-30-aniversario-evento-especial",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}"
+   },
+   {
+    "origen": "uncategorized/2026/red-bull-revenge-menard-vs-tokido",
+    "destino": "noticias/esports/2026/red-bull-revenge-menard-vs-tokido",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}"
+   }
+  ],
+  "zelda": {
+   "http": 200,
+   "nuevo": "https://npclatino.com/noticias/2026/nuevo-zelda-anunciado-nintendo-hyrule-focus-keyphrase/",
+   "redir": {
+    "origen": "noticias/2026/nuevo-zelda-anunciado-nintendo-hyrule-focus-keyphrase",
+    "destino": "noticias/2026/nuevo-zelda-anunciado-nintendo-hyrule-focus-keyphrase",
+    "http": 200,
+    "resp": "{\"title\":\"Redirect not created.\",\"message\":\"You are attempting to redirect to the same URL as the origin. Please choose "
+   }
+  },
+  "comprobacion": {
+   "revisadas": 247,
+   "sin_301": [
+    {
+     "origen": "noticias/videojuegos/guias/2025/introduccion-a-la-guia-de-final-fantasy-vii-rebirth",
+     "http": 404
+    }
+   ]
+  }
  }
 }
