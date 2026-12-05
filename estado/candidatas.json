@@ -8768,5 +8768,69 @@
   "links": [
    "https://tierragamer.com/noticias/geek/devir-mexico-plan-editorial-2027-manga-comic/"
   ]
+ },
+ "docsmash01": {
+  "id": "docsmash01",
+  "creada": "2026-12-05T06:15+00:00",
+  "puntaje": 99,
+  "titular": "Documental Smash Bros RD, episodio 1: Phil, el organizador que sostuvo la escena",
+  "motivo": "Encargo del editor: entrevista del canal de NPC Latino",
+  "fuentes": [
+   {
+    "fuente": "NPC Latino (YouTube)",
+    "link": "https://www.youtube.com/watch?v=TvdD5Xxixrg",
+    "imagen": "https://i.ytimg.com/vi/TvdD5Xxixrg/maxresdefault.jpg"
+   }
+  ],
+  "links": [
+   "https://www.youtube.com/watch?v=TvdD5Xxixrg"
+  ],
+  "solo_japon": false
+ },
+ "sflam26fin": {
+  "id": "sflam26fin",
+  "creada": "2026-12-05T06:15+00:00",
+  "puntaje": 99,
+  "titular": "2GAME, campeón de la SFL Americas 2026, va al mundial de Tokio",
+  "motivo": "Encargo del editor: escena de esports al día (SFL Americas)",
+  "fuentes": [
+   {
+    "fuente": "Street Fighter League",
+    "link": "https://www.streetfighterleague.com/street-fighter-league-americas-2026-finals-recap/",
+    "imagen": "https://www.streetfighterleague.com/wp-content/uploads/2026/11/SFL26AMER_STREAMLIVE_WEB_PLAYOFFStoGF.jpg"
+   },
+   {
+    "fuente": "Street Fighter League",
+    "link": "https://www.streetfighterleague.com/standings/americas-2026-season-9/"
+   }
+  ],
+  "links": [
+   "https://www.streetfighterleague.com/street-fighter-league-americas-2026-finals-recap/",
+   "https://www.streetfighterleague.com/standings/americas-2026-season-9/"
+  ],
+  "solo_japon": false
+ },
+ "sfljp26r9": {
+  "id": "sfljp26r9",
+  "creada": "2026-12-05T06:15+00:00",
+  "puntaje": 99,
+  "titular": "SFL Japan 2026: ZETA DIVISION de MenaRD llega primero a la última jornada",
+  "motivo": "Encargo del editor: escena de esports al día (MenaRD en la SFL Japan)",
+  "fuentes": [
+   {
+    "fuente": "CAPCOM Fighters JP",
+    "link": "https://youtube.com/live/-QvF2epdNkk",
+    "imagen": "https://i.ytimg.com/vi/-QvF2epdNkk/maxresdefault.jpg"
+   },
+   {
+    "fuente": "Liquipedia",
+    "link": "https://liquipedia.net/fighters/Street_Fighter_League/Japan/2026/Regular_Season"
+   }
+  ],
+  "links": [
+   "https://youtube.com/live/-QvF2epdNkk",
+   "https://liquipedia.net/fighters/Street_Fighter_League/Japan/2026/Regular_Season"
+  ],
+  "solo_japon": false
  }
 }
