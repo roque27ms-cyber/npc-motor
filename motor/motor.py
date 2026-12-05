@@ -130,6 +130,8 @@ def pieza_instagram(f):
     turno = cargar("plantilla_turno.json", {"i": 0})
     plantilla = nota.get("plantilla") if nota.get("plantilla") in imagen.PLANTILLAS else \
         imagen.PLANTILLAS[turno["i"] % len(imagen.PLANTILLAS)]
+    if es_serie(f):  # el video ya está en Instagram: solo sale como carrusel con información nueva
+        plantilla = "impacto"
     laminas = []
     try:
         foto_img = imagen.bajar_foto(foto)
@@ -172,6 +174,25 @@ def pieza_instagram(f):
     return f"https://github.com/{repo}/blob/main/estado/piezas/{f['id']}.png", None
 
 
+def es_serie(f):
+    """Entrevistas del canal (documental, De Tú a Tú): en Instagram van intercaladas, máximo una al día."""
+    return str(f.get("id", "")).startswith(("docsmash", "dtat")) or "entrevista del canal" in str(f.get("motivo", "")).lower()
+
+
+def hora_instagram_serie(ocupadas, dias_serie, desde):
+    """Primer horario libre en un día que todavía no tenga pieza de la serie (no la deja corrida)."""
+    d = desde
+    for _ in range(60):
+        h = hora_instagram(ocupadas, d)
+        if not h:
+            return None
+        if h[:10] not in dias_serie:
+            return h
+        dia = datetime.strptime(h[:10], "%Y-%m-%d") + timedelta(days=1)
+        d = datetime(dia.year, dia.month, dia.day, 0, 0, tzinfo=RD)
+    return None
+
+
 def publicar_aprobadas(filas, ahora):
     """Publica en la web lo que se aprobó en la Mesa y le asigna su hora de Instagram (más importante primero)."""
     ocupadas = {f["ig_hora"] for f in filas if f.get("ig_hora")}
@@ -197,7 +218,13 @@ def publicar_aprobadas(filas, ahora):
             hechas += 1
             continue
         f["imagen"] = img
-        hora = hora_instagram(ocupadas, (ahora + timedelta(minutes=20)).astimezone(RD))
+        desde = (ahora + timedelta(minutes=20)).astimezone(RD)
+        if es_serie(f):
+            dias_serie = {x["ig_hora"][:10] for x in filas if x.get("ig_hora") and es_serie(x)}
+            hora = hora_instagram_serie(ocupadas, dias_serie, desde)
+            f["ig_hora"] = hora or ""
+        else:
+            hora = hora_instagram(ocupadas, desde)
         ocupadas.add(hora)
         bandeja.actualizar(f["id"], {"Web": link, "Imagen": img, "Instagram (hora)": hora,
                                      "Instagram (estado)": "Programada", "Estado": "Publicada en la web"})
