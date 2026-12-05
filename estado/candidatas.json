@@ -9352,5 +9352,46 @@
    "https://www.youtube.com/watch?v=OdFq6wGq9no"
   ],
   "solo_japon": false
+ },
+ "bryandcc13": {
+  "id": "bryandcc13",
+  "creada": "2026-12-05T15:15+00:00",
+  "puntaje": 99,
+  "titular": "Bryan-D se suma a MenaRD: dos dominicanos en la Capcom Cup 13",
+  "motivo": "Encargo del editor: escena latina (clasificado dominicano a la Capcom Cup 13)",
+  "fuentes": [
+   {
+    "fuente": "Liquipedia: CPT 2026 World Warrior Central America East",
+    "link": "https://liquipedia.net/fighters/Capcom_Pro_Tour/2026/World_Warrior/Central_America/East/Regional_Final",
+    "imagen": "https://sf.esports.capcom.com/capcomcup/cc13/assets/img/thumb_en.png"
+   }
+  ],
+  "links": [
+   "https://liquipedia.net/fighters/Capcom_Pro_Tour/2026/World_Warrior/Central_America/East/Regional_Final"
+  ],
+  "solo_japon": false
+ },
+ "guiacc13": {
+  "id": "guiacc13",
+  "creada": "2026-12-05T15:15+00:00",
+  "puntaje": 99,
+  "titular": "Capcom Cup 13: guía completa del mundial de Street Fighter 6 en Tokio",
+  "motivo": "Encargo del editor: guía pilar (Capcom Cup 13, dos dominicanos clasificados)",
+  "fuentes": [
+   {
+    "fuente": "CAPCOM CUP 13 (sitio oficial)",
+    "link": "https://sf.esports.capcom.com/capcomcup/cc13/en/",
+    "imagen": "https://sf.esports.capcom.com/capcomcup/cc13/assets/img/thumb_en.png"
+   },
+   {
+    "fuente": "Liquipedia: Capcom Cup 13",
+    "link": "https://liquipedia.net/fighters/Capcom_Cup/13"
+   }
+  ],
+  "links": [
+   "https://sf.esports.capcom.com/capcomcup/cc13/en/",
+   "https://liquipedia.net/fighters/Capcom_Cup/13"
+  ],
+  "solo_japon": false
  }
 }
