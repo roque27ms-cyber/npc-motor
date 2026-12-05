@@ -79,3 +79,10 @@ Si la nota no trae `claves`, el motor no hace carrusel y usa una plantilla de un
 ## Fecha de evento (caja «Para jugar» de la web)
 - Si la nota anuncia algo con fecha concreta y futura para el jugador (lanzamiento, evento en vivo, torneo, actualización, temporada), se llena `"fecha_evento": "AAAA-MM-DD"` con la fecha del evento, no la de publicación.
 - Si no hay fecha concreta o ya pasó, va vacío. La web solo muestra en la agenda los eventos de hoy en adelante.
+
+## Liquipedia (esports)
+- Liquipedia es la fuente de referencia para la escena de esports: resultados, estadísticas, brackets, perfiles de jugadores y equipos, y eventos. Es clave para la escena latina (jugadores dominicanos y latinos, torneos regionales).
+- No es un medio: se puede citar y enlazar. Su contenido es CC-BY-SA, así que siempre se nombra a Liquipedia cuando se usan sus datos («según Liquipedia», «datos de Liquipedia»).
+- En cada nota de esports o escena latina, se agrega el campo `"liquipedia": [{"wiki": "fighters", "pagina": "MenaRD"}]` con las páginas usadas (jugador, equipo o torneo). El motor comprueba que existan y las suma a «Fuentes oficiales».
+- Wikis útiles: fighters (SF6, Tekken 8, GG), smash, valorant, leagueoflegends, freefire, callofduty, counterstrike, fortnite, pokemon, rocketleague, dota2, mobilelegends.
+- Los datos (posiciones, premios, historial) se toman de Liquipedia; el anuncio o la noticia en sí, de la fuente oficial (organizador, equipo, desarrolladora).

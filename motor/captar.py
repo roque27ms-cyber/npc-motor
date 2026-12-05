@@ -156,6 +156,9 @@ OFICIALES = {
     "evo.gg": "Evo", "pgl.ro": "PGL", "pglesports.com": "PGL", "blast.tv": "BLAST", "eslgaming.com": "ESL",
     "esl.com": "ESL", "eslfaceitgroup.com": "ESL FACEIT Group", "esportsworldcup.com": "Esports World Cup",
     "thegameawards.com": "The Game Awards",
+    # Liquipedia no es un medio: es la base de datos de referencia de los esports (resultados, estadísticas,
+    # perfiles de jugadores y equipos, y eventos). Se cita como fuente de datos.
+    "liquipedia.net": "Liquipedia",
 }
 
 

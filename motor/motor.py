@@ -18,6 +18,7 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, os.path.dirname(__file__))
 import bandeja  # noqa: E402
+import liquipedia  # noqa: E402
 import captar  # noqa: E402
 import imagen  # noqa: E402
 import instagram  # noqa: E402
@@ -304,6 +305,12 @@ def nota_manual(c):
         n["hashtags"].insert(0, "#NPCLatino")
     n["hashtags"] = n["hashtags"][:5]  # Instagram permite máximo 5
     n.setdefault("fuentes", [])
+    # Liquipedia: resultados, estadísticas, perfiles y eventos (se cita y enlaza como fuente de datos).
+    vistos = {f.get("link") for f in n["fuentes"]}
+    for f in liquipedia.fuentes_de(n):
+        if f["link"] not in vistos:
+            n["fuentes"].append(f)
+            vistos.add(f["link"])
     n.setdefault("fuentes_material", [{"fuente": f["fuente"], "link": f["link"]} for f in c["fuentes"][:8]])
     n.setdefault("videos", [])
     n["avisos_yoast"] = redactor.revisar_yoast(n)
