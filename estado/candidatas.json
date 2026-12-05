@@ -8560,5 +8560,40 @@
   "links": [
    "https://news.xbox.com/en-us/2026/12/04/survival-machine-arrives-on-xbox/"
   ]
+ },
+ "3829f3d5fd": {
+  "puntaje": 8.5,
+  "titular": "Petit Planet ya está disponible gratis en PC, iOS y Android",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "Ya disponible el 'Animal Crossing espacial' gratuito de los creadores de Genshin Impact",
+    "link": "https://vandal.elespanol.com/noticia/2026338015/ya-disponible-el-animal-crossing-espacial-gratuito-de-los-creadores-de-genshin-impact/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-04T09:36+00:00",
+    "resumen": "Petit Planet es un simulador de vida de HoYoverse estilo Animal Crossing, y ya se puede jugar gratis en PC y móviles. Llegará a Nintendo Switch 2 en 2027 HoYoverse, el estudio de Genshin Impact , Honkai: Star Rail y Zenless Zone Zero , ha estrenado el gratuito Petit Planet en PC - launcher propio y Epic Games Store-, iOS y Android -con juego cruzado entre ellas-. En 2027 llegará a Nintendo Switch 2. Tras los juegos de rol y acción o por turnos, el estudio nos presenta un simulador de vida galáctica de estilo cozy o acogedor , que nos permite plantar una semilla en un planeta para dar forma a s",
+    "imagen": "https://media.vandal.net/m/12-2026/4/202612410314455_1.jpg"
+   },
+   {
+    "fuente": "TierraGamer",
+    "titulo": "Petit Planet ya está disponible gratis en PC, iOS y Android",
+    "link": "https://tierragamer.com/noticias/videojuegos/petit-planet-ya-disponible-pc-ios-android/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-05T01:20+00:00",
+    "resumen": "Petit Planet ya está disponible gratis en PC, iOS y Android con juego cruzado, recompensas de lanzamiento y versión para Switch 2 en 2027. La entrada Petit Planet ya está disponible gratis en PC, iOS y Android la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.2,
+  "id": "3829f3d5fd",
+  "creada": "2026-12-05T01:30+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026338015/ya-disponible-el-animal-crossing-espacial-gratuito-de-los-creadores-de-genshin-impact/",
+   "https://tierragamer.com/noticias/videojuegos/petit-planet-ya-disponible-pc-ios-android/"
+  ]
  }
 }
