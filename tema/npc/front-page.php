@@ -102,8 +102,10 @@ if ( count( $laterales->posts ) < 3 ) {
 				</ol>
 			</div>
 			<aside class="util" aria-labelledby="t-util">
-				<?php npc_para_jugar( 4, $GLOBALS['npc_mostradas'] ); ?>
-				<a class="ver" href="<?php echo esc_url( npc_cat_enlace( 'guias' ) ); ?>">Todas las guías →</a>
+				<?php if ( ! npc_agenda_bloque( 5 ) ) : ?>
+					<?php npc_para_jugar( 4, $GLOBALS['npc_mostradas'] ); ?>
+					<a class="ver" href="<?php echo esc_url( npc_cat_enlace( 'guias' ) ); ?>">Todas las guías →</a>
+				<?php endif; ?>
 			</aside>
 		</div>
 	</section>

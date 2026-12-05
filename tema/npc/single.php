@@ -87,7 +87,11 @@ while ( have_posts() ) :
 
 		<aside class="lateral" aria-label="Más de NPC">
 			<section class="util" aria-labelledby="t-util">
-				<?php npc_para_jugar( 3, array( get_the_ID() ) ); ?>
+				<?php
+				if ( ! npc_agenda_bloque( 3 ) ) {
+					npc_para_jugar( 3, array( get_the_ID() ) );
+				}
+				?>
 			</section>
 			<?php
 			$esc = new WP_Query( array( 'posts_per_page' => 4, 'no_found_rows' => true, 'ignore_sticky_posts' => true, 'cat' => npc_cat_id( 'escena-latina' ), 'post__not_in' => array( get_the_ID() ) ) );

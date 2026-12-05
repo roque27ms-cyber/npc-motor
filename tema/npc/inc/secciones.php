@@ -25,6 +25,7 @@ function npc_seccion_config( $slug ) {
 			'lema'   => 'Jugadores, equipos y torneos de República Dominicana y Latinoamérica. Lo que pasa en nuestra escena, contado desde aquí.',
 			'segmentos' => array(
 				array( 'titulo' => 'Compitiendo', 'kicker' => 'Esports de la escena', 'args' => array( 'category__and' => array( 'escena-latina', 'esports' ) ), 'tipo' => 'ranking' ),
+				array( 'titulo' => 'Agenda', 'tipo' => 'agenda', 'ambito' => 'local' ),
 				array( 'titulo' => 'Por juego', 'tipo' => 'juegos' ),
 				array( 'titulo' => 'Entrevistas', 'kicker' => 'Las voces de la escena', 'args' => array( 'category_name' => 'entrevista' ), 'tipo' => 'grandes' ),
 			),
@@ -35,6 +36,7 @@ function npc_seccion_config( $slug ) {
 			'kicker' => 'Competencia',
 			'lema'   => 'Torneos, fichajes, resultados y la escena competitiva de los juegos que se juegan en serio.',
 			'segmentos' => array(
+				array( 'titulo' => 'Agenda', 'tipo' => 'agenda' ),
 				array( 'titulo' => 'Escena latina', 'kicker' => 'Los nuestros compitiendo', 'args' => array( 'category__and' => array( 'esports', 'escena-latina' ) ), 'tipo' => 'tarjetas' ),
 				array( 'titulo' => 'Eventos y torneos', 'kicker' => 'Fechas, brackets y resultados', 'args' => array( 'category_name' => 'eventos' ), 'tipo' => 'ranking' ),
 				array( 'titulo' => 'Por juego', 'tipo' => 'juegos' ),
@@ -131,6 +133,15 @@ function npc_juegos_de_categoria( $cat_id, $n = 12 ) {
 
 /** Pinta un segmento. */
 function npc_segmento( $seg, $cat ) {
+	if ( 'agenda' === ( $seg['tipo'] ?? '' ) ) {
+		if ( ! function_exists( 'npc_eventos' ) || ! npc_eventos( 1, $seg['ambito'] ?? '' ) ) {
+			return;
+		}
+		echo '<section class="seg wrap"><div class="util agenda-seg">';
+		npc_agenda_bloque( 6, $seg['ambito'] ?? '', 'h2', 't-agenda-' . sanitize_title( $cat->slug ) );
+		echo '</div></section>';
+		return;
+	}
 	if ( 'juegos' === ( $seg['tipo'] ?? '' ) ) {
 		$juegos = npc_juegos_de_categoria( $cat->term_id );
 		if ( ! $juegos ) {

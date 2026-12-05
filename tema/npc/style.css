@@ -3,7 +3,7 @@ Theme Name: NPC Latino
 Theme URI: https://npclatino.com
 Author: NPC Latino
 Description: Tema propio y liviano de NPC Latino: portada, notas, secciones y búsqueda con la identidad de la marca (#SoloParaGamers). Sin constructores visuales.
-Version: 1.1.5
+Version: 1.2.0
 Requires at least: 6.4
 Requires PHP: 8.0
 Text Domain: npc
@@ -335,3 +335,24 @@ a:hover{color:var(--azul);text-decoration:underline}
 .opinion p{margin:0;color:var(--texto-2);line-height:1.6}
 .opinion .meta{display:block}
 @media (max-width:640px){.sec-hero{padding:10px 0 12px}.sec-hero .lema{font-size:14px}}
+
+/* Agenda gamer */
+.agenda-lista .ev{grid-template-columns:76px 1fr}
+.fecha-local{background:var(--naranja)}
+.ev-amb{display:block;font-size:11px;color:var(--azul);margin-bottom:2px}
+.ev-local .ev-amb{color:var(--naranja-texto)}
+.ev-amb b{color:#C21D1D}
+.agenda-seg{display:flex;flex-direction:column;gap:6px}
+.agenda-seg .agenda-lista{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px 32px}
+.agenda-pag{padding-top:32px;padding-bottom:48px}
+.ag-mes{margin-bottom:32px}
+.ag-mes h2{font-size:30px;margin:0 0 14px;padding-bottom:8px;border-bottom:3px solid var(--noche)}
+.ag-mes h2 .mono{font-size:14px;color:var(--texto-2)}
+.agenda-pag .agenda-lista{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.agenda-pag .ev{display:grid;gap:16px;align-items:center;background:var(--blanco);border-radius:14px;padding:14px 18px}
+.agenda-pag .ev h3{margin:0 0 4px;font-size:19px;line-height:1.25}
+.agenda-pag .ev p{margin:6px 0 0;color:var(--texto-2);line-height:1.5}
+.ag-f{background:transparent;cursor:pointer;font-family:inherit}
+.ag-f.activo{background:var(--blanco);color:var(--noche)}
+.ag-nota{font-size:12px;color:var(--texto-2);margin-top:8px}
+.vacio{font-size:18px}

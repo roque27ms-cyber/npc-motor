@@ -7,11 +7,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'NPC_VERSION', '1.1.5' );
+define( 'NPC_VERSION', '1.2.0' );
 
 require_once get_template_directory() . '/inc/ayudas.php';
 require_once get_template_directory() . '/inc/personalizar.php';
 require_once get_template_directory() . '/inc/secciones.php';
+require_once get_template_directory() . '/inc/agenda.php';
 
 add_action( 'after_setup_theme', function () {
 	load_theme_textdomain( 'npc', get_template_directory() . '/languages' );
@@ -120,6 +121,8 @@ add_filter( 'template_include', function ( $t ) {
 		$plantilla = 'search.php';
 	} elseif ( is_404() ) {
 		$plantilla = '404.php';
+	} elseif ( is_post_type_archive( 'npc_evento' ) ) {
+		$plantilla = 'archive-npc_evento.php';
 	} elseif ( is_category() || is_tag() || is_author() || is_date() ) {
 		$plantilla = 'archive.php';
 	} elseif ( is_home() ) {
