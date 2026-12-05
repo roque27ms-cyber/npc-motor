@@ -29,6 +29,7 @@ def leer():
         raise RuntimeError(f"bandeja: {j['error']}")
     filas = j["filas"]
     for f in filas:
+        f["_trae_imagen"] = "imagen" in f
         for k in ("producir", "estado", "aprobada", "web", "ig_hora", "ig_estado", "puntaje", "categoria", "articulo", "imagen", "texto_ig"):
             f[k] = str(f.get(k, f.get("publicar", "") if k == "producir" else "") or "")
     return filas

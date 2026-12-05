@@ -293,6 +293,10 @@ def rehacer_piezas(filas):
     """Si el editor borra la Imagen de una fila ya programada, la pieza se vuelve a armar (p. ej. tras corregir el foco)."""
     n = 0
     for f in filas:
+        # La API de la Bandeja solo trae «imagen» si el Apps Script la expone; sin ese dato no se rehace nada
+        # (antes se rehacían todas las piezas en cada corrida y se llenaba la biblioteca de medios).
+        if not f.get("_trae_imagen"):
+            continue
         if f.get("ig_estado") == "Programada" and not f.get("imagen", "").strip() and f.get("web", "").startswith("http"):
             img, error = pieza_instagram(f)
             bandeja.actualizar(f["id"], {"Imagen": img or error})
