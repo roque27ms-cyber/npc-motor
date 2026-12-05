@@ -9244,5 +9244,113 @@
   "links": [
    "https://www.digitalfoundry.net/reviews/iqunix-ev63-edg-edition-shows-how-to-do-a-limited-run-keyboard-right"
   ]
+ },
+ "dtat01": {
+  "id": "dtat01",
+  "creada": "2026-12-05T14:15+00:00",
+  "puntaje": 99,
+  "titular": "De Tú a Tú T5E1: Melina Díaz defiende a Tetris y los juegos de puzles",
+  "motivo": "Encargo del editor: entrevista del canal de NPC Latino",
+  "fuentes": [
+   {
+    "fuente": "NPC Latino (YouTube)",
+    "link": "https://www.youtube.com/watch?v=yA5dLQYPCzQ",
+    "imagen": "https://i.ytimg.com/vi/yA5dLQYPCzQ/maxresdefault.jpg"
+   }
+  ],
+  "links": [
+   "https://www.youtube.com/watch?v=yA5dLQYPCzQ"
+  ],
+  "solo_japon": false
+ },
+ "dtat02": {
+  "id": "dtat02",
+  "creada": "2026-12-05T14:15+00:00",
+  "puntaje": 99,
+  "titular": "De Tú a Tú T5E2: Juanca y McCrooss debaten si un juego con errores es un mal juego",
+  "motivo": "Encargo del editor: entrevista del canal de NPC Latino",
+  "fuentes": [
+   {
+    "fuente": "NPC Latino (YouTube)",
+    "link": "https://www.youtube.com/watch?v=cJ5gKIhlw14",
+    "imagen": "https://i.ytimg.com/vi/cJ5gKIhlw14/maxresdefault.jpg"
+   }
+  ],
+  "links": [
+   "https://www.youtube.com/watch?v=cJ5gKIhlw14"
+  ],
+  "solo_japon": false
+ },
+ "dtat04": {
+  "id": "dtat04",
+  "creada": "2026-12-05T14:15+00:00",
+  "puntaje": 99,
+  "titular": "De Tú a Tú T5E4: Mon, de la Batiliga, defiende el Street Fighter dominicano",
+  "motivo": "Encargo del editor: entrevista del canal de NPC Latino",
+  "fuentes": [
+   {
+    "fuente": "NPC Latino (YouTube)",
+    "link": "https://www.youtube.com/watch?v=fkd8IOEmeUI",
+    "imagen": "https://i.ytimg.com/vi/fkd8IOEmeUI/maxresdefault.jpg"
+   }
+  ],
+  "links": [
+   "https://www.youtube.com/watch?v=fkd8IOEmeUI"
+  ],
+  "solo_japon": false
+ },
+ "dtat05": {
+  "id": "dtat05",
+  "creada": "2026-12-05T14:15+00:00",
+  "puntaje": 99,
+  "titular": "De Tú a Tú T5E5: Soy Ray y el debate entre contenido original y tendencia",
+  "motivo": "Encargo del editor: entrevista del canal de NPC Latino",
+  "fuentes": [
+   {
+    "fuente": "NPC Latino (YouTube)",
+    "link": "https://www.youtube.com/watch?v=YmiY_aR1Vi0",
+    "imagen": "https://i.ytimg.com/vi/YmiY_aR1Vi0/maxresdefault.jpg"
+   }
+  ],
+  "links": [
+   "https://www.youtube.com/watch?v=YmiY_aR1Vi0"
+  ],
+  "solo_japon": false
+ },
+ "dtat06": {
+  "id": "dtat06",
+  "creada": "2026-12-05T14:15+00:00",
+  "puntaje": 99,
+  "titular": "De Tú a Tú: Brian (Briandluna) y el remake de Ocarina of Time",
+  "motivo": "Encargo del editor: entrevista del canal de NPC Latino",
+  "fuentes": [
+   {
+    "fuente": "NPC Latino (YouTube)",
+    "link": "https://www.youtube.com/watch?v=v_HfD9tgBrU",
+    "imagen": "https://i.ytimg.com/vi/v_HfD9tgBrU/maxresdefault.jpg"
+   }
+  ],
+  "links": [
+   "https://www.youtube.com/watch?v=v_HfD9tgBrU"
+  ],
+  "solo_japon": false
+ },
+ "dtat07": {
+  "id": "dtat07",
+  "creada": "2026-12-05T14:15+00:00",
+  "puntaje": 99,
+  "titular": "De Tú a Tú: Couch Bro Freddy y si todos los gamers juegan lo mismo",
+  "motivo": "Encargo del editor: entrevista del canal de NPC Latino",
+  "fuentes": [
+   {
+    "fuente": "NPC Latino (YouTube)",
+    "link": "https://www.youtube.com/watch?v=OdFq6wGq9no",
+    "imagen": "https://i.ytimg.com/vi/OdFq6wGq9no/maxresdefault.jpg"
+   }
+  ],
+  "links": [
+   "https://www.youtube.com/watch?v=OdFq6wGq9no"
+  ],
+  "solo_japon": false
  }
 }
