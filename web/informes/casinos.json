@@ -1,0 +1,479 @@
+{
+ "resumen": {
+  "notas_casino": 65,
+  "papelera_ok": 65,
+  "notas_limpiadas": 8
+ },
+ "rastros": {
+  "autores": [
+   1
+  ],
+  "fechas": [
+   "2025-09-20"
+  ],
+  "estados": [
+   "publish"
+  ],
+  "usuarios": [
+   {
+    "id": 10,
+    "name": "Alejandro Azpeitia",
+    "username": "npcalejandro",
+    "email": "alejandro555azpeitia@gmail.com",
+    "roles": [
+     "editor"
+    ],
+    "registered_date": "2025-01-28T16:07:21+00:00"
+   },
+   {
+    "id": 9,
+    "name": "Alice De la Cruz",
+    "username": "adelacruz",
+    "email": "aliciaenelpaisdelasmaravillas@npclatino.com",
+    "roles": [
+     "administrator"
+    ],
+    "registered_date": "2025-01-07T15:51:33+00:00"
+   },
+   {
+    "id": 2,
+    "name": "Aracelis Guillen",
+    "username": "aguillen",
+    "email": "aracelisguillenb@gmail.com",
+    "roles": [
+     "administrator"
+    ],
+    "registered_date": "2023-10-21T15:47:20+00:00"
+   },
+   {
+    "id": 6,
+    "name": "Gabriela Porterfield",
+    "username": "NPCGabriela",
+    "email": "Porterfieldgabriela@gmail.com",
+    "roles": [
+     "editor"
+    ],
+    "registered_date": "2024-01-16T15:50:33+00:00"
+   },
+   {
+    "id": 4,
+    "name": "NPC",
+    "username": "NPC",
+    "email": "npclatinord@gmail.com",
+    "roles": [
+     "administrator"
+    ],
+    "registered_date": "2023-12-01T04:12:04+00:00"
+   },
+   {
+    "id": 11,
+    "name": "NPCYexalen",
+    "username": "NPCYexalen",
+    "email": "yexalen.publicidad@gmail.com",
+    "roles": [
+     "author"
+    ],
+    "registered_date": "2025-02-11T20:03:57+00:00"
+   },
+   {
+    "id": 1,
+    "name": "Roque Martinez",
+    "username": "roque27ms",
+    "email": "roque27ms@gmail.com",
+    "roles": [
+     "administrator"
+    ],
+    "registered_date": "2023-10-14T06:15:59+00:00"
+   },
+   {
+    "id": 3,
+    "name": "Sharina Hernández Marte",
+    "username": "NPCSharina",
+    "email": "shahmarte@gmail.com",
+    "roles": [
+     "author"
+    ],
+    "registered_date": "2023-11-12T21:12:56+00:00"
+   },
+   {
+    "id": 8,
+    "name": "Sheyla Peña",
+    "username": "NPCSheyla",
+    "email": "sheyla100401@gmail.com",
+    "roles": [
+     "administrator"
+    ],
+    "registered_date": "2024-04-11T16:08:51+00:00"
+   }
+  ]
+ },
+ "papelera": [
+  {
+   "id": 13155,
+   "titulo": "Promociones exclusivas y bonos para jugadores veteranos en Win Unique Casino",
+   "http": 200
+  },
+  {
+   "id": 13153,
+   "titulo": "Las opciones de pago y retiro más rápidas y seguras de SG Casino",
+   "http": 200
+  },
+  {
+   "id": 13152,
+   "titulo": "Cómo usar el espejo de National Casino para entrar sin bloqueos",
+   "http": 200
+  },
+  {
+   "id": 13151,
+   "titulo": "Disfruta de National Casino en tu Smartphone, Tableta o Portátil",
+   "http": 200
+  },
+  {
+   "id": 13150,
+   "titulo": "Las mejores ofertas y recompensas de Malina Casino para jugadores fieles",
+   "http": 200
+  },
+  {
+   "id": 13149,
+   "titulo": "Claves para mejorar tu experiencia y diversión jugando en Locowin Casino hoy",
+   "http": 200
+  },
+  {
+   "id": 13148,
+   "titulo": "Evaluación completa de la seguridad y licencia oficial de Gratogana Casino",
+   "http": 200
+  },
+  {
+   "id": 13147,
+   "titulo": "Casino Midas valoraciones y reseñas honestas para jugadores de España",
+   "http": 200
+  },
+  {
+   "id": 13146,
+   "titulo": "Casino Midas es confiable: descubre su reputación y seguridad online",
+   "http": 200
+  },
+  {
+   "id": 13145,
+   "titulo": "Consigue promociones actuales en Bizzo Casino y juega con ventajas extra",
+   "http": 200
+  },
+  {
+   "id": 13141,
+   "titulo": "Las mejores promociones para usuarios habituales en Amunra Casino",
+   "http": 200
+  },
+  {
+   "id": 13140,
+   "titulo": "Guía para aprender a ganar en Spinsy Casino con técnicas comprobadas",
+   "http": 200
+  },
+  {
+   "id": 13139,
+   "titulo": "Registro sencillo y acceso rápido a Tropica Casino para nuevos usuarios",
+   "http": 200
+  },
+  {
+   "id": 13138,
+   "titulo": "Disfruta del Juego Sin Interrupciones en Spinmama Casino Gracias a su App Móvil Oficial",
+   "http": 200
+  },
+  {
+   "id": 13137,
+   "titulo": "Cómo recuperar la contraseña en Spinmama Casino y mantener la seguridad",
+   "http": 200
+  },
+  {
+   "id": 13136,
+   "titulo": "Live casino y juegos en vivo en My Empire Casino para disfrutar al máximo",
+   "http": 200
+  },
+  {
+   "id": 13132,
+   "titulo": "Las mejores ruletas y juegos en vivo solo en My Empire Casino online",
+   "http": 200
+  },
+  {
+   "id": 13131,
+   "titulo": "Confianza y seguridad al jugar en Gratogana Casino: opiniones de usuarios reales",
+   "http": 200
+  },
+  {
+   "id": 13130,
+   "titulo": "App Gratogana Casino: la mejor opción para jugar desde tu móvil",
+   "http": 200
+  },
+  {
+   "id": 13129,
+   "titulo": "Descubre las tragamonedas más populares de Gratogana Casino ahora",
+   "http": 200
+  },
+  {
+   "id": 13128,
+   "titulo": "Estrategias y recomendaciones para triunfar en juegos de casino Dendera Casino",
+   "http": 200
+  },
+  {
+   "id": 13127,
+   "titulo": "Técnicas para ganar en los juegos más populares de Dendera Casino",
+   "http": 200
+  },
+  {
+   "id": 13126,
+   "titulo": "Cómo acceder a la versión espejo de Dendera Casino sin bloqueos",
+   "http": 200
+  },
+  {
+   "id": 13125,
+   "titulo": "Primeros pasos para jugar en Wazamba Casino y aprovechar todos sus servicios",
+   "http": 200
+  },
+  {
+   "id": 13124,
+   "titulo": "Riesgos y seguridad en Wazamba Casino: valoración para jugadores nuevos",
+   "http": 200
+  },
+  {
+   "id": 13123,
+   "titulo": "Disfruta de la experiencia Wazamba Casino en tu móvil con alta calidad",
+   "http": 200
+  },
+  {
+   "id": 13122,
+   "titulo": "Los mejores jackpots progresivos en SG Casino para jugadores audaces",
+   "http": 200
+  },
+  {
+   "id": 13121,
+   "titulo": "Opciones seguras y rápidas para agregar fondos en SG Casino sin estrés",
+   "http": 200
+  },
+  {
+   "id": 13120,
+   "titulo": "Opciones seguras para depositar y retirar dinero en SG Casino sin estrés",
+   "http": 200
+  },
+  {
+   "id": 13119,
+   "titulo": "Magius Casino app móvil ideal para jugar desde tablet y móvil",
+   "http": 200
+  },
+  {
+   "id": 13118,
+   "titulo": "Variedad de juegos y novedades que ofrece Magius Casino este año",
+   "http": 200
+  },
+  {
+   "id": 13117,
+   "titulo": "Aplicación móvil de Magius Casino: funciones y facilidades para gamers",
+   "http": 200
+  },
+  {
+   "id": 13116,
+   "titulo": "Guía completa para crear cuenta en Casino Midas paso a paso",
+   "http": 200
+  },
+  {
+   "id": 13115,
+   "titulo": "Promociones vigentes de Casino Midas para jugadores activos y fieles",
+   "http": 200
+  },
+  {
+   "id": 13114,
+   "titulo": "Juega a Casinia Casino desde tu móvil en cualquier lugar y momento",
+   "http": 200
+  },
+  {
+   "id": 13110,
+   "titulo": "Cómo crear tu perfil en Casinia Casino y empezar a jugar en segundos",
+   "http": 200
+  },
+  {
+   "id": 13109,
+   "titulo": "Cómo hacer el primer ingreso en National Casino y activar tu bono de bienvenida",
+   "http": 200
+  },
+  {
+   "id": 13108,
+   "titulo": "App para móviles oficial y segura de National Casino disponible para ti",
+   "http": 200
+  },
+  {
+   "id": 13107,
+   "titulo": "Juega en Unique Casino desde tu celular con la app oficial y sin retrasos",
+   "http": 200
+  },
+  {
+   "id": 13106,
+   "titulo": "Explora las mejores ruletas y blackjack en Unique Casino para jugar con ventaja",
+   "http": 200
+  },
+  {
+   "id": 13105,
+   "titulo": "Accede a Paradise 8 Casino sin bloqueos con los mejores espejos activos",
+   "http": 200
+  },
+  {
+   "id": 13104,
+   "titulo": "Acceso fácil a tu cuenta en Paradise 8 Casino y soluciones rápidas a problemas",
+   "http": 200
+  },
+  {
+   "id": 13100,
+   "titulo": "Análisis de seguridad y licencias para jugar en Locowin Casino con tranquilidad",
+   "http": 200
+  },
+  {
+   "id": 13099,
+   "titulo": "Seguridad y protección de datos en Locowin Casino para jugadores españoles",
+   "http": 200
+  },
+  {
+   "id": 13097,
+   "titulo": "Trucos para principiantes en Casinado Casino y consejos para aumentar ganancias",
+   "http": 200
+  },
+  {
+   "id": 13096,
+   "titulo": "¿Es Casinado Casino una plataforma segura para apostar en línea?",
+   "http": 200
+  },
+  {
+   "id": 13095,
+   "titulo": "¿Es Casinado Casino una plataforma segura para apostar en línea?",
+   "http": 200
+  },
+  {
+   "id": 13094,
+   "titulo": "Aplicación móvil Casinado Casino: funciones y beneficios destacados",
+   "http": 200
+  },
+  {
+   "id": 13093,
+   "titulo": "Errores comunes que evitar para ganar con más frecuencia en Malina Casino",
+   "http": 200
+  },
+  {
+   "id": 13090,
+   "titulo": "Análisis detallado sobre la fiabilidad y seguridad de Malina Casino online",
+   "http": 200
+  },
+  {
+   "id": 13088,
+   "titulo": "Estrategias y trucos prácticos para ganar en Malina Casino",
+   "http": 200
+  },
+  {
+   "id": 13087,
+   "titulo": "Estrategias ganadoras para poker y blackjack en Win Unique Casino",
+   "http": 200
+  },
+  {
+   "id": 13086,
+   "titulo": "Trucos útiles para ganar partidas en Win Unique Casino casinos online",
+   "http": 200
+  },
+  {
+   "id": 13085,
+   "titulo": "Win Unique Casino desde tu móvil: la experiencia óptima para apostar donde quieras",
+   "http": 200
+  },
+  {
+   "id": 13084,
+   "titulo": "Promociones exclusivas y ofertas especiales en Amunra Casino este mes",
+   "http": 200
+  },
+  {
+   "id": 13083,
+   "titulo": "Bonos sin depósito y giros gratis para nuevos usuarios de Amunra Casino",
+   "http": 200
+  },
+  {
+   "id": 13078,
+   "titulo": "Nuevos juegos y jackpots emocionantes en Frumzi Casino para probar hoy",
+   "http": 200
+  },
+  {
+   "id": 13076,
+   "titulo": "Nuevos juegos y jackpots emocionantes en Frumzi Casino para probar hoy",
+   "http": 200
+  },
+  {
+   "id": 13075,
+   "titulo": "Guía Completa sobre el Proceso para Crear Cuenta y Validar en Frumzi Casino",
+   "http": 200
+  },
+  {
+   "id": 13074,
+   "titulo": "Guía Completa sobre el Proceso para Crear Cuenta y Validar en Frumzi Casino",
+   "http": 200
+  },
+  {
+   "id": 13073,
+   "titulo": "Descubre la ruleta y blackjack en vivo con crupieres profesionales Bizzo",
+   "http": 200
+  },
+  {
+   "id": 13072,
+   "titulo": "Opciones financieras en Bizzo Casino para gestionar tu saldo sin fallos",
+   "http": 200
+  },
+  {
+   "id": 13070,
+   "titulo": "Registro fácil y rápido en TikiTaka Casino con verificación de identidad",
+   "http": 200
+  },
+  {
+   "id": 13069,
+   "titulo": "Opciones financieras y límites en TikiTaka Casino para jugar con total confianza",
+   "http": 200
+  },
+  {
+   "id": 13068,
+   "titulo": "Opciones financieras y límites en TikiTaka Casino para jugar con total confianza",
+   "http": 200
+  }
+ ],
+ "limpias": [
+  {
+   "id": 21948,
+   "quitados": 2,
+   "http": 200
+  },
+  {
+   "id": 21256,
+   "quitados": 1,
+   "http": 200
+  },
+  {
+   "id": 20805,
+   "quitados": 3,
+   "http": 200
+  },
+  {
+   "id": 6526,
+   "quitados": 1,
+   "http": 200
+  },
+  {
+   "id": 6174,
+   "quitados": 1,
+   "http": 200
+  },
+  {
+   "id": 5191,
+   "quitados": 2,
+   "http": 200
+  },
+  {
+   "id": 5091,
+   "quitados": 1,
+   "http": 200
+  },
+  {
+   "id": 4490,
+   "quitados": 1,
+   "http": 200
+  }
+ ]
+}
