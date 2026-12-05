@@ -399,6 +399,37 @@ def vaciar_papelera_pendiente(salud):
         guardar("papelera.json", [])
 
 
+def cargar_encargos(ahora, salud):
+    """Temas que pide el editor (Claude) sin esperar a que el captador los encuentre:
+    estado/encargos/<id>.json con {titular, motivo, fuentes:[{fuente, link, imagen?}]} y su texto en estado/manual/<id>.json.
+    Entran a la Bandeja ya marcados para producir; salen como borrador y Roque decide si se publican."""
+    carpeta = os.path.join(ESTADO, "encargos")
+    if not os.path.isdir(carpeta):
+        return
+    previas = cargar("candidatas.json", {})
+    nuevas = []
+    for nombre in sorted(os.listdir(carpeta)):
+        if not nombre.endswith(".json"):
+            continue
+        e = cargar(f"encargos/{nombre}", {})
+        id_ = nombre[:-5]
+        if e.get("en_bandeja") or id_ in previas or not e.get("fuentes"):
+            continue
+        c = {"id": id_, "creada": ahora.isoformat(timespec="minutes"), "puntaje": e.get("puntaje", 99),
+             "titular": e["titular"], "motivo": e.get("motivo", "Encargo del editor"), "fuentes": e["fuentes"],
+             "links": [f["link"] for f in e["fuentes"]], "solo_japon": False}
+        previas[id_] = c
+        f = fila(c)
+        f[7] = "Sí"
+        nuevas.append(f)
+        e["en_bandeja"] = ahora.isoformat(timespec="minutes")
+        guardar(f"encargos/{nombre}", e)
+    if nuevas:
+        bandeja.agregar(nuevas)
+        guardar("candidatas.json", previas)
+        salud["encargos"] = len(nuevas)
+
+
 def main():
     ahora = datetime.now(UTC)
     salud = {"corrida": ahora.astimezone(RD).strftime("%Y-%m-%d %H:%M"), "errores": []}
@@ -418,6 +449,10 @@ def main():
         except Exception as e:
             salud["errores"].append(f"bandeja: {e}")
         guardar("ultima_captura.json", {"t": ahora.isoformat()})
+    try:
+        cargar_encargos(ahora, salud)
+    except Exception as e:
+        salud["errores"].append(f"encargos: {e}")
     filas = bandeja.leer()
     vaciar_papelera_pendiente(salud)
     if instagram.disponible():
