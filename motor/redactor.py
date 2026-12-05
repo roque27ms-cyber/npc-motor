@@ -310,6 +310,10 @@ def resumen_verificacion(nota):
     return "DUDAS del chequeo automático: " + " | ".join(partes)
 
 
+# Restos de conversación con la IA o notas para el editor que no deben salir publicados (5 dic 2026: 6 notas los tenían).
+RESTOS = re.compile(r"\byoast\b|frase clave|palabra clave objetivo|keyphrase|meta ?descripci[óo]n|est[áa]s cubriendo|"
+                    r"\[(enlace|link|imagen|inserta|a[ñn]ade|agrega)[^\]]*\]|con esta versi[óo]n|esta versi[óo]n tiene|"
+                    r"env[íi]ame|oraciones (son )?demasiado largas|sentence length", re.I)
 MIN_TEXTO = 700  # caracteres de texto real de las fuentes; con menos, la IA rellenaría inventando
 
 
@@ -327,6 +331,10 @@ def redactar(candidata):
         for k in ("titulo", "cuerpo_html", "titular_naranja", "titular_blanco", "caption", "extracto"):
             if not isinstance(j.get(k), str) or not j[k].strip():
                 return f"falta {k}"
+        resto = RESTOS.search(re.sub(r"<[^>]+>", " ", j["cuerpo_html"] + " " + j["extracto"]))
+        if resto:
+            return (f"el texto trae una nota para el editor («{resto.group(0)}»): escribe solo la noticia, "
+                    "sin comentarios sobre Yoast, frases clave, versiones ni enlaces por colocar")
         palabras = len(re.sub(r"<[^>]+>", " ", j["cuerpo_html"]).split())
         if palabras < 300:
             return f"cuerpo corto ({palabras} palabras)"
