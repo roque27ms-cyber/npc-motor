@@ -278,6 +278,13 @@ Lista vacía si todo está respaldado. No inventes dudas para parecer riguroso."
 
 def verificar(nota, mat):
     """Segunda IA que compara la nota con el material. Devuelve la lista de dudas (vacía = todo respaldado)."""
+    try:
+        import liquipedia
+        extra = liquipedia.fichas_de(nota)
+    except Exception:
+        extra = ""
+    if extra:  # fichas de jugadores/equipos de Liquipedia: referencia para nombres, equipos, fechas y títulos
+        mat = mat + "\n\n" + extra
     texto = re.sub(r"<[^>]+>", " ", nota.get("titulo", "") + "\n" + nota.get("cuerpo_html", "") + "\n" + nota.get("caption", ""))
     msg = f"MATERIAL:\n{mat[:24000]}\n\nNOTA:\n{texto}"
     def ok(j):

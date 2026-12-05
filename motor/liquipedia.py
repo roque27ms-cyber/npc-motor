@@ -106,6 +106,52 @@ def fuentes_de(nota):
     return out
 
 
+def ficha(wiki, titulo):
+    """Infobox + primer párrafo de la página (texto plano) para contrastar datos de jugadores y equipos.
+    Usa action=query (no parse), con la misma pausa y caché de una semana."""
+    import re
+    p = pagina(wiki, titulo)
+    if not p:
+        return ""
+    clave = f"ficha|{wiki}|{p['titulo']}"
+    c = _cache()
+    if clave in c and time.time() - c[clave].get("t", 0) < VIGENCIA:
+        return c[clave].get("txt", "")
+    try:
+        d = _api(wiki, {"action": "query", "titles": p["titulo"], "prop": "revisions", "rvprop": "content", "rvslots": "main"})
+        pg = list(d["query"]["pages"].values())[0]
+        txt = pg["revisions"][0]["slots"]["main"]["*"]
+    except Exception as e:
+        print(f"Liquipedia: sin ficha de {wiki}/{titulo}: {e}")
+        return ""
+    i = txt.find("{{Infobox")
+    info = txt[i:i + 2500] if i >= 0 else ""
+    fin = info.find("\n}}")
+    info = info[:fin] if fin > 0 else info
+    quitar = re.compile(r"\|(image|caption|youtube|twitter|facebook|twitch\d?|instagram|startgg|bilibili|tlprofile|"
+                        r"reddit|playlist|website|tlstream|stream|metafy|gplus)=")
+    info = "\n".join(l for l in info.splitlines() if not quitar.match(l))
+    resto = txt[i + len(info):] if i >= 0 else txt
+    parrafo = next((l for l in resto.splitlines() if l.strip() and not l.startswith(("{", "|", "=", "}", "<"))), "")
+    limpio = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", info + "\n" + parrafo)
+    limpio = re.sub(r"<ref[^>]*>.*?</ref>|<ref[^/]*/>", "", limpio).replace("'''", "").replace("''", "")
+    res = f"LIQUIPEDIA ({p['link']}):\n{limpio.strip()}"
+    c[clave] = {"t": time.time(), "txt": res}
+    _guardar(c)
+    return res
+
+
+def fichas_de(nota):
+    """Texto de referencia de Liquipedia para las páginas que cita una nota (para el verificador de hechos)."""
+    out = []
+    for ref in (nota.get("liquipedia") or [])[:4]:
+        if isinstance(ref, dict):
+            t = ficha(ref.get("wiki"), ref.get("pagina"))
+            if t:
+                out.append(t)
+    return "\n\n".join(out)
+
+
 if __name__ == "__main__":
     import sys
     w, t = (sys.argv[1:3] + ["fighters", "MenaRD"])[:2]
