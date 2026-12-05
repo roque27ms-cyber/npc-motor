@@ -10,7 +10,7 @@ J = lambda *b: "\n\n".join(b)
 FIG = lambda n: f"<!--FIG:{n}-->"          # figura n (1, 2…) de la nota original
 L = lambda pref, txt: f'<a href="{{{{LINK:{pref}}}}}">{txt}</a>'   # enlace interno: el motor pone la URL real
 
-rev = []
+rev = []  # aprobadas por Roque el 5 dic 2026 (todas)
 
 # 1) Premios Evo 2026
 rev.append({
@@ -171,6 +171,9 @@ for i, frase in [(22153, "Con esta versión deberías reducir"), (22040, "Con es
              "cambio": "Quitar un párrafo que era una nota para el editor (Yoast, frase clave o enlace por colocar) publicado por error.", "ops": []}
         rev.append(r)
     r["ops"].append({"quitar_parrafo_con": frase})
+
+for r in rev:
+    r["aprobada"] = True
 
 json.dump(rev, open(os.path.join(os.path.dirname(__file__), "tanda_01.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(len(rev), "revisiones")
