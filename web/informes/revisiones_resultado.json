@@ -1,0 +1,80 @@
+[
+ {
+  "clave": "tanda_01:20201",
+  "http": 200,
+  "link": "https://npclatino.com/noticias/esports/2026/resultados-de-los-ganadores-de-los-premios-evo/",
+  "meta_ok": true,
+  "enlaces_sin_resolver": []
+ },
+ {
+  "clave": "tanda_01:21893",
+  "http": 200,
+  "link": "https://npclatino.com/noticias/2026/gta-6-recupera-una-querida-mecanica-jason-y-lucia-cambiaran-fisicamente/",
+  "meta_ok": true,
+  "enlaces_sin_resolver": []
+ },
+ {
+  "clave": "tanda_01:12639",
+  "http": 200,
+  "link": "https://npclatino.com/noticias/2026/actualizacion-3-0-de-animal-crossing-new-horizons-horario-novedades-y-switch-2-edition/",
+  "meta_ok": true,
+  "enlaces_sin_resolver": [
+   "nintendo-2"
+  ]
+ },
+ {
+  "clave": "tanda_01:3552",
+  "http": 200,
+  "link": "https://npclatino.com/noticias/entretenimiento/2024/adios-cronus-zen-ps5-golpea-duro-a-los-tramposos/",
+  "meta_ok": true,
+  "enlaces_sin_resolver": []
+ },
+ {
+  "clave": "tanda_01:12956",
+  "http": 200,
+  "link": "https://npclatino.com/noticias/2026/mario-day-ofertas-nintendo-juegos-mario/",
+  "meta_ok": true,
+  "enlaces_sin_resolver": [
+   "nintendo-2"
+  ]
+ },
+ {
+  "clave": "tanda_01:21209",
+  "http": 200,
+  "link": "https://npclatino.com/noticias/videojuegos/2026/guia-completa-del-evento-wish-upon-a-jirachi-en-pokopia/",
+  "meta_ok": true,
+  "enlaces_sin_resolver": []
+ },
+ {
+  "clave": "tanda_01:22153",
+  "http": 200,
+  "link": "https://npclatino.com/noticias/2026/evercade-estrena-control-para-juegos-3d-pero-hay-dudas/",
+  "meta_ok": null,
+  "enlaces_sin_resolver": []
+ },
+ {
+  "clave": "tanda_01:22040",
+  "http": 200,
+  "link": "https://npclatino.com/noticias/2026/dave-the-diver-arrasa-10-millones-moviles-y-nuevos-juegos/",
+  "meta_ok": null,
+  "enlaces_sin_resolver": []
+ },
+ {
+  "clave": "tanda_01:21908",
+  "http": 200,
+  "link": "https://npclatino.com/noticias/2026/juegos-fisicos-xbox-digitales/",
+  "meta_ok": null,
+  "enlaces_sin_resolver": []
+ },
+ {
+  "clave": "tanda_01:21786",
+  "http": 200,
+  "link": "https://npclatino.com/noticias/videojuegos/2026/filtracion-de-gta-6-muestra-supuesto-gameplay-mapa-y-nuevas-mecanicas/",
+  "meta_ok": null,
+  "enlaces_sin_resolver": []
+ },
+ {
+  "clave": "tanda_01:21388",
+  "error": "no encontré el párrafo: Esta versión tiene 6 oraciones"
+ }
+]
