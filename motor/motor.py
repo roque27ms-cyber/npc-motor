@@ -341,8 +341,11 @@ def producir(c):
                                                             nota.get("alt_imagen") or nota["titulo"], tipo=tipo)
             except Exception as e:
                 print(f"{c['id']}: no pude subir la foto original ({e})")
-        _, link, editar = wordpress.crear_entrada(nota, media_id, foto_src)
+        pid, link, editar = wordpress.crear_entrada(nota, media_id, foto_src)
         campos["Artículo (WordPress)"] = editar
+        agenda = wordpress.guardar_eventos(nota, pid)
+        if agenda:
+            print(f"{c['id']}: agenda gamer ← {', '.join(agenda)}")
         campos["Estado"] = "Borrador listo: revisar y publicar" if wordpress.ESTADO == "draft" else "Publicada"
         if nota.get("avisos_yoast"):
             campos["Estado"] += " · Yoast (legibilidad): " + "; ".join(nota["avisos_yoast"])

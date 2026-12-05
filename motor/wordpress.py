@@ -1,5 +1,6 @@
 """Publicación en npclatino.com por la API de WordPress (contraseña de aplicación)."""
 import base64
+import html
 import os
 import re
 
@@ -208,6 +209,36 @@ def crear_entrada(nota, media_id=None, foto_src=None):
     r.raise_for_status()
     p = r.json()
     return p["id"], p.get("link"), f"{SITIO}/wp-admin/post.php?post={p['id']}&action=edit"
+
+
+def guardar_eventos(nota, post_id=None):
+    """Agenda gamer: crea (o actualiza) los eventos que trae la nota en "agenda".
+    Cada evento: {"nombre","inicio":"AAAA-MM-DD","fin","hora","lugar","ambito":"local|internacional","juego","enlace","resumen"}.
+    Son datos de calendario con enlace oficial: salen publicados; apuntan a la nota cuando esta se publique."""
+    hechos = []
+    for ev in nota.get("agenda") or []:
+        nombre, inicio = (ev.get("nombre") or "").strip(), (ev.get("inicio") or "").strip()
+        if not nombre or not re.match(r"^\d{4}-\d{2}-\d{2}$", inicio) or not ev.get("enlace"):
+            continue
+        meta = {"npc_ev_inicio": inicio, "npc_ev_fin": ev.get("fin") or inicio, "npc_ev_hora": ev.get("hora", ""),
+                "npc_ev_lugar": ev.get("lugar", ""), "npc_ev_ambito": "local" if ev.get("ambito") == "local" else "internacional",
+                "npc_ev_juego": ev.get("juego", ""), "npc_ev_enlace": ev["enlace"]}
+        if post_id:
+            meta["npc_ev_nota"] = int(post_id)
+        try:
+            ya = _web.get(f"{SITIO}/wp-json/wp/v2/eventos", params={"search": nombre, "per_page": 5, "status": "publish,draft",
+                          "_fields": "id,title"}, headers=_auth(), timeout=30).json()
+            igual = next((e for e in ya if html.unescape(e["title"]["rendered"]).strip().lower() == nombre.lower()), None)
+            datos = {"meta": meta}
+            if not igual:
+                datos.update({"title": nombre, "status": "publish", "excerpt": ev.get("resumen", "")})
+            url = f"{SITIO}/wp-json/wp/v2/eventos" + (f"/{igual['id']}" if igual else "")
+            r = _web.post(url, json=datos, headers=_auth(), timeout=30)
+            r.raise_for_status()
+            hechos.append(nombre)
+        except Exception as e:  # la agenda nunca frena la nota
+            print(f"agenda: no pude guardar «{nombre}» ({e})")
+    return hechos
 
 
 def publicar(post_id):
