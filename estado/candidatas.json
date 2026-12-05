@@ -8630,5 +8630,40 @@
    "https://vandal.elespanol.com/noticia/2026338034/gta-6-tendra-un-album-recopilatorio-con-la-musica-de-una-de-sus-emisoras-de-radio-en-marzo-de-2027/",
    "https://tierragamer.com/noticias/videojuegos/vice-city-dreamin-album-circoloco-records-marzo-2027/"
   ]
+ },
+ "f984dae0b3": {
+  "puntaje": 10.3,
+  "titular": "Monster Hunter Wilds publica nueva ilustración y tráiler para celebrar su estreno en Nintendo Switch 2",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · Japón se adelantó · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Nintenderos",
+    "titulo": "Monster Hunter Wilds publica nueva ilustración y tráiler para celebrar su estreno en Nintendo Switch 2",
+    "link": "https://www.nintenderos.com/nintendo-switch-2/monster-hunter-wilds-publica-nueva-ilustracion-y-trailer-para-celebrar-su-estreno-en-nintendo-switch-2/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-05T03:45+00:00",
+    "resumen": "¿Tienes ganas de disfrutar de Monster Hunter Wilds en Nintendo Switch 2? ¡Ya sabéis que se ha confirmado edición para la consola! Tras las especificaciones técnicas en Switch 2, ahora Capcom ha lanzado ya su prometida demo. El juego ya está disponible en la consola y Capcom lo ha celebrado con este tráiler: Recordad que también tenéis nuestro análisis de esta […]",
+    "imagen": null
+   },
+   {
+    "fuente": "4Gamer",
+    "titulo": "Nintendo Switch 2版「モンスターハンターワイルズ」，本日発売。携帯モードとTVモードに対応し，いつでもどこでも楽しめる",
+    "link": "https://www.4gamer.net/games/014/G101402/20261204038/",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-04T08:42+00:00",
+    "resumen": "カプコンは本日（2026年12月4日），NintendoSwitch2版「モンスターハンターワイルズ」を発売した。今回発売されたSwitch2版は，ゲーム機本体を持ち運び，好きな場所で遊べる携帯モードと，テレビにつないで遊ぶTVモードがサポートされ，さまざまなスタイルでゲームを楽しめる。",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.8,
+  "id": "f984dae0b3",
+  "creada": "2026-12-05T04:30+00:00",
+  "links": [
+   "https://www.nintenderos.com/nintendo-switch-2/monster-hunter-wilds-publica-nueva-ilustracion-y-trailer-para-celebrar-su-estreno-en-nintendo-switch-2/",
+   "https://www.4gamer.net/games/014/G101402/20261204038/"
+  ]
  }
 }
