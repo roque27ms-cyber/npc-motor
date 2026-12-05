@@ -164,6 +164,11 @@ def _insertar_recursos(html, foto_src=None, alt="", videos=()):
     return html
 
 
+# Autor de todas las notas del motor: usuario «NPC» (id 4) y su perfil en PublishPress Authors (término 662).
+AUTOR_ID = 4
+AUTOR_TERMINO = 662
+
+
 def crear_entrada(nota, media_id=None, foto_src=None):
     """Borrador en WordPress. media_id = foto original de la noticia (destacada, nunca la pieza de Instagram);
     foto_src = su URL para ponerla también dentro del artículo. Solo se citan las fuentes oficiales."""
@@ -179,6 +184,7 @@ def crear_entrada(nota, media_id=None, foto_src=None):
     cuerpo = cuerpo + interno + (f"<h2>Fuentes oficiales</h2><ul>{fuentes}</ul>" if fuentes else "")
     datos = {"title": nota["titulo"], "slug": nota.get("slug") or None, "content": cuerpo,
              "excerpt": nota["extracto"], "status": ESTADO, "categories": cats,
+             "author": AUTOR_ID, "ppma_author": [AUTOR_TERMINO],
              "meta": {"_yoast_wpseo_focuskw": nota.get("frase_clave", ""),
                       "_yoast_wpseo_title": nota.get("titulo_seo", ""),
                       "_yoast_wpseo_metadesc": nota.get("meta_descripcion", "")}}
