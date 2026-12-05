@@ -328,3 +328,46 @@ function npc_menu_respaldo() {
 	}
 	echo '</ul>';
 }
+
+/** [npc_equipo]: tarjetas con las personas que escriben en NPC Latino. */
+add_shortcode( 'npc_equipo', function () {
+	$personas = array();
+	if ( function_exists( 'publishpress_authors_get_all_authors' ) ) {
+		foreach ( (array) publishpress_authors_get_all_authors( array( 'hide_empty' => true ) ) as $a ) {
+			if ( 'npc' === $a->slug ) {
+				continue;
+			}
+			$personas[] = array(
+				'nombre' => $a->display_name,
+				'enlace' => $a->link,
+				'bio'    => $a->description,
+				'avatar' => method_exists( $a, 'get_avatar_url' ) ? $a->get_avatar_url( 128 ) : '',
+			);
+		}
+	} else {
+		foreach ( get_users( array( 'role__in' => array( 'administrator', 'editor', 'author' ), 'has_published_posts' => array( 'post' ) ) ) as $u ) {
+			if ( 'NPC' === $u->user_login ) {
+				continue;
+			}
+			$personas[] = array(
+				'nombre' => $u->display_name,
+				'enlace' => get_author_posts_url( $u->ID ),
+				'bio'    => get_the_author_meta( 'description', $u->ID ),
+				'avatar' => get_avatar_url( $u->ID, array( 'size' => 128, 'default' => '404' ) ),
+			);
+		}
+	}
+	if ( ! $personas ) {
+		return '';
+	}
+	$h = '<div class="equipo">';
+	foreach ( $personas as $p ) {
+		if ( is_array( $p['avatar'] ) ) {
+			$p['avatar'] = $p['avatar']['url'] ?? '';
+		}
+		$h .= '<a class="persona" href="' . esc_url( $p['enlace'] ) . '">' . npc_avatar_html( $p ) . '<strong>' . esc_html( $p['nombre'] ) . '</strong>';
+		$h .= $p['bio'] ? '<span>' . esc_html( wp_trim_words( $p['bio'], 24 ) ) . '</span>' : '<span>Ver sus notas →</span>';
+		$h .= '</a>';
+	}
+	return $h . '</div>';
+} );

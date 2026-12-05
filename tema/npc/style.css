@@ -3,7 +3,7 @@ Theme Name: NPC Latino
 Theme URI: https://npclatino.com
 Author: NPC Latino
 Description: Tema propio y liviano de NPC Latino: portada, notas, secciones y búsqueda con la identidad de la marca (#SoloParaGamers). Sin constructores visuales.
-Version: 1.0.8
+Version: 1.0.9
 Requires at least: 6.4
 Requires PHP: 8.0
 Text Domain: npc
@@ -250,3 +250,13 @@ a:hover{color:var(--azul);text-decoration:underline}
   .compartir .wa span{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Equipo y páginas institucionales */
+.equipo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin:24px 0}
+.persona{display:flex;flex-direction:column;gap:8px;background:var(--blanco);border-radius:14px;padding:20px;color:var(--noche);border:1px solid var(--linea)}
+.persona:hover{text-decoration:none;border-color:var(--naranja)}
+.persona .avatar{width:72px;height:72px;font-size:22px}
+.persona span:last-child{font-size:14px;color:var(--texto-2)}
+.contenido .wpcf7 input:not([type=submit]),.contenido .wpcf7 textarea{width:100%;min-height:46px;border-radius:10px;border:1.5px solid var(--linea);padding:10px 14px;font:inherit;background:var(--blanco)}
+.contenido .wpcf7 input[type=submit]{min-height:46px;border-radius:10px;border:none;background:var(--naranja);color:var(--noche);font-weight:700;padding:0 22px;cursor:pointer;font:inherit;font-weight:700}
+.contenido .caja-dato{background:var(--blanco);border:2px solid var(--noche);border-radius:16px;padding:20px 24px;margin:24px 0}
