@@ -357,7 +357,8 @@ def nota_manual(c):
     if not n:
         return None
     kw = n["frase_clave"].strip()
-    n["slug"] = n.get("slug") or redactor._slug(kw)
+    # En las series la frase clave se repite (p. ej. «Smash Bros RD»): la URL sale del titular para que no choque.
+    n["slug"] = n.get("slug") or (redactor._slug(f"{kw} {n.get('titular_naranja', '')}") if es_serie(c) else redactor._slug(kw))
     n["alt_imagen"] = n.get("alt_imagen") or f"{kw}: {n['titulo']}"[:120]
     n["extracto"] = n.get("meta_descripcion") or n.get("extracto", "")
     n["etiqueta"] = "ESPORTS" if str(n.get("etiqueta", "")).strip().upper() == "ESPORTS" else "NOTICIAS"
