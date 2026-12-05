@@ -275,6 +275,20 @@ def _max_hashtags(texto, maximo=5):
     return re.sub(r"[ \t]{2,}", " ", texto).strip()
 
 
+COLAB_FIJOS = {"docsmash": ["efightclubrd"], "dtat": ["chuchoman21", "mccrooss"]}
+
+
+def colaboradores(id_, nota):
+    """Colaboradores de Instagram: los fijos de la serie + los que traiga la nota (invitados). Máx. 3."""
+    fijos = next((v for k, v in COLAB_FIJOS.items() if id_.startswith(k)), [])
+    todos = []
+    for u in fijos + list(nota.get("colaboradores", [])):
+        u = u.strip().lstrip("@").lower()
+        if u and u not in todos:
+            todos.append(u)
+    return todos[:3], fijos
+
+
 def publicar_instagram(filas, ahora):
     """Sale a Instagram lo que tiene su hora cumplida. Una por corrida, para no publicar seguidas."""
     if not instagram.disponible():
@@ -291,10 +305,19 @@ def publicar_instagram(filas, ahora):
         texto = _max_hashtags(texto)
         try:
             car = cargar(f"carruseles/{f['id']}.json", {})
-            if car.get("urls"):
-                link = instagram.publicar_carrusel(car["urls"], texto)
-            else:
-                link = instagram.publicar(_jpg_publico(f), texto)
+            colab, fijos = colaboradores(f["id"], cargar(f"notas/{f['id']}.json", {}))
+            intentos = [colab] + ([fijos] if fijos != colab else []) + ([[]] if colab else [])
+            for i, cb in enumerate(intentos):
+                try:
+                    if car.get("urls"):
+                        link = instagram.publicar_carrusel(car["urls"], texto, cb)
+                    else:
+                        link = instagram.publicar(_jpg_publico(f), texto, cb)
+                    break
+                except Exception as e:
+                    if i == len(intentos) - 1:
+                        raise
+                    print(f"{f['id']}: colaboradores {cb} rechazados ({str(e)[:120]}); reintento")
             bandeja.actualizar(f["id"], {"Instagram (estado)": "Publicada"})
             print(f"{f['id']}: Instagram {link}")
             return 1

@@ -3,6 +3,7 @@
 Usa un token de usuario del sistema del portfolio NPC Latino (no caduca), guardado en el secreto NPC_IG_TOKEN.
 Flujo oficial: crear contenedor con image_url + caption -> esperar FINISHED -> media_publish.
 """
+import json
 import os
 import time
 
@@ -32,11 +33,17 @@ def cuenta():
     return _req("get", IG_ID, fields="username,media_count")
 
 
-def publicar(image_url, caption):
+def _colab(colaboradores):
+    """Parámetro de colaboradores de Meta (máx. 3 usuarios, sin @)."""
+    c = [x.strip().lstrip("@") for x in (colaboradores or []) if x and x.strip()][:3]
+    return {"collaborators": json.dumps(c)} if c else {}
+
+
+def publicar(image_url, caption, colaboradores=None):
     """Publica una foto en el feed. Devuelve el enlace permanente."""
     if not image_url.startswith("http"):
         raise RuntimeError("la pieza no tiene una URL pública")
-    cont = _req("post", f"{IG_ID}/media", image_url=image_url, caption=caption[:2200])["id"]
+    cont = _req("post", f"{IG_ID}/media", image_url=image_url, caption=caption[:2200], **_colab(colaboradores))["id"]
     for _ in range(20):
         estado = _req("get", cont, fields="status_code").get("status_code")
         if estado == "FINISHED":
@@ -61,7 +68,7 @@ def _esperar(cont):
         time.sleep(3)
 
 
-def publicar_carrusel(urls, caption):
+def publicar_carrusel(urls, caption, colaboradores=None):
     """Publica un carrusel (2 a 10 imágenes JPEG públicas). Devuelve el enlace permanente."""
     if not 2 <= len(urls) <= 10:
         raise RuntimeError("un carrusel lleva de 2 a 10 imágenes")
@@ -70,7 +77,7 @@ def publicar_carrusel(urls, caption):
         c = _req("post", f"{IG_ID}/media", image_url=u, is_carousel_item="true")["id"]
         _esperar(c)
         hijos.append(c)
-    cont = _req("post", f"{IG_ID}/media", media_type="CAROUSEL", children=",".join(hijos), caption=caption[:2200])["id"]
+    cont = _req("post", f"{IG_ID}/media", media_type="CAROUSEL", children=",".join(hijos), caption=caption[:2200], **_colab(colaboradores))["id"]
     _esperar(cont)
     media = _req("post", f"{IG_ID}/media_publish", creation_id=cont)["id"]
     try:
