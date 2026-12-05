@@ -9,9 +9,10 @@
   },
   {
    "nombre": "NPC Podcast",
-   "canal": "Caribeño Gamer",
-   "lista": null,
-   "nota": "falta el enlace de la lista"
+   "canal": "caribeñogamer",
+   "lista": "PLHN4KRhxFtKk",
+   "titulo_lista": "NPC PODCAST",
+   "fuente": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLHN4KRhxFtKk"
   }
  ],
  "documental": {
