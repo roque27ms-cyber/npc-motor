@@ -1,0 +1,18 @@
+[
+ {
+  "origen": "/la-industria/",
+  "destino": "/noticias/",
+  "http": 200,
+  "respuesta": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+  "prueba": 301,
+  "location": "https://npclatino.com/noticias/"
+ },
+ {
+  "origen": "/entretenimiento/",
+  "destino": "/noticias/",
+  "http": 200,
+  "respuesta": "{\"title\":\"Redirect created.\",\"message\":\"The redirect was created successfully.\",\"success\":true}",
+  "prueba": 301,
+  "location": "https://npclatino.com/noticias/"
+ }
+]
