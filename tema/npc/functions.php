@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'NPC_VERSION', '1.0.1' );
+define( 'NPC_VERSION', '1.0.2' );
 
 require_once get_template_directory() . '/inc/ayudas.php';
 require_once get_template_directory() . '/inc/personalizar.php';
@@ -123,3 +123,10 @@ add_filter( 'template_include', function ( $t ) {
 add_filter( 'hfe_header_enabled', '__return_false', 99 );
 add_filter( 'hfe_footer_enabled', '__return_false', 99 );
 add_filter( 'hfe_before_footer_enabled', '__return_false', 99 );
+
+// Elementor Pro (Theme Builder) no debe reemplazar la cabecera ni el pie del tema:
+// se registran sus ubicaciones y el tema no las imprime.
+add_action( 'elementor/theme/register_locations', function ( $manager ) {
+	$manager->register_location( 'header' );
+	$manager->register_location( 'footer' );
+} );
