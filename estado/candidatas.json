@@ -9638,5 +9638,75 @@
    "https://tierragamer.com/noticias/cine/spider-man-beyond-the-spider-verse-tiene-nuevo-adelanto-con-prowler/",
    "https://kotaku.com/teaser-suggests-brand-new-days-post-credits-scene-ties-into-upcoming-spider-verse-film-not-doomsday-2001005242"
   ]
+ },
+ "42d3c005ec": {
+  "puntaje": 9.9,
+  "titular": "Fortnite Infinite Officially Launches and Rewrites the Rules for a 'Victory Royale'",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Polygon",
+    "titulo": "Fortnite Infinite Officially Launches and Rewrites the Rules for a 'Victory Royale'",
+    "link": "https://www.polygon.com/fortnite-infinite-gameplay-changes-victory-royale/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-05T23:06+00:00",
+    "resumen": "Fortnite Infinite will be significantly shaking things up for players, including major gameplay elements like the Victory Royale.",
+    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-protagonists.jpg"
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "Fortnite Infinite makes major changes with first-person Battle Royale mode and endless \"run\" system",
+    "link": "https://www.gamesradar.com/games/fortnite/fortnite-infinite-makes-major-changes-with-first-person-battle-royale-mode-and-endless-run-system-that-rewards-consecutive-wins/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-05T20:00+00:00",
+    "resumen": "Plus changes to healing items, Sprites returning, and more",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/VoFcyfv8Bjen5vYWqqWeqD-1920-80.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "42d3c005ec",
+  "creada": "2026-12-05T23:26+00:00",
+  "links": [
+   "https://www.polygon.com/fortnite-infinite-gameplay-changes-victory-royale/",
+   "https://www.gamesradar.com/games/fortnite/fortnite-infinite-makes-major-changes-with-first-person-battle-royale-mode-and-endless-run-system-that-rewards-consecutive-wins/"
+  ]
+ },
+ "f6b979eb9e": {
+  "puntaje": 9.8,
+  "titular": "Everything New In Fortnite Infinite (Chapter 8)",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Destructoid",
+    "titulo": "All weapons and loot in Fortnite Infinite Chapter 8, season 1",
+    "link": "https://www.destructoid.com/all-weapons-and-loot-in-fortnite-infinite-chapter-8-season-1/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-05T22:38+00:00",
+    "resumen": "Plenty to choose from. The post All weapons and loot in Fortnite Infinite Chapter 8, season 1 appeared first on Destructoid .",
+    "imagen": null
+   },
+   {
+    "fuente": "GameSpot",
+    "titulo": "All The Guns, Weapons, And Other Useful Items In Fortnite Infinite",
+    "link": "https://www.gamespot.com/articles/all-the-guns-weapons-and-other-useful-items-in-fortnite-infinite/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-05T22:28+00:00",
+    "resumen": "Fortnite Chapter 8 , dubbed Infinite, is a whole new chapter, and that means we've got a whole new arsenal of guns, items and various wacky objects that we'll be able to use against our enemies on the new Barrier Bay map. Say goodbye to all the weapons you hated being killed by last season (we're looking at you, Usopp's Slingshot), and say hello to the weapons you'll be making Reddit complaint threads about this holiday season. We'll start with the \"various wacky objects.\" Marvel has a very heavy presence in the launch of Fortnite Infinite, since Season 1 coincides with Marvel's biggest movie ",
+    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/12/fortnite-infinite-marvel-weapons.jpeg?w=300"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.8,
+  "id": "f6b979eb9e",
+  "creada": "2026-12-05T23:26+00:00",
+  "links": [
+   "https://www.destructoid.com/all-weapons-and-loot-in-fortnite-infinite-chapter-8-season-1/",
+   "https://www.gamespot.com/articles/all-the-guns-weapons-and-other-useful-items-in-fortnite-infinite/"
+  ]
  }
 }
