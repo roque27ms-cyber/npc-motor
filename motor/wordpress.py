@@ -13,6 +13,47 @@ CATEGORIAS = {"noticias": 181, "esports": 149}
 UA = {"User-Agent": "NPC Latino motor"}
 
 
+class _Hosting:
+    """Llamadas a la web con una sesión que pasa el filtro anti-bots del hosting.
+    A veces el hosting responde 409 con un reto de JavaScript (document.cookie = "humans_XXXX=1"):
+    se guarda esa cookie y se repite la llamada. También espera y reintenta si responde 429 o 5xx."""
+    RETO = re.compile(r'document\.cookie\s*=\s*"([A-Za-z0-9_]+)=([^";]*)')
+
+    def __init__(self):
+        self.s = requests.Session()
+
+    def request(self, metodo, url, **kw):
+        import time
+        r = None
+        for i in range(5):
+            try:
+                r = self.s.request(metodo, url, **kw)
+            except requests.RequestException:
+                if i == 4:
+                    raise
+                time.sleep(5 * (i + 1))
+                continue
+            m = self.RETO.search(r.text[:500]) if r.status_code == 409 else None
+            if m:
+                self.s.cookies.set(m.group(1), m.group(2), domain=re.sub(r"^https?://", "", SITIO).split("/")[0])
+                time.sleep(2)
+                continue
+            if r.status_code == 429 or r.status_code >= 500:
+                time.sleep(10 * (i + 1))
+                continue
+            return r
+        return r
+
+    def get(self, url, **kw):
+        return self.request("GET", url, **kw)
+
+    def post(self, url, **kw):
+        return self.request("POST", url, **kw)
+
+
+_web = _Hosting()
+
+
 def disponible():
     return bool(USUARIO and CLAVE)
 
@@ -25,7 +66,7 @@ def _auth():
 def titulos_recientes(n=100):
     """Titulares ya publicados (no hace falta clave): para no repetir temas."""
     try:
-        r = requests.get(f"{SITIO}/wp-json/wp/v2/posts", params={"per_page": n, "_fields": "title"},
+        r = _web.get(f"{SITIO}/wp-json/wp/v2/posts", params={"per_page": n, "_fields": "title"},
                          headers=UA, timeout=30)
         r.raise_for_status()
         return [re.sub(r"<[^>]+>|&#\d+;", "", p["title"]["rendered"]) for p in r.json()]
@@ -34,12 +75,12 @@ def titulos_recientes(n=100):
 
 
 def subir_imagen(png, nombre, alt, tipo="image/png"):
-    r = requests.post(f"{SITIO}/wp-json/wp/v2/media", data=png, timeout=90,
+    r = _web.post(f"{SITIO}/wp-json/wp/v2/media", data=png, timeout=90,
                       headers={**_auth(), "Content-Type": tipo,
                                "Content-Disposition": f'attachment; filename="{nombre}"'})
     r.raise_for_status()
     m = r.json()
-    requests.post(f"{SITIO}/wp-json/wp/v2/media/{m['id']}", json={"alt_text": alt}, headers=_auth(), timeout=30)
+    _web.post(f"{SITIO}/wp-json/wp/v2/media/{m['id']}", json={"alt_text": alt}, headers=_auth(), timeout=30)
     return m["id"], m.get("source_url")
 
 
@@ -66,7 +107,7 @@ def relacionadas(texto, maximo=6):
     out, vistos = [], set()
     for q in list(dict.fromkeys(busquedas))[:10]:
         try:
-            r = requests.get(f"{SITIO}/wp-json/wp/v2/posts", params={"search": q, "per_page": 3, "_fields": "link,title"},
+            r = _web.get(f"{SITIO}/wp-json/wp/v2/posts", params={"search": q, "per_page": 3, "_fields": "link,title"},
                              headers=UA, timeout=30)
             if r.status_code != 200:
                 continue
@@ -89,7 +130,7 @@ def enlace_interno(frase):
         if not q:
             continue
         try:
-            r = requests.get(f"{SITIO}/wp-json/wp/v2/posts", params={"search": q, "per_page": 1, "_fields": "link,title"},
+            r = _web.get(f"{SITIO}/wp-json/wp/v2/posts", params={"search": q, "per_page": 1, "_fields": "link,title"},
                              headers=UA, timeout=30)
             if r.status_code == 200 and r.json():
                 p = r.json()[0]
@@ -143,7 +184,7 @@ def crear_entrada(nota, media_id=None, foto_src=None):
                       "_yoast_wpseo_metadesc": nota.get("meta_descripcion", "")}}
     if media_id:
         datos["featured_media"] = media_id
-    r = requests.post(f"{SITIO}/wp-json/wp/v2/posts", json=datos, headers=_auth(), timeout=60)
+    r = _web.post(f"{SITIO}/wp-json/wp/v2/posts", json=datos, headers=_auth(), timeout=60)
     r.raise_for_status()
     p = r.json()
     return p["id"], p.get("link"), f"{SITIO}/wp-admin/post.php?post={p['id']}&action=edit"
@@ -151,10 +192,10 @@ def crear_entrada(nota, media_id=None, foto_src=None):
 
 def publicar(post_id):
     """Pasa un borrador a publicado (con la fecha de ahora) y devuelve su enlace."""
-    r = requests.post(f"{SITIO}/wp-json/wp/v2/posts/{post_id}", json={"status": "publish", "date": None},
+    r = _web.post(f"{SITIO}/wp-json/wp/v2/posts/{post_id}", json={"status": "publish", "date": None},
                       headers=_auth(), timeout=60)
     if r.status_code >= 400:  # algunas versiones no aceptan date=None
-        r = requests.post(f"{SITIO}/wp-json/wp/v2/posts/{post_id}", json={"status": "publish"}, headers=_auth(), timeout=60)
+        r = _web.post(f"{SITIO}/wp-json/wp/v2/posts/{post_id}", json={"status": "publish"}, headers=_auth(), timeout=60)
     r.raise_for_status()
     return r.json().get("link")
 
@@ -162,14 +203,14 @@ def publicar(post_id):
 def a_papelera(post_id):
     """Manda a la papelera un BORRADOR viejo (nunca toca lo publicado). Devuelve True si lo movió.
     La papelera de WordPress se puede restaurar durante 30 días."""
-    r = requests.get(f"{SITIO}/wp-json/wp/v2/posts/{post_id}", params={"context": "edit", "_fields": "id,status"},
+    r = _web.get(f"{SITIO}/wp-json/wp/v2/posts/{post_id}", params={"context": "edit", "_fields": "id,status"},
                      headers=_auth(), timeout=30)
     if r.status_code == 404:
         return True  # ya no existe
     r.raise_for_status()
     if r.json().get("status") not in ("draft", "pending", "auto-draft"):
         return False
-    r = requests.delete(f"{SITIO}/wp-json/wp/v2/posts/{post_id}", headers=_auth(), timeout=30)
+    r = _web.request("DELETE", f"{SITIO}/wp-json/wp/v2/posts/{post_id}", headers=_auth(), timeout=30)
     r.raise_for_status()
     return True
 
