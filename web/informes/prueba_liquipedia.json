@@ -1,0 +1,63 @@
+{
+ "cuando": "2026-12-05 06:00 UTC",
+ "paginas": [
+  {
+   "wiki": "fighters",
+   "pedido": "MenaRD",
+   "resultado": {
+    "wiki": "fighters",
+    "titulo": "MenaRD",
+    "link": "https://liquipedia.net/fighters/MenaRD"
+   }
+  },
+  {
+   "wiki": "fighters",
+   "pedido": "Evolution Championship Series/2026",
+   "resultado": {
+    "wiki": "fighters",
+    "titulo": "Evolution Championship Series/2026",
+    "link": "https://liquipedia.net/fighters/Evolution_Championship_Series/2026"
+   }
+  },
+  {
+   "wiki": "valorant",
+   "pedido": "VCT 2026: Americas League",
+   "resultado": null
+  },
+  {
+   "wiki": "freefire",
+   "pedido": "Free Fire World Series",
+   "resultado": {
+    "wiki": "freefire",
+    "titulo": "Free Fire World Series",
+    "link": "https://liquipedia.net/freefire/Free_Fire_World_Series"
+   }
+  }
+ ],
+ "busquedas": [
+  {
+   "wiki": "fighters",
+   "q": "Capcom Cup 12",
+   "resultado": [
+    "Sahara",
+    "Capcom Cup/12",
+    "Capcom Cup/13"
+   ]
+  },
+  {
+   "wiki": "leagueoflegends",
+   "q": "LLA 2026",
+   "resultado": [
+    "A-Tier Tournaments",
+    "LLA/2022/Closing",
+    "Leviatán"
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "fuente": "Liquipedia: MenaRD",
+   "link": "https://liquipedia.net/fighters/MenaRD"
+  }
+ ]
+}
