@@ -9557,5 +9557,86 @@
   "links": [
    "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdDNULUllSDlIQ3ljQ2JuYnZCWE5ZbmlLX0luZmR0bF9aQm96SHJCLTdiNEVDMzNua2NTUUx1XzFic2dBLXJNX1RuQkpMbGZ3clNFWE50X29NYXlwV0lOb3hNaUQ3VXJmUlZINDlqbEo2X3AweUFvMG8tVm9WYUl5OEtFd2RqbXdUUl9WOWQ1d0ZvcmZPMTk0MzBMcEQtX09XRGgxTGRHa0t6Y09ndm5xeGtVUkY4V3o3aUJNS3NCRkwyVkc0RWh4TTBqM0lIYlZpZTNKRHFpWHRjdDgtT0dVT1l3YzRRUzRQUkJybERaUWJQOWwxMHpGNg?oc=5"
   ]
+ },
+ "a068a3d0b8": {
+  "puntaje": 10.0,
+  "titular": "Let’s Take A Closer Look At The Fortnite Infinite Map",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Destructoid",
+    "titulo": "Fortnite Infinite Chapter 8, season 1 Barrier Bay map – All new locations",
+    "link": "https://www.destructoid.com/fortnite-infinite-chapter-8-season-1-barrier-bay-map-all-new-locations/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-05T22:05+00:00",
+    "resumen": "So many new places to explore! The post Fortnite Infinite Chapter 8, season 1 Barrier Bay map – All new locations appeared first on Destructoid .",
+    "imagen": null
+   },
+   {
+    "fuente": "GameSpot",
+    "titulo": "Let’s Take A Closer Look At The Fortnite Infinite Map",
+    "link": "https://www.gamespot.com/articles/lets-take-a-closer-look-at-the-fortnite-infinite-map/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-05T22:25+00:00",
+    "resumen": "Fortnite Chapter 8 , aka Fortnite Infinite, introduces what may be the Battle Royale's most interesting map ever, Barrier Bay. Unlike every previous Fortnite map in Battle Royale, Blitz and Reload, Barrier Bay is not an island, but a coastal region that's been walled off from the rest of a larger continent for reasons that are unknown for now--Epic already teasing some sort of major reveal about this that will come later on. Let's take a look at what we're working with in Chapter 8: Fortnite Chapter 8's new map, Barrier Bay Epic promises that Barrier Bay, which is an entirely new map, is full ",
+    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/12/HYzIZ4-WcAAEduG.jpg?w=300"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.1,
+  "id": "a068a3d0b8",
+  "creada": "2026-12-05T22:30+00:00",
+  "links": [
+   "https://www.destructoid.com/fortnite-infinite-chapter-8-season-1-barrier-bay-map-all-new-locations/",
+   "https://www.gamespot.com/articles/lets-take-a-closer-look-at-the-fortnite-infinite-map/"
+  ]
+ },
+ "cd9f64db67": {
+  "puntaje": 8.9,
+  "titular": "Spider-Man: Beyond the Spider-Verse tiene nuevo adelanto con Prowler",
+  "motivo": "3 fuentes · 2 en las últimas 6 h",
+  "fuentes": [
+   {
+    "fuente": "IGN Latinoamérica",
+    "titulo": "Spider-Man: Beyond the Spider-Verse estrena adelanto que conecta la escena postcréditos de Un Nuevo Día con Miles Morales",
+    "link": "https://latam.ign.com/spider-man-beyond-the-spider-verse/115605/spider-man-beyond-the-spider-verse-estrena-adelanto-que-conecta-la-escena-postcreditos-de-un-nuevo-d",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-05T00:25+00:00",
+    "resumen": "El primer tráiler se proyectará en funciones selectas del reestreno de Un Nuevo Día y reaviva rumores sobre el MCU. Un nuevo adelanto de Spider-Man: Beyond the Spider-Verse sugiere que la escena post-créditos de Spider-Man: Un Nuevo Día hacía referencia a Miles Morales desde el principio, reavivando las teorías sobre un posible cruce entre el universo animado y el MCU en live-action. Junto con este avance, se anunció que el …",
+    "imagen": "https://sm.ign.com/ign_latam/screenshot/default/spiderv_3ucr.jpg"
+   },
+   {
+    "fuente": "TierraGamer",
+    "titulo": "Spider-Man: Beyond the Spider-Verse tiene nuevo adelanto con Prowler",
+    "link": "https://tierragamer.com/noticias/cine/spider-man-beyond-the-spider-verse-tiene-nuevo-adelanto-con-prowler/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-05T22:00+00:00",
+    "resumen": "Está disponible un nuevo avance e información acerca de la película Spider-Man: Beyond the Spider-Verse, una de las más esperadas La entrada Spider-Man: Beyond the Spider-Verse tiene nuevo adelanto con Prowler la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
+    "imagen": null
+   },
+   {
+    "fuente": "Kotaku",
+    "titulo": "Teaser Suggests Brand New Day’s Post-Credits Scene Ties Into Upcoming Spider-Verse Film, Not Doomsday",
+    "link": "https://kotaku.com/teaser-suggests-brand-new-days-post-credits-scene-ties-into-upcoming-spider-verse-film-not-doomsday-2001005242",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-05T18:23+00:00",
+    "resumen": "A new promo for Miles Morales’ next dimension-crossing animated adventure tangles its web with the MCU",
+    "imagen": "https://kotaku.com/app/uploads/2026/12/spiderverseteaserprowler.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.5,
+  "id": "cd9f64db67",
+  "creada": "2026-12-05T22:30+00:00",
+  "links": [
+   "https://latam.ign.com/spider-man-beyond-the-spider-verse/115605/spider-man-beyond-the-spider-verse-estrena-adelanto-que-conecta-la-escena-postcreditos-de-un-nuevo-d",
+   "https://tierragamer.com/noticias/cine/spider-man-beyond-the-spider-verse-tiene-nuevo-adelanto-con-prowler/",
+   "https://kotaku.com/teaser-suggests-brand-new-days-post-credits-scene-ties-into-upcoming-spider-verse-film-not-doomsday-2001005242"
+  ]
  }
 }
