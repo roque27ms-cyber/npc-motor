@@ -1,0 +1,2065 @@
+{
+ "resumen": {
+  "modo": "prueba",
+  "quitadas": 239,
+  "por_accion": {
+   "Quitar": 174,
+   "Unir": 65
+  },
+  "sigue_leyendo": 346,
+  "indices": [
+   [
+    "https://npclatino.com/noticias/videojuegos/2025/guia-indiana-jones/",
+    38
+   ],
+   [
+    "https://npclatino.com/guia-final-fantasy-vii-rebirth-completa/",
+    25
+   ]
+  ],
+  "uncategorized": 9,
+  "zelda": true,
+  "problemas": 0
+ },
+ "problemas": [],
+ "plan": [
+  {
+   "id": 22473,
+   "accion": "Unir",
+   "grupo": "GTA 6",
+   "origen": "https://npclatino.com/noticias/2026/mapa-de-gta-6/",
+   "destino": "https://npclatino.com/noticias/2025/por-fin-se-confirma-la-fecha-del-lanzamiento-global-de-sonic-rumble-llegara-el-8-de-mayo/",
+   "titulo": "GTA 6: Rockstar prepara el mapa para futuras expansiones"
+  },
+  {
+   "id": 4786,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/que-es-lo-nuevo-que-trae-pokemon-legends-za/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "¿Qué es lo nuevo que trae Pokemon Legends ZA?"
+  },
+  {
+   "id": 10132,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/la-industria/2025/nintendo-confirma-edicion-switch-2-de-zelda-breath-of-the-wild-no-incluira-dlc-del-pase-de-expansion/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Zelda: Breath of the Wild no incluirá DLC en Switch 2"
+  },
+  {
+   "id": 5645,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/la-industria/2024/lego-horizon-adventures-una-nueva-perspectiva-del-mundo-de-aloy/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "LEGO Horizon Adventures: Una nueva perspectiva del mundo de Aloy"
+  },
+  {
+   "id": 10544,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/opinion-gamer/2025/una-pelicula-de-minecraft-llega-al-streaming-el-proximo-martes/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Una Película de Minecraft llega al streaming el próximo martes"
+  },
+  {
+   "id": 3952,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/esports/2024/el-prometedor-futuro-de-arabia-saudita-en-los-esports/",
+   "destino": "https://npclatino.com/noticias/esports/",
+   "titulo": "El prometedor futuro de Arabia Saudita en los esports"
+  },
+  {
+   "id": 21512,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/play-station-summer-sale-ofertas-que-queman-la-cartera/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "PlayStation Summer Sale: ofertas que queman la cartera"
+  },
+  {
+   "id": 12178,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2025/donkey-kong-bananza-caza-de-esmeraldas-eventos/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Donkey Kong Bananza Caza de Esmeraldas lanza eventos"
+  },
+  {
+   "id": 4183,
+   "accion": "Unir",
+   "grupo": "GTA 6",
+   "origen": "https://npclatino.com/noticias/entretenimiento/2024/el-joker-de-florida-y-gta-6-de-amenazas-a-propuestas-de-colaboracion/",
+   "destino": "https://npclatino.com/noticias/2025/por-fin-se-confirma-la-fecha-del-lanzamiento-global-de-sonic-rumble-llegara-el-8-de-mayo/",
+   "titulo": "El Joker de Florida y GTA 6: de amenazas a propuestas de colaboración"
+  },
+  {
+   "id": 4033,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/2024/apple-continua-revolucionando-el-mercado-de-la-tecnologia-esta-vez-con-las-apple-vision-pro/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Apple continúa revolución tecnológica, esta vez con las Apple Vision Pro"
+  },
+  {
+   "id": 1839,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2023/esto-esta-en-candela-epic-games-sigue-regalando-juegos-en-el-2024/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "¡Esto está en candela! Epic Games sigue regalando juegos en el 2024"
+  },
+  {
+   "id": 21083,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/steam-juegazos-por-menos-de-5-euros/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Steam: Juegazos por menos de 5 euros"
+  },
+  {
+   "id": 12218,
+   "accion": "Unir",
+   "grupo": "Call of Duty (temporadas)",
+   "origen": "https://npclatino.com/noticias/2025/call-of-duty-black-ops-7-cae-popularidad-steam/",
+   "destino": "https://npclatino.com/noticias/2024/call-of-duty-mobile-todo-lo-que-traera-la-temporada-11-winter-war-2/",
+   "titulo": "Call of Duty Black Ops 7 cae en popularidad en Steam"
+  },
+  {
+   "id": 20978,
+   "accion": "Unir",
+   "grupo": "Remake de Zelda Ocarina of Time",
+   "origen": "https://npclatino.com/noticias/videojuegos/2026/remake-zelda-ocarina-of-time-opiniones/",
+   "destino": "https://npclatino.com/nintendo-switch-2/2026/zelda-ocarina-of-time-remake-ya-tiene-fecha-y-nuevos-amiibo/",
+   "titulo": "Remake de Zelda Ocarina of Time divide opiniones tras su presentación"
+  },
+  {
+   "id": 21384,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/nintendo-switch-online-recibe-nuevos-iconos-de-super-mario-y-animal-crossing/",
+   "destino": "https://npclatino.com/noticias/entretenimiento/la-industria/2025/presentan-nuevos-sets-de-super-mario-wario-captain-toad-y-animal-crossing/",
+   "titulo": "Nintendo Switch Online recibe nuevos iconos de Super Mario y Animal Crossing"
+  },
+  {
+   "id": 9738,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2025/hollow-knight-silksong-vuelve-a-ser-el-juego-mas-esperado-en-steam/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Hollow Knight: Silksong vuelve a ser el juego más esperado en Steam"
+  },
+  {
+   "id": 13172,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2026/crimson-desert-ventas-primer-dia-supera-los-2-millones-y-promete-mejoras/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Crimson Desert ventas primer día supera los 2 millones y promete mejoras"
+  },
+  {
+   "id": 6133,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/doble-emocion-en-nintendo-direct-este-27-de-agosto/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Doble Emoción en Nintendo Direct este 27 de Agosto"
+  },
+  {
+   "id": 6515,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/nuevas-pieles-de-villanos-de-disney-llegan-a-fortnite/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "¡Nuevas Pieles de Villanos de Disney Llegan a Fortnite!"
+  },
+  {
+   "id": 6526,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/explora-la-vespers-host-tabla-de-botin-y-recompensas-en-destiny-2/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "¡Explora la Vesper's Host! Tabla de Botín y Recompensas en Destiny 2"
+  },
+  {
+   "id": 6649,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/vampire-survivors-se-viste-de-halloween-con-un-dlc-de-castlevania/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "¡Vampire Survivors se Viste de Halloween con un DLC de Castlevania!"
+  },
+  {
+   "id": 6533,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/xbox-anuncia-pruebas-de-streaming-para-juegos-propios-en-game-pass/",
+   "destino": "https://npclatino.com/noticias/entretenimiento/la-industria/2025/xbox-game-pass-anadira-nuevos-juegos/",
+   "titulo": "Xbox Anuncia Pruebas de Streaming para Juegos Propios en Game Pass"
+  },
+  {
+   "id": 4171,
+   "accion": "Unir",
+   "grupo": "Nintendo Switch 2 (rumores y lanzamiento)",
+   "origen": "https://npclatino.com/noticias/entretenimiento/2024/que-sabemos-del-nintendo-switch-2-rumores-expectativas-y-posibles-caracteristicas/",
+   "destino": "https://npclatino.com/noticias/2025/nintendo-cobrara-por-utilizar-el-boton-c-en-la-nueva-switch-2/",
+   "titulo": "¿Qué sabemos del Nintendo Switch 2? rumores, expectativas y posibles características"
+  },
+  {
+   "id": 5169,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/videojuegos-vulnerables-en-la-mira-de-la-ciberdelincuencia/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Videojuegos en la mira de la ciberdelincuencia"
+  },
+  {
+   "id": 7325,
+   "accion": "Unir",
+   "grupo": "Call of Duty (temporadas)",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/black-ops-6-fecha-de-lanzamiento-y-novedades-de-la-actualizacion-season-one-reloaded/",
+   "destino": "https://npclatino.com/noticias/2024/call-of-duty-mobile-todo-lo-que-traera-la-temporada-11-winter-war-2/",
+   "titulo": "Black Ops 6: Fecha de lanzamiento y novedades de la actualización 'Season One Reloaded'"
+  },
+  {
+   "id": 6728,
+   "accion": "Unir",
+   "grupo": "Lanzamientos del mes",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/lanzamientos-llenos-de-aventura-trae-noviembre/",
+   "destino": "https://npclatino.com/noticias/videojuegos/2024/junio-lanzamientos-inolvidables/",
+   "titulo": "Lanzamientos Llenos de Aventura Trae Noviembre"
+  },
+  {
+   "id": 4632,
+   "accion": "Unir",
+   "grupo": "Capcom Cup X (feb 2024)",
+   "origen": "https://npclatino.com/noticias/esports/2024/menard-avanza-al-top-16-de-la-capcom-cup-x-en-busca-de-la-tercera-corona/",
+   "destino": "https://npclatino.com/noticias/esports/2024/capcom-cup-x-el-desafio-de-menard-y-caba/",
+   "titulo": "MenaRD avanza al Top 16 de la Capcom Cup X: en busca de la tercera corona"
+  },
+  {
+   "id": 7418,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/nuevos-heroes-y-villanos-en-marvel-rivals-todos-los-personajes-filtrados-y-los-proximos-lanzamientos/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "¡Nuevos Héroes y Villanos en Marvel Rivals! Todos los Personajes Filtrados y los Próximos Lanzamientos"
+  },
+  {
+   "id": 21625,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/los-shooters-que-estan-cambiando-las-reglas-del-juego/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Los shooters que están cambiando las reglas del juego"
+  },
+  {
+   "id": 3364,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/2024/enterate-de-las-tendencias-de-videojuegos-para-2024/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Entérate de las tendencias de videojuegos para 2024"
+  },
+  {
+   "id": 21425,
+   "accion": "Unir",
+   "grupo": "Mario Kart Tour cierra",
+   "origen": "https://npclatino.com/noticias/videojuegos/2026/nintendo-apaga-mario-kart-tour-y-borra-tu-progreso/",
+   "destino": "https://npclatino.com/noticias/2026/fin-del-juego-nintendo-apaga-mario-kart-tour-en-moviles/",
+   "titulo": "Nintendo apaga Mario Kart Tour y borra tu progreso"
+  },
+  {
+   "id": 21145,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/gta-v-el-salto-a-ps-5-y-series-x-s-ahora-es-gratis/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "GTA V: El salto a PS5 y Series X|S ahora es gratis"
+  },
+  {
+   "id": 8279,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2025/nintendo-y-lego-sorprenden-game-boy-de-bloques-llegara-en-octubre-de-2025/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Nintendo y LEGO sorprenden: Game Boy de bloques llegará en octubre de 2025"
+  },
+  {
+   "id": 5073,
+   "accion": "Unir",
+   "grupo": "Lanzamientos del mes",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/aventuras-emocion-y-accion-en-los-lanzamientos-de-abril/",
+   "destino": "https://npclatino.com/noticias/videojuegos/2024/junio-lanzamientos-inolvidables/",
+   "titulo": "Emoción, aventuras  y acción en los lanzamientos de abril"
+  },
+  {
+   "id": 20833,
+   "accion": "Unir",
+   "grupo": "GTA 6",
+   "origen": "https://npclatino.com/noticias/2026/gta-vi-fecha-de-lanzamiento-oficial/",
+   "destino": "https://npclatino.com/noticias/2025/por-fin-se-confirma-la-fecha-del-lanzamiento-global-de-sonic-rumble-llegara-el-8-de-mayo/",
+   "titulo": "GTA VI fecha de lanzamiento: Rockstar confirma cuándo llegará"
+  },
+  {
+   "id": 4649,
+   "accion": "Unir",
+   "grupo": "Capcom Cup X (feb 2024)",
+   "origen": "https://npclatino.com/noticias/esports/2024/caba-queda-fuera-de-la-capcom-cup-x/",
+   "destino": "https://npclatino.com/noticias/esports/2024/capcom-cup-x-el-desafio-de-menard-y-caba/",
+   "titulo": "Caba queda fuera de la Capcom Cup X"
+  },
+  {
+   "id": 12513,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2025/hollow-knight-switch-2-edicion-mejorada/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "🎮 Hollow Knight Switch 2, la edición mejorada llegará con actualización gratuita"
+  },
+  {
+   "id": 10840,
+   "accion": "Unir",
+   "grupo": "Call of Duty (temporadas)",
+   "origen": "https://npclatino.com/noticias/videojuegos/2025/la-temporada-4-de-call-of-duty-llego-recargada-de-accion/",
+   "destino": "https://npclatino.com/noticias/2024/call-of-duty-mobile-todo-lo-que-traera-la-temporada-11-winter-war-2/",
+   "titulo": "La temporada 4 de Call of Duty llegó recargada de acción"
+  },
+  {
+   "id": 9344,
+   "accion": "Unir",
+   "grupo": "Call of Duty (temporadas)",
+   "origen": "https://npclatino.com/noticias/videojuegos/2025/fin-de-semana-de-accion-y-grandes-premios-en-call-of-duty-mobile/",
+   "destino": "https://npclatino.com/noticias/2024/call-of-duty-mobile-todo-lo-que-traera-la-temporada-11-winter-war-2/",
+   "titulo": "Fin de semana de acción y grandes premios en Call of Duty: Mobile"
+  },
+  {
+   "id": 8714,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/la-industria/2025/playstation-state-of-play-que-nos-espera-en-la-proxima-presentacion/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "PlayStation State of Play: ¿Qué nos espera en la próxima presentación?"
+  },
+  {
+   "id": 10386,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/la-industria/2025/grandes-descuentos-en-playstation-store-por-el-dia-del-nino-2025/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Grandes descuentos en PlayStation Store por el Día del Niño"
+  },
+  {
+   "id": 4240,
+   "accion": "Unir",
+   "grupo": "Helldivers 2",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/helldivers-ii-bate-records-en-play-station-y-pc/",
+   "destino": "https://npclatino.com/noticias/videojuegos/2024/helldivers-2-director-insta-a-esperar-por-mejoras-en-servidores-antes-de-comprar/",
+   "titulo": "Helldivers II bate récords en Play Station y PC"
+  },
+  {
+   "id": 6461,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/se-acabaron-los-dlc-kameos-en-mortal-kombat-1/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "¿Se acabaron los DLC Kameos en Mortal Kombat 1?"
+  },
+  {
+   "id": 12016,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2025/forza-horizon-6-filtrado-por-error-llegara-en-2026/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Forza Horizon 6 filtrado por error: llegará en 2026"
+  },
+  {
+   "id": 9864,
+   "accion": "Unir",
+   "grupo": "PS Plus (catálogos mensuales)",
+   "origen": "https://npclatino.com/noticias/2025/juegos-que-llegan-a-playstation-plus-extra-y-premium-en-abril-de-2025/",
+   "destino": "https://npclatino.com/noticias/2025/los-10-juegos-mas-jugados-en-playstation-plus/",
+   "titulo": "Juegos de PlayStation Plus que llegan en abril de 2025"
+  },
+  {
+   "id": 21026,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2026/nuevo-crash-bandicoot-podria-estar-en-desarrollo-segun-una-fuente-que-adelanto-el-regreso-de-spyro/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Rumor apunta al desarrollo de un nuevo Crash Bandicoot tras el anuncio de Spyro"
+  },
+  {
+   "id": 22137,
+   "accion": "Unir",
+   "grupo": "GTA 6",
+   "origen": "https://npclatino.com/noticias/videojuegos/2026/gta-6-destapa-su-soundtrack-precios-y-fecha-de-estreno/",
+   "destino": "https://npclatino.com/noticias/2025/por-fin-se-confirma-la-fecha-del-lanzamiento-global-de-sonic-rumble-llegara-el-8-de-mayo/",
+   "titulo": "GTA 6 revela su soundtrack con Travis Scott entre sus artistas"
+  },
+  {
+   "id": 5798,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/posible-adaptacion-cinematografica-de-elden-ring/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Posible adaptación cinematográfica de Elden Ring"
+  },
+  {
+   "id": 7976,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/la-industria/2025/el-misterio-detras-del-retraso-de-black-myth-wukong-en-xbox/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "El misterio detrás del retraso de Black Myth: Wukong en Xbox"
+  },
+  {
+   "id": 21581,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2026/este-plataformero-3-d-se-juega-con-ritmo-musical-2/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Este plataformero 3D se juega con ritmo musical"
+  },
+  {
+   "id": 8179,
+   "accion": "Unir",
+   "grupo": "PS Plus (catálogos mensuales)",
+   "origen": "https://npclatino.com/noticias/videojuegos/2025/videojuegos-imperdibles-en-playstation-plus/",
+   "destino": "https://npclatino.com/noticias/2025/los-10-juegos-mas-jugados-en-playstation-plus/",
+   "titulo": "Videojuegos imperdibles en PlayStation Plus"
+  },
+  {
+   "id": 7521,
+   "accion": "Unir",
+   "grupo": "The Game Awards 2023-2025",
+   "origen": "https://npclatino.com/noticias/2024/anuncios-y-avances-asombrosos-en-the-game-awards-2024/",
+   "destino": "https://npclatino.com/noticias/entretenimiento/la-industria/2024/the-game-awards-2024-conoce-los-nominados-y-como-votar-por-tu-favorito/",
+   "titulo": "Anuncios y Avances asombrosos para el 2025"
+  },
+  {
+   "id": 8782,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2025/apex-legends-breakout-llega-el-11-de-febrero-con-contenido-creado-por-la-comunidad/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Apex Legends: Breakout llega el 11 de febrero con contenido creado por la comunidad"
+  },
+  {
+   "id": 21972,
+   "accion": "Unir",
+   "grupo": "GTA 6",
+   "origen": "https://npclatino.com/noticias/2026/gta-6-desata-la-locura-pero-tambien-hay-dudas/",
+   "destino": "https://npclatino.com/noticias/2025/por-fin-se-confirma-la-fecha-del-lanzamiento-global-de-sonic-rumble-llegara-el-8-de-mayo/",
+   "titulo": "GTA 6 sorprende con su jugabilidad, pero divide a los jugadores"
+  },
+  {
+   "id": 6233,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/top-10-consolas-con-ventas-records-en-la-industria/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Top 10 consolas con ventas récords en la industria"
+  },
+  {
+   "id": 4238,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/la-industria/2024/bajen-las-antorchas-microsoft-no-dejara-de-fabricar-consolas/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "¡Bajen las antorchas! Microsoft no dejará de fabricar consolas"
+  },
+  {
+   "id": 4133,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/xbox-da-voz-a-sus-seguidores-y-anuncia-evento-de-revelacion/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Xbox da voz a sus seguidores y anuncia evento de revelación"
+  },
+  {
+   "id": 7628,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/la-industria/2024/ofertas-navidenas-en-nintendo-switch-descuentos-imperdibles-hasta-el-12-de-enero/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Ofertas navideñas en Nintendo Switch: descuentos imperdibles hasta el 12 de enero"
+  },
+  {
+   "id": 10444,
+   "accion": "Unir",
+   "grupo": "Ultimate Gaiden (Smash)",
+   "origen": "https://npclatino.com/noticias/esports/eventos/2025/ultimate-gaiden-smash-at-shots-un-torneo-epico/",
+   "destino": "https://npclatino.com/noticias/esports/eventos/2025/ultimate-gaiden-smash-en-shots-bar/",
+   "titulo": "Ultimate Gaiden Smash at Shots: Un torneo épico"
+  },
+  {
+   "id": 9160,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/esports/eventos/2025/astro-bot-y-senuas-saga-los-mas-nominados-en-bafta-2025/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Astro Bot y Senua’s Saga los más nominados en BAFTA 2025"
+  },
+  {
+   "id": 3951,
+   "accion": "Unir",
+   "grupo": "Capcom Cup X (feb 2024)",
+   "origen": "https://npclatino.com/noticias/esports/2024/capcom-cup-x-uno-de-los-esports-con-mayor-visibilidad-internacional/",
+   "destino": "https://npclatino.com/noticias/esports/2024/capcom-cup-x-el-desafio-de-menard-y-caba/",
+   "titulo": "Capcom Cup X, uno de los esports con mayor  visibilidad internacional"
+  },
+  {
+   "id": 9894,
+   "accion": "Unir",
+   "grupo": "GTA 6",
+   "origen": "https://npclatino.com/noticias/2025/gta-vi-y-switch-2-impulsan-crecimiento-de-los-videojuegos/",
+   "destino": "https://npclatino.com/noticias/2025/por-fin-se-confirma-la-fecha-del-lanzamiento-global-de-sonic-rumble-llegara-el-8-de-mayo/",
+   "titulo": "GTA VI y Switch 2 Impulsan Crecimiento de los Videojuegos"
+  },
+  {
+   "id": 8563,
+   "accion": "Unir",
+   "grupo": "Nintendo Switch 2 (rumores y lanzamiento)",
+   "origen": "https://npclatino.com/noticias/2025/nintendo-switch-2-lo-que-sabemos-sobre-la-nueva-consola/",
+   "destino": "https://npclatino.com/noticias/2025/nintendo-cobrara-por-utilizar-el-boton-c-en-la-nueva-switch-2/",
+   "titulo": "Nintendo Switch 2; lo que sabemos sobre la nueva consola"
+  },
+  {
+   "id": 7801,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/lo-mejor-del-2024-segun-playstation/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Lo mejor del 2024 según los jugadores de PlayStation"
+  },
+  {
+   "id": 22078,
+   "accion": "Unir",
+   "grupo": "Rayman Legends Retold",
+   "origen": "https://npclatino.com/noticias/2026/modo-pausa-rayman-legends-retold-se-retrasa-hasta-diciembre/",
+   "destino": "https://npclatino.com/noticias/2026/rayman-legends-retold-tu-pc-sobrevive-salvo-en-4k/",
+   "titulo": "Modo pausa: Rayman Legends Retold se retrasa hasta diciembre"
+  },
+  {
+   "id": 11202,
+   "accion": "Unir",
+   "grupo": "Nintendo Switch 2 (rumores y lanzamiento)",
+   "origen": "https://npclatino.com/noticias/2025/ventas-record-del-nintendo-switch-2/",
+   "destino": "https://npclatino.com/noticias/2025/nintendo-cobrara-por-utilizar-el-boton-c-en-la-nueva-switch-2/",
+   "titulo": "Ventas récord del Nintendo Switch 2"
+  },
+  {
+   "id": 10525,
+   "accion": "Unir",
+   "grupo": "GTA 6",
+   "origen": "https://npclatino.com/noticias/entretenimiento/la-industria/2025/rockstar-games-lanza-segundo-trailer-de-grand-theft-auto-vi/",
+   "destino": "https://npclatino.com/noticias/2025/por-fin-se-confirma-la-fecha-del-lanzamiento-global-de-sonic-rumble-llegara-el-8-de-mayo/",
+   "titulo": "Rockstar Games lanza segundo tráiler de Grand Theft Auto VI"
+  },
+  {
+   "id": 21877,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/geralt-se-despide-asi-conectara-con-the-witcher-4/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "The Witcher 3: Songs of the Past llegará en 2027 y conectará con The Witcher 4"
+  },
+  {
+   "id": 21797,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/subnautica-2-estrena-buddy-system-y-mejora-por-completo-la-experiencia-cooperativa/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Subnautica 2 estrena Buddy System y mejora por completo la experiencia cooperativa"
+  },
+  {
+   "id": 4600,
+   "accion": "Unir",
+   "grupo": "Capcom Cup X (feb 2024)",
+   "origen": "https://npclatino.com/noticias/esports/eventos/2024/capcom-cup-x-crossover-descalificado-del-group-stage-elimination/",
+   "destino": "https://npclatino.com/noticias/esports/2024/capcom-cup-x-el-desafio-de-menard-y-caba/",
+   "titulo": "¡Capcom Cup X 2024: Crossover descalificado del Group Stage Elimination!"
+  },
+  {
+   "id": 3557,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/2024/sony-maneja-auto-electrico-con-un-control-de-playstation/",
+   "destino": "https://npclatino.com/noticias/2026/sony-planea-un-control-de-play-station-totalmente-armable/",
+   "titulo": "Sony maneja auto eléctrico con un control de PlayStation"
+  },
+  {
+   "id": 10537,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2025/death-stranding-2-on-the-beach-adelanta-su-lanzamiento-para-esquivar-el-impacto-de-gta-6/",
+   "destino": "https://npclatino.com/noticias/2025/death-stranding-2-en-ps5/",
+   "titulo": "Death Stranding 2 On The Beach,  adelanta su lanzamiento para esquivar el impacto de GTA 6"
+  },
+  {
+   "id": 21740,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/animal-crossing-por-que-perdio-su-magia/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "¿Necesita Animal Crossing reinventarse después del éxito de New Horizons?"
+  },
+  {
+   "id": 12775,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/labo-vr-no-soportara-virtual-boy/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Labo VR no soportará Virtual Boy en Switch, Nintendo rectifica su información"
+  },
+  {
+   "id": 21761,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/modern-warfare-4-convierte-paris-en-zona-de-guerra/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Modern Warfare 4 convierte París en zona de guerra"
+  },
+  {
+   "id": 10288,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/la-industria/2025/nintendo-sube-el-precio-de-accesorios-de-switch-2-en-usa-por-aranceles-mantiene-el-precio-de-la-consola/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Nintendo sube el precio de accesorios de Switch 2 en USA por aranceles, mantiene el precio de la consola"
+  },
+  {
+   "id": 21123,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/laptops-con-doble-pantalla-el-futuro-del-gaming-en-serio/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Laptops con doble pantalla: ¿el futuro del gaming en serio?"
+  },
+  {
+   "id": 6516,
+   "accion": "Unir",
+   "grupo": "Call of Duty (temporadas)",
+   "origen": "https://npclatino.com/noticias/2024/vuelve-nuketown-a-call-of-duty-black-ops-6/",
+   "destino": "https://npclatino.com/noticias/2024/call-of-duty-mobile-todo-lo-que-traera-la-temporada-11-winter-war-2/",
+   "titulo": "Vuelve Nuketown a Call Of Duty: Black Ops 6"
+  },
+  {
+   "id": 6828,
+   "accion": "Unir",
+   "grupo": "Blink Respawn (coberturas 2023-2024)",
+   "origen": "https://npclatino.com/noticias/2024/este-fin-de-semana-vive-la-emocion-del-blink-respawn-2024/",
+   "destino": "https://npclatino.com/noticias/2024/resumen-del-primer-dia-de-competencia-en-blinkrespawn-2024-intensa-batalla-de-street-fighter/",
+   "titulo": "Este fin de semana vive la emoción del Blink Respawn 2024"
+  },
+  {
+   "id": 10496,
+   "accion": "Unir",
+   "grupo": "Guía AC Shadows (índice)",
+   "origen": "https://npclatino.com/noticias/videojuegos/guias/2025/assassins-creed-shadows-introduccion-a-la-guia/",
+   "destino": "https://npclatino.com/noticias/videojuegos/guias/2025/como-configurar-assassins-creed-shadows/",
+   "titulo": "Assassin’s Creed Shadows: Introducción a la Guía"
+  },
+  {
+   "id": 21710,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/diablo-4-en-switch-2-filtran-fecha-y-detalles/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Diablo 4 en Switch 2: ¡Filtran fecha y detalles!"
+  },
+  {
+   "id": 8689,
+   "accion": "Unir",
+   "grupo": "Lanzamientos del mes",
+   "origen": "https://npclatino.com/noticias/entretenimiento/la-industria/2025/los-juegos-mas-esperados-de-febrero-2025/",
+   "destino": "https://npclatino.com/noticias/videojuegos/2024/junio-lanzamientos-inolvidables/",
+   "titulo": "Los juegos más esperados de febrero 2025"
+  },
+  {
+   "id": 21733,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/battlefield-6-470-horas-y-steam-le-devuelve-todo/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Jugó 470 horas a Battlefield 6 y Steam le devolvió todo el dinero"
+  },
+  {
+   "id": 5734,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/lanzamiento-de-the-last-of-us-part-ii-en-pc-y-segunda-temporada-de-la-serie/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Lanzamiento de The Last of Us Part II en PC y segunda temporada de la serie"
+  },
+  {
+   "id": 8214,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2025/grandioso-anuncian-que-playstation-6-llegara-entre-2027-y-2028/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "¡Grandioso! anuncian que PlayStation 6 llegará entre 2027 y 2028"
+  },
+  {
+   "id": 21187,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2026/portada-de-kingdom-hearts-collection/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Portada de Kingdom Hearts Collection cambia tras críticas"
+  },
+  {
+   "id": 3181,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/2024/mickey-mouse-juego-terror/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Mickey Mouse: de Disney a dominio público con juego de horror"
+  },
+  {
+   "id": 21686,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/the-walking-dead-se-lanza-al-ring-con-nuevo-juego/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "The Walking Dead se lanza al ring con nuevo juego"
+  },
+  {
+   "id": 6541,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/steam-next-fest-de-octubre-2024-descubre-nuevas-demos/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Steam Next Fest de Octubre 2024: ¡Descubre Nuevas Demos!"
+  },
+  {
+   "id": 7402,
+   "accion": "Unir",
+   "grupo": "Indiana Jones (noticias)",
+   "origen": "https://npclatino.com/noticias/2024/indiana-jones-and-the-great-circle-tu-pc-esta-lista-para-la-ultima-aventura-de-indy/",
+   "destino": "https://npclatino.com/noticias/2024/indiana-jones-y-el-gran-circulo-la-aventura-definitiva-de-xbox-y-bethesda-llega-a-final-de-ano/",
+   "titulo": "Indiana Jones and the Great Circle: ¿Tu PC está lista para la última aventura de Indy?"
+  },
+  {
+   "id": 4928,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/overwatch-2-se-desvanecen-las-misiones-de-historia/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Overwatch 2: ¿Se Desvanecen las Misiones de Historia?"
+  },
+  {
+   "id": 10506,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/esports/eventos/2025/ytecz-es-el-nuevo-campeon-de-mortal-kombat-1-pro-kompetition/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "yTecz es el nuevo campeón de Mortal Kombat 1 Pro Kompetition"
+  },
+  {
+   "id": 4744,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/rocket-league-temporada-13-nuevas-recompensas-sincronizadas-con-el-ritmo/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Rocket League temporada 13: ¡Nuevas recompensas sincronizadas con el ritmo!"
+  },
+  {
+   "id": 3079,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/esports/eventos/2023/conoce-todo-lo-que-paso-en-el-episodio-de-la-semana-8-de-la-sfl-2023/",
+   "destino": "https://npclatino.com/noticias/esports/",
+   "titulo": "Conoce todo lo que pasó en el episodio de la semana 8 de la SFL 2023"
+  },
+  {
+   "id": 9682,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2025/nintendo-lanza-una-nueva-app-para-noticias-diarias-sobre-switch-2/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Nintendo lanza una nueva app para noticias diarias sobre Switch 2"
+  },
+  {
+   "id": 7443,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/consigue-gratis-lego-star-wars-la-saga-skywalker-y-bus-simulator-21-next-stop-en-epic-games-store/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Consigue gratis LEGO Star Wars: la saga Skywalker y Bus Simulator 21 Next Stop en Epic Games Store"
+  },
+  {
+   "id": 8865,
+   "accion": "Unir",
+   "grupo": "Guía FF7 Rebirth (índice)",
+   "origen": "https://npclatino.com/noticias/videojuegos/guias/2025/introduccion-a-la-guia-de-final-fantasy-vii-rebirth/",
+   "destino": "https://npclatino.com/guia-final-fantasy-vii-rebirth-completa/",
+   "titulo": "Introducción a la Guía de Final Fantasy VII Rebirth"
+  },
+  {
+   "id": 5317,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/ya-conoces-lo-nuevo-de-nintendo-nes-edition-para-switch/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "¿Ya conoces lo nuevo de Nintendo NES Edition para Switch?"
+  },
+  {
+   "id": 6062,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/delta-force-hawk-ops-es-el-nuevo-shooter-free-to-play-del-momento/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Delta Force: Hawk Ops es el nuevo shooter free to play del momento"
+  },
+  {
+   "id": 6300,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/revelan-detalles-del-playstation-5-pro/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Revelan detalles del PlayStation 5 Pro"
+  },
+  {
+   "id": 4204,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/esports/2024/japon-el-escenario-futuro-de-los-juegos-olimpicos-de-esports-en-2026/",
+   "destino": "https://npclatino.com/noticias/esports/",
+   "titulo": "Japón: El Escenario Futuro de los Juegos Olímpicos de Esports en 2026"
+  },
+  {
+   "id": 6249,
+   "accion": "Unir",
+   "grupo": "Lanzamientos del mes",
+   "origen": "https://npclatino.com/noticias/2024/septiembre-con-explosivos-lanzamientos/",
+   "destino": "https://npclatino.com/noticias/videojuegos/2024/junio-lanzamientos-inolvidables/",
+   "titulo": "Septiembre con explosivos lanzamientos"
+  },
+  {
+   "id": 20934,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/crimson-desert-revela-su-futuro-dlc-y-muchas-mejoras/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Crimson Desert revela su futuro: DLC y muchas mejoras"
+  },
+  {
+   "id": 3033,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/2023/ohh-interesante-un-estudio-revela-que-los-juegos-pueden-ayudar-a-promover-cualidades-que-nos-ayudan-a-ser-mejores-personas/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "¡Interesante! los videojuegos nos ayudan a ser mejores personas"
+  },
+  {
+   "id": 6574,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/playstation-en-concierto-una-experiencia-epica-con-la-musica-de-god-of-war-the-last-of-us-y-mas/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "PlayStation en concierto: una experiencia épica con la música de God of War, The Last of Us y más"
+  },
+  {
+   "id": 5771,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/la-industria/2024/valorant-debuta-en-consolas-beta-abierta-para-xbox-series-x-s-y-playstation-5/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Valorant debuta en consolas; beta abierta para Xbox Series X/S y PlayStation 5"
+  },
+  {
+   "id": 12463,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2025/splintered-fate-switch-2/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Splintered Fate Switch 2 llega el 16 de diciembre  Teenage Mutant Ninja Turtles"
+  },
+  {
+   "id": 7351,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/hacia-donde-se-dirige-la-franquicia-de-mortal-kombat-despues-de-mortal-kombat-1/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "¿Hacia dónde se dirige la franquicia de Mortal Kombat después de Mortal Kombat 1?"
+  },
+  {
+   "id": 12503,
+   "accion": "Unir",
+   "grupo": "The Game Awards 2023-2025",
+   "origen": "https://npclatino.com/noticias/esports/eventos/2025/the-game-awards-2025-anuncio/",
+   "destino": "https://npclatino.com/noticias/entretenimiento/la-industria/2024/the-game-awards-2024-conoce-los-nominados-y-como-votar-por-tu-favorito/",
+   "titulo": "🎮 The Game Awards 2025 todos los anuncios que marcaron la gala"
+  },
+  {
+   "id": 21326,
+   "accion": "Unir",
+   "grupo": "Remake de Zelda Ocarina of Time",
+   "origen": "https://npclatino.com/noticias/2026/remake-de-ocarina-nintendo-le-da-un-respiro-al-bolsillo/",
+   "destino": "https://npclatino.com/nintendo-switch-2/2026/zelda-ocarina-of-time-remake-ya-tiene-fecha-y-nuevos-amiibo/",
+   "titulo": "Remake de Ocarina: ¿Nintendo le da un respiro al bolsillo?"
+  },
+  {
+   "id": 9885,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2025/xbox-confirma-su-evento-veraniego-para-el-8-de-junio-justo-antes-del-summer-game-fest-2025/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Xbox confirma su evento veraniego para el 8 de junio, justo antes del Summer Game Fest 2025"
+  },
+  {
+   "id": 21052,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/pinhead-ataca-anuncian-hellraiser-revival/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Pinhead ataca: anuncian Hellraiser: Revival"
+  },
+  {
+   "id": 4105,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/llueven-criticas-para-suicide-squad-kill-the-justice-league-por-muerte-de-batman/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Llueven críticas para Suicide Squad: Kill the Justice League por muerte de Batman"
+  },
+  {
+   "id": 5566,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/streamers/2024/mrbeast-presenta-el-elenco-estelar-de-su-mejor-video-de-la-historia/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "MrBeast presenta el elenco estelar de su \"mejor video de la historia\""
+  },
+  {
+   "id": 6074,
+   "accion": "Unir",
+   "grupo": "PS Plus (catálogos mensuales)",
+   "origen": "https://npclatino.com/noticias/entretenimiento/la-industria/2024/descubre-lo-nuevo-en-el-catalogo-de-juegos-de-playstation-plus/",
+   "destino": "https://npclatino.com/noticias/2025/los-10-juegos-mas-jugados-en-playstation-plus/",
+   "titulo": "Descubre lo nuevo en el catálogo de juegos de PlayStation Plus"
+  },
+  {
+   "id": 21542,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/xbox-revive-sus-joyas-clasicas-en-pc-2/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Xbox revive sus joyas clásicas en PC"
+  },
+  {
+   "id": 11705,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/esports/2025/primera-copa-de-naciones-de-esports-se-celebrara-en-noviembre-2026/",
+   "destino": "https://npclatino.com/noticias/esports/",
+   "titulo": "Primera Copa de Naciones de Esports se celebrará en noviembre 2026"
+  },
+  {
+   "id": 11672,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2025/the-outer-worlds-2-release-date/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "The Outer Worlds 2 release date: fecha de lanzamiento, gameplay, ediciones y novedades"
+  },
+  {
+   "id": 7046,
+   "accion": "Unir",
+   "grupo": "Capitancito vs Chag (Smash)",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/winners-final-super-smash-ultimate-capitancito-se-impone-a-aor-chag-en-un-enfrentamiento-epico/",
+   "destino": "https://npclatino.com/noticias/2024/capitancito-vence-a-chag-en-la-gran-final-de-blink-respawn-2024-una-revancha-epica/",
+   "titulo": "Winners Final Super Smash Ultimate: Capitancito se impone a AoR Chag en un enfrentamiento épico"
+  },
+  {
+   "id": 21126,
+   "accion": "Unir",
+   "grupo": "GTA 6",
+   "origen": "https://npclatino.com/noticias/2026/rockstar-suelta-las-fechas-de-gta-6/",
+   "destino": "https://npclatino.com/noticias/2025/por-fin-se-confirma-la-fecha-del-lanzamiento-global-de-sonic-rumble-llegara-el-8-de-mayo/",
+   "titulo": "Rockstar suelta las fechas de GTA 6 y muestra la portada oficial de GTA 6"
+  },
+  {
+   "id": 2758,
+   "accion": "Unir",
+   "grupo": "Blink Respawn (coberturas 2023-2024)",
+   "origen": "https://npclatino.com/noticias/esports/eventos/2023/ultimo-dia-blink-respawn/",
+   "destino": "https://npclatino.com/noticias/2024/resumen-del-primer-dia-de-competencia-en-blinkrespawn-2024-intensa-batalla-de-street-fighter/",
+   "titulo": "Hoy o nunca: todavía tienes la oportunidad de vivir la fiebre manía de Blink Respawn 2023"
+  },
+  {
+   "id": 12655,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/ryan-hurst-dara-vida-a-kratos-en-la-serie-de-god-of-war/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Ryan Hurst dará vida a Kratos en la serie de God of War"
+  },
+  {
+   "id": 5667,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/videjuegos-y-calidad-de-vida/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "El impacto positivo de los videojuegos en la cognición de pacientes con esclerosis múltiple"
+  },
+  {
+   "id": 6585,
+   "accion": "Unir",
+   "grupo": "Bandits Gaming en la Street Fighter League",
+   "origen": "https://npclatino.com/uncategorized/2024/shopify-rebellion-se-impone-30-10-sobre-bandits-gaming-en-la-primera-jornada-de-la-street-fighter-league-2024/",
+   "destino": "https://npclatino.com/noticias/esports/2025/bandits-gaming-campeones-street-fighter-league-2025/",
+   "titulo": "Shopify Rebellion se impone 30-10 sobre Bandits Gaming en la primera jornada de la Street Fighter League 2024"
+  },
+  {
+   "id": 9211,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/la-industria/2025/sony-se-queda-con-el-reboot-de-resident-evil-y-ya-tiene-fecha-de-estreno/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Sony se queda con el reboot de Resident Evil y ya tiene fecha de estreno"
+  },
+  {
+   "id": 8846,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2025/el-futuro-de-la-industria-global-del-gaming-oportunidades-en-medio-de-los-desafios-del-sector/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "El futuro de la industria global del gaming: oportunidades en medio de los desafíos del sector"
+  },
+  {
+   "id": 5794,
+   "accion": "Unir",
+   "grupo": "Palworld vs Nintendo",
+   "origen": "https://npclatino.com/noticias/2024/palworld-y-las-comparaciones-con-pokemon-desarrollador-niega-demandas/",
+   "destino": "https://npclatino.com/noticias/videojuegos/2024/palworld-controversia-innovacion/",
+   "titulo": "Palworld y las comparaciones con Pokémon: desarrollador niega demandas"
+  },
+  {
+   "id": 3009,
+   "accion": "Unir",
+   "grupo": "The Game Awards 2023-2025",
+   "origen": "https://npclatino.com/noticias/entretenimiento/2023/renida-y-emocionante-fue-la-premiacion-de-este-ano-the-game-award-2023/",
+   "destino": "https://npclatino.com/noticias/entretenimiento/la-industria/2024/the-game-awards-2024-conoce-los-nominados-y-como-votar-por-tu-favorito/",
+   "titulo": "Reñida y emocionante fue la premiación de este año \"The Game Award 2023\""
+  },
+  {
+   "id": 2421,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/esports/2023/csgo-vs-valorant-batalla-de-audiencias-en-el-mundo-gamer/",
+   "destino": "https://npclatino.com/noticias/esports/",
+   "titulo": "CS:GO vs. Valorant: ¡Batalla de Audiencias en el Mundo Gamer!"
+  },
+  {
+   "id": 7469,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/astro-bot-se-viste-de-navidad-con-la-magica-actualizacion-maravilla-invernal/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Astro Bot se viste de Navidad con la mágica actualización Maravilla Invernal"
+  },
+  {
+   "id": 6425,
+   "accion": "Unir",
+   "grupo": "Palworld vs Nintendo",
+   "origen": "https://npclatino.com/noticias/2024/nintendo-y-the-pokemon-company-toman-acciones-legales-contra-desarrollador-de-palworld/",
+   "destino": "https://npclatino.com/noticias/videojuegos/2024/palworld-controversia-innovacion/",
+   "titulo": "Nintendo y The Pokémon Company toman acciones legales contra desarrollador de Palworld"
+  },
+  {
+   "id": 3216,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/2024/insolito-solo-tiene-13-anos-el-vencedor-del-juego/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "¡Insólito!  El vencedor de Tetris solo tiene 13 años"
+  },
+  {
+   "id": 4827,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/la-industria/2024/descubre-la-emocion-de-los-juegos-de-xbox-en-pc-con-boosteroid/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Descubre la emoción de los juegos de Xbox en PC con Boosteroid"
+  },
+  {
+   "id": 2454,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/2023/fortnite-revive-la-pasion-gamer-regresa-la-campana-de-reinicios/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Fortnite Revive la Pasión Gamer: ¡Regresa la Campaña de Reinicios!"
+  },
+  {
+   "id": 7296,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/s-t-a-l-k-e-r-2-heart-of-chornobyl-se-posiciona-entre-los-grandes-en-steam-y-promete-mejoras/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "S.T.A.L.K.E.R. 2: Heart of Chornobyl se posiciona entre los grandes en Steam y promete mejoras"
+  },
+  {
+   "id": 6017,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/star-wars-outlaws-saldra-el-30-de-agosto-y-estara-disponible-para-ps5-xbox-y-pc/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Star Wars Outlaws saldrá el 30 de agosto y estará disponible para PS5, Xbox y PC"
+  },
+  {
+   "id": 5730,
+   "accion": "Unir",
+   "grupo": "Call of Duty (temporadas)",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/la-nueva-estrategia-de-activision-black-ops-6-y-la-democratizacion-del-acceso-a-betas/",
+   "destino": "https://npclatino.com/noticias/2024/call-of-duty-mobile-todo-lo-que-traera-la-temporada-11-winter-war-2/",
+   "titulo": "La nueva estrategia de Activision: Black Ops 6 y la democratización del acceso a betas"
+  },
+  {
+   "id": 7303,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/dynasty-warriors-origins-lanza-su-demo-y-redefine-la-accion-tactica/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Dynasty Warriors: Origins lanza su demo y redefine la acción táctica"
+  },
+  {
+   "id": 6397,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/la-industria/2024/expresidente-de-nintendo-exhibe-su-coleccion-de-n64-la-pone-a-la-venta-y-promete-entregar-los-juegos-firmados/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Expresidente de Nintendo exhibe su colección de N64, la pone a la venta y promete entregarla firmada"
+  },
+  {
+   "id": 20548,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2026/splatoon-raiders-23-julio-2026-switch-2/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Splatoon Raiders, lanzamiento el 23 de julio de 2026 en Switch 2"
+  },
+  {
+   "id": 2457,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/2023/counter-strike-2-y-la-actualizacion-con-steam-workshop/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Counter-Strike 2 y la actualización con Steam Workshop"
+  },
+  {
+   "id": 10324,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/2025/alcanzar-el-alto-nivel-en-esports-y-construir-una-carrera-en-gaming/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Alcanzar el alto nivel en esports y construir una carrera en gaming"
+  },
+  {
+   "id": 12678,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/pelicula-de-zelda-netflix-sony/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Película live-action de The Legend of Zelda, Sony y Netflix aseguran su estreno en streaming"
+  },
+  {
+   "id": 10723,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2025/nintendo-redisena-a-donkey-kong-para-hacerlo-mas-expresivo/",
+   "destino": "https://npclatino.com/noticias/2026/dk-challenge-de-nintendo-el-nuevo-reto-de-donkey-kong-para-los-fans/",
+   "titulo": "Nintendo rediseña a Donkey Kong para hacerlo más expresivo"
+  },
+  {
+   "id": 21484,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/pokemon-pokopia-evento-de-zorua-y-mas-novedades/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Pokémon Pokopia: evento de Zorua y más novedades"
+  },
+  {
+   "id": 12303,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2025/diancie-y-megadiancie-en-leyendas-pokemon-za/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Diancie en Leyendas Pokémon Z-A, llega junto a Mega-Diancie"
+  },
+  {
+   "id": 12611,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/clasicos-gamecube-nintendo-switch-2/",
+   "destino": "https://npclatino.com/noticias/2026/juegos-gamecube-nintendo-switch-online-switch-2-filtracion/",
+   "titulo": "Clásicos de GameCube en Nintendo Switch 2 los juegos que marcan el regreso de una era"
+  },
+  {
+   "id": 21099,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/sony-ha-patentado-un-mando-de-play-station-con-botones-que-pueden-alterar-su-dureza-para-simular-un-agarre-de-los-dedos-del-jugador/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Sony ha patentado un mando de PlayStation con botones que pueden alterar su dureza para simular un \"agarre\" de los dedos del jugador"
+  },
+  {
+   "id": 21141,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/nintendo-actualiza-la-switch-y-mejora-la-e-shop/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Nintendo actualiza la Switch y mejora la eShop"
+  },
+  {
+   "id": 6646,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/silent-hill-2-remake-una-actualizacion-que-eleva-el-terror/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Silent Hill 2 Remake: ¡Una Actualización que Eleva el Terror!"
+  },
+  {
+   "id": 21073,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/estudio-de-life-is-strange-en-la-cuerda-floja-2/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Estudio de Life is Strange en la cuerda floja"
+  },
+  {
+   "id": 12661,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/juegos-mas-descargados-de-playstation-store-en-2025/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Juegos más descargados de PlayStation Store en 2025"
+  },
+  {
+   "id": 6128,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/empresas-en-china-ofrecen-copias-gratis-de-black-myth-wukong/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Empresas en China ofrecen copias gratis de Black Myth Wukong"
+  },
+  {
+   "id": 7059,
+   "accion": "Unir",
+   "grupo": "Blink Respawn (coberturas 2023-2024)",
+   "origen": "https://npclatino.com/noticias/2024/epic-scores-en-blink-respawn-concierto-que-revivio-clasicos-del-gamer/",
+   "destino": "https://npclatino.com/noticias/2024/resumen-del-primer-dia-de-competencia-en-blinkrespawn-2024-intensa-batalla-de-street-fighter/",
+   "titulo": "Epic Scores en Blink Respawn 2024: Concierto que revivió clásicos del game"
+  },
+  {
+   "id": 9498,
+   "accion": "Unir",
+   "grupo": "Call of Duty (temporadas)",
+   "origen": "https://npclatino.com/noticias/2025/call-of-duty-mobile-revoluciona-el-juego-con-los-comodines-en-la-temporada-3-cyber-mirage/",
+   "destino": "https://npclatino.com/noticias/2024/call-of-duty-mobile-todo-lo-que-traera-la-temporada-11-winter-war-2/",
+   "titulo": "Call of Duty: Mobile revoluciona el juego con los comodines en la temporada 3: Cyber Mirage"
+  },
+  {
+   "id": 5191,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/juega-seguro-con-estas-consejos/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Juega seguro con estas consejos"
+  },
+  {
+   "id": 10470,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/uncategorized/2025/dragon-ball-sparking-zero-podria-llegar-a-nintendo-switch-2-tras-ser-clasificado-por-edades/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Dragon Ball: Sparking! Zero podría llegar a Nintendo Switch 2 tras ser clasificado por edades"
+  },
+  {
+   "id": 20883,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/stray-en-switch-2-y-el-upgrade-gratis-annapurna-responde-al-problema-en-la-e-shop/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Stray en Switch 2: ¿Y el upgrade gratis? Annapurna responde al problema en la eShop"
+  },
+  {
+   "id": 8085,
+   "accion": "Unir",
+   "grupo": "PS Plus (catálogos mensuales)",
+   "origen": "https://npclatino.com/noticias/videojuegos/2025/juegos-gratis-en-ps-plus-2025-accion-y-aventura/",
+   "destino": "https://npclatino.com/noticias/2025/los-10-juegos-mas-jugados-en-playstation-plus/",
+   "titulo": "Juegos gratis en PS Plus 2025: acción y aventura"
+  },
+  {
+   "id": 12425,
+   "accion": "Unir",
+   "grupo": "Remake de Zelda Ocarina of Time",
+   "origen": "https://npclatino.com/noticias/2025/remake-zelda-ocarina-of-time/",
+   "destino": "https://npclatino.com/nintendo-switch-2/2026/zelda-ocarina-of-time-remake-ya-tiene-fecha-y-nuevos-amiibo/",
+   "titulo": "🥋 Miary Zo Tekken 8, La nueva luchadora que completa la Temporada 2"
+  },
+  {
+   "id": 6007,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/la-industria/2024/xbox-llevara-la-emocion-de-gamescom-2024-a-tu-pantalla-con-transmisiones-en-vivo-de-tres-dias/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Xbox llevará la emoción de gamescom 2024 a tu pantalla con transmisiones en vivo de tres días"
+  },
+  {
+   "id": 6293,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/la-industria/2024/amazon-celebra-la-2da-temporada-de-los-anillos-de-poder-con-juegos-gratis-de-el-senor-de-los-anillos/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Amazon celebra la 2da temporada de \"Los Anillos de Poder\" con juegos gratis de \"El Señor de los Anillos\""
+  },
+  {
+   "id": 5275,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/videojuegos-influencia-en-el-lider-de-tesla/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Videojuegos: Influencia en el líder de Tesla"
+  },
+  {
+   "id": 20792,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/f1-25-2026-season-pack-audi-cadillac-madring/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "F1 25 recibirá el 2026 Season Pack con nuevos equipos y el circuito Madring"
+  },
+  {
+   "id": 6494,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/mark-zuckerberg-dice-ser-el-mejor-jugador-de-civilization-del-mundo/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Mark Zuckerberg dice ser el mejor jugador de Civilization del mundo"
+  },
+  {
+   "id": 20758,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/sony-exclusivos-ps5-estrategia/",
+   "destino": "https://npclatino.com/noticias/2026/playstation-y-xbox-vuelven-a-la-guerra-de-exclusivas/",
+   "titulo": "Sony podría volver a hacer exclusivos sus grandes juegos para PS5"
+  },
+  {
+   "id": 9181,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/la-industria/2025/xbox-game-pass-en-marzo-de-2025-juegos-imperdibles-este-mes/",
+   "destino": "https://npclatino.com/noticias/entretenimiento/la-industria/2025/xbox-game-pass-anadira-nuevos-juegos/",
+   "titulo": "Xbox Game Pass en marzo de 2025: juegos imperdibles este mes"
+  },
+  {
+   "id": 4115,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/2024/nueva-era-en-el-entretenimiento-disney-y-epic-games-crean-universo-conectado-a-fortnite/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Disney y Epic Games crean universo conectado a Fortnite"
+  },
+  {
+   "id": 11821,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2025/dragon-ball-gekishin-squadra-moba-gratis/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Dragon Ball Gekishin Squadra: el nuevo MOBA gratuito ya disponible"
+  },
+  {
+   "id": 3430,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/2024/lanny-smoot-el-cerebro-detras-de-la-magia-de-disney-asciende-al-salon-de-la-fama/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Lanny Smoot: El cerebro detrás de la magia de Disney asciende al Salón de la Fama"
+  },
+  {
+   "id": 21045,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/clasicos-de-snes-que-el-tiempo-no-perdono/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Clásicos de SNES que el tiempo no perdonó"
+  },
+  {
+   "id": 3062,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2023/netflix-acelera-en-el-mundo-gaming-grand-theft-auto-the-trilogy-se-une-a-la-fiesta/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Netflix Acelera en el Mundo Gaming: 'Grand Theft Auto: The Trilogy' se Une a la Fiesta"
+  },
+  {
+   "id": 20943,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/nintendo-music-version-1-6-0/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Nintendo Music versión 1.6.0 añade Mario Kart World y nuevas funciones para los usuarios"
+  },
+  {
+   "id": 4320,
+   "accion": "Unir",
+   "grupo": "Capcom Cup X (feb 2024)",
+   "origen": "https://npclatino.com/noticias/esports/2024/comunidad-de-street-fighter-expresa-descontento-por-sistema-de-brackets-en-capcom-cup-x/",
+   "destino": "https://npclatino.com/noticias/esports/2024/capcom-cup-x-el-desafio-de-menard-y-caba/",
+   "titulo": "Comunidad de Street Fighter expresa descontento por sistema de brackets en Capcom Cup X"
+  },
+  {
+   "id": 12083,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2025/paquete-fisico-final-fantasy-vii-remake-y-rebirth/",
+   "destino": "https://npclatino.com/noticias/videojuegos/guias/2025/que-es-la-interactividad-de-combate-en-final-fantasy-vii-rebirth/",
+   "titulo": "Paquete físico Final Fantasy VII Remake y Rebirth llega a PS5"
+  },
+  {
+   "id": 9569,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2025/netflix-revoluciona-los-videojuegos-con-acceso-instantaneo/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Netflix revoluciona los videojuegos con acceso instantáneo"
+  },
+  {
+   "id": 3260,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/esports/2024/premios-esland-2024-conoce-los-nominados/",
+   "destino": "https://npclatino.com/noticias/esports/",
+   "titulo": "Premios Esland 2024: conoce los nominados"
+  },
+  {
+   "id": 6708,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/opinion-gamer/2024/la-expansion-de-marvels-spider-man-2-al-pc-una-apuesta-estrategica-de-sony/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "La expansión de Marvel's Spider-Man 2 al PC: ¿Una apuesta estratégica de Sony?"
+  },
+  {
+   "id": 11974,
+   "accion": "Unir",
+   "grupo": "Call of Duty (temporadas)",
+   "origen": "https://npclatino.com/noticias/videojuegos/2025/call-of-duty-black-ops-7-presenta-su-nuevo-modo-zombis/",
+   "destino": "https://npclatino.com/noticias/2024/call-of-duty-mobile-todo-lo-que-traera-la-temporada-11-winter-war-2/",
+   "titulo": "Call of Duty: Black Ops 7 presenta su nuevo modo Zombis"
+  },
+  {
+   "id": 20644,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/werewolf-the-apocalypse-rageborn-llegara-en-2027-como-metroidvania/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Werewolf The Apocalypse Rageborn llegará en 2027 como metroidvania"
+  },
+  {
+   "id": 6056,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/el-juego-original-sonic-generations-dejara-de-venderse-de-forma-independiente/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "El juego original Sonic Generations dejará de venderse de forma independiente"
+  },
+  {
+   "id": 11575,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/uncategorized/2025/indie-world-nintendo-agosto-2025-la-nueva-vitrina-de-juegos-indie-para-switch-y-switch-2/",
+   "destino": "https://npclatino.com/noticias/videojuegos/2025/juegos-de-lanzamiento-para-nintendo-switch-2/",
+   "titulo": "Indie World Nintendo agosto 2025: la nueva vitrina de juegos indie para Switch y Switch 2"
+  },
+  {
+   "id": 6889,
+   "accion": "Unir",
+   "grupo": "Blink Respawn (coberturas 2023-2024)",
+   "origen": "https://npclatino.com/noticias/esports/eventos/2024/momentos-clave-de-la-primera-competencia-en-vivo-de-knock-off-en-blinkrespawn-2024/",
+   "destino": "https://npclatino.com/noticias/2024/resumen-del-primer-dia-de-competencia-en-blinkrespawn-2024-intensa-batalla-de-street-fighter/",
+   "titulo": "Momentos clave de la primera competencia en vivo de Knock Off en BlinkRespawn 2024"
+  },
+  {
+   "id": 11829,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/esports/2025/shotcall-debuta-en-valorant-champions/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Shotcall debuta en VALORANT Champions"
+  },
+  {
+   "id": 12947,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/kirby-air-riders-amiibo-nintendo-confirma-nuevas-figuras/",
+   "destino": "https://npclatino.com/noticias/videojuegos/2026/amiibo-chef-kawasaki/",
+   "titulo": "Nintendo confirma nuevos Kirby Air Riders amiibo para su colección"
+  },
+  {
+   "id": 20923,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2026/nuevo-juego-de-naruto-2027/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Nuevo juego de Naruto 2027: La franquicia prepara su regreso para celebrar el 25 aniversario"
+  },
+  {
+   "id": 20711,
+   "accion": "Unir",
+   "grupo": "Indiana Jones (noticias)",
+   "origen": "https://npclatino.com/noticias/2026/indiana-jones-gran-circulo-switch-2/",
+   "destino": "https://npclatino.com/noticias/2024/indiana-jones-y-el-gran-circulo-la-aventura-definitiva-de-xbox-y-bethesda-llega-a-final-de-ano/",
+   "titulo": "Indiana Jones llega a Nintendo Switch 2 con tráiler de lanzamiento"
+  },
+  {
+   "id": 10426,
+   "accion": "Unir",
+   "grupo": "Indiana Jones (noticias)",
+   "origen": "https://npclatino.com/noticias/2025/indiana-jones-y-el-gran-circulo-en-ps5-supera-todas-las-expectativas-de-ventas/",
+   "destino": "https://npclatino.com/noticias/2024/indiana-jones-y-el-gran-circulo-la-aventura-definitiva-de-xbox-y-bethesda-llega-a-final-de-ano/",
+   "titulo": "Indiana Jones y el Gran Círculo en PS5 supera todas las expectativas de ventas"
+  },
+  {
+   "id": 2946,
+   "accion": "Unir",
+   "grupo": "GTA 6",
+   "origen": "https://npclatino.com/noticias/videojuegos/2023/usp-se-filtra-horas-antes-d-trailer-de-gta-6/",
+   "destino": "https://npclatino.com/noticias/2025/por-fin-se-confirma-la-fecha-del-lanzamiento-global-de-sonic-rumble-llegara-el-8-de-mayo/",
+   "titulo": "Usp! Tráiler de GTA VI se filtra horas antes de ser publicado oficialmente por Rockstar Games"
+  },
+  {
+   "id": 8498,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2025/donkey-kong-sorprende-con-nuevo-look-en-mario-kart-del-nintendo-switch-2/",
+   "destino": "https://npclatino.com/noticias/videojuegos/2025/lo-que-debes-saber-sobre-donkey-kong-bananza-en-nintendo-switch-2/",
+   "titulo": "¡Donkey Kong sorprende con nuevo look en Mario Kart del Nintendo Switch 2!"
+  },
+  {
+   "id": 9206,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/la-industria/2025/clasicos-de-game-boy-regresan-a-nintendo-switch-online-marios-picross-y-donkey-kong-94-ya-estan-disponibles/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Clásicos de Game Boy regresan a Nintendo Switch Online; Mario’s Picross y Donkey Kong ’94 ya están disponibles"
+  },
+  {
+   "id": 7608,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/shadow-of-the-road-magia-demonios-y-steampunk-en-un-japon-alternativo/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Shadow of the Road: Magia, demonios y steampunk en un Japón alternativo"
+  },
+  {
+   "id": 9889,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2025/nintendo-no-descarta-lanzar-the-legend-of-zelda-the-wind-waker-hd-en-switch-2/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Nintendo no descarta lanzar The Legend of Zelda: The Wind Waker HD en Switch 2"
+  },
+  {
+   "id": 5348,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/mark-hamill-vuelve-como-el-joker-en-multiversus/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Mark Hamill vuelve como el Joker en MultiVersus"
+  },
+  {
+   "id": 12529,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/esports/2025/nuevo-fifa-en-netflix-mundial-2026/",
+   "destino": "https://npclatino.com/noticias/esports/",
+   "titulo": "Nuevo FIFA en Netflix, una apuesta diferente rumbo al Mundial 2026"
+  },
+  {
+   "id": 20824,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/pokemon-tcg-pocket-200-millones-de-descargas-marca-un-nuevo-record/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Pokémon TCG Pocket 200 millones de descargas marca un nuevo récord"
+  },
+  {
+   "id": 7591,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/assassins-creed-shadows-detalla-su-sistema-de-combate/",
+   "destino": "https://npclatino.com/noticias/videojuegos/guias/2025/como-configurar-assassins-creed-shadows/",
+   "titulo": "Assassin's Creed Shadows detalla su sistema de combate"
+  },
+  {
+   "id": 2451,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/esports/2023/cambio-de-rumbos-en-el-mundo-de-los-esports-infinite-reality-y-koi-deciden-separarse-amistosamente/",
+   "destino": "https://npclatino.com/noticias/esports/",
+   "titulo": "¡Cambio de rumbos en el mundo de los esports! Infinite Reality y KOI deciden separarse amistosamente"
+  },
+  {
+   "id": 9336,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2025/samsung-lanza-the-mind-guardian-un-videojuego-para-detectar-el-deterioro-cognitivo/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Samsung lanza videojuego para detectar alzheimer y demencia"
+  },
+  {
+   "id": 8353,
+   "accion": "Unir",
+   "grupo": "Nintendo Switch 2 (rumores y lanzamiento)",
+   "origen": "https://npclatino.com/noticias/2025/posibles-filtraciones-asi-podria-lucir-la-nintendo-switch-2/",
+   "destino": "https://npclatino.com/noticias/2025/nintendo-cobrara-por-utilizar-el-boton-c-en-la-nueva-switch-2/",
+   "titulo": "Posibles Filtraciones: Así Podría Lucir la Nintendo Switch 2"
+  },
+  {
+   "id": 11760,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2025/xbox-game-pass-septiembre-silksong/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Xbox Game septiembre 2025: Silksong y más estrenos"
+  },
+  {
+   "id": 6564,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/regresa-el-pgl-wallachia-en-2025/",
+   "destino": "https://npclatino.com/noticias/esports/",
+   "titulo": "¡Regresa el PGL Wallachia en 2025!"
+  },
+  {
+   "id": 5789,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/luigis-mansion-2-hd-un-remake-con-buenas-resenas-y-disponible-en-nintendo-switch/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Luigi's Mansion 2 HD: Un remake con buenas reseñas y disponible en Nintendo Switch"
+  },
+  {
+   "id": 4823,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/2024/despedida-a-un-guerrero-z-akira-toriyama-fallece-a-los-68/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Despedida a un Guerrero Z: Akira Toriyama fallece a los 68"
+  },
+  {
+   "id": 20932,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/steam-suelta-3-juegos-gratis-dos-vuelan-rapido/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Steam suelta 3 juegos gratis: dos vuelan rápido"
+  },
+  {
+   "id": 10768,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/la-industria/2025/camaras-usb-c-compatibles-con-switch-2/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Cámaras USB-C compatibles con Switch 2"
+  },
+  {
+   "id": 5830,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/controversia-de-assassins-creed-shadows-y-la-peticion-de-cancelacion/",
+   "destino": "https://npclatino.com/noticias/videojuegos/guias/2025/como-configurar-assassins-creed-shadows/",
+   "titulo": "Controversia de Assassin's Creed Shadows y la petición de cancelación"
+  },
+  {
+   "id": 4526,
+   "accion": "Unir",
+   "grupo": "Capcom Cup X (feb 2024)",
+   "origen": "https://npclatino.com/noticias/esports/2024/crossover-triunfa-ante-gghalibel-en-una-batalla-de-defensas-en-capcom-cup-x/",
+   "destino": "https://npclatino.com/noticias/esports/2024/capcom-cup-x-el-desafio-de-menard-y-caba/",
+   "titulo": "Crossover triunfa ante GGhalibel en una batalla de defensas en Capcom Cup X"
+  },
+  {
+   "id": 7364,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/final-fantasy-14-y-el-problema-de-las-trampas-en-ultimate-raids-un-pixel-que-desato-el-escandalo/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Final Fantasy 14 y el problema de las trampas en Ultimate Raids: un píxel que desató el escándalo"
+  },
+  {
+   "id": 21015,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/one-piece-cambia-las-peleas-por-la-cocina/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "One Piece cambia las peleas por la cocina"
+  },
+  {
+   "id": 5929,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/campeonato-mundial-de-nintendo-edicion-nes-un-viaje-retro-con-sabor-a-tiktok/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Campeonato Mundial de Nintendo: edición NES, un viaje retro con sabor a TikTok"
+  },
+  {
+   "id": 7572,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/ninja-gaiden-ragebound-llega-en-2025-con-el-sello-del-estudio-detras-de-blasphemous/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Ninja Gaiden: Ragebound llega en 2025 con el sello del estudio detrás de Blasphemous"
+  },
+  {
+   "id": 9646,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2025/que-pasara-con-the-last-of-us-si-no-hay-un-tercer-juego-neil-druckmann-responde/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "¿Qué pasará con The Last of Us si no hay un tercer juego? Neil Druckmann responde"
+  },
+  {
+   "id": 3272,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/entretenimiento/2024/arcane-teaser-2/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Por fin: tenemos un primer vistazo de la segunda temporada de Arcane"
+  },
+  {
+   "id": 6080,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/call-of-duty-ya-no-agotara-tu-almacenamiento-confirman-medidas-para-optimizar-archivos-y-reducir-el-peso-de-los-juegos/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Call of Duty ya no agotará tu almacenamiento: confirman medidas para reducir el peso de los juegos"
+  },
+  {
+   "id": 21262,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/project-007-para-switch-2-io-da-buenas-noticias/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Project 007 para Switch 2: IO da buenas noticias"
+  },
+  {
+   "id": 4519,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/xbox-game-pass-anuncia-nuevas-adiciones-para-la-segunda-mitad-de-febrero-2024/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Xbox Game Pass anuncia nuevas adiciones para la segunda mitad de febrero 2024"
+  },
+  {
+   "id": 3704,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/esports/2024/la-inteligencia-artificial-ia-en-los-deportes-electronicos/",
+   "destino": "https://npclatino.com/noticias/esports/",
+   "titulo": "La inteligencia artificial (IA) en los deportes electrónicos"
+  },
+  {
+   "id": 3313,
+   "accion": "Unir",
+   "grupo": "Bandits Gaming en la Street Fighter League",
+   "origen": "https://npclatino.com/noticias/esports/2024/wao-bandits-nuevo-campeon-de-street-fighter-6/",
+   "destino": "https://npclatino.com/noticias/esports/2025/bandits-gaming-campeones-street-fighter-league-2025/",
+   "titulo": "¡WAO! Bandits, campeón de Street Fighter League Pro-US 2023"
+  },
+  {
+   "id": 5687,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/esports/2024/el-coi-anuncia-los-primeros-juegos-olimpicos-de-deportes-electronicos/",
+   "destino": "https://npclatino.com/noticias/esports/eventos/2024/el-coi-anuncia-los-primeros-juegos-olimpicos-de-esports-en-arabia-saudita-para-2025/",
+   "titulo": "El COI anuncia los primeros juegos olímpicos de deportes electrónicos"
+  },
+  {
+   "id": 8597,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2025/guilty-gear-strive-llega-a-nintendo-switch-la-lucha-definitiva-en-la-palma-de-tu-mano/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Guilty Gear -Strive- llega a Nintendo Switch: ¡La lucha definitiva en la palma de tu mano!"
+  },
+  {
+   "id": 3066,
+   "accion": "Unir",
+   "grupo": "Bandits Gaming en la Street Fighter League",
+   "origen": "https://npclatino.com/noticias/esports/eventos/2023/semana-6-de-s-bandits-gaming-vs-nasr/",
+   "destino": "https://npclatino.com/noticias/esports/2025/bandits-gaming-campeones-street-fighter-league-2025/",
+   "titulo": "Adrenalina y tensión tuvo la semana 6 del Street Fighter League con Bandits Gaming vs. NASR"
+  },
+  {
+   "id": 2817,
+   "accion": "Unir",
+   "grupo": "The Game Awards 2023-2025",
+   "origen": "https://npclatino.com/noticias/2023/que-emocion-vuelve-the-game-awards/",
+   "destino": "https://npclatino.com/noticias/entretenimiento/la-industria/2024/the-game-awards-2024-conoce-los-nominados-y-como-votar-por-tu-favorito/",
+   "titulo": "Game Awards 2023 se acerca, vota por tu favorito"
+  },
+  {
+   "id": 7465,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2024/valorant-todo-lo-que-trae-el-parche-9-11-nerfs-a-neon-y-cambios-en-vyse/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "VALORANT: Todo lo que trae el parche 9.11 – Nerfs a Neon y cambios en Vyse"
+  },
+  {
+   "id": 5759,
+   "accion": "Unir",
+   "grupo": "World Warrior Centroamérica 2024",
+   "origen": "https://npclatino.com/noticias/esports/2024/emocionante-inicio-del-torneo-world-warrior-cae-luiman20-se-corona-campeon/",
+   "destino": "https://npclatino.com/noticias/esports/2024/luiman20-domina-el-world-warrior-centroamerica-este/",
+   "titulo": "Emocionante Inicio del Torneo World Warrior CAE: ¡LuiMan20 se Corona Campeón!"
+  },
+  {
+   "id": 5281,
+   "accion": "Unir",
+   "grupo": "Lanzamientos del mes",
+   "origen": "https://npclatino.com/noticias/2024/mayo-electrizantes-lanzamientos/",
+   "destino": "https://npclatino.com/noticias/videojuegos/2024/junio-lanzamientos-inolvidables/",
+   "titulo": "Mayo: Electrizantes Lanzamientos"
+  },
+  {
+   "id": 11031,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2025/inteligencia-artificial-mario-kart-mas-dificil/",
+   "destino": "https://npclatino.com/noticias/videojuegos/2026/mario-kart-world-celebra-con-nuevo-parche/",
+   "titulo": "Inteligencia artificial en Mario Kart World"
+  },
+  {
+   "id": 11147,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2025/final-fantasy-16-podria-llegar-pronto-a-nintendo-switch-2/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Final Fantasy 16 podría llegar pronto a Nintendo Switch 2"
+  },
+  {
+   "id": 11314,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2025/pelicula-de-donkey-kong-nintendo-y-universal-la-registran/",
+   "destino": "https://npclatino.com/noticias/2026/dk-challenge-de-nintendo-el-nuevo-reto-de-donkey-kong-para-los-fans/",
+   "titulo": "Película de Donkey Kong: Nintendo y Universal la registran"
+  },
+  {
+   "id": 20641,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/steam-controller-abre-reservas-tras-agotar-existencias/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Steam Controller abre reservas tras agotar existencias"
+  },
+  {
+   "id": 10891,
+   "accion": "Unir",
+   "grupo": "Nintendo Switch 2 (rumores y lanzamiento)",
+   "origen": "https://npclatino.com/noticias/entretenimiento/la-industria/2025/nintendo-switch-2-ya-esta-disponible/",
+   "destino": "https://npclatino.com/noticias/2025/nintendo-cobrara-por-utilizar-el-boton-c-en-la-nueva-switch-2/",
+   "titulo": "Nintendo Switch 2 ya está disponible"
+  },
+  {
+   "id": 4091,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/la-fiesta-de-espuma-inicio-foamstars-disponible-en-ps/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "La fiesta de espuma inició: Foamstars disponible en PS"
+  },
+  {
+   "id": 8325,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2025/the-last-of-us-part-2-remastered-lo-que-necesitas-saber-antes-de-su-lanzamiento-en-pc/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "The Last of Us Part 2 Remastered: lo que necesitas saber antes de su lanzamiento en PC"
+  },
+  {
+   "id": 20937,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/2026/rebirth-en-switch-2-un-milagro-con-letra-pequena/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Rebirth en Switch 2: un milagro con letra pequeña"
+  },
+  {
+   "id": 20796,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2026/spellcasters-chronicles-cancelado-oficial/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Spellcasters Chronicles cancelado: Quantic Dream confirma oficialmente el cierre del juego"
+  },
+  {
+   "id": 12211,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2025/battlefield-redsec-modo-gratuito-battle-royale/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Battlefield RedSec modo gratuito battle royale Todo sobre el nuevo lanzamiento de EA"
+  },
+  {
+   "id": 10601,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/esports/eventos/2025/torneo-heart-of-games-1-from-the-shadows-conquista-santiago/",
+   "destino": "https://npclatino.com/noticias/",
+   "titulo": "Torneo Heart of Games #1: From the shadows conquista Santiago"
+  },
+  {
+   "id": 4334,
+   "accion": "Unir",
+   "grupo": "Capcom Cup X (feb 2024)",
+   "origen": "https://npclatino.com/noticias/esports/2024/estos-son-los-jugadores-del-grupo-f-en-la-capcom-cup-x/",
+   "destino": "https://npclatino.com/noticias/esports/2024/capcom-cup-x-el-desafio-de-menard-y-caba/",
+   "titulo": "Conoce el Grupo F: apodado\"el grupo de la muerte\" en la Capcom Cup X"
+  },
+  {
+   "id": 5783,
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "origen": "https://npclatino.com/noticias/videojuegos/2024/prime-gaming-regala-15-juegos-para-pc-por-el-prime-day-2024/",
+   "destino": "https://npclatino.com/noticias/videojuegos/",
+   "titulo": "Prime Gaming regala 15 juegos para PC por el Prime Day 2024"
+  }
+ ],
+ "uncategorized": [
+  {
+   "origen": "/uncategorized/2026/barbie-rewind-rescata-un-juego-perdido/",
+   "destino": "https://npclatino.com/noticias/2026/barbie-rewind-rescata-un-juego-perdido/"
+  },
+  {
+   "origen": "/uncategorized/2026/blink-showdown-mexico-bandits-vs-illicit-en-street-fighter-6/",
+   "destino": "https://npclatino.com/noticias/esports/2026/blink-showdown-mexico-bandits-vs-illicit-en-street-fighter-6/"
+  },
+  {
+   "origen": "/uncategorized/2026/crossoverrd-alcanza-el-top-7-de-street-fighter-6-en-su-debut-en-evo-las-vegas-2026/",
+   "destino": "https://npclatino.com/noticias/esports/2026/crossoverrd-alcanza-el-top-7-de-street-fighter-6-en-su-debut-en-evo-las-vegas-2026/"
+  },
+  {
+   "origen": "/uncategorized/2026/destiny-2-guia-para-las-efigies-secretas/",
+   "destino": "https://npclatino.com/noticias/videojuegos/guias/2026/destiny-2-guia-para-las-efigies-secretas/"
+  },
+  {
+   "origen": "/uncategorized/2026/marathon-dualsense-edicion-limitada/",
+   "destino": "https://npclatino.com/noticias/2026/marathon-dualsense-edicion-limitada/"
+  },
+  {
+   "origen": "/uncategorized/2026/mega-chandelure-pokemon-go-ataques-novedades/",
+   "destino": "https://npclatino.com/noticias/2026/mega-chandelure-pokemon-go-ataques-novedades/"
+  },
+  {
+   "origen": "/uncategorized/2026/mlbb-prende-motores-para-su-mundial-de-2026/",
+   "destino": "https://npclatino.com/noticias/esports/2026/mlbb-prende-motores-para-su-mundial-de-2026/"
+  },
+  {
+   "origen": "/uncategorized/2026/pokemon-go-30-aniversario-evento-especial/",
+   "destino": "https://npclatino.com/noticias/2026/pokemon-go-30-aniversario-evento-especial/"
+  },
+  {
+   "origen": "/uncategorized/2026/red-bull-revenge-menard-vs-tokido/",
+   "destino": "https://npclatino.com/noticias/esports/2026/red-bull-revenge-menard-vs-tokido/"
+  }
+ ],
+ "indices": [
+  {
+   "indice": "https://npclatino.com/noticias/videojuegos/2025/guia-indiana-jones/",
+   "anadidas": [
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-asi-se-completa-el-misterio-descanso-de-la-eternidad/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-asi-se-completa-la-mision-del-espiritu-libre-sin-acertijos/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-asi-se-resuelve-altlas-de-nubes/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/indiana-jones-asi-se-resuelve-secretos-de-secretos-en-pocos-pasos/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-asi-se-resuelve-secretos-de-secretos-en-pocos-pasos-2/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-como-completar-el-juego-de-ingenios-facilmente/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-completa-el-desafio-juego-de-ninos-asi-de-facil/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-completa-la-promesa-del-ladron-en-minutos/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/indiana-jones-descubre-como-hacer-la-mystery-quest-casa-de-dios/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-descubre-el-secreto-de-los-toros-de-sangre/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-descubre-el-secreto-detras-de-el-encantamiento/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-descubre-el-secreto-detras-de-las-letras-contadas/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-esta-es-la-forma-correcta-de-completar-un-futuro-brillante/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-este-es-el-codigo-de-los-rebeldes-del-camino-del-tigre/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-guia-completa-del-logro-afinar-a-lo-bruto-8-45/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-guia-completa-del-logro-al-pan-pan-11-45/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-guia-completa-del-logro-di-patata-5-45/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-guia-completa-del-logro-el-robo-2-45/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-guia-completa-del-logro-lectura-ligera-3-45/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-guia-completa-del-logro-ojo-de-fotografo-7-45/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-guia-completa-del-logro-raton-de-biblioteca-13-45/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-guia-completa-del-logro-the-golden-idol-1-45/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-guia-completa-del-logro-uy-que-torpe-12-45/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-guia-del-logro-al-fuego-18-45/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-guia-del-logro-control-de-plagas-20-45/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-guia-del-logro-cuentas-pendientes-21-45/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-guia-del-logro-el-descubrimiento-de-savage-9-45/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-guia-del-logro-el-idolo-de-ra-16-45/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-guia-del-logro-el-sacerdote-loco-14-45/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-guia-del-logro-la-perla-bendita-22-45/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/indiana-jones-guia-del-logro-santuario-de-los-guardianes-10-45/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-guia-del-logro-secreto-de-la-reina-madre-15-45/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-guia-del-logro-una-escalada-peliaguda-17-45/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-guia-del-logro-una-monja-en-apuros-17-45/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-guia-para-el-logro-estudio-de-campo-4-45/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-guia-para-resolver-el-alcance-de-la-fortuna/",
+    "https://npclatino.com/noticias/videojuegos/2025/indiana-jones-la-forma-definitiva-de-completar-una-fecha-para-recordar/",
+    "https://npclatino.com/noticias/videojuegos/2024/indiana-jones-y-el-enigma-de-las-heridas-sagradas-guia-para-resolver-el-enigmatico-rompecabezas/"
+   ]
+  },
+  {
+   "indice": "https://npclatino.com/guia-final-fantasy-vii-rebirth-completa/",
+   "anadidas": [
+    "https://npclatino.com/noticias/videojuegos/guias/2025/final-fantasy-vii-rebirth-capitulo-1-parte-2-monte-nibel/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/final-fantasy-vii-rebirth-capitulo-1-parte-3-explorando-el-edificio-del-reactor/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/final-fantasy-vii-rebirth-capitulo-1-parte-4-el-guardian-de-la-materia-primer-jefe/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/final-fantasy-vii-rebirth-capitulo-1-parte-5-el-reactor-de-mako/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/final-fantasy-vii-rebirth-capitulo-1-parte-6-la-mansion-de-shinra/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/final-fantasy-vii-rebirth-capitulo-1-parte-7-la-caida-de-sephiroth/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/final-fantasy-vii-rebirth-capitulo-2-parte-1-sangre-de-la-reina/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/final-fantasy-vii-rebirth-capitulo-2-parte-2-recorriendo-kalm/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/final-fantasy-vii-rebirth-capitulo-2-parte-3-escapando-de-kalm/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/final-fantasy-vii-rebirth-capitulo-2-parte-4-recorriendo-la-zona-de-los-pastizales/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/final-fantasy-vii-rebirth-capitulo-2-parte-5-chocobo-ranch/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/final-fantasy-vii-rebirth-capitulo-2-parte-6-saliendo-de-chocobo-ranch/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/final-fantasy-vii-rebirth-capitulo-2-parte-7-midgardsormr-el-jefe-del-marjal/",
+    "https://npclatino.com/noticias/videojuegos/2025/final-fantasy-vii-rebirth-capitulo-3-parte-1-explorando-las-minas-de-mitrilo/",
+    "https://npclatino.com/noticias/videojuegos/2025/final-fantasy-vii-rebirth-capitulo-3-parte-2-la-batalla-contra-rude-y-elena/",
+    "https://npclatino.com/noticias/videojuegos/2025/final-fantasy-vii-rebirth-capitulo-3-parte-3-en-las-profundidades-de-las-minas/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/final-fantasy-vii-rebirth-capitulo-3-parte-4-el-golem-de-mitrilo/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/final-fantasy-vii-rebirth-capitulo-4-parte-1-el-alba-de-una-nueva-era/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/final-fantasy-vii-rebirth-capitulo-4-parte-2-under-junon/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/final-fantasy-vii-rebirth-capitulo-4-parte-3-el-terror-del-abismo/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/final-fantasy-vii-rebirth-capitulo-4-parte-4-descanso-en-bajo-junon/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/final-fantasy-vii-rebirth-capitulo-4-parte-5-misiones-secundarias/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/final-fantasy-vii-rebirth-capitulo-4-parte-6-nido-del-cuervo/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/final-fantasy-vii-rebirth-capitulo-4-parte-7-misiones-en-nido-del-cuervo/",
+    "https://npclatino.com/noticias/videojuegos/guias/2025/final-fantasy-vii-rebirth-capitulo-4-parte-8-el-senor-delfin/"
+   ]
+  }
+ ],
+ "zelda": {
+  "id": 12961,
+  "origen": "https://npclatino.com/noticias/2026/nuevo-zelda-anunciado-nintendo-hyrule-focus-keyphrase/",
+  "nuevo_slug": "nuevo-zelda-anunciado-nintendo-hyrule"
+ },
+ "resultado": {
+  "bloques": [],
+  "indices": [],
+  "papelera": [],
+  "redirecciones": [],
+  "uncategorized": [],
+  "zelda": null
+ }
+}
