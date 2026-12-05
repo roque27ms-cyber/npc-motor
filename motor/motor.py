@@ -275,7 +275,7 @@ def _max_hashtags(texto, maximo=5):
     return re.sub(r"[ \t]{2,}", " ", texto).strip()
 
 
-COLAB_FIJOS = {"docsmash": ["efightclubrd"], "dtat": ["chuchoman21", "mccrooss"]}
+COLAB_FIJOS = {"docsmash": ["efight.clubrd"], "dtat": ["chuchoman21", "mccrooss"]}
 
 
 def colaboradores(id_, nota):
