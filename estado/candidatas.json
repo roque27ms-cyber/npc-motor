@@ -8512,5 +8512,53 @@
    "https://kotaku.com/crusader-kings-3-game-director-used-ai-to-write-silk-and-silver-dlc-content-and-it-turned-out-badly-2001004250",
    "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes"
   ]
+ },
+ "28ad7d8746": {
+  "puntaje": 15.3,
+  "titular": "Gran Turismo World Series 2026: horarios y cómo ver las finales desde México",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Latino · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "TierraGamer",
+    "titulo": "Gran Turismo World Series 2026: horarios y cómo ver las finales desde México",
+    "link": "https://tierragamer.com/noticias/esports/gran-turismo-world-series-2026-finales/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-05T00:00+00:00",
+    "resumen": "Gran Turismo World Series 2026 define a sus campeones en Tokio. Te decimos horarios y cómo ver las finales desde México. La entrada Gran Turismo World Series 2026: horarios y cómo ver las finales desde México la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.5,
+  "id": "28ad7d8746",
+  "creada": "2026-12-05T00:30+00:00",
+  "links": [
+   "https://tierragamer.com/noticias/esports/gran-turismo-world-series-2026-finales/"
+  ]
+ },
+ "3e85a8ef6e": {
+  "puntaje": 10.2,
+  "titular": "Survival Machine Arrives on XBOX: How We Built a Base on Wheels",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Xbox Wire",
+    "titulo": "Survival Machine Arrives on XBOX: How We Built a Base on Wheels",
+    "link": "https://news.xbox.com/en-us/2026/12/04/survival-machine-arrives-on-xbox/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-04T23:00+00:00",
+    "resumen": "I’m Jakub Zieliński, CEO of Grape Pickers, an indie studio based in Poland. In Survival Machine, you play solo or with up to three friends in online co-op. You explore a semi-procedural world, gather resources, craft gear, and build defenses. Your base is the Machine: a giant wheeled vehicle that acts as your shelter, workshop, […] The post Survival Machine Arrives on XBOX: How We Built a Base on Wheels appeared first on XBOX Wire .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.5,
+  "id": "3e85a8ef6e",
+  "creada": "2026-12-05T00:30+00:00",
+  "links": [
+   "https://news.xbox.com/en-us/2026/12/04/survival-machine-arrives-on-xbox/"
+  ]
  }
 }
