@@ -87,7 +87,6 @@ while ( have_posts() ) :
 
 		<aside class="lateral" aria-label="Más de NPC">
 			<section class="util" aria-labelledby="t-util">
-				<h2 id="t-util" class="disp">Para jugar</h2>
 				<?php npc_para_jugar( 3, array( get_the_ID() ) ); ?>
 			</section>
 			<?php

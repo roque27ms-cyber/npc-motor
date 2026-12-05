@@ -102,8 +102,6 @@ if ( count( $laterales->posts ) < 3 ) {
 				</ol>
 			</div>
 			<aside class="util" aria-labelledby="t-util">
-				<p class="mono kicker">Fechas, horarios y qué cambia</p>
-				<h2 id="t-util" class="disp sec-t" style="margin-bottom:18px">Para jugar</h2>
 				<?php npc_para_jugar( 4, $GLOBALS['npc_mostradas'] ); ?>
 				<a class="ver" href="<?php echo esc_url( npc_cat_enlace( 'guias' ) ); ?>">Todas las guías →</a>
 			</aside>

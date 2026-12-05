@@ -279,27 +279,53 @@ function npc_tarjeta( $post = null ) {
 	<?php
 }
 
-/** Lista «Para jugar»: fechas, horarios y guías. */
-function npc_para_jugar( $n = 4, $excluir = array() ) {
-	$q = new WP_Query( array(
+/**
+ * Caja «Para jugar».
+ * - Si hay notas con fecha de evento próxima (campo npc_fecha_evento, AAAA-MM-DD), las muestra
+ *   como agenda con la fecha del evento.
+ * - Si no, muestra guías recientes sin fecha (para no confundirlas con eventos).
+ */
+function npc_para_jugar( $n = 4, $excluir = array(), $etiqueta_titulo = 'h2', $id_titulo = 't-util' ) {
+	$hoy = wp_date( 'Y-m-d' );
+	$q   = new WP_Query( array(
 		'post_type'           => 'post',
 		'posts_per_page'      => $n,
 		'no_found_rows'       => true,
 		'ignore_sticky_posts' => true,
-		'cat'                 => npc_cat_id( 'guias' ),
 		'post__not_in'        => $excluir,
+		'meta_key'            => 'npc_fecha_evento',
+		'orderby'             => 'meta_value',
+		'order'               => 'ASC',
+		'meta_query'          => array( array( 'key' => 'npc_fecha_evento', 'value' => $hoy, 'compare' => '>=', 'type' => 'DATE' ) ),
 	) );
+	$agenda = $q->have_posts();
+	if ( ! $agenda ) {
+		$q = new WP_Query( array(
+			'post_type'           => 'post',
+			'posts_per_page'      => $n,
+			'no_found_rows'       => true,
+			'ignore_sticky_posts' => true,
+			'cat'                 => npc_cat_id( 'guias' ),
+			'post__not_in'        => $excluir,
+		) );
+	}
 	if ( ! $q->have_posts() ) {
 		return;
 	}
 	npc_marcar( wp_list_pluck( $q->posts, 'ID' ) );
+	printf( '<p class="mono kicker">%s</p>', $agenda ? 'Fechas y horarios que vienen' : 'Guías y trucos' );
+	printf( '<%1$s id="%2$s" class="disp">Para jugar</%1$s>', $etiqueta_titulo, esc_attr( $id_titulo ) ); // phpcs:ignore
 	echo '<ul>';
 	foreach ( $q->posts as $p ) {
-		$ts = get_post_timestamp( $p );
+		if ( $agenda ) {
+			$ts    = strtotime( get_post_meta( $p->ID, 'npc_fecha_evento', true ) . ' 12:00:00' );
+			$badge = sprintf( '<div class="fecha"><div class="mono">%s</div><div class="disp">%s</div></div>', esc_html( npc_mes( $ts ) ), esc_html( wp_date( 'd', $ts ) ) );
+		} else {
+			$badge = '<div class="fecha guia" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3"/><circle cx="16" cy="11.5" r="1" fill="currentColor"/><circle cx="18" cy="13.5" r="1" fill="currentColor"/></svg><div class="mono">Guía</div></div>';
+		}
 		printf(
-			'<li><div class="fecha"><div class="mono">%s</div><div class="disp">%s</div></div><div><h3><a href="%s">%s</a></h3><span class="meta">%s</span></div></li>',
-			esc_html( npc_mes( $ts ) ),
-			esc_html( wp_date( 'd', $ts ) ),
+			'<li>%s<div><h3><a href="%s">%s</a></h3><span class="meta">%s</span></div></li>',
+			$badge, // phpcs:ignore
 			esc_url( get_permalink( $p ) ),
 			esc_html( get_the_title( $p ) ),
 			esc_html( npc_contexto( $p ) )
@@ -307,6 +333,21 @@ function npc_para_jugar( $n = 4, $excluir = array() ) {
 	}
 	echo '</ul>';
 }
+
+// Fecha del evento (la escribe el motor cuando la nota trae una fecha concreta).
+add_action( 'init', function () {
+	register_post_meta( 'post', 'npc_fecha_evento', array(
+		'type'              => 'string',
+		'single'            => true,
+		'show_in_rest'      => true,
+		'sanitize_callback' => function ( $v ) {
+			return preg_match( '/^\d{4}-\d{2}-\d{2}$/', (string) $v ) ? $v : '';
+		},
+		'auth_callback'     => function () {
+			return current_user_can( 'edit_posts' );
+		},
+	) );
+} );
 
 /** Menú de respaldo si no hay uno asignado: las secciones principales. */
 function npc_menu_respaldo() {
