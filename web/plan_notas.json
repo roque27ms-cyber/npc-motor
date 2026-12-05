@@ -1,0 +1,2303 @@
+{
+ "modo": "prueba",
+ "notas": [
+  {
+   "id": 22473,
+   "slug": "mapa-de-gta-6",
+   "accion": "Unir",
+   "grupo": "GTA 6",
+   "destino": "prefijo:por-fin-se-confirma-la-fecha-del-lanzami"
+  },
+  {
+   "id": 11019,
+   "slug": "indiana-jones-guia-completa-del-logro-di-patata-5-45",
+   "accion": "Reforzar",
+   "grupo": "Guía"
+  },
+  {
+   "id": 6124,
+   "slug": "dominicana-brilla-en-cream-city-convergence-2024",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 7013,
+   "slug": "frame-glitch-se-corona-campeon-de-multiversus-2v2-en-la-liga-marca-acme-regional-norte",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 4782,
+   "slug": "actualizacion-tras-dos-anos-super-smash-bros-ultimate",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 4786,
+   "slug": "que-es-lo-nuevo-que-trae-pokemon-legends-za",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 7458,
+   "slug": "call-of-duty-mobile-todo-lo-que-traera-la-temporada-11-winter-war-2",
+   "accion": "Unir",
+   "grupo": "Call of Duty (temporadas)",
+   "base": true
+  },
+  {
+   "id": 10132,
+   "slug": "nintendo-confirma-edicion-switch-2-de-zelda-breath-of-the-wild-no-incluira-dlc-del-pase-de-expansion",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 10401,
+   "slug": "final-fantasy-vii-rebirth-capitulo-4-parte-2-under-junon",
+   "accion": "Reforzar",
+   "grupo": "Guía"
+  },
+  {
+   "id": 5645,
+   "slug": "lego-horizon-adventures-una-nueva-perspectiva-del-mundo-de-aloy",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 10544,
+   "slug": "una-pelicula-de-minecraft-llega-al-streaming-el-proximo-martes",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 3952,
+   "slug": "el-prometedor-futuro-de-arabia-saudita-en-los-esports",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:esports"
+  },
+  {
+   "id": 4487,
+   "slug": "helldivers-2-director-insta-a-esperar-por-mejoras-en-servidores-antes-de-comprar",
+   "accion": "Unir",
+   "grupo": "Helldivers 2",
+   "base": true
+  },
+  {
+   "id": 21512,
+   "slug": "play-station-summer-sale-ofertas-que-queman-la-cartera",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 5862,
+   "slug": "harada-de-tekken-los-luchadores-son-todos-como-mis-hijos",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 12178,
+   "slug": "donkey-kong-bananza-caza-de-esmeraldas-eventos",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 4183,
+   "slug": "el-joker-de-florida-y-gta-6-de-amenazas-a-propuestas-de-colaboracion",
+   "accion": "Unir",
+   "grupo": "GTA 6",
+   "destino": "prefijo:por-fin-se-confirma-la-fecha-del-lanzami"
+  },
+  {
+   "id": 4033,
+   "slug": "apple-continua-revolucionando-el-mercado-de-la-tecnologia-esta-vez-con-las-apple-vision-pro",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 1839,
+   "slug": "esto-esta-en-candela-epic-games-sigue-regalando-juegos-en-el-2024",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 21083,
+   "slug": "steam-juegazos-por-menos-de-5-euros",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 12218,
+   "slug": "call-of-duty-black-ops-7-cae-popularidad-steam",
+   "accion": "Unir",
+   "grupo": "Call of Duty (temporadas)",
+   "destino": "base"
+  },
+  {
+   "id": 20978,
+   "slug": "remake-zelda-ocarina-of-time-opiniones",
+   "accion": "Unir",
+   "grupo": "Remake de Zelda Ocarina of Time",
+   "destino": "prefijo:zelda-ocarina-of-time-remake-ya-tiene-fe"
+  },
+  {
+   "id": 21384,
+   "slug": "nintendo-switch-online-recibe-nuevos-iconos-de-super-mario-y-animal-crossing",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "slug:presentan-nuevos-sets-de-super-mario-wario-captain-toad-y-animal-crossing"
+  },
+  {
+   "id": 9738,
+   "slug": "hollow-knight-silksong-vuelve-a-ser-el-juego-mas-esperado-en-steam",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 13172,
+   "slug": "crimson-desert-ventas-primer-dia-supera-los-2-millones-y-promete-mejoras",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 6133,
+   "slug": "doble-emocion-en-nintendo-direct-este-27-de-agosto",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 6515,
+   "slug": "nuevas-pieles-de-villanos-de-disney-llegan-a-fortnite",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 6526,
+   "slug": "explora-la-vespers-host-tabla-de-botin-y-recompensas-en-destiny-2",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 6649,
+   "slug": "vampire-survivors-se-viste-de-halloween-con-un-dlc-de-castlevania",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 6533,
+   "slug": "xbox-anuncia-pruebas-de-streaming-para-juegos-propios-en-game-pass",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "slug:xbox-game-pass-anadira-nuevos-juegos"
+  },
+  {
+   "id": 22146,
+   "slug": "el-cubo-de-palomitas-de-guile-es-una-locura",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 4171,
+   "slug": "que-sabemos-del-nintendo-switch-2-rumores-expectativas-y-posibles-caracteristicas",
+   "accion": "Unir",
+   "grupo": "Nintendo Switch 2 (rumores y lanzamiento)",
+   "destino": "base"
+  },
+  {
+   "id": 5169,
+   "slug": "videojuegos-vulnerables-en-la-mira-de-la-ciberdelincuencia",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 7325,
+   "slug": "black-ops-6-fecha-de-lanzamiento-y-novedades-de-la-actualizacion-season-one-reloaded",
+   "accion": "Unir",
+   "grupo": "Call of Duty (temporadas)",
+   "destino": "base"
+  },
+  {
+   "id": 6728,
+   "slug": "lanzamientos-llenos-de-aventura-trae-noviembre",
+   "accion": "Unir",
+   "grupo": "Lanzamientos del mes",
+   "destino": "base"
+  },
+  {
+   "id": 21143,
+   "slug": "top-10-juegos-donde-ser-el-malo-es-lo-mejor",
+   "accion": "Reforzar",
+   "grupo": "Lista evergreen"
+  },
+  {
+   "id": 4632,
+   "slug": "menard-avanza-al-top-16-de-la-capcom-cup-x-en-busca-de-la-tercera-corona",
+   "accion": "Unir",
+   "grupo": "Capcom Cup X (feb 2024)",
+   "destino": "prefijo:capcom-cup-x-el-desafio-de-menard-y-caba"
+  },
+  {
+   "id": 7418,
+   "slug": "nuevos-heroes-y-villanos-en-marvel-rivals-todos-los-personajes-filtrados-y-los-proximos-lanzamientos",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 21625,
+   "slug": "los-shooters-que-estan-cambiando-las-reglas-del-juego",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 3364,
+   "slug": "enterate-de-las-tendencias-de-videojuegos-para-2024",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 21425,
+   "slug": "nintendo-apaga-mario-kart-tour-y-borra-tu-progreso",
+   "accion": "Unir",
+   "grupo": "Mario Kart Tour cierra",
+   "destino": "prefijo:fin-del-juego-nintendo-apaga-mario-kart"
+  },
+  {
+   "id": 21145,
+   "slug": "gta-v-el-salto-a-ps-5-y-series-x-s-ahora-es-gratis",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 21668,
+   "slug": "los-mejores-juegos-cooperativos-para-armar-el-lio-online",
+   "accion": "Reforzar",
+   "grupo": "Lista evergreen"
+  },
+  {
+   "id": 8279,
+   "slug": "nintendo-y-lego-sorprenden-game-boy-de-bloques-llegara-en-octubre-de-2025",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 5073,
+   "slug": "aventuras-emocion-y-accion-en-los-lanzamientos-de-abril",
+   "accion": "Unir",
+   "grupo": "Lanzamientos del mes",
+   "destino": "base"
+  },
+  {
+   "id": 20833,
+   "slug": "gta-vi-fecha-de-lanzamiento-oficial",
+   "accion": "Unir",
+   "grupo": "GTA 6",
+   "destino": "prefijo:por-fin-se-confirma-la-fecha-del-lanzami"
+  },
+  {
+   "id": 4909,
+   "slug": "red-bull-kumite-tiene-campeon",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 4649,
+   "slug": "caba-queda-fuera-de-la-capcom-cup-x",
+   "accion": "Unir",
+   "grupo": "Capcom Cup X (feb 2024)",
+   "destino": "prefijo:capcom-cup-x-el-desafio-de-menard-y-caba"
+  },
+  {
+   "id": 12513,
+   "slug": "hollow-knight-switch-2-edicion-mejorada",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 10840,
+   "slug": "la-temporada-4-de-call-of-duty-llego-recargada-de-accion",
+   "accion": "Unir",
+   "grupo": "Call of Duty (temporadas)",
+   "destino": "base"
+  },
+  {
+   "id": 22061,
+   "slug": "netflix-y-sega-preparan-nueva-serie-animada-de-sonic",
+   "accion": "Esperar",
+   "grupo": "Reciente"
+  },
+  {
+   "id": 9344,
+   "slug": "fin-de-semana-de-accion-y-grandes-premios-en-call-of-duty-mobile",
+   "accion": "Unir",
+   "grupo": "Call of Duty (temporadas)",
+   "destino": "base"
+  },
+  {
+   "id": 8714,
+   "slug": "playstation-state-of-play-que-nos-espera-en-la-proxima-presentacion",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 10386,
+   "slug": "grandes-descuentos-en-playstation-store-por-el-dia-del-nino-2025",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 4240,
+   "slug": "helldivers-ii-bate-records-en-play-station-y-pc",
+   "accion": "Unir",
+   "grupo": "Helldivers 2",
+   "destino": "base"
+  },
+  {
+   "id": 22012,
+   "slug": "wolverine-saca-las-garras-nuevo-trailer-y-fecha-confirmada",
+   "accion": "Esperar",
+   "grupo": "Reciente"
+  },
+  {
+   "id": 22099,
+   "slug": "007-first-light-se-retrasa-en-nintendo-switch-2-hasta-2027",
+   "accion": "Esperar",
+   "grupo": "Reciente"
+  },
+  {
+   "id": 22072,
+   "slug": "juegazos-en-oferta-para-ios-y-hardware-de-apple",
+   "accion": "Esperar",
+   "grupo": "Reciente"
+  },
+  {
+   "id": 6461,
+   "slug": "se-acabaron-los-dlc-kameos-en-mortal-kombat-1",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 12016,
+   "slug": "forza-horizon-6-filtrado-por-error-llegara-en-2026",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 9864,
+   "slug": "juegos-que-llegan-a-playstation-plus-extra-y-premium-en-abril-de-2025",
+   "accion": "Unir",
+   "grupo": "PS Plus (catálogos mensuales)",
+   "destino": "base"
+  },
+  {
+   "id": 21026,
+   "slug": "nuevo-crash-bandicoot-podria-estar-en-desarrollo-segun-una-fuente-que-adelanto-el-regreso-de-spyro",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 22137,
+   "slug": "gta-6-destapa-su-soundtrack-precios-y-fecha-de-estreno",
+   "accion": "Unir",
+   "grupo": "GTA 6",
+   "destino": "prefijo:por-fin-se-confirma-la-fecha-del-lanzami"
+  },
+  {
+   "id": 5798,
+   "slug": "posible-adaptacion-cinematografica-de-elden-ring",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 7976,
+   "slug": "el-misterio-detras-del-retraso-de-black-myth-wukong-en-xbox",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 21581,
+   "slug": "este-plataformero-3-d-se-juega-con-ritmo-musical-2",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 8179,
+   "slug": "videojuegos-imperdibles-en-playstation-plus",
+   "accion": "Unir",
+   "grupo": "PS Plus (catálogos mensuales)",
+   "destino": "base"
+  },
+  {
+   "id": 7521,
+   "slug": "anuncios-y-avances-asombrosos-en-the-game-awards-2024",
+   "accion": "Unir",
+   "grupo": "The Game Awards 2023-2025",
+   "destino": "base"
+  },
+  {
+   "id": 8782,
+   "slug": "apex-legends-breakout-llega-el-11-de-febrero-con-contenido-creado-por-la-comunidad",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 21938,
+   "slug": "pokemon-go-estrena-nivel-supermaximo-y-trae-a-maschiff",
+   "accion": "Esperar",
+   "grupo": "Reciente"
+  },
+  {
+   "id": 22115,
+   "slug": "orbitals-la-carta-de-amor-al-anime-en-switch-2",
+   "accion": "Esperar",
+   "grupo": "Reciente"
+  },
+  {
+   "id": 10914,
+   "slug": "street-fighter-6-se-jugara-en-pc-en-blink-respawn-2025",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 21972,
+   "slug": "gta-6-desata-la-locura-pero-tambien-hay-dudas",
+   "accion": "Unir",
+   "grupo": "GTA 6",
+   "destino": "prefijo:por-fin-se-confirma-la-fecha-del-lanzami"
+  },
+  {
+   "id": 6233,
+   "slug": "top-10-consolas-con-ventas-records-en-la-industria",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 22220,
+   "slug": "la-nueva-pelicula-de-resident-evil-impulsa-las-ventas-de-los-juegos-en-ps5",
+   "accion": "Esperar",
+   "grupo": "Reciente"
+  },
+  {
+   "id": 4238,
+   "slug": "bajen-las-antorchas-microsoft-no-dejara-de-fabricar-consolas",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 4133,
+   "slug": "xbox-da-voz-a-sus-seguidores-y-anuncia-evento-de-revelacion",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 7628,
+   "slug": "ofertas-navidenas-en-nintendo-switch-descuentos-imperdibles-hasta-el-12-de-enero",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 10444,
+   "slug": "ultimate-gaiden-smash-at-shots-un-torneo-epico",
+   "accion": "Unir",
+   "grupo": "Ultimate Gaiden (Smash)",
+   "destino": "prefijo:ultimate-gaiden-smash-en-shots-bar"
+  },
+  {
+   "id": 9160,
+   "slug": "astro-bot-y-senuas-saga-los-mas-nominados-en-bafta-2025",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 3951,
+   "slug": "capcom-cup-x-uno-de-los-esports-con-mayor-visibilidad-internacional",
+   "accion": "Unir",
+   "grupo": "Capcom Cup X (feb 2024)",
+   "destino": "prefijo:capcom-cup-x-el-desafio-de-menard-y-caba"
+  },
+  {
+   "id": 9894,
+   "slug": "gta-vi-y-switch-2-impulsan-crecimiento-de-los-videojuegos",
+   "accion": "Unir",
+   "grupo": "GTA 6",
+   "destino": "prefijo:por-fin-se-confirma-la-fecha-del-lanzami"
+  },
+  {
+   "id": 8563,
+   "slug": "nintendo-switch-2-lo-que-sabemos-sobre-la-nueva-consola",
+   "accion": "Unir",
+   "grupo": "Nintendo Switch 2 (rumores y lanzamiento)",
+   "destino": "base"
+  },
+  {
+   "id": 22096,
+   "slug": "dragon-ball-age-1000-el-ultimo-regalo-de-toriyama",
+   "accion": "Esperar",
+   "grupo": "Reciente"
+  },
+  {
+   "id": 7801,
+   "slug": "lo-mejor-del-2024-segun-playstation",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 22078,
+   "slug": "modo-pausa-rayman-legends-retold-se-retrasa-hasta-diciembre",
+   "accion": "Unir",
+   "grupo": "Rayman Legends Retold",
+   "destino": "base"
+  },
+  {
+   "id": 22211,
+   "slug": "rayman-legends-retold-tu-pc-sobrevive-salvo-en-4k",
+   "accion": "Unir",
+   "grupo": "Rayman Legends Retold",
+   "base": true
+  },
+  {
+   "id": 22098,
+   "slug": "xbox-game-pass-detona-septiembre-con-gears-y-minecraft-dungeons",
+   "accion": "Esperar",
+   "grupo": "Reciente"
+  },
+  {
+   "id": 22189,
+   "slug": "pokemon-y-adidas-lanzan-tremenda-coleccion-por-su-aniversario",
+   "accion": "Reforzar",
+   "grupo": "Con demanda"
+  },
+  {
+   "id": 11202,
+   "slug": "ventas-record-del-nintendo-switch-2",
+   "accion": "Unir",
+   "grupo": "Nintendo Switch 2 (rumores y lanzamiento)",
+   "destino": "base"
+  },
+  {
+   "id": 10525,
+   "slug": "rockstar-games-lanza-segundo-trailer-de-grand-theft-auto-vi",
+   "accion": "Unir",
+   "grupo": "GTA 6",
+   "destino": "prefijo:por-fin-se-confirma-la-fecha-del-lanzami"
+  },
+  {
+   "id": 21877,
+   "slug": "geralt-se-despide-asi-conectara-con-the-witcher-4",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 21797,
+   "slug": "subnautica-2-estrena-buddy-system-y-mejora-por-completo-la-experiencia-cooperativa",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 21757,
+   "slug": "warframe-arriesgarse-es-la-clave-para-seguir-ganando",
+   "accion": "Reforzar",
+   "grupo": "Lista evergreen"
+  },
+  {
+   "id": 4600,
+   "slug": "capcom-cup-x-crossover-descalificado-del-group-stage-elimination",
+   "accion": "Unir",
+   "grupo": "Capcom Cup X (feb 2024)",
+   "destino": "prefijo:capcom-cup-x-el-desafio-de-menard-y-caba"
+  },
+  {
+   "id": 11694,
+   "slug": "downtown-gamers-cierra-torneo-con-seleccion-de-3-ganadores",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 22091,
+   "slug": "se-filtra-el-rpg-secreto-que-origino-banjo-kazooie",
+   "accion": "Esperar",
+   "grupo": "Reciente"
+  },
+  {
+   "id": 12521,
+   "slug": "dead-island-3-desarrollo-lanzamiento",
+   "accion": "Reforzar",
+   "grupo": "Con demanda"
+  },
+  {
+   "id": 20614,
+   "slug": "halo-infinite-firefight-gauntlet-llega-con-nuevo-modo-pve",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 3557,
+   "slug": "sony-maneja-auto-electrico-con-un-control-de-playstation",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "slug:sony-planea-un-control-de-play-station-totalmente-armable"
+  },
+  {
+   "id": 10700,
+   "slug": "indiana-jones-guia-completa-del-logro-lectura-ligera-3-45",
+   "accion": "Reforzar",
+   "grupo": "Guía"
+  },
+  {
+   "id": 10537,
+   "slug": "death-stranding-2-on-the-beach-adelanta-su-lanzamiento-para-esquivar-el-impacto-de-gta-6",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "slug:death-stranding-2-en-ps5"
+  },
+  {
+   "id": 21740,
+   "slug": "animal-crossing-por-que-perdio-su-magia",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 12775,
+   "slug": "labo-vr-no-soportara-virtual-boy",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 2909,
+   "slug": "los-60-juegos-que-le-dicen-adios-al-mundo-game-antes-de-finalizar-el-2023",
+   "accion": "Reforzar",
+   "grupo": "Con demanda"
+  },
+  {
+   "id": 21761,
+   "slug": "modern-warfare-4-convierte-paris-en-zona-de-guerra",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 10288,
+   "slug": "nintendo-sube-el-precio-de-accesorios-de-switch-2-en-usa-por-aranceles-mantiene-el-precio-de-la-consola",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 21123,
+   "slug": "laptops-con-doble-pantalla-el-futuro-del-gaming-en-serio",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 6516,
+   "slug": "vuelve-nuketown-a-call-of-duty-black-ops-6",
+   "accion": "Unir",
+   "grupo": "Call of Duty (temporadas)",
+   "destino": "base"
+  },
+  {
+   "id": 21893,
+   "slug": "gta-6-recupera-una-querida-mecanica-jason-y-lucia-cambiaran-fisicamente",
+   "accion": "Reforzar",
+   "grupo": "Con demanda"
+  },
+  {
+   "id": 21991,
+   "slug": "nintendo-mueve-ficha-nuevo-direct-enfocado-en-switch-2",
+   "accion": "Esperar",
+   "grupo": "Reciente"
+  },
+  {
+   "id": 6828,
+   "slug": "este-fin-de-semana-vive-la-emocion-del-blink-respawn-2024",
+   "accion": "Unir",
+   "grupo": "Blink Respawn (coberturas 2023-2024)",
+   "destino": "base"
+  },
+  {
+   "id": 6694,
+   "slug": "fortnite-todo-lo-que-sabemos-de-la-actualizacion-v31-41-de-la-temporada-4-del-capitulo-5",
+   "accion": "Reforzar",
+   "grupo": "Guía"
+  },
+  {
+   "id": 10496,
+   "slug": "assassins-creed-shadows-introduccion-a-la-guia",
+   "accion": "Unir",
+   "grupo": "Guía AC Shadows (índice)",
+   "destino": "prefijo:como-configurar-assassins-creed-shadows"
+  },
+  {
+   "id": 21710,
+   "slug": "diablo-4-en-switch-2-filtran-fecha-y-detalles",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 8689,
+   "slug": "los-juegos-mas-esperados-de-febrero-2025",
+   "accion": "Unir",
+   "grupo": "Lanzamientos del mes",
+   "destino": "base"
+  },
+  {
+   "id": 21733,
+   "slug": "battlefield-6-470-horas-y-steam-le-devuelve-todo",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 5734,
+   "slug": "lanzamiento-de-the-last-of-us-part-ii-en-pc-y-segunda-temporada-de-la-serie",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 8214,
+   "slug": "grandioso-anuncian-que-playstation-6-llegara-entre-2027-y-2028",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 21187,
+   "slug": "portada-de-kingdom-hearts-collection",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 3181,
+   "slug": "mickey-mouse-juego-terror",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 21686,
+   "slug": "the-walking-dead-se-lanza-al-ring-con-nuevo-juego",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 6541,
+   "slug": "steam-next-fest-de-octubre-2024-descubre-nuevas-demos",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 7402,
+   "slug": "indiana-jones-and-the-great-circle-tu-pc-esta-lista-para-la-ultima-aventura-de-indy",
+   "accion": "Unir",
+   "grupo": "Indiana Jones (noticias)",
+   "destino": "base"
+  },
+  {
+   "id": 4928,
+   "slug": "overwatch-2-se-desvanecen-las-misiones-de-historia",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 10506,
+   "slug": "ytecz-es-el-nuevo-campeon-de-mortal-kombat-1-pro-kompetition",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 4744,
+   "slug": "rocket-league-temporada-13-nuevas-recompensas-sincronizadas-con-el-ritmo",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 3079,
+   "slug": "conoce-todo-lo-que-paso-en-el-episodio-de-la-semana-8-de-la-sfl-2023",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:esports"
+  },
+  {
+   "id": 9682,
+   "slug": "nintendo-lanza-una-nueva-app-para-noticias-diarias-sobre-switch-2",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 7875,
+   "slug": "la-lista-negra-los-peores-juegos-del-2024",
+   "accion": "Reforzar",
+   "grupo": "Con demanda"
+  },
+  {
+   "id": 7443,
+   "slug": "consigue-gratis-lego-star-wars-la-saga-skywalker-y-bus-simulator-21-next-stop-en-epic-games-store",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 11390,
+   "slug": "losers-round-5-super-smash-bros-ultimate-en-el-blink-respawn-2025",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 8865,
+   "slug": "introduccion-a-la-guia-de-final-fantasy-vii-rebirth",
+   "accion": "Unir",
+   "grupo": "Guía FF7 Rebirth (índice)",
+   "destino": "prefijo:guia-final-fantasy-vii-rebirth-completa"
+  },
+  {
+   "id": 5317,
+   "slug": "ya-conoces-lo-nuevo-de-nintendo-nes-edition-para-switch",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 6062,
+   "slug": "delta-force-hawk-ops-es-el-nuevo-shooter-free-to-play-del-momento",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 6300,
+   "slug": "revelan-detalles-del-playstation-5-pro",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 7423,
+   "slug": "the-game-awards-2024-conoce-los-nominados-y-como-votar-por-tu-favorito",
+   "accion": "Unir",
+   "grupo": "The Game Awards 2023-2025",
+   "base": true
+  },
+  {
+   "id": 10984,
+   "slug": "assassins-creed-shadows-el-espiritu-del-guerrero",
+   "accion": "Reforzar",
+   "grupo": "Guía"
+  },
+  {
+   "id": 4204,
+   "slug": "japon-el-escenario-futuro-de-los-juegos-olimpicos-de-esports-en-2026",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:esports"
+  },
+  {
+   "id": 12685,
+   "slug": "marathon-dualsense-edicion-limitada",
+   "accion": "Reforzar",
+   "grupo": "Con demanda"
+  },
+  {
+   "id": 6249,
+   "slug": "septiembre-con-explosivos-lanzamientos",
+   "accion": "Unir",
+   "grupo": "Lanzamientos del mes",
+   "destino": "base"
+  },
+  {
+   "id": 20934,
+   "slug": "crimson-desert-revela-su-futuro-dlc-y-muchas-mejoras",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 3033,
+   "slug": "ohh-interesante-un-estudio-revela-que-los-juegos-pueden-ayudar-a-promover-cualidades-que-nos-ayudan-a-ser-mejores-personas",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 6574,
+   "slug": "playstation-en-concierto-una-experiencia-epica-con-la-musica-de-god-of-war-the-last-of-us-y-mas",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 11319,
+   "slug": "indiana-jones-guia-completa-del-logro-raton-de-biblioteca-13-45",
+   "accion": "Reforzar",
+   "grupo": "Guía"
+  },
+  {
+   "id": 4451,
+   "slug": "centro-cultural-de-espana-en-sd-ofrecio-conversatorio-la-influencia-de-los-videojuegos-en-la-cultura-pop",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 5771,
+   "slug": "valorant-debuta-en-consolas-beta-abierta-para-xbox-series-x-s-y-playstation-5",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 12463,
+   "slug": "splintered-fate-switch-2",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 5568,
+   "slug": "junio-lanzamientos-inolvidables",
+   "accion": "Unir",
+   "grupo": "Lanzamientos del mes",
+   "base": true
+  },
+  {
+   "id": 9716,
+   "slug": "call-center-war-la-batalla-para-los-gamers",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 3424,
+   "slug": "palworld-controversia-innovacion",
+   "accion": "Unir",
+   "grupo": "Palworld vs Nintendo",
+   "base": true
+  },
+  {
+   "id": 6537,
+   "slug": "celebra-halloween-en-lego-fortnite-guia-para-hacer-trick-or-treat-con-los-villagers",
+   "accion": "Reforzar",
+   "grupo": "Guía"
+  },
+  {
+   "id": 7351,
+   "slug": "hacia-donde-se-dirige-la-franquicia-de-mortal-kombat-despues-de-mortal-kombat-1",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 12503,
+   "slug": "the-game-awards-2025-anuncio",
+   "accion": "Unir",
+   "grupo": "The Game Awards 2023-2025",
+   "destino": "base"
+  },
+  {
+   "id": 21326,
+   "slug": "remake-de-ocarina-nintendo-le-da-un-respiro-al-bolsillo",
+   "accion": "Unir",
+   "grupo": "Remake de Zelda Ocarina of Time",
+   "destino": "prefijo:zelda-ocarina-of-time-remake-ya-tiene-fe"
+  },
+  {
+   "id": 9885,
+   "slug": "xbox-confirma-su-evento-veraniego-para-el-8-de-junio-justo-antes-del-summer-game-fest-2025",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 21458,
+   "slug": "codigos-splatoon-raiders-animal-crossing",
+   "accion": "Reforzar",
+   "grupo": "Guía"
+  },
+  {
+   "id": 6699,
+   "slug": "evo-france-2025-se-revelan-los-titulos-y-la-sorprendente-ausencia-de-mortal-kombat-1",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 21052,
+   "slug": "pinhead-ataca-anuncian-hellraiser-revival",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 4105,
+   "slug": "llueven-criticas-para-suicide-squad-kill-the-justice-league-por-muerte-de-batman",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 5566,
+   "slug": "mrbeast-presenta-el-elenco-estelar-de-su-mejor-video-de-la-historia",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 6958,
+   "slug": "resumen-del-primer-dia-de-competencia-en-blinkrespawn-2024-intensa-batalla-de-street-fighter",
+   "accion": "Unir",
+   "grupo": "Blink Respawn (coberturas 2023-2024)",
+   "base": true
+  },
+  {
+   "id": 12933,
+   "slug": "pokemon-go-30-aniversario-evento-especial",
+   "accion": "Reforzar",
+   "grupo": "Con demanda"
+  },
+  {
+   "id": 9654,
+   "slug": "final-fantasy-vii-rebirth-capitulo-2-parte-7-midgardsormr-el-jefe-del-marjal",
+   "accion": "Reforzar",
+   "grupo": "Guía"
+  },
+  {
+   "id": 6074,
+   "slug": "descubre-lo-nuevo-en-el-catalogo-de-juegos-de-playstation-plus",
+   "accion": "Unir",
+   "grupo": "PS Plus (catálogos mensuales)",
+   "destino": "base"
+  },
+  {
+   "id": 11456,
+   "slug": "rejectfuudo-es-el-ganador-de-la-capcom-pro-tour-2025",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 21542,
+   "slug": "xbox-revive-sus-joyas-clasicas-en-pc-2",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 11705,
+   "slug": "primera-copa-de-naciones-de-esports-se-celebrara-en-noviembre-2026",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:esports"
+  },
+  {
+   "id": 11672,
+   "slug": "the-outer-worlds-2-release-date",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 4106,
+   "slug": "atencion-gamers-los-pokemon-de-paldea-aterrizan-en-super-smash-bros-ultimate",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 7046,
+   "slug": "winners-final-super-smash-ultimate-capitancito-se-impone-a-aor-chag-en-un-enfrentamiento-epico",
+   "accion": "Unir",
+   "grupo": "Capitancito vs Chag (Smash)",
+   "destino": "prefijo:capitancito-vence-a-chag-en-la-gran-final"
+  },
+  {
+   "id": 21126,
+   "slug": "rockstar-suelta-las-fechas-de-gta-6",
+   "accion": "Unir",
+   "grupo": "GTA 6",
+   "destino": "prefijo:por-fin-se-confirma-la-fecha-del-lanzami"
+  },
+  {
+   "id": 2758,
+   "slug": "ultimo-dia-blink-respawn",
+   "accion": "Unir",
+   "grupo": "Blink Respawn (coberturas 2023-2024)",
+   "destino": "base"
+  },
+  {
+   "id": 12655,
+   "slug": "ryan-hurst-dara-vida-a-kratos-en-la-serie-de-god-of-war",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 20610,
+   "slug": "gamestop-power-packs-pokemon-paquetes-de-hasta-us5000-generan-debate",
+   "accion": "Reforzar",
+   "grupo": "Con demanda"
+  },
+  {
+   "id": 22153,
+   "slug": "evercade-estrena-control-para-juegos-3d-pero-hay-dudas",
+   "accion": "Esperar",
+   "grupo": "Reciente"
+  },
+  {
+   "id": 5667,
+   "slug": "videjuegos-y-calidad-de-vida",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 6166,
+   "slug": "indiana-jones-y-el-gran-circulo-la-aventura-definitiva-de-xbox-y-bethesda-llega-a-final-de-ano",
+   "accion": "Unir",
+   "grupo": "Indiana Jones (noticias)",
+   "base": true
+  },
+  {
+   "id": 6585,
+   "slug": "shopify-rebellion-se-impone-30-10-sobre-bandits-gaming-en-la-primera-jornada-de-la-street-fighter-league-2024",
+   "accion": "Unir",
+   "grupo": "Bandits Gaming en la Street Fighter League",
+   "destino": "prefijo:bandits-gaming-campeones-street-fighter"
+  },
+  {
+   "id": 9211,
+   "slug": "sony-se-queda-con-el-reboot-de-resident-evil-y-ya-tiene-fecha-de-estreno",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 8846,
+   "slug": "el-futuro-de-la-industria-global-del-gaming-oportunidades-en-medio-de-los-desafios-del-sector",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 11522,
+   "slug": "joona-serral-sotala-es-el-nuevo-campeon-de-starcraft-ii-en-la-copa-mundial-de-esports-2025",
+   "accion": "Reforzar",
+   "grupo": "Con demanda"
+  },
+  {
+   "id": 5794,
+   "slug": "palworld-y-las-comparaciones-con-pokemon-desarrollador-niega-demandas",
+   "accion": "Unir",
+   "grupo": "Palworld vs Nintendo",
+   "destino": "base"
+  },
+  {
+   "id": 3009,
+   "slug": "renida-y-emocionante-fue-la-premiacion-de-este-ano-the-game-award-2023",
+   "accion": "Unir",
+   "grupo": "The Game Awards 2023-2025",
+   "destino": "base"
+  },
+  {
+   "id": 2421,
+   "slug": "csgo-vs-valorant-batalla-de-audiencias-en-el-mundo-gamer",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:esports"
+  },
+  {
+   "id": 7469,
+   "slug": "astro-bot-se-viste-de-navidad-con-la-magica-actualizacion-maravilla-invernal",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 6425,
+   "slug": "nintendo-y-the-pokemon-company-toman-acciones-legales-contra-desarrollador-de-palworld",
+   "accion": "Unir",
+   "grupo": "Palworld vs Nintendo",
+   "destino": "base"
+  },
+  {
+   "id": 3216,
+   "slug": "insolito-solo-tiene-13-anos-el-vencedor-del-juego",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 4827,
+   "slug": "descubre-la-emocion-de-los-juegos-de-xbox-en-pc-con-boosteroid",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 2454,
+   "slug": "fortnite-revive-la-pasion-gamer-regresa-la-campana-de-reinicios",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 7296,
+   "slug": "s-t-a-l-k-e-r-2-heart-of-chornobyl-se-posiciona-entre-los-grandes-en-steam-y-promete-mejoras",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 6017,
+   "slug": "star-wars-outlaws-saldra-el-30-de-agosto-y-estara-disponible-para-ps5-xbox-y-pc",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 5730,
+   "slug": "la-nueva-estrategia-de-activision-black-ops-6-y-la-democratizacion-del-acceso-a-betas",
+   "accion": "Unir",
+   "grupo": "Call of Duty (temporadas)",
+   "destino": "base"
+  },
+  {
+   "id": 7303,
+   "slug": "dynasty-warriors-origins-lanza-su-demo-y-redefine-la-accion-tactica",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 6397,
+   "slug": "expresidente-de-nintendo-exhibe-su-coleccion-de-n64-la-pone-a-la-venta-y-promete-entregar-los-juegos-firmados",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 5881,
+   "slug": "luiman20-domina-el-world-warrior-centroamerica-este",
+   "accion": "Unir",
+   "grupo": "World Warrior Centroamérica 2024",
+   "base": true
+  },
+  {
+   "id": 12961,
+   "slug": "nuevo-zelda-anunciado-nintendo-hyrule-focus-keyphrase",
+   "accion": "Reforzar",
+   "grupo": "Con demanda"
+  },
+  {
+   "id": 3524,
+   "slug": "tekken-8-irrumpe-en-la-escena-lanzamiento-oficial-programado-para-el-26-de-enero",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 20548,
+   "slug": "splatoon-raiders-23-julio-2026-switch-2",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 2457,
+   "slug": "counter-strike-2-y-la-actualizacion-con-steam-workshop",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 10324,
+   "slug": "alcanzar-el-alto-nivel-en-esports-y-construir-una-carrera-en-gaming",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 12678,
+   "slug": "pelicula-de-zelda-netflix-sony",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 9449,
+   "slug": "indiana-jones-descubre-el-secreto-detras-de-el-encantamiento",
+   "accion": "Reforzar",
+   "grupo": "Guía"
+  },
+  {
+   "id": 21113,
+   "slug": "de-rd-a-evo-djon6-hace-sonar-su-voz-en-la-fgc-mundial",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 10723,
+   "slug": "nintendo-redisena-a-donkey-kong-para-hacerlo-mas-expresivo",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "slug:dk-challenge-de-nintendo-el-nuevo-reto-de-donkey-kong-para-los-fans"
+  },
+  {
+   "id": 21484,
+   "slug": "pokemon-pokopia-evento-de-zorua-y-mas-novedades",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 21309,
+   "slug": "razer-kitsune-un-control-de-ryu-para-competir-en-serio",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 12303,
+   "slug": "diancie-y-megadiancie-en-leyendas-pokemon-za",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 11245,
+   "slug": "assassins-creed-shadows-la-pelea-de-kakushiba",
+   "accion": "Reforzar",
+   "grupo": "Guía"
+  },
+  {
+   "id": 12611,
+   "slug": "clasicos-gamecube-nintendo-switch-2",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "slug:juegos-gamecube-nintendo-switch-online-switch-2-filtracion"
+  },
+  {
+   "id": 12968,
+   "slug": "street-fighter-ii-35-anos",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 21099,
+   "slug": "sony-ha-patentado-un-mando-de-play-station-con-botones-que-pueden-alterar-su-dureza-para-simular-un-agarre-de-los-dedos-del-jugador",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 21141,
+   "slug": "nintendo-actualiza-la-switch-y-mejora-la-e-shop",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 6646,
+   "slug": "silent-hill-2-remake-una-actualizacion-que-eleva-el-terror",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 21073,
+   "slug": "estudio-de-life-is-strange-en-la-cuerda-floja-2",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 8861,
+   "slug": "caba-en-la-capcom-cup-11-un-desafio-que-esta-listo-para-enfrentar",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 12661,
+   "slug": "juegos-mas-descargados-de-playstation-store-en-2025",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 6128,
+   "slug": "empresas-en-china-ofrecen-copias-gratis-de-black-myth-wukong",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 7059,
+   "slug": "epic-scores-en-blink-respawn-concierto-que-revivio-clasicos-del-gamer",
+   "accion": "Unir",
+   "grupo": "Blink Respawn (coberturas 2023-2024)",
+   "destino": "base"
+  },
+  {
+   "id": 9498,
+   "slug": "call-of-duty-mobile-revoluciona-el-juego-con-los-comodines-en-la-temporada-3-cyber-mirage",
+   "accion": "Unir",
+   "grupo": "Call of Duty (temporadas)",
+   "destino": "base"
+  },
+  {
+   "id": 5191,
+   "slug": "juega-seguro-con-estas-consejos",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 10470,
+   "slug": "dragon-ball-sparking-zero-podria-llegar-a-nintendo-switch-2-tras-ser-clasificado-por-edades",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 20883,
+   "slug": "stray-en-switch-2-y-el-upgrade-gratis-annapurna-responde-al-problema-en-la-e-shop",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 8085,
+   "slug": "juegos-gratis-en-ps-plus-2025-accion-y-aventura",
+   "accion": "Unir",
+   "grupo": "PS Plus (catálogos mensuales)",
+   "destino": "base"
+  },
+  {
+   "id": 7650,
+   "slug": "los-mejores-videojuegos-del-2024-que-cautivaron-a-gamers",
+   "accion": "Reforzar",
+   "grupo": "Con demanda"
+  },
+  {
+   "id": 12425,
+   "slug": "remake-zelda-ocarina-of-time",
+   "accion": "Unir",
+   "grupo": "Remake de Zelda Ocarina of Time",
+   "destino": "prefijo:zelda-ocarina-of-time-remake-ya-tiene-fe"
+  },
+  {
+   "id": 6007,
+   "slug": "xbox-llevara-la-emocion-de-gamescom-2024-a-tu-pantalla-con-transmisiones-en-vivo-de-tres-dias",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 6293,
+   "slug": "amazon-celebra-la-2da-temporada-de-los-anillos-de-poder-con-juegos-gratis-de-el-senor-de-los-anillos",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 5275,
+   "slug": "videojuegos-influencia-en-el-lider-de-tesla",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 20792,
+   "slug": "f1-25-2026-season-pack-audi-cadillac-madring",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 6494,
+   "slug": "mark-zuckerberg-dice-ser-el-mejor-jugador-de-civilization-del-mundo",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 20758,
+   "slug": "sony-exclusivos-ps5-estrategia",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "slug:playstation-y-xbox-vuelven-a-la-guerra-de-exclusivas"
+  },
+  {
+   "id": 9181,
+   "slug": "xbox-game-pass-en-marzo-de-2025-juegos-imperdibles-este-mes",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "slug:xbox-game-pass-anadira-nuevos-juegos"
+  },
+  {
+   "id": 20561,
+   "slug": "xbox-microsoft-rewards-permitira-comprar-juegos-con-puntos-desde-consola",
+   "accion": "Reforzar",
+   "grupo": "Con demanda"
+  },
+  {
+   "id": 4115,
+   "slug": "nueva-era-en-el-entretenimiento-disney-y-epic-games-crean-universo-conectado-a-fortnite",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 5405,
+   "slug": "hollywood-se-une-al-combate-street-fighter-6-llega-al-cine",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 11821,
+   "slug": "dragon-ball-gekishin-squadra-moba-gratis",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 3430,
+   "slug": "lanny-smoot-el-cerebro-detras-de-la-magia-de-disney-asciende-al-salon-de-la-fama",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 21045,
+   "slug": "clasicos-de-snes-que-el-tiempo-no-perdono",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 3062,
+   "slug": "netflix-acelera-en-el-mundo-gaming-grand-theft-auto-the-trilogy-se-une-a-la-fiesta",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 20943,
+   "slug": "nintendo-music-version-1-6-0",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 4320,
+   "slug": "comunidad-de-street-fighter-expresa-descontento-por-sistema-de-brackets-en-capcom-cup-x",
+   "accion": "Unir",
+   "grupo": "Capcom Cup X (feb 2024)",
+   "destino": "prefijo:capcom-cup-x-el-desafio-de-menard-y-caba"
+  },
+  {
+   "id": 12083,
+   "slug": "paquete-fisico-final-fantasy-vii-remake-y-rebirth",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "slug:que-es-la-interactividad-de-combate-en-final-fantasy-vii-rebirth"
+  },
+  {
+   "id": 9427,
+   "slug": "final-fantasy-vii-rebirth-capitulo-2-parte-2-recorriendo-kalm",
+   "accion": "Reforzar",
+   "grupo": "Guía"
+  },
+  {
+   "id": 9569,
+   "slug": "netflix-revoluciona-los-videojuegos-con-acceso-instantaneo",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 3260,
+   "slug": "premios-esland-2024-conoce-los-nominados",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:esports"
+  },
+  {
+   "id": 6708,
+   "slug": "la-expansion-de-marvels-spider-man-2-al-pc-una-apuesta-estrategica-de-sony",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 11974,
+   "slug": "call-of-duty-black-ops-7-presenta-su-nuevo-modo-zombis",
+   "accion": "Unir",
+   "grupo": "Call of Duty (temporadas)",
+   "destino": "base"
+  },
+  {
+   "id": 20644,
+   "slug": "werewolf-the-apocalypse-rageborn-llegara-en-2027-como-metroidvania",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 6056,
+   "slug": "el-juego-original-sonic-generations-dejara-de-venderse-de-forma-independiente",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 11575,
+   "slug": "indie-world-nintendo-agosto-2025-la-nueva-vitrina-de-juegos-indie-para-switch-y-switch-2",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "slug:juegos-de-lanzamiento-para-nintendo-switch-2"
+  },
+  {
+   "id": 6889,
+   "slug": "momentos-clave-de-la-primera-competencia-en-vivo-de-knock-off-en-blinkrespawn-2024",
+   "accion": "Unir",
+   "grupo": "Blink Respawn (coberturas 2023-2024)",
+   "destino": "base"
+  },
+  {
+   "id": 11829,
+   "slug": "shotcall-debuta-en-valorant-champions",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 12947,
+   "slug": "kirby-air-riders-amiibo-nintendo-confirma-nuevas-figuras",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "slug:amiibo-chef-kawasaki"
+  },
+  {
+   "id": 20923,
+   "slug": "nuevo-juego-de-naruto-2027",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 20711,
+   "slug": "indiana-jones-gran-circulo-switch-2",
+   "accion": "Unir",
+   "grupo": "Indiana Jones (noticias)",
+   "destino": "base"
+  },
+  {
+   "id": 7007,
+   "slug": "torneo-de-mortal-kombat-actualizacion-en-vivo",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 10426,
+   "slug": "indiana-jones-y-el-gran-circulo-en-ps5-supera-todas-las-expectativas-de-ventas",
+   "accion": "Unir",
+   "grupo": "Indiana Jones (noticias)",
+   "destino": "base"
+  },
+  {
+   "id": 2946,
+   "slug": "usp-se-filtra-horas-antes-d-trailer-de-gta-6",
+   "accion": "Unir",
+   "grupo": "GTA 6",
+   "destino": "prefijo:por-fin-se-confirma-la-fecha-del-lanzami"
+  },
+  {
+   "id": 8498,
+   "slug": "donkey-kong-sorprende-con-nuevo-look-en-mario-kart-del-nintendo-switch-2",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "slug:lo-que-debes-saber-sobre-donkey-kong-bananza-en-nintendo-switch-2"
+  },
+  {
+   "id": 9206,
+   "slug": "clasicos-de-game-boy-regresan-a-nintendo-switch-online-marios-picross-y-donkey-kong-94-ya-estan-disponibles",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 7608,
+   "slug": "shadow-of-the-road-magia-demonios-y-steampunk-en-un-japon-alternativo",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 9889,
+   "slug": "nintendo-no-descarta-lanzar-the-legend-of-zelda-the-wind-waker-hd-en-switch-2",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 5348,
+   "slug": "mark-hamill-vuelve-como-el-joker-en-multiversus",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 12529,
+   "slug": "nuevo-fifa-en-netflix-mundial-2026",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:esports"
+  },
+  {
+   "id": 20824,
+   "slug": "pokemon-tcg-pocket-200-millones-de-descargas-marca-un-nuevo-record",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 7591,
+   "slug": "assassins-creed-shadows-detalla-su-sistema-de-combate",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "slug:como-configurar-assassins-creed-shadows"
+  },
+  {
+   "id": 2451,
+   "slug": "cambio-de-rumbos-en-el-mundo-de-los-esports-infinite-reality-y-koi-deciden-separarse-amistosamente",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:esports"
+  },
+  {
+   "id": 9336,
+   "slug": "samsung-lanza-the-mind-guardian-un-videojuego-para-detectar-el-deterioro-cognitivo",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 9804,
+   "slug": "nintendo-cobrara-por-utilizar-el-boton-c-en-la-nueva-switch-2",
+   "accion": "Unir",
+   "grupo": "Nintendo Switch 2 (rumores y lanzamiento)",
+   "base": true
+  },
+  {
+   "id": 8353,
+   "slug": "posibles-filtraciones-asi-podria-lucir-la-nintendo-switch-2",
+   "accion": "Unir",
+   "grupo": "Nintendo Switch 2 (rumores y lanzamiento)",
+   "destino": "base"
+  },
+  {
+   "id": 11760,
+   "slug": "xbox-game-pass-septiembre-silksong",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 12744,
+   "slug": "ps-portal-podria-recibir-una-version-oled-con-mejoras-en-pantalla",
+   "accion": "Reforzar",
+   "grupo": "Con demanda"
+  },
+  {
+   "id": 6564,
+   "slug": "regresa-el-pgl-wallachia-en-2025",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:esports"
+  },
+  {
+   "id": 12639,
+   "slug": "actualizacion-3-0-de-animal-crossing-new-horizons-horario-novedades-y-switch-2-edition",
+   "accion": "Reforzar",
+   "grupo": "Con demanda"
+  },
+  {
+   "id": 5789,
+   "slug": "luigis-mansion-2-hd-un-remake-con-buenas-resenas-y-disponible-en-nintendo-switch",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 4823,
+   "slug": "despedida-a-un-guerrero-z-akira-toriyama-fallece-a-los-68",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 20932,
+   "slug": "steam-suelta-3-juegos-gratis-dos-vuelan-rapido",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 10768,
+   "slug": "camaras-usb-c-compatibles-con-switch-2",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 6191,
+   "slug": "emirates-showdown-2024-los-mejores-jugadores-del-tekken-world-tour-se-preparan-para-la-batalla",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 5830,
+   "slug": "controversia-de-assassins-creed-shadows-y-la-peticion-de-cancelacion",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "slug:como-configurar-assassins-creed-shadows"
+  },
+  {
+   "id": 4526,
+   "slug": "crossover-triunfa-ante-gghalibel-en-una-batalla-de-defensas-en-capcom-cup-x",
+   "accion": "Unir",
+   "grupo": "Capcom Cup X (feb 2024)",
+   "destino": "prefijo:capcom-cup-x-el-desafio-de-menard-y-caba"
+  },
+  {
+   "id": 7364,
+   "slug": "final-fantasy-14-y-el-problema-de-las-trampas-en-ultimate-raids-un-pixel-que-desato-el-escandalo",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 5803,
+   "slug": "menard-debut-como-falcon-en-el-ceo-tournament-2024",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 21015,
+   "slug": "one-piece-cambia-las-peleas-por-la-cocina",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 5929,
+   "slug": "campeonato-mundial-de-nintendo-edicion-nes-un-viaje-retro-con-sabor-a-tiktok",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 7572,
+   "slug": "ninja-gaiden-ragebound-llega-en-2025-con-el-sello-del-estudio-detras-de-blasphemous",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 9646,
+   "slug": "que-pasara-con-the-last-of-us-si-no-hay-un-tercer-juego-neil-druckmann-responde",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 3272,
+   "slug": "arcane-teaser-2",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 6080,
+   "slug": "call-of-duty-ya-no-agotara-tu-almacenamiento-confirman-medidas-para-optimizar-archivos-y-reducir-el-peso-de-los-juegos",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 12578,
+   "slug": "ruby-spotter-nintendo-switch-2",
+   "accion": "Reforzar",
+   "grupo": "Con demanda"
+  },
+  {
+   "id": 21262,
+   "slug": "project-007-para-switch-2-io-da-buenas-noticias",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 21209,
+   "slug": "guia-completa-del-evento-wish-upon-a-jirachi-en-pokopia",
+   "accion": "Reforzar",
+   "grupo": "Guía"
+  },
+  {
+   "id": 3552,
+   "slug": "adios-cronus-zen-ps5-golpea-duro-a-los-tramposos",
+   "accion": "Reforzar",
+   "grupo": "Con demanda"
+  },
+  {
+   "id": 4519,
+   "slug": "xbox-game-pass-anuncia-nuevas-adiciones-para-la-segunda-mitad-de-febrero-2024",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 6623,
+   "slug": "valorant-nuevas-oportunidades-para-equipos-de-latam-en-vcl-2025",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 3704,
+   "slug": "la-inteligencia-artificial-ia-en-los-deportes-electronicos",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:esports"
+  },
+  {
+   "id": 3313,
+   "slug": "wao-bandits-nuevo-campeon-de-street-fighter-6",
+   "accion": "Unir",
+   "grupo": "Bandits Gaming en la Street Fighter League",
+   "destino": "prefijo:bandits-gaming-campeones-street-fighter"
+  },
+  {
+   "id": 8972,
+   "slug": "final-fantasy-vii-rebirth-capitulo-1-parte-3-explorando-el-edificio-del-reactor",
+   "accion": "Reforzar",
+   "grupo": "Guía"
+  },
+  {
+   "id": 5687,
+   "slug": "el-coi-anuncia-los-primeros-juegos-olimpicos-de-deportes-electronicos",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "slug:el-coi-anuncia-los-primeros-juegos-olimpicos-de-esports-en-arabia-saudita-para-2025"
+  },
+  {
+   "id": 8597,
+   "slug": "guilty-gear-strive-llega-a-nintendo-switch-la-lucha-definitiva-en-la-palma-de-tu-mano",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 3066,
+   "slug": "semana-6-de-s-bandits-gaming-vs-nasr",
+   "accion": "Unir",
+   "grupo": "Bandits Gaming en la Street Fighter League",
+   "destino": "prefijo:bandits-gaming-campeones-street-fighter"
+  },
+  {
+   "id": 2817,
+   "slug": "que-emocion-vuelve-the-game-awards",
+   "accion": "Unir",
+   "grupo": "The Game Awards 2023-2025",
+   "destino": "base"
+  },
+  {
+   "id": 6030,
+   "slug": "caba-hace-historia-conquista-defend-the-north-por-segunda-vez",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 9506,
+   "slug": "final-fantasy-vii-rebirth-capitulo-2-parte-5-chocobo-ranch",
+   "accion": "Reforzar",
+   "grupo": "Guía"
+  },
+  {
+   "id": 12703,
+   "slug": "fable-casarse-con-npc",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 5902,
+   "slug": "evo-y-crunchyroll-se-unen-para-ofrecer-experiencia-unica-a-fanaticos-de-juegos-de-pelea-y-anime",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 7465,
+   "slug": "valorant-todo-lo-que-trae-el-parche-9-11-nerfs-a-neon-y-cambios-en-vyse",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 5759,
+   "slug": "emocionante-inicio-del-torneo-world-warrior-cae-luiman20-se-corona-campeon",
+   "accion": "Unir",
+   "grupo": "World Warrior Centroamérica 2024",
+   "destino": "base"
+  },
+  {
+   "id": 21036,
+   "slug": "barbie-rewind-rescata-un-juego-perdido",
+   "accion": "Reforzar",
+   "grupo": "Con demanda"
+  },
+  {
+   "id": 5281,
+   "slug": "mayo-electrizantes-lanzamientos",
+   "accion": "Unir",
+   "grupo": "Lanzamientos del mes",
+   "destino": "base"
+  },
+  {
+   "id": 11031,
+   "slug": "inteligencia-artificial-mario-kart-mas-dificil",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "slug:mario-kart-world-celebra-con-nuevo-parche"
+  },
+  {
+   "id": 11147,
+   "slug": "final-fantasy-16-podria-llegar-pronto-a-nintendo-switch-2",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 11314,
+   "slug": "pelicula-de-donkey-kong-nintendo-y-universal-la-registran",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "slug:dk-challenge-de-nintendo-el-nuevo-reto-de-donkey-kong-para-los-fans"
+  },
+  {
+   "id": 11189,
+   "slug": "indiana-jones-guia-completa-del-logro-afinar-a-lo-bruto-8-45",
+   "accion": "Reforzar",
+   "grupo": "Guía"
+  },
+  {
+   "id": 20201,
+   "slug": "resultados-de-los-ganadores-de-los-premios-evo",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 13011,
+   "slug": "top-16-jugadores-capcom-cup-12",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 20641,
+   "slug": "steam-controller-abre-reservas-tras-agotar-existencias",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 11009,
+   "slug": "npc-latino-cubre-en-vivo-el-ceo-xv-2025",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 12956,
+   "slug": "mario-day-ofertas-nintendo-juegos-mario",
+   "accion": "Reforzar",
+   "grupo": "Con demanda"
+  },
+  {
+   "id": 10891,
+   "slug": "nintendo-switch-2-ya-esta-disponible",
+   "accion": "Unir",
+   "grupo": "Nintendo Switch 2 (rumores y lanzamiento)",
+   "destino": "base"
+  },
+  {
+   "id": 20805,
+   "slug": "fortnite-regresa-app-store-2026",
+   "accion": "Reforzar",
+   "grupo": "Con demanda"
+  },
+  {
+   "id": 4091,
+   "slug": "la-fiesta-de-espuma-inicio-foamstars-disponible-en-ps",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 8325,
+   "slug": "the-last-of-us-part-2-remastered-lo-que-necesitas-saber-antes-de-su-lanzamiento-en-pc",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 20937,
+   "slug": "rebirth-en-switch-2-un-milagro-con-letra-pequena",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 20796,
+   "slug": "spellcasters-chronicles-cancelado-oficial",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 6652,
+   "slug": "trucos-para-subir-de-rango-en-tekken-8-domina-el-torneo-king-of-iron-fist",
+   "accion": "Reforzar",
+   "grupo": "Guía"
+  },
+  {
+   "id": 12211,
+   "slug": "battlefield-redsec-modo-gratuito-battle-royale",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 20195,
+   "slug": "blink-showdown-mexico-bandits-vs-illicit-en-street-fighter-6",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 11430,
+   "slug": "bbaez-se-corona-campeon-en-el-top-8-de-tekken-8",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  },
+  {
+   "id": 10601,
+   "slug": "torneo-heart-of-games-1-from-the-shadows-conquista-santiago",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:noticias"
+  },
+  {
+   "id": 4334,
+   "slug": "estos-son-los-jugadores-del-grupo-f-en-la-capcom-cup-x",
+   "accion": "Unir",
+   "grupo": "Capcom Cup X (feb 2024)",
+   "destino": "prefijo:capcom-cup-x-el-desafio-de-menard-y-caba"
+  },
+  {
+   "id": 9048,
+   "slug": "los-10-juegos-mas-jugados-en-playstation-plus",
+   "accion": "Unir",
+   "grupo": "PS Plus (catálogos mensuales)",
+   "base": true
+  },
+  {
+   "id": 10367,
+   "slug": "final-fantasy-vii-rebirth-capitulo-4-parte-1-el-alba-de-una-nueva-era",
+   "accion": "Reforzar",
+   "grupo": "Guía"
+  },
+  {
+   "id": 5783,
+   "slug": "prime-gaming-regala-15-juegos-para-pc-por-el-prime-day-2024",
+   "accion": "Quitar",
+   "grupo": "Noticia caducada",
+   "destino": "cat:videojuegos"
+  },
+  {
+   "id": 7370,
+   "slug": "final-smash-ultimate-singles-invitational-un-exito-de-competencia-y-premios",
+   "accion": "Reforzar",
+   "grupo": "Escena / esports"
+  }
+ ],
+ "uncategorized_viejas": [
+  "/uncategorized/2024/evo-france-2025-se-revelan-los-titulos-y-la-sorprendente-ausencia-de-mortal-kombat-1/",
+  "/uncategorized/2024/fortnite-y-cyberpunk-2077-se-unen-fecha-de-lanzamiento-y-todo-lo-que-sabemos-sobre-la-colaboracion/",
+  "/uncategorized/2024/gta-6-rockstar-juega-con-el-silencio-para-mantener-a-los-fans-enganchados/",
+  "/uncategorized/2024/shopify-rebellion-se-impone-30-10-sobre-bandits-gaming-en-la-primera-jornada-de-la-street-fighter-league-2024/",
+  "/uncategorized/2024/un-tributo-a-raul-julia-en-street-fighter-6-nostalgia-y-nuevo-comienzo/",
+  "/uncategorized/2025/dominicano-menard-protagoniza-documental-internacional-tras-conquistar-los-esports-mundiales/",
+  "/uncategorized/2025/dragon-ball-sparking-zero-podria-llegar-a-nintendo-switch-2-tras-ser-clasificado-por-edades/",
+  "/uncategorized/2025/indie-world-nintendo-agosto-2025-la-nueva-vitrina-de-juegos-indie-para-switch-y-switch-2/",
+  "/uncategorized/2025/menard-campeon-de-evo-japon-2025-la-leyenda-sigue-creciendo/",
+  "/uncategorized/2025/top-8-en-evo-japon-2025-menard-brilla/",
+  "/uncategorized/2025/torneo-mcdonalds-super-smash-un-evento-epico-para-recordar-en-la-escena-de-esports-en-rd/",
+  "/uncategorized/2026/barbie-rewind-rescata-un-juego-perdido/",
+  "/uncategorized/2026/blink-showdown-mexico-bandits-vs-illicit-en-street-fighter-6/",
+  "/uncategorized/2026/crossoverrd-alcanza-el-top-7-de-street-fighter-6-en-su-debut-en-evo-las-vegas-2026/",
+  "/uncategorized/2026/destiny-2-guia-para-las-efigies-secretas/",
+  "/uncategorized/2026/marathon-dualsense-edicion-limitada/",
+  "/uncategorized/2026/mega-chandelure-pokemon-go-ataques-novedades/",
+  "/uncategorized/2026/mlbb-prende-motores-para-su-mundial-de-2026/",
+  "/uncategorized/2026/pokemon-go-30-aniversario-evento-especial/",
+  "/uncategorized/2026/red-bull-revenge-menard-vs-tokido/",
+  "/uncategorized/2026/steam-controller-abre-reservas-tras-agotar-existencias/",
+  "/uncategorized/2026/xbox-microsoft-rewards-permitira-comprar-juegos-con-puntos-desde-consola/"
+ ],
+ "zelda": {
+  "viejo": "nuevo-zelda-anunciado-nintendo-hyrule-focus-keyphrase",
+  "nuevo": "nuevo-zelda-anunciado-nintendo-hyrule"
+ },
+ "indices": {
+  "guia-indiana-jones": "^indiana-jones-(?!y-el-gran|and-the-great|gran-circulo)",
+  "guia-final-fantasy-vii-rebirth-completa": "^final-fantasy-vii-rebirth-capitulo"
+ }
+}

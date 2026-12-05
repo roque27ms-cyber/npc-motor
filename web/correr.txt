@@ -1,1 +1,1 @@
-casinos.py
+notas_plan.py
