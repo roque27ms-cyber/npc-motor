@@ -9439,5 +9439,40 @@
    "https://www.polygon.com/gta-6-national-library-of-france-archive/",
    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/"
   ]
+ },
+ "430da2993c": {
+  "puntaje": 14.5,
+  "titular": "Se anuncia por sorpresa la retirada de un juego hoy en la eShop de Nintendo Switch: Power Rangers: Battle for the Grid dice adiós a la tienda y cerrará sus servidores también",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Pelea/esports · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Nintenderos",
+    "titulo": "Se anuncia por sorpresa la retirada de un juego hoy en la eShop de Nintendo Switch: Power Rangers: Battle for the Grid dice adiós a la tienda y cerrará sus servidores también",
+    "link": "https://www.nintenderos.com/2026/12/se-anuncia-por-sorpresa-la-retirada-de-un-juego-hoy-en-la-eshop-de-nintendo-switch-power-rangers-battle-for-the-grid-dice-adios-a-la-tienda-y-cerrara-sus-servidores-tambien/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-05T08:49+00:00",
+    "resumen": "Después del destacado Power Rangers: Battle for the Grid, recibimos en Nintendo Switch Mighty Morphin Power Rangers: Rita’s Rewind. Ahora tenemos detalles sobre el primero de estos juegos, pues parece que va a ser retirado de la eShop. Power Rangers: Battle for the Grid, lanzado en Nintendo Switch en marzo de 2019, será retirado hoy de […]",
+    "imagen": null
+   },
+   {
+    "fuente": "Kotaku",
+    "titulo": "Power Rangers Fighting Game To End Service This Month, Immediately Delisting From Digital Purchase",
+    "link": "https://kotaku.com/power-rangersfighting-game-to-end-service-this-month-immediately-delisting-from-digital-purchase-2001005237",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-05T17:23+00:00",
+    "resumen": "Power Rangers: Battle for the Grid debuted in 2019 and while its received updates and Street Fighters for years, its Morphin’ Time has come to a sudden end",
+    "imagen": "https://kotaku.com/app/uploads/2021/09/4c3f14c42053a5a4928ec3d454d25151.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.1,
+  "id": "430da2993c",
+  "creada": "2026-12-05T17:27+00:00",
+  "links": [
+   "https://www.nintenderos.com/2026/12/se-anuncia-por-sorpresa-la-retirada-de-un-juego-hoy-en-la-eshop-de-nintendo-switch-power-rangers-battle-for-the-grid-dice-adios-a-la-tienda-y-cerrara-sus-servidores-tambien/",
+   "https://kotaku.com/power-rangersfighting-game-to-end-service-this-month-immediately-delisting-from-digital-purchase-2001005237"
+  ]
  }
 }
