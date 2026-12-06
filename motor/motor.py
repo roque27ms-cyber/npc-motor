@@ -128,40 +128,101 @@ def foto_generica(url):
     return bool(GENERICAS.search(url or ""))
 
 
-def pieza_instagram(f):
-    """Arma la pieza de Instagram (plantilla 1080×1350) de una nota aprobada. Devuelve su URL o un error."""
-    nota = cargar(f"notas/{f['id']}.json", {})
-    # Una foto que el editor puso en la columna Foto desde la biblioteca de la web (npclatino.com) manda;
-    # si no, la de la nota (que puede ser la que sí bajó) y luego la de la Bandeja.
+REVISOR_PIEZA = """Eres el segundo revisor de NPC Latino, un medio de videojuegos y esports. Recibes la NOTA (titular,
+claves y datos) y las LÁMINAS de Instagram ya armadas (la primera es la portada). Revisa con ojo de editor:
+1. La foto de la portada muestra al protagonista de la noticia: si la noticia es de un equipo, el equipo completo
+   o su logo; si es de un jugador, a ese jugador (sin que pueda confundirse con otra persona); si es de un juego,
+   su arte. NO sirve: banner de transmisión, miniatura de video, arte genérico del torneo, una sola persona cuando
+   la noticia es de un equipo, una persona que no es la de la noticia, o una foto que no dice nada del tema.
+2. Encuadre: cabezas o caras cortadas por el borde o tapadas por el titular, el logo o la etiqueta; texto de la
+   foto original que choca con el titular; foto pixelada, borrosa o estirada.
+3. Que lo escrito en las láminas diga lo mismo que la nota (nombres, cifras, fechas) y se lea bien.
+Responde SOLO JSON: {"ok": true|false, "problemas": ["problema concreto y corto", ...]}.
+ok=true solo si no hay ningún problema. No inventes problemas para parecer riguroso."""
+
+
+def revisar_pieza(nota, laminas):
+    """Segunda revisión (IA con visión) de la pieza armada. Devuelve la lista de problemas ([] = pasa).
+    Si no se pudo revisar, devuelve un problema: sin revisión no sale a Instagram."""
+    datos = {k: nota.get(k) for k in ("titulo", "titular_naranja", "titular_blanco", "claves", "pregunta", "etiqueta")}
+    texto = "NOTA:\n" + json.dumps(datos, ensure_ascii=False) + "\n\nLÁMINAS: " + str(len(laminas))
+
+    def ok(j):
+        return None if isinstance(j, dict) and isinstance(j.get("ok"), bool) and isinstance(j.get("problemas", []), list) \
+            else "falta ok/problemas"
+    try:
+        j, modelo = ia.ver_imagenes(REVISOR_PIEZA, texto, laminas[:3], ok)
+    except Exception as e:
+        j, modelo = None, str(e)[:120]
+    if not j:
+        return [f"no se pudo hacer la revisión automática ({modelo[:80]})"]
+    if j["ok"]:
+        return []
+    return [str(p)[:160] for p in j.get("problemas", []) if p][:4] or ["el revisor la rechazó sin decir por qué"]
+
+
+def portada_aprobada_por_editor(f):
+    """El editor puede dar por buena una portada que el revisor automático rechazó: «portada OK» en la columna Editor."""
+    return "portada ok" in (f.get("editor") or "").lower()
+
+
+def armar_pieza(f, nota=None):
+    """Arma las láminas (sin subirlas). Devuelve (laminas, plantilla, error)."""
+    nota = nota or cargar(f"notas/{f['id']}.json", {})
     propia = f.get("foto", "") if "npclatino.com/wp-content/uploads/" in f.get("foto", "") else ""
     foto = propia or nota.get("foto") or f.get("foto")
     if not nota or not foto:
-        return None, "Sin foto para la pieza de Instagram"
-    # Regla de portada: no se arma la pieza con un banner de transmisión, la miniatura de un video
-    # o arte genérico; el editor pone en «Foto» al protagonista (equipo, jugador o logo).
+        return None, None, "Sin foto para la pieza de Instagram"
     if not propia and foto_generica(foto):
-        return None, "Foto por revisar: parece banner o miniatura; pon en «Foto» al protagonista (equipo, jugador o logo)"
-    # Las plantillas se turnan (clásica → impacto → post) para que el feed no se vea repetido.
-    # Una nota puede pedir una fija con "plantilla" en su JSON.
+        return None, None, "Foto por revisar: parece banner o miniatura; pon en «Foto» al protagonista (equipo, jugador o logo)"
     turno = cargar("plantilla_turno.json", {"i": 0})
     plantilla = nota.get("plantilla") if nota.get("plantilla") in imagen.PLANTILLAS else \
         imagen.PLANTILLAS[turno["i"] % len(imagen.PLANTILLAS)]
-    if es_serie(f):  # el video ya está en Instagram: solo sale como carrusel con información nueva
+    if es_serie(f):
         plantilla = "impacto"
-    laminas = []
     try:
         foto_img = imagen.bajar_foto(foto)
         if plantilla == "impacto" and len([c for c in nota.get("claves", []) if c.strip()]) >= 3:
-            laminas = imagen.carrusel(foto_img, nota)  # portada impacto + 3 claves + pregunta
-            png = laminas[0]
-            plantilla = "carrusel"
-        else:
-            png = imagen.pieza_con(plantilla, foto_img, nota)
-        if not nota.get("plantilla"):
-            guardar("plantilla_turno.json", {"i": turno["i"] + 1})
-        print(f"{f['id']}: pieza de Instagram con la plantilla «{plantilla}»")
+            return imagen.carrusel(foto_img, nota), "carrusel", None
+        return [imagen.pieza_con(plantilla, foto_img, nota)], plantilla, None
     except Exception as e:
-        return None, f"Sin pieza de Instagram ({e.__class__.__name__})"
+        return None, None, f"Sin pieza de Instagram ({e.__class__.__name__})"
+
+
+def vista_previa(f):
+    """Al crear el borrador: arma la pieza (sin subirla), la deja en estado/piezas para que el editor la vea en la Mesa
+    junto al artículo y le pasa la revisión automática. Devuelve el texto para la columna Imagen."""
+    if sin_instagram(f):
+        return "No va a Instagram"
+    laminas, _, error = armar_pieza(f)
+    if error:
+        return error
+    os.makedirs(os.path.join(ESTADO, "piezas"), exist_ok=True)
+    for k, lam in enumerate(laminas, 1):
+        open(os.path.join(ESTADO, "piezas", f"{f['id']}{'' if k == 1 else f'-{k}'}.png"), "wb").write(lam)
+    problemas = revisar_pieza(cargar(f"notas/{f['id']}.json", {}), laminas)
+    return "Se hace al aprobar (portada revisada)" if not problemas else "Portada por revisar: " + "; ".join(problemas)
+
+
+def pieza_instagram(f):
+    """Arma la pieza de Instagram (plantilla 1080×1350) de una nota aprobada. Devuelve su URL o un error."""
+    nota = cargar(f"notas/{f['id']}.json", {})
+    # Doble revisión: la pieza armada pasa por el revisor automático (portada y láminas) antes de subirse.
+    laminas, _, error = armar_pieza(f, nota)
+    if error:
+        return None, error
+    problemas = [] if portada_aprobada_por_editor(f) else revisar_pieza(nota, laminas)
+    if problemas:
+        os.makedirs(os.path.join(ESTADO, "piezas"), exist_ok=True)
+        for k, lam in enumerate(laminas, 1):
+            open(os.path.join(ESTADO, "piezas", f"{f['id']}{'' if k == 1 else f'-{k}'}.png"), "wb").write(lam)
+        return None, "Portada por revisar: " + "; ".join(problemas)
+    if not nota.get("plantilla"):  # las plantillas se turnan (clásica → impacto → post)
+        turno = cargar("plantilla_turno.json", {"i": 0})
+        guardar("plantilla_turno.json", {"i": turno["i"] + 1})
+    png = laminas[0]
+    laminas = laminas if len(laminas) > 1 else []
+    print(f"{f['id']}: pieza de Instagram revisada ({'carrusel' if laminas else 'una lámina'})")
     if laminas:  # el carrusel se sube ya en JPEG para que Instagram lo pueda descargar al publicar
         import io
         from PIL import Image
@@ -177,12 +238,21 @@ def pieza_instagram(f):
                 return None, f"No pude subir el carrusel ({e.__class__.__name__})"
             urls.append(src)
         guardar(f"carruseles/{f['id']}.json", {"urls": urls})
+        revisadas = cargar("piezas_revisadas.json", {})
+        revisadas[f["id"]] = "|".join(urls)
+        guardar("piezas_revisadas.json", revisadas)
         return urls[0], None
     os.makedirs(os.path.join(ESTADO, "piezas"), exist_ok=True)
     open(os.path.join(ESTADO, "piezas", f"{f['id']}.png"), "wb").write(png)
     try:
         _, src = wordpress.subir_imagen(png, f"{f['id']}-instagram.png", nota.get("alt_imagen") or nota.get("titulo", ""))
         if src:
+            viejo = os.path.join(ESTADO, "carruseles", f"{f['id']}.json")
+            if os.path.exists(viejo):  # un carrusel anterior no debe salir en lugar de esta pieza
+                os.remove(viejo)
+            revisadas = cargar("piezas_revisadas.json", {})
+            revisadas[f["id"]] = src
+            guardar("piezas_revisadas.json", revisadas)
             return src, None
     except Exception:
         pass
@@ -240,7 +310,7 @@ def publicar_aprobadas(filas, ahora):
         # Solo lo aprobado para la web tiene versión de Instagram: la pieza se arma ahora.
         img, error = (f["imagen"], None) if f.get("imagen", "").startswith("http") else pieza_instagram(f)
         if not img:
-            bandeja.actualizar(f["id"], {"Web": link, "Imagen": error, "Instagram (estado)": error,
+            bandeja.actualizar(f["id"], {"Web": link, "Imagen": error, "Instagram (estado)": "Por revisar",
                                          "Estado": "Publicada en la web"})
             print(f"{f['id']}: publicada {link} · {error}")
             hechas += 1
@@ -328,7 +398,10 @@ def rehacer_piezas(filas):
         if f.get("ig_estado") == "Programada" and not f.get("imagen", "").strip() and f.get("web", "").startswith("http") \
                 and not sin_instagram(f):
             img, error = pieza_instagram(f)
-            bandeja.actualizar(f["id"], {"Imagen": img or error})
+            cambios = {"Imagen": img or error}
+            if not img:  # no pasó la doble revisión (o no se pudo armar): no sale hasta que se corrija
+                cambios["Instagram (estado)"] = "Por revisar"
+            bandeja.actualizar(f["id"], cambios)
             print(f"{f['id']}: pieza de Instagram rehecha · {img or error}")
             n += 1
     return n
@@ -340,9 +413,36 @@ def publicar_instagram(filas, ahora):
         return 0
     ya = ahora.astimezone(RD).strftime("%Y-%m-%d %H:%M")
     listas = [f for f in filas if f.get("ig_estado") == "Programada" and f.get("ig_hora")
-              and f["ig_hora"] <= ya and f.get("web", "").startswith("http") and not sin_instagram(f)]
+              and f["ig_hora"] <= ya and f.get("web", "").startswith("http") and not sin_instagram(f)
+              and f.get("imagen", "").startswith("http")]
     listas.sort(key=lambda f: f["ig_hora"])
-    for f in listas[:1]:
+    # Doble revisión: justo antes de salir, la pieza subida (todas sus láminas) pasa por el revisor automático.
+    # Lo que no pase queda «Por revisar» y no sale; se toma la siguiente de la cola.
+    revisadas = cargar("piezas_revisadas.json", {})
+    elegida = None
+    for f in listas[:4]:
+        car = cargar(f"carruseles/{f['id']}.json", {})
+        urls = car.get("urls") or [f["imagen"]]
+        clave = "|".join(urls)
+        if revisadas.get(f["id"]) == clave or portada_aprobada_por_editor(f):
+            elegida = f
+            break
+        try:
+            import requests
+            laminas = [requests.get(_url_publica(u), timeout=60).content for u in urls[:3]]
+            problemas = revisar_pieza(cargar(f"notas/{f['id']}.json", {}), laminas)
+        except Exception as e:
+            problemas = [f"no se pudo revisar la pieza ({e.__class__.__name__})"]
+        if problemas:
+            bandeja.actualizar(f["id"], {"Instagram (estado)": "Por revisar",
+                                         "Estado": ("Publicada en la web · IG por revisar: " + "; ".join(problemas))[:300]})
+            print(f"{f['id']}: no pasó la revisión de la pieza · {problemas}")
+            continue
+        revisadas[f["id"]] = clave
+        guardar("piezas_revisadas.json", revisadas)
+        elegida = f
+        break
+    for f in [elegida] if elegida else []:
         texto = f.get("texto_ig", "").strip()
         if not texto:
             n = cargar(f"notas/{f['id']}.json", {})
@@ -448,6 +548,11 @@ def producir(c):
                 print(f"{c['id']}: no pude subir la foto {cand[:80]} ({e})")
         if not media_id:
             campos["Imagen"] = "Sin foto: hay que ponerle una"
+        if media_id:  # vista previa de la pieza + revisión automática de la portada (se ve en la Mesa al aprobar)
+            try:
+                campos["Imagen"] = vista_previa({"id": c["id"], "motivo": c.get("motivo", ""), "foto": ""})
+            except Exception as e:
+                campos["Imagen"] = f"Portada por revisar: no se pudo armar la vista previa ({e.__class__.__name__})"
         pid, link, editar = wordpress.crear_entrada(nota, media_id, foto_src)
         campos["Artículo (WordPress)"] = editar
         agenda = wordpress.guardar_eventos(nota, pid)

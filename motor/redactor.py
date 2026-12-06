@@ -286,7 +286,11 @@ def verificar(nota, mat):
         extra = ""
     if extra:  # fichas de jugadores/equipos de Liquipedia: referencia para nombres, equipos, fechas y títulos
         mat = mat + "\n\n" + extra
-    texto = re.sub(r"<[^>]+>", " ", nota.get("titulo", "") + "\n" + nota.get("cuerpo_html", "") + "\n" + nota.get("caption", ""))
+    # También las láminas de Instagram: titular de portada, claves y pregunta (doble revisión de datos).
+    laminas = " ".join([nota.get("titular_naranja", ""), nota.get("titular_blanco", "")] + list(nota.get("claves") or [])
+                       + [nota.get("pregunta", "")])
+    texto = re.sub(r"<[^>]+>", " ", nota.get("titulo", "") + "\n" + nota.get("cuerpo_html", "") + "\n" + nota.get("caption", "")
+                   + "\nLÁMINAS DE INSTAGRAM: " + laminas)
     msg = f"MATERIAL:\n{mat[:24000]}\n\nNOTA:\n{texto}"
     def ok(j):
         return None if isinstance(j, dict) and isinstance(j.get("dudas"), list) else "falta la lista dudas"

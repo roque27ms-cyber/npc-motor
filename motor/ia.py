@@ -179,3 +179,44 @@ def chat_json(sistema, mensaje, validar, max_tokens=4500, temperatura=0.4):
                 {"role": "user", "content": f"Corrige esto y responde de nuevo el JSON completo: {problema}"}]
     print("IA sin éxito:", " || ".join(fallas))
     return None, " || ".join(dict.fromkeys(fallas))
+
+
+def ver_imagenes(sistema, texto, imagenes, validar, max_tokens=2000):
+    """Gemini con visión: manda texto + imágenes (bytes PNG/JPEG) y devuelve (json, modelo) o (None, error).
+    Se usa para la segunda revisión de las piezas de Instagram (portada y láminas)."""
+    if not GEMINI_CLAVE:
+        return None, "sin clave de Gemini"
+    import base64
+    partes = [{"text": texto}]
+    for b in imagenes:
+        mime = "image/png" if b[:4] == b"\x89PNG" else "image/jpeg"
+        partes.append({"inline_data": {"mime_type": mime, "data": base64.b64encode(b).decode()}})
+    cuerpo = {"systemInstruction": {"parts": [{"text": sistema}]}, "contents": [{"role": "user", "parts": partes}],
+              "generationConfig": {"temperature": 0.1, "maxOutputTokens": max(max_tokens, 4000),
+                                   "responseMimeType": "application/json"}}
+    fallas = []
+    for modelo in _gemini_lista():
+        for intento in range(3):
+            try:
+                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
+                                  headers={"x-goog-api-key": GEMINI_CLAVE}, json=cuerpo, timeout=180)
+            except Exception as e:
+                fallas.append(str(e)[:120])
+                break
+            if r.status_code in (429, 503) and intento < 2:
+                time.sleep(20 * (intento + 1))
+                continue
+            if r.status_code != 200:
+                fallas.append(f"{modelo}: HTTP {r.status_code}")
+                break
+            try:
+                partes_r = r.json()["candidates"][0]["content"]["parts"]
+                j = json_de("".join(p.get("text", "") for p in partes_r if not p.get("thought")))
+            except Exception:
+                j = None
+            problema = validar(j) if j else "respuesta sin JSON válido"
+            if not problema:
+                return j, "gemini/" + modelo
+            fallas.append(f"{modelo}: {problema}")
+            break
+    return None, " || ".join(fallas) or "sin respuesta"
