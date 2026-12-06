@@ -38,5 +38,21 @@
    "titulo": "Capcom Cup/13",
    "link": "https://liquipedia.net/fighters/Capcom_Cup/13"
   }
+ },
+ "fighters|Street Fighter 6": {
+  "t": 1796526550.417963,
+  "p": {
+   "wiki": "fighters",
+   "titulo": "Street Fighter 6",
+   "link": "https://liquipedia.net/fighters/Street_Fighter_6"
+  }
+ },
+ "fighters|Capcom Cup": {
+  "t": 1796526552.330698,
+  "p": {
+   "wiki": "fighters",
+   "titulo": "Capcom Cup",
+   "link": "https://liquipedia.net/fighters/Capcom_Cup"
+  }
  }
 }

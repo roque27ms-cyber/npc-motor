@@ -9790,5 +9790,33 @@
    "https://www.polygon.com/fortnite-infinite-season-1-sprites-list-abilities-variants/",
    "https://www.destructoid.com/all-fortnite-infinite-chapter-8-battle-pass-skins/"
   ]
+ },
+ "pilarsf6": {
+  "id": "pilarsf6",
+  "creada": "2026-12-06T03:09+00:00",
+  "puntaje": 99,
+  "titular": "Street Fighter 6: guía completa (personajes, sistema, torneos y escena dominicana)",
+  "motivo": "Encargo del editor: página pilar de Street Fighter 6 (auditoría: contenido pilar)",
+  "fuentes": [
+   {
+    "fuente": "Street Fighter 6 (sitio oficial de Capcom)",
+    "link": "https://www.streetfighter.com/6/",
+    "imagen": "https://npclatino.com/wp-content/uploads/2024/11/Street-Fighter-en-Blink-Respawn-scaled.jpg"
+   },
+   {
+    "fuente": "Liquipedia: Street Fighter 6",
+    "link": "https://liquipedia.net/fighters/Street_Fighter_6"
+   },
+   {
+    "fuente": "Liquipedia: Capcom Cup",
+    "link": "https://liquipedia.net/fighters/Capcom_Cup"
+   }
+  ],
+  "links": [
+   "https://www.streetfighter.com/6/",
+   "https://liquipedia.net/fighters/Street_Fighter_6",
+   "https://liquipedia.net/fighters/Capcom_Cup"
+  ],
+  "solo_japon": false
  }
 }
