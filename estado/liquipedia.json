@@ -54,5 +54,21 @@
    "titulo": "Capcom Cup",
    "link": "https://liquipedia.net/fighters/Capcom_Cup"
   }
+ },
+ "smash|MkLeo": {
+  "t": 1796526950.6001847,
+  "p": {
+   "wiki": "smash",
+   "titulo": "MKLeo",
+   "link": "https://liquipedia.net/smash/MKLeo"
+  }
+ },
+ "smash|Sonix": {
+  "t": 1796526952.3869662,
+  "p": {
+   "wiki": "smash",
+   "titulo": "Sonix",
+   "link": "https://liquipedia.net/smash/Sonix"
+  }
  }
 }
