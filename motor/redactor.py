@@ -1,4 +1,5 @@
 """Redacta la noticia con la voz de NPC Latino a partir de las fuentes del tema."""
+import json
 import os
 import re
 from datetime import datetime
@@ -298,12 +299,54 @@ def verificar(nota, mat):
     return [d for d in j["dudas"] if isinstance(d, dict)][:8]
 
 
+CORRECTOR = """Eres el corrector de NPC Latino. Recibes una nota (JSON) y una lista de DUDAS: frases que el
+verificador no encontró respaldadas en el material. Corrige SOLO esas frases: quítalas, o reescríbelas para que
+digan únicamente lo que el material sí dice. No agregues datos nuevos, no cambies nada más, mantén el tono y el HTML.
+Si una duda afecta también al caption, a las claves o a la pregunta, corrígela ahí también.
+Devuelve el mismo JSON con las mismas claves (titulo, cuerpo_html, caption y, si venían, claves, pregunta,
+titular_naranja, titular_blanco)."""
+
+CAMPOS_CORREGIBLES = ("titulo", "cuerpo_html", "caption", "claves", "pregunta", "titular_naranja", "titular_blanco")
+
+
+def corregir_dudas(nota, mat):
+    """Si el chequeo encontró frases sin respaldo, una IA las corrige y se vuelve a verificar.
+    Devuelve la nota corregida (o la original si la corrección no sirve) con sus dudas finales."""
+    dudas = [d for d in (nota.get("dudas") or []) if d.get("frase")]
+    if not dudas:
+        return nota
+    parte = {k: nota[k] for k in CAMPOS_CORREGIBLES if k in nota}
+    palabras = len(re.sub(r"<[^>]+>", " ", nota.get("cuerpo_html", "")).split())
+    def ok(j):
+        if not isinstance(j, dict) or any(k not in j for k in parte):
+            return "faltan claves: devuelve el mismo JSON completo"
+        if len(re.sub(r"<[^>]+>", " ", j.get("cuerpo_html", "")).split()) < palabras * 0.7:
+            return "recortaste demasiado: corrige solo las frases con dudas"
+        return None
+    msg = (f"MATERIAL:\n{mat[:20000]}\n\nDUDAS:\n" + "\n".join(f"- «{d['frase']}» → {d.get('motivo', '')}" for d in dudas)
+           + "\n\nNOTA (JSON):\n" + json.dumps(parte, ensure_ascii=False))
+    try:
+        j, _ = ia.chat_json(CORRECTOR, msg, ok, max_tokens=6000, temperatura=0.1)
+    except Exception as e:
+        print(f"corrector: falló ({e.__class__.__name__})")
+        return nota
+    if not j:
+        return nota
+    corregida = {**nota, **{k: j[k] for k in parte}}
+    corregida["dudas"] = verificar(corregida, mat)
+    corregida["dudas_corregidas"] = len(dudas)
+    corregida["nombres_sin_fuente"] = nombres_sin_fuente(corregida["titulo"] + ". " + corregida["cuerpo_html"], mat)
+    return corregida
+
+
 def resumen_verificacion(nota):
     """Texto para la columna Verificación. Nunca empieza con «OK»: la aprobación final la da Claude/el editor."""
     dudas = nota.get("dudas") or []
     sueltos = nota.get("nombres_sin_fuente") or []
+    previas = nota.get("dudas_corregidas")
     if not dudas and not sueltos:
-        return "Chequeo automático limpio: todo respaldado por las fuentes (falta revisión del editor)"
+        extra = f" (corrigió {previas} frase(s) sin respaldo)" if previas else ""
+        return f"Chequeo automático limpio{extra}: todo respaldado por las fuentes (falta revisión del editor)"
     partes = [f"«{d.get('frase','')[:80]}» → {d.get('motivo','')[:120]}" for d in dudas]
     if sueltos:
         partes.append("nombres que no están en las fuentes: " + ", ".join(sueltos[:8]))
@@ -366,6 +409,7 @@ def redactar(candidata):
     if nota:
         nota["nombres_sin_fuente"] = nombres_sin_fuente(nota["titulo"] + ". " + nota["cuerpo_html"], mat + " " + candidata["titular"])
         nota["dudas"] = verificar(nota, mat)
+        nota = corregir_dudas(nota, mat)  # lo que el chequeo marca se corrige antes de crear el borrador
         con_seo, avisos = pase_seo(nota, oficiales, internas, mat)
         if con_seo:
             con_seo["copia_pct"] = round(100 * copia(con_seo["cuerpo_html"], mat), 1)

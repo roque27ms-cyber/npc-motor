@@ -401,13 +401,24 @@ def producir(c):
         return campos
     try:
         foto_src = None
-        if foto_url:  # la foto original de la noticia: destacada y dentro del artículo
+        # La foto original de la noticia: destacada y dentro del artículo. Si la primera no baja, se prueban
+        # las de las otras fuentes, para que ningún borrador quede sin imagen.
+        candidatas = [foto_url] if foto_url else []
+        candidatas += [f["imagen"] for f in c.get("fuentes", []) if captar.imagen_valida(f.get("imagen"))
+                       and f["imagen"] not in candidatas]
+        for cand in candidatas[:4]:
             try:
-                jpg, tipo = _foto_original(foto_url)
+                jpg, tipo = _foto_original(cand)
                 media_id, foto_src = wordpress.subir_imagen(jpg, f"{nota.get('slug') or c['id']}.jpg",
                                                             nota.get("alt_imagen") or nota["titulo"], tipo=tipo)
+                if cand != foto_url:  # la pieza de Instagram usará la que sí bajó
+                    guardar(f"notas/{c['id']}.json", {**nota, "modelo": modelo, "foto": cand})
+                    campos["Imagen"] = "Se hace al aprobar"
+                break
             except Exception as e:
-                print(f"{c['id']}: no pude subir la foto original ({e})")
+                print(f"{c['id']}: no pude subir la foto {cand[:80]} ({e})")
+        if not media_id:
+            campos["Imagen"] = "Sin foto: hay que ponerle una"
         pid, link, editar = wordpress.crear_entrada(nota, media_id, foto_src)
         campos["Artículo (WordPress)"] = editar
         agenda = wordpress.guardar_eventos(nota, pid)

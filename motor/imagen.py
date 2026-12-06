@@ -134,10 +134,25 @@ def _pie(im, seccion):
     d.text((W / 2, 1255), f"NPC LATINO  |  {seccion.upper()}", font=f, fill=BLANCO, anchor="mm")
 
 
+NAVEGADOR = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+                           "Chrome/131.0 Safari/537.36", "Accept": "image/avif,image/webp,image/*,*/*;q=0.8"}
+
+
 def bajar_foto(url):
-    r = requests.get(url, timeout=40, headers={"User-Agent": "Mozilla/5.0 (NPC Latino motor)"})
-    r.raise_for_status()
-    return Image.open(io.BytesIO(r.content))
+    """Baja la foto. Algunos sitios (p. ej. Capcom) rechazan descargas automáticas: si falla, se pide a través
+    de un proxy público de imágenes (images.weserv.nl), que además la entrega en JPEG."""
+    from urllib.parse import quote
+    errores = []
+    for intento in (url, "https://images.weserv.nl/?w=1600&output=jpg&q=88&url=" + quote(url.split("://", 1)[-1], safe="")):
+        try:
+            r = requests.get(intento, timeout=40, headers=NAVEGADOR)
+            r.raise_for_status()
+            im = Image.open(io.BytesIO(r.content))
+            im.load()
+            return im
+        except Exception as e:
+            errores.append(f"{e.__class__.__name__}")
+    raise RuntimeError(f"no se pudo bajar la foto ({', '.join(errores)}): {url[:120]}")
 
 
 def _con_plantilla(foto, etiqueta):
