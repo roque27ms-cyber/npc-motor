@@ -122,7 +122,10 @@ def hora_instagram(ocupadas, desde):
 def pieza_instagram(f):
     """Arma la pieza de Instagram (plantilla 1080×1350) de una nota aprobada. Devuelve su URL o un error."""
     nota = cargar(f"notas/{f['id']}.json", {})
-    foto = nota.get("foto") or f.get("foto")
+    # Una foto que el editor puso en la columna Foto desde la biblioteca de la web (npclatino.com) manda;
+    # si no, la de la nota (que puede ser la que sí bajó) y luego la de la Bandeja.
+    propia = f.get("foto", "") if "npclatino.com/wp-content/uploads/" in f.get("foto", "") else ""
+    foto = propia or nota.get("foto") or f.get("foto")
     if not nota or not foto:
         return None, "Sin foto para la pieza de Instagram"
     # Las plantillas se turnan (clásica → impacto → post) para que el feed no se vea repetido.
