@@ -22,7 +22,14 @@
 				<?php mc4wp_show_form(); ?>
 			<?php else : ?>
 				<h2>Síguenos</h2>
-				<p>Lo más importante de cada día, también en <a href="<?php echo esc_url( npc_opcion( 'npc_instagram' ) ); ?>" target="_blank" rel="noopener">Instagram</a>.</p>
+				<p>Lo más importante de cada día, también en nuestras redes:</p>
+				<p class="redes"><?php
+				$enl = array();
+				foreach ( npc_redes() as $nombre => $url ) {
+					$enl[] = sprintf( '<a href="%s" target="_blank" rel="noopener me">%s</a>', esc_url( $url ), esc_html( $nombre ) );
+				}
+				echo implode( ' · ', $enl ); // phpcs:ignore
+				?></p>
 			<?php endif; ?>
 		</div>
 		<nav aria-label="Pie">
@@ -31,7 +38,9 @@
 				wp_nav_menu( array( 'theme_location' => 'pie', 'container' => false, 'depth' => 1 ) );
 			} else {
 				echo '<ul>';
-				printf( '<li><a href="%s" target="_blank" rel="noopener">Instagram @npclatino</a></li>', esc_url( npc_opcion( 'npc_instagram' ) ) );
+				foreach ( npc_redes() as $nombre => $url ) {
+					printf( '<li><a href="%s" target="_blank" rel="noopener me">%s</a></li>', esc_url( $url ), esc_html( $nombre ) );
+				}
 				foreach ( array( 'sobre-npc-latino' => 'Sobre NPC Latino', 'equipo' => 'Equipo', 'contactos' => 'Contacto', 'politica-de-privacidad' => 'Política de privacidad' ) as $slug => $txt ) {
 					$p = get_page_by_path( $slug );
 					if ( $p ) {
