@@ -18,21 +18,6 @@ add_filter( 'wp_script_attributes', function ( $attr ) {
 	return $attr;
 } );
 
-// Si algún plugin lo imprime como HTML suelto, se hace lo mismo con un reemplazo en la salida de wp_head.
-add_action( 'wp_head', function () {
-	if ( ! is_admin() ) {
-		ob_start();
-	}
-}, 0 );
-add_action( 'wp_head', function () {
-	if ( is_admin() ) {
-		return;
-	}
-	$h = ob_get_clean();
-	$h = preg_replace( '#<script([^>]*?)\s(?:async\s+)?([^>]*?)src=(["\'])(https://pagead2\.googlesyndication\.com/pagead/js/adsbygoogle\.js[^"\']*)\3([^>]*)>#i', '<script type="text/plain"$1 $2data-npc-src=$3$4$3$5>', $h );
-	echo $h; // phpcs:ignore
-}, PHP_INT_MAX );
-
 add_action( 'wp_footer', function () {
 	?>
 <script>
