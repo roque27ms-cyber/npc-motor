@@ -9874,5 +9874,33 @@
    "https://liquipedia.net/fighters/Blink_Respawn/2026/T8"
   ],
   "solo_japon": false
+ },
+ "pilaresportsrd": {
+  "id": "pilaresportsrd",
+  "creada": "2026-12-06T03:21+00:00",
+  "puntaje": 99,
+  "titular": "Esports en República Dominicana: guía de la escena, jugadores, torneos y dónde competir",
+  "motivo": "Encargo del editor: página pilar de esports en RD (auditoría: contenido pilar)",
+  "fuentes": [
+   {
+    "fuente": "Liquipedia: Blink Respawn 2026 (Street Fighter 6)",
+    "link": "https://liquipedia.net/fighters/Blink_Respawn/2026/SF6",
+    "imagen": "https://npclatino.com/wp-content/uploads/2024/11/BlinkRespawn-2024-scaled.jpg"
+   },
+   {
+    "fuente": "Liquipedia: Juegos Centroamericanos y del Caribe 2026 (Street Fighter 6)",
+    "link": "https://liquipedia.net/fighters/Central_American_%26_Caribbean_Games/2026"
+   },
+   {
+    "fuente": "Liquipedia: Blink Respawn 2026 (Tekken 8)",
+    "link": "https://liquipedia.net/fighters/Blink_Respawn/2026/T8"
+   }
+  ],
+  "links": [
+   "https://liquipedia.net/fighters/Blink_Respawn/2026/SF6",
+   "https://liquipedia.net/fighters/Central_American_%26_Caribbean_Games/2026",
+   "https://liquipedia.net/fighters/Blink_Respawn/2026/T8"
+  ],
+  "solo_japon": false
  }
 }
