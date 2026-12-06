@@ -80,5 +80,6 @@
  "es_esports": true,
  "avisos_yoast": [],
  "modelo": "claude (texto del editor)",
- "foto": "https://evogg-space.sfo3.cdn.digitaloceanspaces.com/c956895b720ba815c8ed4edb492006ea.jpg"
+ "foto": "https://evogg-space.sfo3.cdn.digitaloceanspaces.com/c956895b720ba815c8ed4edb492006ea.jpg",
+ "plantilla": "impacto"
 }
