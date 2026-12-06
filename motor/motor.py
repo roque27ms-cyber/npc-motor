@@ -429,8 +429,12 @@ def publicar_instagram(filas, ahora):
             elegida = f
             break
         try:
-            import requests
-            laminas = [requests.get(_url_publica(u), timeout=60).content for u in urls[:3]]
+            import io
+            laminas = []
+            for u in urls[:3]:  # bajar_foto usa navegador y reintenta por images.weserv.nl si la web lo bloquea
+                buf = io.BytesIO()
+                imagen.bajar_foto(_url_publica(u)).convert("RGB").save(buf, "JPEG", quality=88)
+                laminas.append(buf.getvalue())
             problemas = revisar_pieza(cargar(f"notas/{f['id']}.json", {}), laminas)
         except Exception as e:
             problemas = [f"no se pudo revisar la pieza ({e.__class__.__name__})"]
