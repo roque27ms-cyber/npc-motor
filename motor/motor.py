@@ -510,6 +510,27 @@ def cargar_encargos(ahora, salud):
         salud["encargos"] = len(nuevas)
 
 
+def agenda_startgg(ahora, salud):
+    """Una vez al día: los torneos próximos de eFight Club RD en start.gg entran a la agenda de la web."""
+    import startgg
+    if not startgg.disponible() or not wordpress.disponible():
+        return
+    ultima = cargar("startgg.json", {}).get("t")
+    if ultima and ahora - datetime.fromisoformat(ultima) < timedelta(hours=24):
+        return
+    try:
+        evs = wordpress._web.get(f"{wordpress.SITIO}/wp-json/wp/v2/eventos", params={"per_page": 100, "status": "publish,draft",
+                                 "context": "edit", "_fields": "meta"}, headers=wordpress._auth(), timeout=40).json()
+        ya = [(e.get("meta") or {}).get("npc_ev_enlace", "") for e in evs]
+        nuevos = startgg.sincronizar(wordpress, ya)
+        if nuevos:
+            print("agenda (start.gg):", ", ".join(nuevos))
+        salud["startgg"] = len(nuevos)
+        guardar("startgg.json", {"t": ahora.isoformat(), "nuevos": nuevos})
+    except Exception as e:
+        salud["errores"].append(f"start.gg: {str(e)[:150]}")
+
+
 def main():
     ahora = datetime.now(UTC)
     salud = {"corrida": ahora.astimezone(RD).strftime("%Y-%m-%d %H:%M"), "errores": []}
@@ -533,6 +554,7 @@ def main():
         cargar_encargos(ahora, salud)
     except Exception as e:
         salud["errores"].append(f"encargos: {e}")
+    agenda_startgg(ahora, salud)
     filas = bandeja.leer()
     vaciar_papelera_pendiente(salud)
     if instagram.disponible():
