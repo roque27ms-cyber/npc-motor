@@ -119,6 +119,15 @@ def hora_instagram(ocupadas, desde):
     return None
 
 
+GENERICAS = re.compile(r"(i\.ytimg\.com|img\.youtube\.com|/vi/[^/]+/(maxres|hq|sd|mq)default|stream|banner|keyart|key_art|"
+                       r"key-visual|thumbnail|thumb_|_web_|playoffs?to|schedule|bracket|poster|header)", re.I)
+
+
+def foto_generica(url):
+    """True si la foto parece un banner de transmisión, una miniatura de video o arte genérico del torneo."""
+    return bool(GENERICAS.search(url or ""))
+
+
 def pieza_instagram(f):
     """Arma la pieza de Instagram (plantilla 1080×1350) de una nota aprobada. Devuelve su URL o un error."""
     nota = cargar(f"notas/{f['id']}.json", {})
@@ -128,6 +137,10 @@ def pieza_instagram(f):
     foto = propia or nota.get("foto") or f.get("foto")
     if not nota or not foto:
         return None, "Sin foto para la pieza de Instagram"
+    # Regla de portada: no se arma la pieza con un banner de transmisión, la miniatura de un video
+    # o arte genérico; el editor pone en «Foto» al protagonista (equipo, jugador o logo).
+    if not propia and foto_generica(foto):
+        return None, "Foto por revisar: parece banner o miniatura; pon en «Foto» al protagonista (equipo, jugador o logo)"
     # Las plantillas se turnan (clásica → impacto → post) para que el feed no se vea repetido.
     # Una nota puede pedir una fija con "plantilla" en su JSON.
     turno = cargar("plantilla_turno.json", {"i": 0})

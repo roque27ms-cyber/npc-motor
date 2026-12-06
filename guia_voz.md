@@ -51,6 +51,7 @@ El motor lee esta guía antes de escribir cada nota. Solo entra aquí lo que Roq
 
 ## Imágenes y recursos del artículo web
 - La imagen destacada es la **foto original** de la noticia (de la fuente oficial si la hay), nunca la pieza de Instagram.
+- **Regla de portada (Instagram y destacada):** la foto tiene que mostrar al protagonista de la noticia. Si la noticia es de un equipo, va la foto del equipo completo o su logo; si es de un jugador, ese jugador (y que no se pueda confundir con otro); si es de un juego, su arte oficial. Nunca un banner de transmisión, la miniatura de un video, el arte genérico del torneo ni la foto de un integrante suelto que no es el de la noticia. Fuentes en orden: foto propia de NPC, comunicado oficial (equipo, Capcom, PR Times), logo del equipo (Liquipedia). Si la foto queda horizontal y el protagonista son varios, se arma la base vertical con todos dentro del cuadro antes de hacer la pieza.
 - Dentro del artículo va esa foto después del primer párrafo y, si las fuentes traen un video de YouTube, el video insertado.
 - La pieza de Instagram (plantilla) se arma **solo cuando la nota se aprueba para la web**.
 
