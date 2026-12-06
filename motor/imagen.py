@@ -116,7 +116,7 @@ def _titular(im, naranja, blanco):
         if actual:
             lineas.append(actual)
         alto = len(lineas) * tam * 1.12
-        if len(lineas) <= 3 and alto <= 260:
+        if len(lineas) <= 3 and alto <= 260 and _ancho_max(lineas, esp) <= 940:
             break
     y = 1100 - alto / 2 + tam * 0.56
     for linea in lineas:
@@ -249,6 +249,11 @@ def _envolver(d, palabras, f, ancho_max):
     return lineas, esp
 
 
+def _ancho_max(lineas, esp):
+    """Ancho de la línea más larga (una palabra sola muy larga puede pasarse del cuadro)."""
+    return max((sum(lw for _, _, lw in l) + esp * (len(l) - 1) for l in lineas), default=0)
+
+
 def pieza_impacto(foto, naranja, blanco, etiqueta="NOTICIAS", desliza=False, foco=0.5):
     im = _cubrir(foto, (W, H), (foco, 0.35))
     _degradado(im, 0, 300, NAVY, 170, 0)          # arriba, para que se lea el logo
@@ -261,7 +266,7 @@ def pieza_impacto(foto, naranja, blanco, etiqueta="NOTICIAS", desliza=False, foc
     for tam in range(118, 58, -4):
         f = fuente(TITULAR, tam)
         lineas, esp = _envolver(d, palabras, f, W - 128)
-        if len(lineas) <= 4:
+        if len(lineas) <= 4 and _ancho_max(lineas, esp) <= W - 128:
             break
     alto_linea = tam * 1.02
     y = 1188 - alto_linea * len(lineas)
@@ -305,7 +310,7 @@ def pieza_post(foto, titulo, etiqueta="NOTICIAS"):
     for tam in range(56, 36, -2):
         f = fuente(INTER["m"], tam)
         lineas, esp = _envolver(d, palabras, f, ancho_txt)
-        if len(lineas) <= 5:
+        if len(lineas) <= 5 and _ancho_max(lineas, esp) <= ancho_txt:
             break
     alto_txt = len(lineas) * tam * 1.28
     foto_w = x1 - x0 - 2 * pad
@@ -424,7 +429,7 @@ def lamina_pregunta(foto, pregunta):
     for tam in range(92, 50, -4):
         f = fuente(TITULAR, tam)
         lineas = _lineas_texto(d, pregunta.upper(), f, W - 160)
-        if len(lineas) <= 5:
+        if len(lineas) <= 5 and max(d.textlength(l, font=f) for l in lineas) <= W - 160:
             break
     alto = len(lineas) * tam * 1.08
     y = 560 - alto / 2

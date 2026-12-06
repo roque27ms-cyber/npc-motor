@@ -173,7 +173,7 @@ def armar_pieza(f, nota=None):
     foto = propia or nota.get("foto") or f.get("foto")
     if not nota or not foto:
         return None, None, "Sin foto para la pieza de Instagram"
-    if not propia and foto_generica(foto):
+    if not propia and foto_generica(foto) and not es_serie(f):  # las series usan cuadros de nuestro propio video
         return None, None, "Foto por revisar: parece banner o miniatura; pon en «Foto» al protagonista (equipo, jugador o logo)"
     turno = cargar("plantilla_turno.json", {"i": 0})
     plantilla = nota.get("plantilla") if nota.get("plantilla") in imagen.PLANTILLAS else \
