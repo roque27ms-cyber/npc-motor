@@ -196,6 +196,11 @@ def hora_instagram_serie(ocupadas, dias_serie, desde):
     return None
 
 
+def sin_instagram(f):
+    """True si la nota pide quedarse fuera de Instagram ("instagram": false en su JSON)."""
+    return cargar(f"notas/{f['id']}.json", {}).get("instagram") is False
+
+
 def publicar_aprobadas(filas, ahora):
     """Publica en la web lo que se aprobó en la Mesa y le asigna su hora de Instagram (más importante primero)."""
     ocupadas = {f["ig_hora"] for f in filas if f.get("ig_hora")}
@@ -211,6 +216,13 @@ def publicar_aprobadas(filas, ahora):
             link = wordpress.publicar(int(m.group(1)))
         except Exception as e:
             bandeja.actualizar(f["id"], {"Estado": f"Error al publicar en la web: {str(e)[:150]}"})
+            continue
+        # Una nota con "instagram": false (p. ej. las páginas pilar) se queda solo en la web.
+        if sin_instagram(f):
+            bandeja.actualizar(f["id"], {"Web": link, "Imagen": "No va a Instagram",
+                                         "Instagram (estado)": "No va", "Estado": "Publicada en la web"})
+            print(f"{f['id']}: publicada {link} · sin Instagram")
+            hechas += 1
             continue
         # Solo lo aprobado para la web tiene versión de Instagram: la pieza se arma ahora.
         img, error = (f["imagen"], None) if f.get("imagen", "").startswith("http") else pieza_instagram(f)
@@ -300,7 +312,8 @@ def rehacer_piezas(filas):
         # (antes se rehacían todas las piezas en cada corrida y se llenaba la biblioteca de medios).
         if not f.get("_trae_imagen"):
             continue
-        if f.get("ig_estado") == "Programada" and not f.get("imagen", "").strip() and f.get("web", "").startswith("http"):
+        if f.get("ig_estado") == "Programada" and not f.get("imagen", "").strip() and f.get("web", "").startswith("http") \
+                and not sin_instagram(f):
             img, error = pieza_instagram(f)
             bandeja.actualizar(f["id"], {"Imagen": img or error})
             print(f"{f['id']}: pieza de Instagram rehecha · {img or error}")
@@ -314,7 +327,7 @@ def publicar_instagram(filas, ahora):
         return 0
     ya = ahora.astimezone(RD).strftime("%Y-%m-%d %H:%M")
     listas = [f for f in filas if f.get("ig_estado") == "Programada" and f.get("ig_hora")
-              and f["ig_hora"] <= ya and f.get("web", "").startswith("http")]
+              and f["ig_hora"] <= ya and f.get("web", "").startswith("http") and not sin_instagram(f)]
     listas.sort(key=lambda f: f["ig_hora"])
     for f in listas[:1]:
         texto = f.get("texto_ig", "").strip()
