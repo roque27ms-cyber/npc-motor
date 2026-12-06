@@ -38,8 +38,10 @@
 				wp_nav_menu( array( 'theme_location' => 'pie', 'container' => false, 'depth' => 1 ) );
 			} else {
 				echo '<ul>';
-				foreach ( npc_redes() as $nombre => $url ) {
-					printf( '<li><a href="%s" target="_blank" rel="noopener me">%s</a></li>', esc_url( $url ), esc_html( $nombre ) );
+				if ( function_exists( 'mc4wp_show_form' ) && ! empty( $mc['api_key'] ) ) { // si el boletín ocupa «Síguenos», las redes van aquí
+					foreach ( npc_redes() as $nombre => $url ) {
+						printf( '<li><a href="%s" target="_blank" rel="noopener me">%s</a></li>', esc_url( $url ), esc_html( $nombre ) );
+					}
 				}
 				foreach ( array( 'sobre-npc-latino' => 'Sobre NPC Latino', 'equipo' => 'Equipo', 'contactos' => 'Contacto', 'politica-de-privacidad' => 'Política de privacidad' ) as $slug => $txt ) {
 					$p = get_page_by_path( $slug );
