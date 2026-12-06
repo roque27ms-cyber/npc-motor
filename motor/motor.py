@@ -20,6 +20,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import bandeja  # noqa: E402
 import liquipedia  # noqa: E402
 import captar  # noqa: E402
+import ia  # noqa: E402
 import imagen  # noqa: E402
 import instagram  # noqa: E402
 import puntaje  # noqa: E402
