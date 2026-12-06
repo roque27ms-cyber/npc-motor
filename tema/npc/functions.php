@@ -13,6 +13,7 @@ require_once get_template_directory() . '/inc/ayudas.php';
 require_once get_template_directory() . '/inc/personalizar.php';
 require_once get_template_directory() . '/inc/secciones.php';
 require_once get_template_directory() . '/inc/agenda.php';
+require_once get_template_directory() . '/inc/rendimiento.php';
 
 add_action( 'after_setup_theme', function () {
 	load_theme_textdomain( 'npc', get_template_directory() . '/languages' );
