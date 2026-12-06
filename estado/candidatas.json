@@ -9708,5 +9708,28 @@
    "https://www.destructoid.com/all-weapons-and-loot-in-fortnite-infinite-chapter-8-season-1/",
    "https://www.gamespot.com/articles/all-the-guns-weapons-and-other-useful-items-in-fortnite-infinite/"
   ]
+ },
+ "guiafninf1": {
+  "id": "guiafninf1",
+  "creada": "2026-12-06T01:45+00:00",
+  "puntaje": 99,
+  "titular": "Fortnite Infinite: guía de la nueva temporada que reemplaza al Capítulo 7",
+  "motivo": "Encargo del editor: guía pilar (arranque de Fortnite Infinite, 5 de diciembre)",
+  "fuentes": [
+   {
+    "fuente": "Fortnite (Epic Games)",
+    "link": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=es-MX",
+    "imagen": "https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/resize=fit:clip,width:1920/quality=value:80/cmx9b4p521rxi07o1uvultfl0"
+   },
+   {
+    "fuente": "Notas de la actualización v44.00 (Epic Games)",
+    "link": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80"
+   }
+  ],
+  "links": [
+   "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=es-MX",
+   "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80"
+  ],
+  "solo_japon": false
  }
 }
