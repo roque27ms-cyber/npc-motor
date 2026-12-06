@@ -188,26 +188,31 @@ def ver_imagenes(sistema, texto, imagenes, validar, max_tokens=2000):
         return None, "sin clave de Gemini"
     import base64
     partes = [{"text": texto}]
-    for b in imagenes:
-        mime = "image/png" if b[:4] == b"\x89PNG" else "image/jpeg"
-        partes.append({"inline_data": {"mime_type": mime, "data": base64.b64encode(b).decode()}})
+    import io
+    from PIL import Image
+    for b in imagenes:  # todo a JPEG (la web puede servir WebP o PNG pesados): lo que Gemini siempre acepta
+        im = Image.open(io.BytesIO(b)).convert("RGB")
+        im.thumbnail((1080, 1350))
+        buf = io.BytesIO()
+        im.save(buf, "JPEG", quality=85)
+        partes.append({"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(buf.getvalue()).decode()}})
     cuerpo = {"systemInstruction": {"parts": [{"text": sistema}]}, "contents": [{"role": "user", "parts": partes}],
               "generationConfig": {"temperature": 0.1, "maxOutputTokens": max(max_tokens, 4000),
                                    "responseMimeType": "application/json"}}
     fallas = []
     for modelo in _gemini_lista():
-        for intento in range(3):
+        for intento in range(4):
             try:
                 r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
                                   headers={"x-goog-api-key": GEMINI_CLAVE}, json=cuerpo, timeout=180)
             except Exception as e:
                 fallas.append(str(e)[:120])
                 break
-            if r.status_code in (429, 503) and intento < 2:
-                time.sleep(20 * (intento + 1))
+            if r.status_code in (429, 500, 503) and intento < 3:
+                time.sleep(15 * (intento + 1))
                 continue
             if r.status_code != 200:
-                fallas.append(f"{modelo}: HTTP {r.status_code}")
+                fallas.append(f"{modelo}: HTTP {r.status_code} {r.text[:80]}")
                 break
             try:
                 partes_r = r.json()["candidates"][0]["content"]["parts"]
