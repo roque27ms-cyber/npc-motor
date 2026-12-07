@@ -10092,5 +10092,29 @@
   "links": [
    "https://www.eventhubs.com/news/2026/oct/02/cpt-world-warrior-finals-results/"
   ]
+ },
+ "44457a4cd0": {
+  "puntaje": 10.3,
+  "titular": "Grand Theft Auto VI Review",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "This Week in Videogames",
+    "titulo": "Grand Theft Auto VI Review",
+    "link": "https://thisweekinvideogames.com/review/grand-theft-auto-vi/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-07T03:32+00:00",
+    "resumen": "GTA VI stands as a monumental technical and artistic achievement, unlikely to be met or surpassed until the next time Rockstar steps up. The post Grand Theft Auto VI Review appeared first on This Week in Videogames - TWIV .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.7,
+  "id": "44457a4cd0",
+  "creada": "2026-12-07T04:15+00:00",
+  "links": [
+   "https://thisweekinvideogames.com/review/grand-theft-auto-vi/"
+  ]
  }
 }
