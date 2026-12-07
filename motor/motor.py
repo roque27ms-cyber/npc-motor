@@ -330,8 +330,20 @@ def hora_instagram_serie(ocupadas, dias_serie, desde):
 
 
 def sin_instagram(f):
-    """True si la nota pide quedarse fuera de Instagram ("instagram": false en su JSON)."""
-    return cargar(f"notas/{f['id']}.json", {}).get("instagram") is False
+    """True si la nota se queda solo en la web: lo pide su JSON ("instagram": false) o la noticia ya tiene
+    más de 2 días (en Instagram solo va lo actual; las series del canal son atemporales y siempre van)."""
+    return cargar(f"notas/{f['id']}.json", {}).get("instagram") is False or noticia_vieja(f)
+
+
+def noticia_vieja(f, dias=2):
+    """Más de `dias` días desde que entró la noticia (columna Fecha). Las series del canal no envejecen."""
+    if es_serie(f):
+        return False
+    m = re.match(r"(\d{4}-\d{2}-\d{2}) (\d{1,2}):(\d{2})", str(f.get("fecha", "")))
+    if not m:
+        return False
+    entro = datetime.strptime(f"{m.group(1)} {int(m.group(2)):02d}:{m.group(3)}", "%Y-%m-%d %H:%M").replace(tzinfo=RD)
+    return datetime.now(RD) - entro > timedelta(days=dias)
 
 
 def publicar_aprobadas(filas, ahora):
@@ -462,6 +474,11 @@ def publicar_instagram(filas, ahora):
     if not instagram.disponible():
         return 0
     ya = ahora.astimezone(RD).strftime("%Y-%m-%d %H:%M")
+    # Lo que se quedó viejo en la cola (más de 2 días, salvo las series) ya no sale: queda solo en la web.
+    for f in filas:
+        if f.get("ig_estado") == "Programada" and noticia_vieja(f):
+            bandeja.actualizar(f["id"], {"Instagram (estado)": "No va (más de 2 días)", "Instagram (hora)": ""})
+            f["ig_estado"] = "No va (más de 2 días)"
     listas = [f for f in filas if f.get("ig_estado") == "Programada" and f.get("ig_hora")
               and f["ig_hora"] <= ya and f.get("web", "").startswith("http") and not sin_instagram(f)
               and f.get("imagen", "").startswith("http")]
