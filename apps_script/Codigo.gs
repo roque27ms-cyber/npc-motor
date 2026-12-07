@@ -207,7 +207,7 @@ const VISTAS=[['bandeja','Bandeja'],['produccion','En producción'],['revision',
 function esc(s){return String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 function grupo(f){
   if(f.estado==='Descartada'||f.producir==='No')return 'fuera';
-  if(f.publicar==='Sí')return f.ig_estado==='Publicada'?'hechas':'cola';
+  if(f.publicar==='Sí')return (f.ig_estado==='Publicada'||/^No va/.test(f.ig_estado||''))?'hechas':'cola';
   if(f.producir==='Sí'&&(!f.estado||/Redactando/.test(f.estado)))return 'produccion';
   // Revisión = solo lo que Claude ya verificó (OK) y espera tu aprobación.
   if(f.producir==='Sí'&&/Borrador/.test(f.estado)&&/^OK/i.test(f.verificacion||''))return 'revision';
