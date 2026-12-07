@@ -240,26 +240,34 @@ def _envolver(d, palabras, f, ancho_max):
     for w, c in palabras:
         lw = d.textlength(w, font=f)
         if actual and ancho + esp + lw > ancho_max:
+            # Equilibrio visual: las palabras cortas («de», «la», «y»…) no se quedan colgando al final de
+            # una línea; bajan con la palabra que las sigue («CAMPEÓN / DE LA ERA», no «CAMPEÓN DE / LA ERA»).
+            arrastre = []
+            while len(actual) > 1 and _corta(actual[-1][0]) and any(not _corta(x[0]) for x in actual[:-1]):
+                arrastre.insert(0, actual.pop())
             lineas.append(actual)
-            actual, ancho = [], 0
+            actual = arrastre
+            ancho = sum(x[2] for x in actual) + esp * max(len(actual) - 1, 0)
         actual.append((w, c, lw))
         ancho += (esp if len(actual) > 1 else 0) + lw
     if actual:
         lineas.append(actual)
-    # Equilibrio visual: una palabra corta («de», «la», «y»…) no se queda colgando al final de una línea;
-    # baja a la siguiente si cabe (p. ej. «CAMPEÓN / DE LA ERA» en vez de «CAMPEÓN DE / LA ERA»).
-    for i in range(len(lineas) - 1):
-        while len(lineas[i]) > 1 and _corta(lineas[i][-1][0]):
-            w = lineas[i][-1]
-            sig = sum(lw for _, _, lw in lineas[i + 1]) + esp * len(lineas[i + 1]) + w[2]
-            if sig > ancho_max:
-                break
-            lineas[i + 1].insert(0, lineas[i].pop())
     return lineas, esp
 
 
 CORTAS = {"de", "del", "la", "las", "el", "los", "y", "e", "o", "u", "a", "al", "en", "con", "por", "para",
-          "un", "una", "que", "su", "sus", "lo", "se", "sin", "tu", "mi", "ni", "es", "the", "of", "and", "vs"}
+          "un", "una", "que", "su", "sus", "lo", "se", "sin", "tu", "mi", "ni", "the", "of", "and", "vs"}
+
+
+def _desequilibrio(lineas):
+    """Cuántas líneas (salvo la última) terminan en palabra corta o son solo palabras cortas."""
+    malas = 0
+    for k, l in enumerate(lineas):
+        if all(_corta(w) for w, _, _ in l):
+            malas += 1
+        elif k < len(lineas) - 1 and _corta(l[-1][0]):
+            malas += 1
+    return malas
 
 
 def _corta(palabra):
@@ -280,11 +288,19 @@ def pieza_impacto(foto, naranja, blanco, etiqueta="NOTICIAS", desliza=False, foc
     _pildora(im, etiqueta, W - 56, 64)
     d = ImageDraw.Draw(im)
     palabras = [(w, NARANJA) for w in naranja.upper().split()] + [(w, BLANCO) for w in blanco.upper().split()]
+    # Se toma el tamaño más grande que quepa (4 líneas máx.) y, entre ese y unos pasos más chicos, el primero
+    # sin palabras cortas colgando ni líneas de una sola palabra corta: el bloque se ve equilibrado.
+    opciones = []
     for tam in range(118, 58, -4):
         f = fuente(TITULAR, tam)
         lineas, esp = _envolver(d, palabras, f, W - 128)
         if len(lineas) <= 4 and _ancho_max(lineas, esp) <= W - 128:
-            break
+            opciones.append((tam, f, lineas, esp))
+            if len(opciones) >= 5:
+                break
+    elegida = next((o for o in opciones if _desequilibrio(o[2]) == 0), opciones[0] if opciones else None)
+    if elegida:
+        tam, f, lineas, esp = elegida
     alto_linea = tam * 1.02
     y = 1188 - alto_linea * len(lineas)
     d.rectangle([64, y - 34, 184, y - 22], fill=NARANJA)  # acento sobre el titular
