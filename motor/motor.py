@@ -133,11 +133,11 @@ def nuevas_candidatas(ahora, salud_log):
         c["creada"] = ahora.isoformat(timespec="minutes")
         c["links"] = [f["link"] for f in c["fuentes"]]
         nuevas.append(c)
+    for c in nuevas:  # se anotan todas (también las que la criba saque), para no volver a evaluarlas
+        previas[c["id"]] = c
     nuevas = filtrar_no_juegos(nuevas)
     # el top completo de esta corrida, para revisar cómo puntúa el motor
     guardar("ultimo_top.json", [{k: c[k] for k in ("puntaje", "titular", "motivo")} for c in cands[:40]])
-    for c in nuevas:
-        previas[c["id"]] = c
     limite = (ahora - timedelta(days=14)).isoformat()
     previas = {k: v for k, v in previas.items() if v["creada"] >= limite}
     guardar("candidatas.json", previas)
