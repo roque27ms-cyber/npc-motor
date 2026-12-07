@@ -246,7 +246,24 @@ def _envolver(d, palabras, f, ancho_max):
         ancho += (esp if len(actual) > 1 else 0) + lw
     if actual:
         lineas.append(actual)
+    # Equilibrio visual: una palabra corta («de», «la», «y»…) no se queda colgando al final de una línea;
+    # baja a la siguiente si cabe (p. ej. «CAMPEÓN / DE LA ERA» en vez de «CAMPEÓN DE / LA ERA»).
+    for i in range(len(lineas) - 1):
+        while len(lineas[i]) > 1 and _corta(lineas[i][-1][0]):
+            w = lineas[i][-1]
+            sig = sum(lw for _, _, lw in lineas[i + 1]) + esp * len(lineas[i + 1]) + w[2]
+            if sig > ancho_max:
+                break
+            lineas[i + 1].insert(0, lineas[i].pop())
     return lineas, esp
+
+
+CORTAS = {"de", "del", "la", "las", "el", "los", "y", "e", "o", "u", "a", "al", "en", "con", "por", "para",
+          "un", "una", "que", "su", "sus", "lo", "se", "sin", "tu", "mi", "ni", "es", "the", "of", "and", "vs"}
+
+
+def _corta(palabra):
+    return palabra.strip("¿¡?!.,:;«»\"'").lower() in CORTAS
 
 
 def _ancho_max(lineas, esp):
