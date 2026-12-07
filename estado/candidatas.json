@@ -10315,5 +10315,75 @@
   "links": [
    "https://esportsinsider.com/2026/12/varrel-overturn-upper-bracket-defeat-to-beat-nongshim-redforce-3-1-in-korea-qualifier-final"
   ]
+ },
+ "ac151906b8": {
+  "puntaje": 10.0,
+  "titular": "El próximo parche de Gran Turismo 7 añadirá un modo Familia y nuevo contenido",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "Gran Turismo 7 recibe esta semana una gran actualización gratis con siete coches y un circuito clásico de la saga",
+    "link": "https://vandal.elespanol.com/noticia/2026341012/gran-turismo-7-recibe-esta-semana-una-gran-actualizacion-gratis-con-siete-coches-y-un-circuito-clasico-de-la-saga/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-07T11:00+00:00",
+    "resumen": "Gran Turismo 7 recibirá el 10 de diciembre la segunda parte de Spec IV, que recupera el circuito Autumn Ring, incorpora siete coches y añade un nuevo modo familiar. Polyphony Digital sigue ampliando los contenidos de Gran Turismo 7 casi cinco años después de su lanzamiento. Durante la final mundial de la Gran Turismo World Series celebrada este fin de semana en Tokio, el estudio japonés ha mostrado un nuevo tráiler de la segunda parte de Spec IV , una gran actualización gratuita que estará disponible el jueves 10 de diciembre en PS4 y PS5 . Tras incorporar el circuito japonés Sportsland SUGO e",
+    "imagen": "https://media.vandal.net/m/12-2026/7/20261271151122_1.jpg"
+   },
+   {
+    "fuente": "Eurogamer.es",
+    "titulo": "El próximo parche de Gran Turismo 7 añadirá un modo Familia y nuevo contenido",
+    "link": "https://www.eurogamer.es/el-proximo-parche-de-gran-turismo-7-anadira-un-modo-familia-y-nuevo-contenido",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-07T11:09+00:00",
+    "resumen": "Sony Interactive Entertainment ha anunciado que la próxima actualización gratuita de Gran Turismo 7 estará disponible el próximo día 10 de diciembre. Leer más",
+    "imagen": "https://assetsio.gnwcdn.com/image-4_NUeoJWR.jpg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.1,
+  "id": "ac151906b8",
+  "creada": "2026-12-07T11:15+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026341012/gran-turismo-7-recibe-esta-semana-una-gran-actualizacion-gratis-con-siete-coches-y-un-circuito-clasico-de-la-saga/",
+   "https://www.eurogamer.es/el-proximo-parche-de-gran-turismo-7-anadira-un-modo-familia-y-nuevo-contenido"
+  ]
+ },
+ "0ac1659b6f": {
+  "puntaje": 8.4,
+  "titular": "Filtrado Project FLX, el nuevo juego de Riot Games, aunque esta vez el estudio cambia MOBA por fútbol",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "Los creadores de League of Legends preparan un juego de fútbol arcade y ya se ha filtrado su jugabilidad",
+    "link": "https://vandal.elespanol.com/noticia/2026341011/los-creadores-de-league-of-legends-preparan-un-juego-de-futbol-arcade-y-ya-se-ha-filtrado-su-jugabilidad/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-07T10:30+00:00",
+    "resumen": "Riot Games estaría trabajando en Project FLX, un juego de fútbol con partidos de tres contra tres y personajes con habilidades especiales que llegaría a PC y consolas. Riot Games , los creadores de League of Legends y Valorant , estarían preparando su incursión en un género hasta ahora inexplorado por la compañía. Según una filtración recogida por Insider Gaming , el estudio estadounidense está trabajando en un juego de fútbol arcade multijugador , conocido internamente con el nombre en clave de Project FLX . El filtrador SargeOP ha publicado en X un vídeo de aproximadamente un minuto de durac",
+    "imagen": "https://media.vandal.net/m/12-2026/7/20261271025934_1.jpg"
+   },
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Filtrado Project FLX, el nuevo juego de Riot Games, aunque esta vez el estudio cambia MOBA por fútbol",
+    "link": "https://www.hobbyconsolas.com/videojuegos/filtrado-project-flx-nuevo-juego-riot-games-aunque-esta-vez-estudio-cambia-moba-por-futbol_7070289_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-06T09:10+00:00",
+    "resumen": "El nuevo juego de Riot Games se acaba de filtrar a través de un vídeo en RR. SS. bajo el nombre en clave de 'Project FLX', el estudio de League of Legends aborda ahora el fútbol.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/06/6b151ffd8ad3d0-61222906.jpeg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.8,
+  "id": "0ac1659b6f",
+  "creada": "2026-12-07T11:15+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026341011/los-creadores-de-league-of-legends-preparan-un-juego-de-futbol-arcade-y-ya-se-ha-filtrado-su-jugabilidad/",
+   "https://www.hobbyconsolas.com/videojuegos/filtrado-project-flx-nuevo-juego-riot-games-aunque-esta-vez-estudio-cambia-moba-por-futbol_7070289_0.html"
+  ]
  }
 }
