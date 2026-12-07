@@ -242,7 +242,9 @@ function pintar(){
   document.getElementById('hoy').textContent=D.filas.filter(f=>f.ig_estado==='Publicada'&&String(f.ig_hora).slice(0,10)===hoy).length;
   document.getElementById('web').textContent=D.filas.filter(f=>f.web&&f.web.indexOf('http')===0&&String(f.ig_hora).slice(0,10)===hoy).length;
   let lista=(gs[vista]||[]);
-  if(vista==='bandeja')lista.sort((a,b)=>(b.editor?1:0)-(a.editor?1:0)||b.puntaje-a.puntaje);
+  // Lo más reciente arriba (la fecha viene «2026-12-06 7:15»: se rellena la hora para comparar bien).
+  const fk=f=>String(f.fecha||'').replace(/ (\d):/,' 0$1:');
+  if(vista!=='cola')lista.sort((a,b)=>fk(b).localeCompare(fk(a)));
   if(vista==='cola')lista.sort((a,b)=>String(a.ig_hora).localeCompare(String(b.ig_hora)));
   const m=document.getElementById('main');
   if(!lista.length){m.innerHTML='<div class="vacio">Nada por aquí.</div>';return}

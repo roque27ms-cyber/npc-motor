@@ -65,6 +65,54 @@ def ya_visto(c, previas, publicados):
     return any(_parecido(c["titular"], t) >= 0.5 for t in publicados)
 
 
+# La Bandeja es solo de videojuegos y esports: fuera cine, series, anime, cómics, libros, béisbol y política
+# (salvo que el tema hable de un juego: «la película de Street Fighter» sí entra).
+NO_JUEGOS = re.compile(r"\b(pel[ií]cula|cines?|estreno en cines|netflix|hbo|disney\+|prime video|serie de tv|temporada \d+ de la serie|"
+                       r"anime|manga|c[oó]mics?|novela|libro|literatura|b[eé]isbol|baseball|juego de estrellas|"
+                       r"grandes ligas|mlb|nba|nfl|f[uú]tbol (?!americano de ea)|elecciones|gobierno|nuevo orden mundial|"
+                       r"tarantino|cartoon network|pierre menard|godzilla|voltron|harry potter)\b", re.I)
+SI_JUEGOS = re.compile(r"\b(videojuegos?|video ?games?|gaming|gamers?|jugadores? de|consolas?|ps5|playstation|xbox|"
+                       r"nintendo|switch|steam|pc game|esports?|e-sports?|torneo de|street fighter|tekken|smash|fortnite|"
+                       r"gta|pok[eé]mon|dlc|remake|remaster|game awards|evo\b|capcom|bandai|sega|ubisoft|"
+                       r"rockstar|epic games|riot|valorant|league of legends|call of duty|minecraft|roblox)\b", re.I)
+
+
+def es_de_videojuegos(c):
+    """Filtro de la Bandeja: descarta lo que habla de otra cosa (cine, series, cómics, deportes, política)."""
+    titular = c.get("titular", "")
+    texto = titular + " " + " ".join(f.get("titulo", "") + " " + f.get("resumen", "") for f in c.get("fuentes", []))
+    if NO_JUEGOS.search(titular) and not SI_JUEGOS.search(titular):
+        return False
+    return bool(SI_JUEGOS.search(texto)) or not NO_JUEGOS.search(texto)
+
+
+FILTRO_TEMA = """Eres el editor de NPC Latino, un medio SOLO de videojuegos y esports. Te paso titulares numerados.
+Marca cuáles son noticias de videojuegos o esports (juegos, consolas, estudios, torneos, jugadores profesionales,
+eventos y negocios del sector, adaptaciones de juegos a cine o series). NO lo son: cine, series, anime, cómics,
+libros, música, deportes tradicionales, política o economía general aunque usen palabras como «juego» o «remake».
+Responde SOLO JSON: {"juegos": [números que sí son de videojuegos o esports]}."""
+
+
+def filtrar_no_juegos(nuevas):
+    """Segunda criba con IA: deja en la Bandeja solo temas de videojuegos o esports.
+    Si la IA no responde, se queda con la criba por palabras."""
+    if not nuevas:
+        return nuevas
+    lista = "\n".join(f"{i}. {c['titular']}" for i, c in enumerate(nuevas, 1))
+    try:
+        j, _ = ia.chat_json(FILTRO_TEMA, lista, lambda j: None if isinstance(j.get("juegos"), list) else "falta juegos",
+                            max_tokens=800, temperatura=0.0)
+    except Exception:
+        j = None
+    if not j:
+        return nuevas
+    si = {int(x) for x in j["juegos"] if str(x).isdigit()}
+    fuera = [c["titular"] for i, c in enumerate(nuevas, 1) if i not in si]
+    if fuera:
+        print("Fuera de la Bandeja (no son de videojuegos):", fuera)
+    return [c for i, c in enumerate(nuevas, 1) if i in si]
+
+
 def nuevas_candidatas(ahora, salud_log):
     noticias, salud = captar.captar()
     salud_log["fuentes_ok"] = sum(1 for s in salud if s["ok"])
@@ -79,12 +127,13 @@ def nuevas_candidatas(ahora, salud_log):
     for c in cands:
         if len(nuevas) >= MAX_NUEVAS or c["puntaje"] < UMBRAL:
             break
-        if c["solo_japon"] or ya_visto(c, previas, publicados):
+        if c["solo_japon"] or ya_visto(c, previas, publicados) or not es_de_videojuegos(c):
             continue
         c["id"] = hashlib.sha1(c["fuentes"][0]["link"].encode()).hexdigest()[:10]
         c["creada"] = ahora.isoformat(timespec="minutes")
         c["links"] = [f["link"] for f in c["fuentes"]]
         nuevas.append(c)
+    nuevas = filtrar_no_juegos(nuevas)
     # el top completo de esta corrida, para revisar cómo puntúa el motor
     guardar("ultimo_top.json", [{k: c[k] for k in ("puntaje", "titular", "motivo")} for c in cands[:40]])
     for c in nuevas:
