@@ -11768,5 +11768,40 @@
    "https://www.eurogamer.es/microsoft-ahora-permite-usar-cuentas-de-apple-o-google-para-crear-una-cuenta-xbox",
    "https://www.hobbyconsolas.com/videojuegos/ya-no-necesitaras-cuenta-microsoft-para-acceder-tu-xbox-ahora-bastan-google-apple_7070692_0.html"
   ]
+ },
+ "58d675b001": {
+  "puntaje": 8.4,
+  "titular": "GTA 6 también mola a las estrellas: Inde Navarrette ha dado caña al juego para calmarse antes de los Golden Globes",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "GTA 6 también mola a las estrellas: Inde Navarrette ha dado caña al juego para calmarse antes de los Golden Globes",
+    "link": "https://www.hobbyconsolas.com/videojuegos/gta-6-tambien-mola-las-estrellas-inde-navarrette-ha-dado-cana-juego-para-calmarse-antes-los-golden-globes_7070695_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-08T07:45+00:00",
+    "resumen": "Inde Navarrette, actriz de Obsession o Superman y Lois, dice haber jugado a Grand Theft Auto 6 para calmar sus nervios antes de los Golden Globes, ya que está nominada.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/08/6b17aed2a7dc74-75303547.jpeg"
+   },
+   {
+    "fuente": "GameSpot",
+    "titulo": "Obsession Star Inde Navarrette Played GTA 6 To “Calm Down” Ahead Of Golden Globe Nominations",
+    "link": "https://www.gamespot.com/articles/obsession-star-inde-navarrette-played-gta-6-to-calm-down-ahead-of-golden-globe-nominations/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-07T21:07+00:00",
+    "resumen": "Actor Inde Navarrette received her first-ever Golden Globe nomination for her starring role in the indie horror hit Obsession, and the night before the nominations were revealed, she turned to video games to calm her nerves. Speaking to Variety , Navarrette said she was \"so nervous\" on December 6, just hours before the nominations were revealed on December 7. \"I was playing GTA 6 to calm down,\" she said. Navarrette's performance as Nikki was praised by critics and fans, and the character leapt from the screen into life with many people dressing as her for Halloween . Nikki also showed up in Fo",
+    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/12/Inde-Large.jpeg?w=300"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.8,
+  "id": "58d675b001",
+  "creada": "2026-12-08T08:30+00:00",
+  "links": [
+   "https://www.hobbyconsolas.com/videojuegos/gta-6-tambien-mola-las-estrellas-inde-navarrette-ha-dado-cana-juego-para-calmarse-antes-los-golden-globes_7070695_0.html",
+   "https://www.gamespot.com/articles/obsession-star-inde-navarrette-played-gta-6-to-calm-down-ahead-of-golden-globe-nominations/"
+  ]
  }
 }
