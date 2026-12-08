@@ -196,7 +196,8 @@ def pieza(foto, naranja, blanco, etiqueta="NOTICIAS", seccion="ESPORTS"):
 # ======================= Plantillas alternas (se rotan con la clásica) =======================
 # «impacto»: foto a sangre con titular gigante abajo (estilo portada de medio deportivo / Dexerto).
 # «post»: tarjeta tipo publicación de red social de @npclatino con la foto debajo (formato muy compartido).
-PLANTILLAS = ["clasica", "impacto", "post"]
+PLANTILLAS = ["clasica", "impacto", "post"]  # todas se pueden pedir con «plantilla» en la nota
+ROTACION = ["impacto"]  # identidad vigente (dic 2026): las piezas nuevas salen en «impacto»
 NAVY = (7, 22, 52)
 TEXTO_OSCURO = (15, 20, 30)
 GRIS = (96, 104, 118)

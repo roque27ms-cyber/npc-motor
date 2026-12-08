@@ -248,7 +248,7 @@ def armar_pieza(f, nota=None):
         return None, None, "Foto por revisar: parece banner o miniatura; pon en «Foto» al protagonista (equipo, jugador o logo)"
     turno = cargar("plantilla_turno.json", {"i": 0})
     plantilla = nota.get("plantilla") if nota.get("plantilla") in imagen.PLANTILLAS else \
-        imagen.PLANTILLAS[turno["i"] % len(imagen.PLANTILLAS)]
+        imagen.ROTACION[turno["i"] % len(imagen.ROTACION)]
     if es_serie(f):
         plantilla = "impacto"
     try:
@@ -482,6 +482,35 @@ def colaboradores(id_, nota):
         if u and u not in todos:
             todos.append(u)
     return todos[:3], fijos
+
+
+VERSION_VISTAS = 2  # sube este número para rehacer las vistas previas pendientes (cambio de plantilla)
+
+
+def refrescar_vistas(filas, tope=6):
+    """Rehace la vista previa (y su revisión) de las notas que esperan en la Mesa cuando se cambió la plantilla
+    o cuando el revisor no pudo revisarlas (cuota de la IA). Pocas por corrida para no gastar la cuota."""
+    hechas = cargar("vistas_version.json", {})
+    n = 0
+    for f in filas:
+        if n >= tope:
+            break
+        img = f.get("imagen") or ""
+        if img.startswith("http") or f.get("ig_estado") in ("Publicada",) or (f.get("ig_estado") or "").startswith("No va"):
+            continue
+        if not (f.get("articulo") or "").startswith("http") or not f["estado"].startswith(("Borrador", "Publicada")):
+            continue
+        vieja = hechas.get(f["id"], 0) < VERSION_VISTAS and img.startswith(("Se hace al aprobar", "Portada por revisar"))
+        sin_revision = "no se pudo hacer la revisión" in img
+        if not (vieja or sin_revision):
+            continue
+        texto = vista_previa(f)
+        hechas[f["id"]] = VERSION_VISTAS
+        bandeja.actualizar(f["id"], {"Imagen": texto})
+        print(f"{f['id']}: vista previa rehecha ({texto[:60]})")
+        n += 1
+    guardar("vistas_version.json", hechas)
+    return n
 
 
 def rehacer_piezas(filas):
@@ -807,6 +836,11 @@ def main():
     # 1) lo aprobado en la Mesa sale a la web y entra a la cola de Instagram
     salud["publicadas_web"] = publicar_aprobadas(filas, ahora)
     # 2) lo que ya tiene su hora sale a Instagram (antes, se rehacen las piezas que el editor pidió rehacer)
+    try:
+        if refrescar_vistas(filas):
+            filas = bandeja.leer()
+    except Exception as e:
+        salud["errores"].append(f"vistas: {e}")
     try:
         if rehacer_piezas(filas):
             filas = bandeja.leer()
