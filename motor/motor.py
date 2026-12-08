@@ -151,22 +151,43 @@ def fila(c):
             "", "", "", "", "", foto, "", "", "", "", "", "", ""]
 
 
-# ---------------- cola de Instagram: 10 al día en 3 bloques (3 mañana, 4 tarde, 3 noche) ----------------
+# ---------------- cola de Instagram: el cupo del día crece con las noticias que encontramos ----------------
+# Base: 10 al día en 3 bloques (3 mañana, 4 tarde, 3 noche). Si hay más noticias actuales de las que caben antes
+# de que cumplan 2 días, se abren horarios extra (hasta MAX_IG_DIA al día) en lugar de dejarlas envejecer.
 HORAS_IG = os.environ.get("NPC_HORAS_IG", "08:00,09:00,10:00,12:30,13:30,15:00,16:30,19:30,20:30,21:30").split(",")
+HORAS_IG_EXTRA = os.environ.get("NPC_HORAS_IG_EXTRA", "11:00,14:15,18:00,22:30,07:30,11:45,17:30,18:45,22:00,10:30,"
+                                "14:45,23:00").split(",")
+MAX_IG_DIA = int(os.environ.get("NPC_MAX_IG_DIA", "20"))  # tope diario (la API de Instagram permite 50)
 
 
-def hora_instagram(ocupadas, desde):
-    """Primer horario libre del plan diario a partir de `desde` (hora RD). ocupadas: set de 'AAAA-MM-DD HH:MM'."""
+def _horarios(extra):
+    hs = HORAS_IG + (HORAS_IG_EXTRA[:max(0, MAX_IG_DIA - len(HORAS_IG))] if extra else [])
+    return sorted(set(hs), key=lambda h: tuple(map(int, h.split(":"))))
+
+
+def _buscar_hora(ocupadas, desde, horas, antes_de=None):
     dia = desde.date()
     for _ in range(30):
-        for h in HORAS_IG:
+        for h in horas:
             hh, mm = map(int, h.split(":"))
             t = datetime(dia.year, dia.month, dia.day, hh, mm, tzinfo=RD)
+            if antes_de and t > antes_de:
+                return None
             clave = t.strftime("%Y-%m-%d %H:%M")
             if t >= desde and clave not in ocupadas:
                 return clave
         dia += timedelta(days=1)
     return None
+
+
+def hora_instagram(ocupadas, desde, antes_de=None):
+    """Primer horario libre a partir de `desde` (hora RD). ocupadas: set de 'AAAA-MM-DD HH:MM'.
+    Con `antes_de` (cuando la noticia deja de ser actual): si el plan base ya no tiene hueco a tiempo, abre un
+    horario extra; si ni así cabe, devuelve None (la noticia se queda solo en la web)."""
+    if not antes_de:
+        return _buscar_hora(ocupadas, desde, _horarios(False))
+    return (_buscar_hora(ocupadas, desde, _horarios(False), antes_de)
+            or _buscar_hora(ocupadas, desde, _horarios(True), antes_de))
 
 
 GENERICAS = re.compile(r"(i\.ytimg\.com|img\.youtube\.com|/vi/[^/]+/(maxres|hq|sd|mq)default|stream|banner|keyart|key_art|"
@@ -335,6 +356,17 @@ def sin_instagram(f):
     return cargar(f"notas/{f['id']}.json", {}).get("instagram") is False or noticia_vieja(f)
 
 
+def vence(f, dias=2):
+    """Momento en que la noticia deja de ser actual para Instagram (None: series del canal o sin fecha)."""
+    if es_serie(f):
+        return None
+    m = re.match(r"(\d{4}-\d{2}-\d{2}) (\d{1,2}):(\d{2})", str(f.get("fecha", "")))
+    if not m:
+        return None
+    entro = datetime.strptime(f"{m.group(1)} {int(m.group(2)):02d}:{m.group(3)}", "%Y-%m-%d %H:%M").replace(tzinfo=RD)
+    return entro + timedelta(days=dias)
+
+
 def noticia_vieja(f, dias=2):
     """Más de `dias` días desde que entró la noticia (columna Fecha). Las series del canal no envejecen."""
     if es_serie(f):
@@ -384,7 +416,13 @@ def publicar_aprobadas(filas, ahora):
             hora = hora_instagram_serie(ocupadas, dias_serie, desde)
             f["ig_hora"] = hora or ""
         else:
-            hora = hora_instagram(ocupadas, desde)
+            hora = hora_instagram(ocupadas, desde, vence(f))
+            if not hora:  # ni con horarios extra llega a tiempo: se queda solo en la web
+                bandeja.actualizar(f["id"], {"Web": link, "Imagen": img, "Instagram (hora)": "",
+                                             "Instagram (estado)": "No va (más de 2 días)", "Estado": "Publicada en la web"})
+                print(f"{f['id']}: publicada {link} · sin hueco en Instagram antes de 2 días")
+                hechas += 1
+                continue
         ocupadas.add(hora)
         bandeja.actualizar(f["id"], {"Web": link, "Imagen": img, "Instagram (hora)": hora,
                                      "Instagram (estado)": "Programada", "Estado": "Publicada en la web"})
