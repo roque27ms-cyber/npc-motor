@@ -1,93 +1,68 @@
 [
  {
-  "puntaje": 26.0,
+  "puntaje": 25.4,
   "titular": "Breve: La BlizzCon volverá en noviembre de 2028",
   "motivo": "10 fuentes · 2 en las últimas 6 h · fuente oficial"
  },
  {
-  "puntaje": 18.7,
+  "puntaje": 18.3,
   "titular": "Star Wars: Galactic Racer recibe la actualización gratuita Speed Legends con dos nuevos pilotos de podracing",
   "motivo": "7 fuentes · fuente oficial · bono Franquicia grande"
  },
  {
-  "puntaje": 13.1,
+  "puntaje": 12.8,
   "titular": "Mecha Honda revealed as E. Honda's Outfit 4 in Street Fighter 6",
   "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports"
  },
  {
-  "puntaje": 12.2,
+  "puntaje": 11.9,
   "titular": "The Simpsons vs El Futuro - Tráiler oficial",
   "motivo": "5 fuentes · 2 en las últimas 6 h"
  },
  {
-  "puntaje": 10.6,
+  "puntaje": 10.4,
   "titular": "Bethesda cumple el sueño de un fan con cáncer terminal y le permite jugar a The Elder Scrolls 6",
   "motivo": "5 fuentes · 1 en las últimas 6 h"
  },
  {
-  "puntaje": 10.4,
+  "puntaje": 10.1,
   "titular": "#CDL2027 Kickoff Classic | Day 3",
   "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
  },
  {
-  "puntaje": 10.2,
-  "titular": "Overwatch tendrá una colaboración con Fallout",
-  "motivo": "3 fuentes · 3 en las últimas 6 h"
- },
- {
-  "puntaje": 9.9,
+  "puntaje": 9.7,
   "titular": "Masahiro Sakurai expresses astonishment that today is Super Smash Bros. Ultimate's 8th anniversary",
   "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
  },
  {
-  "puntaje": 9.6,
+  "puntaje": 9.4,
   "titular": "How Tiny Bookshop’s New Expansion Hides a Mystery in the Artist Quarter",
   "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande"
  },
  {
-  "puntaje": 9.6,
-  "titular": "Street Fighter League Pro-JP 2026 early results, stream ft. MenaRD, Sahara, Tokido, Yamaguchi, Higuchi, Fuudo, Bonchan, Kazunoko, Shuto and more",
-  "motivo": "1 fuente · fuente oficial · bono RD · bono Pelea/esports"
+  "puntaje": 9.4,
+  "titular": "Rumor: el motor de Kirby Air Riders apuntaría al próximo Smash Bros.",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports"
  },
  {
-  "puntaje": 9.3,
+  "puntaje": 9.0,
   "titular": "Faster, Simpler Ways to Sign In with XBOX",
   "motivo": "2 fuentes · fuente oficial · bono Franquicia grande"
  },
  {
-  "puntaje": 9.1,
+  "puntaje": 8.9,
   "titular": "Second place CEO 2026 finalist for Dragon Ball FighterZ releases match up chart for Marvel Tokon's Iron Man",
   "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
  },
  {
-  "puntaje": 8.8,
+  "puntaje": 8.6,
   "titular": "Marvel dice que Avengers: Doomsday no tuvo IA, pero que ya la andan considerando",
   "motivo": "3 fuentes · 2 en las últimas 6 h"
  },
  {
-  "puntaje": 8.7,
-  "titular": "EA’s Iron Man “May Have” Used Generative AI",
-  "motivo": "4 fuentes · 1 en las últimas 6 h"
- },
- {
-  "puntaje": 8.4,
-  "titular": "The ‘Ugly Sonic’ cameo in the Chip ‘n Dale movie was added without permission from Sega or Paramount, director says",
-  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial"
- },
- {
-  "puntaje": 8.1,
+  "puntaje": 8.0,
   "titular": "Path of Exile 2 se podrá jugar completamente gratis a partir de esta semana tras abandonar su acceso anticipado con la versión 1.0",
   "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 8.0,
-  "titular": "El cinturón de TFT Vegas Open aún no tiene dueño y recorre Latinoamérica",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Latino"
- },
- {
-  "puntaje": 7.8,
-  "titular": "El segundo DLC de Fire Emblem: Fortune’s Weave llegará el día 16 de diciembre",
-  "motivo": "4 fuentes · bono Franquicia grande"
  },
  {
   "puntaje": 7.8,
@@ -95,108 +70,133 @@
   "motivo": "1 fuente · bono RD · bono Latino"
  },
  {
-  "puntaje": 7.7,
-  "titular": "Blizzard Announces BlizzCon 2028",
-  "motivo": "1 fuente · fuente oficial · bono Franquicia grande"
- },
- {
-  "puntaje": 7.7,
+  "puntaje": 7.6,
   "titular": "Valor Mortis añadirá el modo Nueva Partida + el día 10 de diciembre",
   "motivo": "3 fuentes · 2 en las últimas 6 h"
  },
  {
-  "puntaje": 7.6,
+  "puntaje": 7.5,
+  "titular": "Blizzard Announces BlizzCon 2028",
+  "motivo": "1 fuente · fuente oficial · bono Franquicia grande"
+ },
+ {
+  "puntaje": 7.5,
+  "titular": "El segundo DLC de Fire Emblem: Fortune’s Weave llegará el día 16 de diciembre",
+  "motivo": "4 fuentes · bono Franquicia grande"
+ },
+ {
+  "puntaje": 7.4,
   "titular": "Los más descargados de PlayStation Store en noviembre de 2026",
   "motivo": "1 fuente · fuente oficial · bono Franquicia grande"
  },
  {
-  "puntaje": 7.0,
+  "puntaje": 7.3,
+  "titular": "Rewinding Cadence | Reveal Trailer | A Time-Loop RPG",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
+ },
+ {
+  "puntaje": 7.1,
+  "titular": "Overwatch tendrá una colaboración con Fallout",
+  "motivo": "3 fuentes · 1 en las últimas 6 h"
+ },
+ {
+  "puntaje": 6.9,
+  "titular": "The ‘Ugly Sonic’ cameo in the Chip ‘n Dale movie was added without permission from Sega or Paramount, director says",
+  "motivo": "2 fuentes · fuente oficial"
+ },
+ {
+  "puntaje": 6.8,
   "titular": "Fortnite Infinite inaugura una nueva era con importantes cambios en la jugabilidad",
   "motivo": "3 fuentes · bono Franquicia grande"
  },
  {
-  "puntaje": 6.8,
+  "puntaje": 6.6,
   "titular": "Ed Boon reveals new estimated sales figures for Mortal Kombat 1, indicates surprising growth from earlier this year",
   "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
  },
  {
-  "puntaje": 6.8,
-  "titular": "Ed Boon confirma que el próximo Mortal Kombat no será otro reinicio de la saga",
-  "motivo": "4 fuentes"
- },
- {
-  "puntaje": 6.7,
+  "puntaje": 6.6,
   "titular": "Ubisoft Gets Called Out Inside New Rayman Game With Hidden Anti-AI Screed",
   "motivo": "2 fuentes · 2 en las últimas 6 h"
  },
  {
-  "puntaje": 6.7,
+  "puntaje": 6.6,
+  "titular": "Ed Boon confirma que el próximo Mortal Kombat no será otro reinicio de la saga",
+  "motivo": "4 fuentes"
+ },
+ {
+  "puntaje": 6.6,
   "titular": "Fighting Games Were Supposed To Reign Supreme In 2026, Then The Industry Got In The Way",
   "motivo": "1 fuente · bono Pelea/esports"
  },
  {
-  "puntaje": 6.6,
+  "puntaje": 6.5,
+  "titular": "El cinturón de TFT Vegas Open aún no tiene dueño y recorre Latinoamérica",
+  "motivo": "1 fuente · bono Latino"
+ },
+ {
+  "puntaje": 6.4,
+  "titular": "Nintendo Music ya permite consultar nuestro Resumen del año 2026",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
+ },
+ {
+  "puntaje": 6.3,
   "titular": "G2 rebuilds VALORANT roster around Masters London champion kiNgg as in-game leader",
   "motivo": "1 fuente · bono Pelea/esports · bono Franquicia grande"
  },
  {
-  "puntaje": 6.4,
-  "titular": "La historia de los últimos DOOM es tan compleja que ni siquiera muchos de sus desarrolladores la conocían",
-  "motivo": "2 fuentes · fuente oficial"
- },
- {
-  "puntaje": 6.4,
-  "titular": "GTA 6’s Capri Is a Perfect Parody of Snooty Boomer Enclaves",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 6.4,
-  "titular": "You Can Only Own A Few Vehicles In GTA 6, So Get These Ones And Solve Any Problem",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 6.4,
+  "puntaje": 6.3,
   "titular": "Rockstar wanted GTA 6 to feel \"timeless, tonally,\" which is why it passed on \"'6-7' memes\"",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 6.3,
-  "titular": "Hotel Barcelona “bajo una nueva dirección” llegará en 2027 a Nintendo Switch y Nintendo Switch 2",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 6.3,
-  "titular": "“Entrena a tu IA cuanto quieras, pero jamás alcanzarás el mismo nivel de amor, alma y pasión”: Rayman Legends Retold esconde esta dura crítica y otro secreto más aún no hallado",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 6.3,
-  "titular": "You’re Losing Money In GTA 6 If You Don’t Do Yasmani and Tyrone’s Jobs",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 6.3,
-  "titular": "‘Spite Coding’ Girlfriend Makes Mission App To Get GTA 6-Obsessed Boyfriends To Do Chores IRL",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
   "puntaje": 6.2,
-  "titular": "El director de Crusader Kings 3 admite haber usado IA para escribir su último DLC y promete rehacer los textos",
+  "titular": "La historia de los últimos DOOM es tan compleja que ni siquiera muchos de sus desarrolladores la conocían",
   "motivo": "2 fuentes · fuente oficial"
  },
  {
   "puntaje": 6.2,
-  "titular": "Microsoft ahora permite usar cuentas de Apple o Google para crear una cuenta Xbox",
+  "titular": "GTA 6’s Capri Is a Perfect Parody of Snooty Boomer Enclaves",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
   "puntaje": 6.2,
-  "titular": "Monster Hunter Wilds en Switch 2 sorprende: ¿qué tan bien corre?",
+  "titular": "You Can Only Own A Few Vehicles In GTA 6, So Get These Ones And Solve Any Problem",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
+ },
+ {
+  "puntaje": 6.2,
+  "titular": "You’re Losing Money In GTA 6 If You Don’t Do Yasmani and Tyrone’s Jobs",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
   "puntaje": 6.1,
-  "titular": "Regional Final - Top 8 - US Midwest - World Warrior 2026 - 12/6/2026",
-  "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
+  "titular": "Microsoft ahora permite usar cuentas de Apple o Google para crear una cuenta Xbox",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
+ },
+ {
+  "puntaje": 6.1,
+  "titular": "Hotel Barcelona “bajo una nueva dirección” llegará en 2027 a Nintendo Switch y Nintendo Switch 2",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
+ },
+ {
+  "puntaje": 6.1,
+  "titular": "“Entrena a tu IA cuanto quieras, pero jamás alcanzarás el mismo nivel de amor, alma y pasión”: Rayman Legends Retold esconde esta dura crítica y otro secreto más aún no hallado",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
+ },
+ {
+  "puntaje": 6.1,
+  "titular": "‘Spite Coding’ Girlfriend Makes Mission App To Get GTA 6-Obsessed Boyfriends To Do Chores IRL",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
+ },
+ {
+  "puntaje": 6.0,
+  "titular": "El director de Crusader Kings 3 admite haber usado IA para escribir su último DLC y promete rehacer los textos",
+  "motivo": "2 fuentes · fuente oficial"
+ },
+ {
+  "puntaje": 6.0,
+  "titular": "Monster Hunter Wilds en Switch 2 sorprende: ¿qué tan bien corre?",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  }
 ]
