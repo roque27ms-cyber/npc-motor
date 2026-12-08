@@ -279,8 +279,33 @@ def _ancho_max(lineas, esp):
     return max((sum(lw for _, _, lw in l) + esp * (len(l) - 1) for l in lineas), default=0)
 
 
-def pieza_impacto(foto, naranja, blanco, etiqueta="NOTICIAS", desliza=False, foco=0.5):
-    im = _cubrir(foto, (W, H), (foco, 0.35))
+def _encuadre(foto, size, foco=0.5, zoom=1.0, centro=(0.5, 0.5)):
+    """Recorte de la foto para la portada. zoom > 1 acerca la imagen: centro = (x, y) de 0 a 1 dentro del cuadro
+    que saldría sin zoom (el mismo que se ve en la vista previa), para dejar solo al protagonista."""
+    if zoom <= 1:
+        return _cubrir(foto, size, (foco, 0.35))
+    foto = foto.convert("RGB")
+    sw, sh = foto.size
+    w, h = size
+    if sw / sh > w / h:
+        bw, bh = sh * w / h, sh
+        bx, by = (sw - bw) * foco, 0
+    else:
+        bw, bh = sw, sw * h / w
+        bx, by = 0, (sh - bh) * 0.35
+    cw, ch = bw / zoom, bh / zoom
+    x0 = min(max(bx + centro[0] * bw - cw / 2, 0), sw - cw)
+    y0 = min(max(by + centro[1] * bh - ch / 2, 0), sh - ch)
+    return foto.resize(size, Image.LANCZOS, box=(x0, y0, x0 + cw, y0 + ch))
+
+
+def _encuadre_de(nota):
+    return dict(foco=float(nota.get("foco_x", 0.5)), zoom=float(nota.get("zoom", 1) or 1),
+                centro=(float(nota.get("zoom_x", 0.5)), float(nota.get("zoom_y", 0.5))))
+
+
+def pieza_impacto(foto, naranja, blanco, etiqueta="NOTICIAS", desliza=False, foco=0.5, zoom=1.0, centro=(0.5, 0.5)):
+    im = _encuadre(foto, (W, H), foco, zoom, centro)
     _degradado(im, 0, 300, NAVY, 170, 0)          # arriba, para que se lea el logo
     _degradado(im, 360, 900, NAVY, 0, 238)        # abajo, para el titular (se lee aunque la foto sea clara)
     _degradado(im, 900, H, NAVY, 238, 250)
@@ -400,7 +425,7 @@ def pieza_con(plantilla, foto, nota):
     """Arma la pieza con la plantilla indicada. nota: titular_naranja, titular_blanco, titulo, etiqueta."""
     et = nota.get("etiqueta", "NOTICIAS")
     if plantilla == "impacto":
-        return _png(pieza_impacto(foto, nota["titular_naranja"], nota["titular_blanco"], et, foco=float(nota.get("foco_x", 0.5))))
+        return _png(pieza_impacto(foto, nota["titular_naranja"], nota["titular_blanco"], et, **_encuadre_de(nota)))
     if plantilla == "post":
         return _png(pieza_post(foto, nota.get("titulo") or f"{nota['titular_naranja']} {nota['titular_blanco']}", et))
     return pieza(foto, nota["titular_naranja"], nota["titular_blanco"], etiqueta=et, seccion=et)
@@ -491,8 +516,9 @@ def pregunta_de(nota):
 def carrusel(foto, nota):
     """Devuelve las 3 láminas (PNG) del carrusel. Requiere nota['claves'] con al menos 3 puntos."""
     et = nota.get("etiqueta", "NOTICIAS")
-    # foco_x (0 = izquierda, 1 = derecha): dónde está la persona en la foto horizontal, para que no quede fuera del recorte vertical
+    # foco_x (0 = izquierda, 1 = derecha): dónde está la persona en la foto horizontal, para que no quede fuera del recorte vertical.
+    # zoom (p. ej. 1.6) + zoom_x/zoom_y: acerca la portada a ese punto para que solo salga el protagonista
     portada = pieza_impacto(foto, nota["titular_naranja"], nota["titular_blanco"], et, desliza=True,
-                            foco=float(nota.get("foco_x", 0.5)))
+                            **_encuadre_de(nota))
     _puntos(portada, 0)
     return [_png(portada), _png(lamina_claves(foto, nota["claves"], et)), _png(lamina_pregunta(foto, pregunta_de(nota)))]
