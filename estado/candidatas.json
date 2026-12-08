@@ -12057,5 +12057,51 @@
   "links": [
    "https://blog.es.playstation.com/2026/12/08/ananta-se-publica-el-15-de-enero-de-2027-para-ps5/"
   ]
+ },
+ "fc0944fe50": {
+  "puntaje": 10.4,
+  "titular": "Steam filtra Back 4 Blood 2 y todo apunta a que será presentado en The Game Awards 2026",
+  "motivo": "3 fuentes · 3 en las últimas 6 h",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "Steam filtra Back 4 Blood 2 y todo apunta a que será presentado en The Game Awards 2026",
+    "link": "https://vandal.elespanol.com/noticia/2026342010/steam-filtra-back-4-blood-2-y-todo-apunta-a-que-sera-presentado-en-the-game-awards-2026/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-08T10:49+00:00",
+    "resumen": "Una beta cerrada para Back 4 Blood 2 ha aparecido en el registro de SteamDB y los jugadores creen que el juego podría presentarse en The Game Awards. Hace un par de años os informamos de que diversas pistas apuntaban a que Turtle Rock Studios podría estar trabajando en Back 4 Blood 2 . Ahora, en SteamDB acaba de aparecer una página para una beta cerrada de dicho juego , lo que podría indicar que el título será presentado más pronto que tarde. ¿Uno de los grandes anuncios de The Game Awards 2026 ? Como decimos, la secuela como tal no ha sido anunciada todavía de manera oficial , aunque la repen",
+    "imagen": "https://media.vandal.net/m/71414/back-4-blood-2021101220363680_1.jpg"
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "Back 4 Blood 2 appears on Steam database, potentially pointing to a big reveal from Left 4 Dead veterans",
+    "link": "https://www.gamesradar.com/games/fps/back-4-blood-2-appears-on-steam-database-potentially-pointing-to-a-big-reveal-from-left-4-dead-veterans-at-turtle-rock/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-08T11:04+00:00",
+    "resumen": "Could a Back 4 Blood sequel be underway?",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/3aa4JBvz4Sp7fMUNVEeS3d-1920-80.jpg"
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears",
+    "link": "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-08T11:11+00:00",
+    "resumen": "A sequel to Back 4 Blood , neatly titled Back 4 Blood 2, appears to have leaked. A listing of an upcoming closed beta test for the game popped up on Steam, suggesting an impending release. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/back-4-blood-crossplay-how-to-invite-friends-create-matches-8035-1634177260300.jpg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "fc0944fe50",
+  "creada": "2026-12-08T11:30+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026342010/steam-filtra-back-4-blood-2-y-todo-apunta-a-que-sera-presentado-en-the-game-awards-2026/",
+   "https://www.gamesradar.com/games/fps/back-4-blood-2-appears-on-steam-database-potentially-pointing-to-a-big-reveal-from-left-4-dead-veterans-at-turtle-rock/",
+   "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak"
+  ]
  }
 }
