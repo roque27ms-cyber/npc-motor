@@ -12528,9 +12528,9 @@
    }
   ],
   "solo_japon": false,
-  "ultima_hora": 2.2,
+  "ultima_hora": 2.4,
   "id": "9efafe9b2b",
-  "creada": "2026-12-08T15:11+00:00",
+  "creada": "2026-12-08T15:21+00:00",
   "links": [
    "https://news.xbox.com/en-us/2026/12/08/helldivers-2-dune-legendary-warbond/"
   ]
@@ -12562,16 +12562,16 @@
    }
   ],
   "solo_japon": false,
-  "ultima_hora": 0.5,
+  "ultima_hora": 0.6,
   "id": "8b98bf6fe1",
-  "creada": "2026-12-08T15:11+00:00",
+  "creada": "2026-12-08T15:21+00:00",
   "links": [
    "https://tierragamer.com/noticias/anime/pokemon-wild-card-teaser-estreno-verano-2027/",
    "https://www.polygon.com/pokemon-wild-card-teaser-release-window-2027/"
   ]
  },
  "840dfa2234": {
-  "puntaje": 9.9,
+  "puntaje": 9.8,
   "titular": "Sony habría fijado diciembre de 2027 como fecha límite para solicitar juegos físicos de PlayStation 5",
   "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
   "fuentes": [
@@ -12597,16 +12597,16 @@
    }
   ],
   "solo_japon": false,
-  "ultima_hora": 0.6,
+  "ultima_hora": 0.8,
   "id": "840dfa2234",
-  "creada": "2026-12-08T15:11+00:00",
+  "creada": "2026-12-08T15:21+00:00",
   "links": [
    "https://www.nintenderos.com/2026/12/sony-habria-fijado-diciembre-de-2027-como-fecha-limite-para-solicitar-juegos-fisicos-de-playstation-5/",
    "https://www.hobbyconsolas.com/videojuegos/playstation-dejara-producir-discos-juegos-enero-2028-pero-fecha-limite-para-presentar-lanzamientos-fisicos-sera-un-mes-antes_7070809_0.html"
   ]
  },
  "d7f1efb61b": {
-  "puntaje": 8.9,
+  "puntaje": 8.8,
   "titular": "Breve: Jurassic World Evolution 3 recibe la expansión Santuario",
   "motivo": "2 fuentes · 2 en las últimas 6 h · Japón se adelantó",
   "fuentes": [
@@ -12632,12 +12632,58 @@
    }
   ],
   "solo_japon": false,
-  "ultima_hora": 0.8,
+  "ultima_hora": 0.9,
   "id": "d7f1efb61b",
-  "creada": "2026-12-08T15:11+00:00",
+  "creada": "2026-12-08T15:21+00:00",
   "links": [
    "https://www.elotrolado.net/hilo_jurassic-world-evolution-3-recibe-la-expansion-santuario_2539426",
    "https://doope.jp/2026/12173648.html"
+  ]
+ },
+ "0cba54c37a": {
+  "puntaje": 8.4,
+  "titular": "ANANTA – Official 8 Minute Gameplay Overview Trailer",
+  "motivo": "3 fuentes · 1 en las últimas 6 h · Japón se adelantó",
+  "fuentes": [
+   {
+    "fuente": "INSIDE",
+    "titulo": "「キャラガチャなし」の都市型オープンワールドRPG『無限大ANANTA』約8分の最新映像！女性主人公が初披露、性別はいつでも切り替え可能",
+    "link": "https://www.inside-games.jp/article/2026/12/08/192278.html",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-08T02:35+00:00",
+    "resumen": "",
+    "imagen": null
+   },
+   {
+    "fuente": "4Gamer",
+    "titulo": "「無限大ANANTA」，8分にわたるトレイラーを公開。女性主人公が新たに登場。都市での生活や戦闘，車両カスタマイズなどを通じて，多彩な人生を体験できる",
+    "link": "https://www.4gamer.net/games/731/G073164/20261208004/",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-08T03:30+00:00",
+    "resumen": "2027年1月15日にグローバルで配信予定の都市型オープンワールドRPG「無限大ANANTA」のゲーム紹介トレイラーが本日公開された。8分にわたる映像では，都市での生活やアクティビティ，移動手段，車両カスタマイズ，さまざまな流派の武術を取り入れた戦闘などを紹介。女性主人公も新たに登場している。",
+    "imagen": null
+   },
+   {
+    "fuente": "GameSpot",
+    "titulo": "ANANTA – Official 8 Minute Gameplay Overview Trailer",
+    "link": "https://www.gamespot.com/videos/ananta-official-8-minute-gameplay-overview-trailer/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-08T14:50+00:00",
+    "resumen": "You're about to embark on an epic adventure in Story Mode, with a variety of gameplay to discover. The cities of Nova and Lingyun are awaiting your arrival. ANANTA will launch globally on all platforms on January 15th, 2027.",
+    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/12/11_08f663.jpg?w=300"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.5,
+  "id": "0cba54c37a",
+  "creada": "2026-12-08T15:21+00:00",
+  "links": [
+   "https://www.inside-games.jp/article/2026/12/08/192278.html",
+   "https://www.4gamer.net/games/731/G073164/20261208004/",
+   "https://www.gamespot.com/videos/ananta-official-8-minute-gameplay-overview-trailer/"
   ]
  },
  "e4270ab975": {
@@ -12667,9 +12713,9 @@
    }
   ],
   "solo_japon": false,
-  "ultima_hora": 0.9,
+  "ultima_hora": 1.1,
   "id": "e4270ab975",
-  "creada": "2026-12-08T15:11+00:00",
+  "creada": "2026-12-08T15:21+00:00",
   "links": [
    "https://www.elotrolado.net/noticias/consolas/playstation-portal-actualizacion-streaming",
    "https://vandal.elespanol.com/noticia/2026342002/sony-actualiza-playstation-portal-que-novedades-y-cambios-trae-consigo-su-nueva-actualizacion/"

@@ -1,0 +1,45 @@
+{
+ "titulo": "Actualización de PlayStation Portal: juego en la nube y nuevo menú",
+ "slug": "playstation-portal",
+ "extracto": "La nueva actualización de PlayStation Portal permite juego en la nube y ofrece un nuevo menú con funciones familiares mejoradas",
+ "cuerpo_html": "<p>La nueva <strong>actualización de PlayStation Portal</strong> ya se encuentra disponible para descargar. Sony ha lanzado un parche de sistema que añade funciones pensadas para toda la familia, además de retocar la interfaz y el control táctil del dispositivo remoto. La <strong>actualización de PlayStation Portal</strong> es un paso importante para mejorar la experiencia del usuario.</p><p>El cambio más destacado abre las puertas del juego en la nube a los más pequeños del hogar. Ahora, las cuentas infantiles que cuenten con una suscripción activa a PlayStation Plus Premium pueden hacer streaming de títulos de PS5 directamente en la consola portátil. Además, la <strong>actualización de PlayStation Portal</strong> integra un control parental más estricto.</p><h2>¿Qué cambia con la actualización de PlayStation Portal para las familias?</h2><p>Junto al streaming en la nube, la actualización integra un control parental más estricto administrado desde la aplicación móvil PlayStation Family. Los padres pueden definir el tiempo máximo de juego diario. Los niños pueden consultar en cualquier momento cuánto tiempo les queda desde el menú del dispositivo e incluso enviar una solicitud de extensión directamente a los padres para que la aprueben o rechacen en sus teléfonos.</p><p>Además, el sistema oculta automáticamente los juegos que superen la clasificación por edades permitida para la cuenta del menor. Estos títulos no aparecen en la interfaz principal, la biblioteca en la nube ni en los resultados de búsqueda. Por otro lado, la <strong>actualización de PlayStation Portal</strong> también ofrece un nuevo menú.</p><h2>Menú rápido rediseñado y accesibilidad expandida</h2><p>En cuanto a la experiencia general, la interfaz recibió un rediseño en su menú rápido para que las opciones más utilizadas estén al alcance de la mano. Los controles táctiles también cambian: la función del botón central del panel táctil ahora puede activarse simplemente manteniendo presionado el dedo sobre la pantalla, manteniendo la opción tradicional de tocar dos veces si el usuario lo prefiere. Finalmente, las herramientas de accesibilidad, como el texto de mayor tamaño y el lector de pantalla, operan ahora dentro de la pantalla de inicio de sesión y en las secciones de compras internas de los videojuegos.</p><p>Estas mejoras de software consolidan las funciones del portátil y buscan optimizar la experiencia de uso en el dispositivo. La <strong>actualización de PlayStation Portal</strong> es un paso acertado para mejorar la experiencia del usuario.</p><p>En nuestra lectura de NPC, nos parece un paso acertado que Sony escuche las necesidades del uso familiar y refine los accesos rápidos. ¿Qué te parece esta nueva actualización para el portátil de PlayStation?</p>",
+ "titular_naranja": "PlayStation Portal recibe",
+ "titular_blanco": "su nueva actualización con juego en la nube",
+ "etiqueta": "NOTICIAS",
+ "caption": "🎮 Sony lanzó una nueva actualización de sistema para PlayStation Portal con grandes cambios para el juego remoto.\n\nLa principal novedad es que las cuentas infantiles con suscripción a PlayStation Plus Premium ya pueden jugar títulos de PS5 en streaming desde la nube. Además, los padres pueden establecer límites de tiempo diario a través de la aplicación PlayStation Family, y los niños pueden solicitar más tiempo directamente desde el dispositivo.\n\nEsta actualización también protege a los menores ocultando automáticamente de la interfaz y de la biblioteca en la nube aquellos juegos que superen su clasificación por edades permitida.\n\nEl parche incluye un menú de acceso rápido rediseñado para encontrar opciones frecuentes en menos pasos, accesibilidad extendida a menús de compras y la opción de activar el botón táctil central con solo mantener presionado.\n\n¿Sueles usar el juego en la nube en tu PlayStation Portal?\n\nLee la nota completa en npclatino.com (link en la bio)",
+ "hashtags": [
+  "#NPCLatino",
+  "#SoloParaGamers",
+  "#PlayStationPortal",
+  "#PlayStation",
+  "#PS5"
+ ],
+ "es_esports": false,
+ "fecha_evento": "",
+ "agenda": [],
+ "nombres_sin_fuente": [],
+ "dudas": [],
+ "dudas_corregidas": 1,
+ "frase_clave": "PlayStation Portal",
+ "titulo_seo": "PlayStation Portal actualizado",
+ "meta_descripcion": "La nueva actualización de PlayStation Portal permite juego en la nube y ofrece un nuevo menú con funciones familiares mejoradas",
+ "alt_imagen": "PlayStation Portal: Actualización de PlayStation Portal: juego en la nube y nuevo menú",
+ "copia_pct": 0.5,
+ "avisos_yoast": [
+  "8 de 21 frases pasan de 20 palabras (máx. 25 %)"
+ ],
+ "fuentes": [],
+ "fuentes_material": [
+  {
+   "fuente": "ElOtroLado",
+   "link": "https://www.elotrolado.net/noticias/consolas/playstation-portal-actualizacion-streaming"
+  },
+  {
+   "fuente": "Vandal",
+   "link": "https://vandal.elespanol.com/noticia/2026342002/sony-actualiza-playstation-portal-que-novedades-y-cambios-trae-consigo-su-nueva-actualizacion/"
+  }
+ ],
+ "videos": [],
+ "modelo": "gemini/gemini-3.6-flash",
+ "foto": "https://images.elotrolado.net/headers/upload/9/b/9be6f3_ps-portal_news.jpg?1200"
+}

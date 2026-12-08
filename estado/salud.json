@@ -1,7 +1,7 @@
 {
- "corrida": "2026-12-08 11:11",
+ "corrida": "2026-12-08 11:21",
  "errores": [],
- "fuentes_ok": 53,
+ "fuentes_ok": 52,
  "fuentes_caidas": [
   {
    "fuente": "Riot Games Press Releases",
@@ -39,19 +39,26 @@
    "noticias": 0
   },
   {
-   "fuente": "Google News: \"Smash Bros\" torneo",
+   "fuente": "Google News: MenaRD",
+   "tipo": "google",
+   "ok": false,
+   "error": "HTTP 429",
+   "noticias": 0
+  },
+  {
+   "fuente": "Google News: esports \"República Dominicana\"",
    "tipo": "google",
    "ok": false,
    "error": "HTTP 429",
    "noticias": 0
   }
  ],
- "noticias": 516,
- "temas": 414,
- "nuevas": 4,
- "agregadas": 4,
+ "noticias": 517,
+ "temas": 415,
+ "nuevas": 5,
+ "agregadas": 1,
  "instagram": "@npclatino (2801 posts, 2/50 hoy)",
  "publicadas_web": 0,
  "publicadas_ig": 0,
- "producidas": 0
+ "producidas": 1
 }
