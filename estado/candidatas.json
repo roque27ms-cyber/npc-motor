@@ -11534,5 +11534,86 @@
   "links": [
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRV80d0NMTmFVM1RTZEpSSDJNZkNkVjRrZzJqYVJ3Rm02ZXU0U3QyOXNFSHFnRDNDY1R3d3dBa1lwSkM4dU5xZjFnSHE5RTZhQ0x2bzJveVVWcEhIZVl5R0o2eEN6QUh0UjRfcU1sWlo2N2NpejZ6S2VvUXNDOXRueGcyUlQ4VjNtVkdHcTZ0alVXREltVURVN01jRTZ0N0J3bGtpdWtLbWoyMUlq?oc=5"
   ]
+ },
+ "756e54d1fc": {
+  "puntaje": 10.4,
+  "titular": "Overwatch tendrá una colaboración con Fallout",
+  "motivo": "3 fuentes · 3 en las últimas 6 h",
+  "fuentes": [
+   {
+    "fuente": "Eurogamer.es",
+    "titulo": "Overwatch tendrá una colaboración con Fallout",
+    "link": "https://www.eurogamer.es/overwatch-tendra-una-colaboracion-con-fallout",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-07T23:56+00:00",
+    "resumen": "Blizzard ha confirmado que Overwatch tendrá próximamente una colaboración con Fallout. Leer más",
+    "imagen": "https://assetsio.gnwcdn.com/Overwatch-Hudson.jpg?width=690&quality=85&format=jpg&auto=webp"
+   },
+   {
+    "fuente": "Polygon",
+    "titulo": "Overwatch Teases Official Fallout Crossover",
+    "link": "https://www.polygon.com/overwatch-fallout-crossover-teaser/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-07T19:38+00:00",
+    "resumen": "Blizzard Entertainment and Bethesda Softworks are teaming up to bring Fallout to Overwatch with a new crossover coming in season 6.",
+    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23627198/fallout_3.jpg"
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero",
+    "link": "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-07T20:18+00:00",
+    "resumen": "Overwatch is continuing its hot streak of unexpected collaborations, this time with an upcoming Fallout crossover that should be landing during the shooter's Season 6: Chasing Shadows. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/Overwatch-Hudson.png?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.6,
+  "id": "756e54d1fc",
+  "creada": "2026-12-08T00:30+00:00",
+  "links": [
+   "https://www.eurogamer.es/overwatch-tendra-una-colaboracion-con-fallout",
+   "https://www.polygon.com/overwatch-fallout-crossover-teaser/",
+   "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration"
+  ]
+ },
+ "fe9ef4428b": {
+  "puntaje": 8.3,
+  "titular": "Path of Exile 2 se podrá jugar completamente gratis a partir de esta semana tras abandonar su acceso anticipado con la versión 1.0",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vida Extra",
+    "titulo": "Path of Exile 2 se podrá jugar completamente gratis a partir de esta semana tras abandonar su acceso anticipado con la versión 1.0",
+    "link": "https://www.vidaextra.com/rpg/path-of-exile-2-se-podra-jugar-completamente-gratis-esta-semana-abandonar-su-acceso-anticipado-version-1-0",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-07T10:08+00:00",
+    "resumen": "Tras estrenarse en acceso anticipado de pago en diciembre de 2024, Path of Exile 2 culmina esa etapa esta semana con el lanzamiento de su versión 1.0, momento en el que pasará a ser free-to-play en PC, PS5 y Xbox Series X/S. Quienes esperaban probar el ARPG de Grinding Gear Games sin adquirir el pack de pago podrán descargarlo gratis y quedárselo para siempre. No es un acceso gratuito, sino que el juego es gratis en su totalidad. Eso sí, cuenta con microtransacciones. El salto a la versión 1.0 cierra la campaña de seis actos, llevando a los jugadores de vuelta a Oriath con los actos quinto y s",
+    "imagen": "https://i.blogs.es/a01ce9/poe2/1024_2000.jpeg"
+   },
+   {
+    "fuente": "GameSpot",
+    "titulo": "Path of Exile 2 1.0 – Everything To Know",
+    "link": "https://www.gamespot.com/videos/path-of-exile-2-1-0-everything-to-know/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-07T23:30+00:00",
+    "resumen": "From its expanded campaign to its new classes, here’s everything to know about Path of Exile 2’s 1.0 update.",
+    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/12/poe2_etk_site.jpg?w=300"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.0,
+  "id": "fe9ef4428b",
+  "creada": "2026-12-08T00:30+00:00",
+  "links": [
+   "https://www.vidaextra.com/rpg/path-of-exile-2-se-podra-jugar-completamente-gratis-esta-semana-abandonar-su-acceso-anticipado-version-1-0",
+   "https://www.gamespot.com/videos/path-of-exile-2-1-0-everything-to-know/"
+  ]
  }
 }
