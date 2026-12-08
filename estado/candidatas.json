@@ -12720,5 +12720,53 @@
    "https://www.elotrolado.net/noticias/consolas/playstation-portal-actualizacion-streaming",
    "https://vandal.elespanol.com/noticia/2026342002/sony-actualiza-playstation-portal-que-novedades-y-cambios-trae-consigo-su-nueva-actualizacion/"
   ]
+ },
+ "345be81931": {
+  "puntaje": 12.3,
+  "titular": "Pokémon Go 'Champions Celebration' event guide",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Polygon",
+    "titulo": "Pokémon Go 'Champions Celebration' event guide",
+    "link": "https://www.polygon.com/pokemon-go-champions-celebration-event-pass-research/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-08T15:27+00:00",
+    "resumen": "Pokémon Go's Pokémon Champions event features a Go Pass, higher Kecleon rates, and more. We list all the bonuses here.",
+    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/unnamed-2.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.8,
+  "id": "345be81931",
+  "creada": "2026-12-08T16:15+00:00",
+  "links": [
+   "https://www.polygon.com/pokemon-go-champions-celebration-event-pass-research/"
+  ]
+ },
+ "d0cd75a439": {
+  "puntaje": 10.1,
+  "titular": "Epic CEO and COO Address Fortnite Infinite AI Complaints",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "This Week in Videogames",
+    "titulo": "Epic CEO and COO Address Fortnite Infinite AI Complaints",
+    "link": "https://thisweekinvideogames.com/news/epic-ceo-and-coo-address-fortnite-infinite-ai-complaints/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-08T14:30+00:00",
+    "resumen": "COO Daniel Vogel said Epic's art directors \"own the outcome\" of Fortnite's art direction, not AI tools, following criticism of new \"high-fiedlity\" skins The post Epic CEO and COO Address Fortnite Infinite AI Complaints appeared first on This Week in Videogames - TWIV .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.8,
+  "id": "d0cd75a439",
+  "creada": "2026-12-08T16:15+00:00",
+  "links": [
+   "https://thisweekinvideogames.com/news/epic-ceo-and-coo-address-fortnite-infinite-ai-complaints/"
+  ]
  }
 }
