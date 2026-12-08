@@ -440,22 +440,19 @@ def _url_publica(img):
 def _jpg_publico(f):
     """Instagram solo acepta JPEG: convierte la pieza y la sube a la biblioteca de WordPress."""
     import io
-    import requests
     from PIL import Image
     url = _url_publica(f.get("imagen"))
     local = os.path.join(ESTADO, "piezas", f"{f['id']}.png")
     if url.lower().endswith((".jpg", ".jpeg")):
         return url
-    if url.startswith("http"):
-        r = requests.get(url, timeout=60)
-        r.raise_for_status()
-        datos = r.content
+    if url.startswith("http"):  # con cabecera de navegador: el hosting rechaza (406) las descargas automáticas
+        foto = imagen.bajar_foto(url)
     elif os.path.exists(local):  # la pieza recién hecha en esta corrida todavía no está subida al repo
-        datos = open(local, "rb").read()
+        foto = Image.open(local)
     else:
         raise RuntimeError("la nota no tiene pieza de Instagram")
     buf = io.BytesIO()
-    Image.open(io.BytesIO(datos)).convert("RGB").save(buf, "JPEG", quality=92)
+    foto.convert("RGB").save(buf, "JPEG", quality=92)
     _, src = wordpress.subir_imagen(buf.getvalue(), f"{f['id']}-instagram.jpg", f.get("tema", "NPC Latino"),
                                     tipo="image/jpeg")
     return src
