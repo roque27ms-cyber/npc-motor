@@ -11685,5 +11685,88 @@
   "links": [
    "https://tierragamer.com/noticias/videojuegos/smash-bros-rumor-motor-kirby-air-riders/"
   ]
+ },
+ "da10abc9c1": {
+  "puntaje": 9.7,
+  "titular": "“Anime GTA” ANANTA gets new trailer showcasing urban open world, martial arts, and activities like bowling and mahjong",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "AUTOMATON WEST",
+    "titulo": "“Anime GTA” ANANTA gets new trailer showcasing urban open world, martial arts, and activities like bowling and mahjong",
+    "link": "https://automaton-media.com/en/news/anime-gta-ananta-gets-new-trailer-showcasing-urban-open-world-martial-arts-and-activities-like-bowling-and-mahjong/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-08T03:43+00:00",
+    "resumen": "The full game is scheduled to release as a free-to-play title on January 15 for PC, PS5 and mobile platforms.",
+    "imagen": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261208-483273-header.webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 3.8,
+  "id": "da10abc9c1",
+  "creada": "2026-12-08T07:30+00:00",
+  "links": [
+   "https://automaton-media.com/en/news/anime-gta-ananta-gets-new-trailer-showcasing-urban-open-world-martial-arts-and-activities-like-bowling-and-mahjong/"
+  ]
+ },
+ "ff734ba01e": {
+  "puntaje": 9.4,
+  "titular": "Oasis Gaming sweep GODX to stretch winning run to six in SEA Kickoff qualifier",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "Esports Insider",
+    "titulo": "Oasis Gaming sweep GODX to stretch winning run to six in SEA Kickoff qualifier",
+    "link": "https://esportsinsider.com/2026/12/oasis-gaming-extend-winning-run-to-six-by-sweeping-godx-in-sea-kickoff-qualifier",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-08T07:12+00:00",
+    "resumen": "Oasis Gaming beat Thailand Closed Qualifier #2 winners GODX 2-0 in the Southeast Asia Kickoff Qualifier Playoffs, their sixth straight series win. The Philippine side next meet Xipto Esports in the upper bracket on Tuesday 8 December, with Southeast Asia's open place at January's Pacific Kickoff in Bangkok at stake. The post Oasis Gaming sweep GODX to stretch winning run to six in SEA Kickoff qualifier appeared first on Esports Insider .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "ff734ba01e",
+  "creada": "2026-12-08T07:30+00:00",
+  "links": [
+   "https://esportsinsider.com/2026/12/oasis-gaming-extend-winning-run-to-six-by-sweeping-godx-in-sea-kickoff-qualifier"
+  ]
+ },
+ "77518b5030": {
+  "puntaje": 8.4,
+  "titular": "Microsoft ahora permite usar cuentas de Apple o Google para crear una cuenta Xbox",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Eurogamer.es",
+    "titulo": "Microsoft ahora permite usar cuentas de Apple o Google para crear una cuenta Xbox",
+    "link": "https://www.eurogamer.es/microsoft-ahora-permite-usar-cuentas-de-apple-o-google-para-crear-una-cuenta-xbox",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-07T23:12+00:00",
+    "resumen": "Microsoft ha anunciado que a partir de esta semana se podrán utilizar cuentas de Apple y Google para crear una cuenta de Xbox, eliminando el requisito de usar una cuenta Microsoft. Leer más",
+    "imagen": "https://assetsio.gnwcdn.com/2f8837f9-009d-45e1-9cdf-32dcc12b.jpg?width=690&quality=85&format=jpg&auto=webp"
+   },
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Ya no necesitarás cuenta de Microsoft para acceder a tu Xbox y ahora bastan de Google o Apple",
+    "link": "https://www.hobbyconsolas.com/videojuegos/ya-no-necesitaras-cuenta-microsoft-para-acceder-tu-xbox-ahora-bastan-google-apple_7070692_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-08T07:12+00:00",
+    "resumen": "Microsoft se lanza a la piscina y confirma que ahora hay nuevas formas más rápidas y simples para acceder a tu Xbox al iniciar sesión, como una cuenta de Google o de Apple.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/08/6b17a901941f02-89343587.jpeg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "77518b5030",
+  "creada": "2026-12-08T07:30+00:00",
+  "links": [
+   "https://www.eurogamer.es/microsoft-ahora-permite-usar-cuentas-de-apple-o-google-para-crear-una-cuenta-xbox",
+   "https://www.hobbyconsolas.com/videojuegos/ya-no-necesitaras-cuenta-microsoft-para-acceder-tu-xbox-ahora-bastan-google-apple_7070692_0.html"
+  ]
  }
 }
