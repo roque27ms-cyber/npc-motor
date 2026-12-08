@@ -44,4 +44,4 @@ jobs:
           git add estado
           git diff --cached --quiet && exit 0
           git commit -q -m "estado $(TZ=America/Santo_Domingo date '+%Y-%m-%d %H:%M') (hora RD)"
-          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+          for i in 1 2 3; do git pull --rebase -X theirs -q origin main && git push -q origin HEAD:main && break; git rebase --abort 2>/dev/null; sleep 5; done
