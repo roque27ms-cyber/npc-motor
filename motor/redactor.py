@@ -433,3 +433,163 @@ def redactar(candidata):
         nota["fuentes_material"] = [{"fuente": f["fuente"], "link": f["link"]} for f in candidata["fuentes"][:8]]
         nota["videos"] = videos
     return nota, imagen, modelo
+
+
+# ---------------- Modo «ficha» (prueba desde el 8 dic 2026) ----------------
+# Para que la IA no invente: 1) saca una ficha de hechos y cada hecho trae la frase exacta de la fuente;
+# 2) el código comprueba que esa frase está de verdad en la fuente (lo que no está, se borra);
+# 3) la nota se escribe SOLO con la ficha, y cada cifra y nombre propio tiene que estar en ella.
+FICHA = """Eres documentalista de NPC Latino. Lees el TEXTO DE LA FUENTE de una noticia de videojuegos y sacas sus hechos.
+Reglas:
+- Solo hechos que el texto dice de forma explícita. Nada de memoria, nada deducido.
+- Cada hecho trae "cita": un fragmento COPIADO LETRA POR LETRA del texto (de 4 a 30 palabras, en su idioma original)
+  donde se dice ese hecho. Si no puedes copiar la frase exacta, no pongas el hecho.
+- Prioriza lo útil para el jugador: qué es, fecha y hora, plataformas, precio, qué cambia, cómo se consigue o se juega,
+  quién lo anunció, y el contexto que la propia fuente da (antecedentes, versiones anteriores, cifras).
+- "rapida": datos para la ficha rápida que va arriba de la nota (solo los que estén en el texto): juego, fecha,
+  plataformas, precio, desarrolladora. Cada uno con su cita exacta.
+Responde SOLO JSON:
+{"tema": "de qué trata en una línea",
+ "hechos": [{"dato": "el hecho en español, en tus palabras", "cita": "fragmento exacto del texto"}],
+ "rapida": [{"etiqueta": "Juego|Fecha|Plataformas|Precio|Desarrolladora", "valor": "en español", "cita": "fragmento exacto"}]}"""
+
+SISTEMA_FICHA = SISTEMA.replace(
+    "- Das contexto: qué pasó, por qué importa, antecedentes y qué viene después.",
+    "- Das contexto SOLO con los hechos de la FICHA: qué pasó, por qué importa, antecedentes que la ficha traiga y qué viene después.") + """
+
+MODO FICHA (manda sobre todo lo anterior):
+- Escribes SOLO con la FICHA DE HECHOS. No tienes otra información. Cada nombre propio, fecha, cifra, plataforma
+  o precio de tu nota tiene que estar en la ficha. Nada de memoria: ni antecedentes, ni otros juegos, ni fechas de
+  lanzamiento, ni personajes que no estén en la ficha. Si un dato útil falta, no lo pongas.
+- Lo propio es la redacción, el orden, el ángulo para el jugador latino y la «Lectura de NPC» (opinión marcada).
+- Entre 300 y 500 palabras. No pongas la ficha rápida en el cuerpo: el sistema la agrega solo."""
+
+
+def _cita_en(cita, texto_plano):
+    c = _plano(cita).strip()
+    return len(c.split()) >= 3 and c in texto_plano
+
+
+def ficha_de_hechos(texto):
+    """Devuelve (ficha, modelo|error). Solo quedan los hechos cuya cita está de verdad en el texto."""
+    plano = re.sub(r"\s+", " ", _plano(texto))
+
+    def ok(j):
+        if not isinstance(j, dict) or not isinstance(j.get("hechos"), list):
+            return "falta la lista hechos"
+        buenos = [h for h in j["hechos"] if isinstance(h, dict) and _cita_en(str(h.get("cita", "")), plano)]
+        if len(buenos) < 4:
+            return (f"solo {len(buenos)} hechos tienen una cita copiada letra por letra del texto; "
+                    "copia los fragmentos exactos (mismas palabras, mismo idioma)")
+        return None
+    j, modelo = ia.chat_json(FICHA, "TEXTO DE LA FUENTE:\n" + texto[:16000], ok, max_tokens=3000, temperatura=0.1)
+    if not j:
+        return None, modelo
+    j["hechos"] = [h for h in j["hechos"] if _cita_en(str(h.get("cita", "")), plano)]
+    j["rapida"] = [r for r in j.get("rapida") or [] if isinstance(r, dict) and r.get("valor")
+                   and _cita_en(str(r.get("cita", "")), plano)]
+    return j, modelo
+
+
+def _fuente_principal(candidata):
+    """Una sola noticia: la fuente oficial si la hay; si no, la primera que traiga texto suficiente."""
+    fuentes = candidata["fuentes"][:6]
+    orden = sorted(fuentes, key=lambda f: 0 if captar.nombre_oficial(captar.enlace_real(f["link"]), f.get("fuente", "")) else 1)
+    for f in orden:
+        link = captar.enlace_real(f["link"])
+        a = captar.analizar_articulo(link, maximo=12000)
+        if len(a["texto"]) >= MIN_TEXTO:
+            return f, link, a
+    return None, None, None
+
+
+def redactar_con_ficha(candidata):
+    """Igual que redactar(), pero escribe desde la ficha de hechos verificada. Devuelve (nota, imagen, modelo|error)."""
+    f, link, a = _fuente_principal(candidata)
+    if not f:
+        return None, None, "ninguna fuente trae texto suficiente para escribir sin inventar"
+    oficiales = []
+    nombre_of = captar.nombre_oficial(link, f.get("fuente", ""))
+    if nombre_of:
+        oficiales.append({"fuente": nombre_of, "link": link})
+    for o in a["oficiales"]:
+        if o["link"] not in {x["link"] for x in oficiales}:
+            oficiales.append(o)
+    oficiales = oficiales[:5]
+    imagen = a["og"] if captar.imagen_valida(a["og"]) else next(
+        (x.get("imagen") for x in candidata["fuentes"] if captar.imagen_valida(x.get("imagen"))), None)
+    ficha, modelo = ficha_de_hechos(a["texto"])
+    if not ficha:
+        return None, imagen, f"no se pudo armar la ficha de hechos ({modelo})"
+    hechos_txt = "\n".join(f"- {h['dato']}  [fuente: «{h['cita']}»]" for h in ficha["hechos"])
+    base = hechos_txt + "\n" + candidata["titular"] + "\n" + " ".join(r["valor"] for r in ficha["rapida"])
+    permitidos = _numeros(base) | {str(datetime.now().year), str(datetime.now().year + 1)}
+    internas = wordpress.relacionadas(candidata["titular"] + " " + f["titulo"])
+    lista_int = "\n".join(f"- {x['titulo']} — {x['link']}" for x in internas) or "(ninguna)"
+
+    def validar(j):
+        for k in ("titulo", "cuerpo_html", "titular_naranja", "titular_blanco", "caption", "extracto"):
+            if not isinstance(j.get(k), str) or not j[k].strip():
+                return f"falta {k}"
+        cuerpo = re.sub(r"<[^>]+>|https?://\S+", " ", j["cuerpo_html"])
+        palabras = len(cuerpo.split())
+        if palabras < 300:
+            return f"cuerpo corto ({palabras} palabras): desarrolla más los hechos de la ficha, sin agregar datos"
+        enl = revisar_enlaces(j["cuerpo_html"], oficiales, internas)
+        if enl:
+            return "; ".join(enl)
+        todo = cuerpo + " " + j["titulo"] + " " + j["caption"] + " " + j["titular_naranja"] + " " + j["titular_blanco"]
+        inventados = [n for n in _numeros(todo) if n not in permitidos and len(n) > 1]
+        if inventados:
+            return f"cifras que no están en la ficha: {inventados[:5]}; quítalas"
+        sueltos = [w for w in nombres_sin_fuente(j["titulo"] + ". " + j["cuerpo_html"] + ". " + j["caption"], base)
+                   if _plano(w) not in ("npc", "latino", "npclatino")]
+        if sueltos:
+            return f"nombres que no están en la ficha: {sueltos[:6]}; quítalos o usa solo los de la ficha"
+        c = copia(j["cuerpo_html"], a["texto"])
+        if c > 0.03:
+            return f"el {c:.0%} del texto repite frases de la fuente: reescribe con tus palabras"
+        if MEDIOS.search(j["caption"] + " " + cuerpo):
+            return "no nombres otros medios"
+        largo_ig = len(re.sub(r"#\w+", "", j["caption"]).strip())
+        if largo_ig < 500:
+            return f"el caption tiene {largo_ig} caracteres: cuenta más (600 a 1100) solo con hechos de la ficha"
+        return None
+
+    lista_of = "\n".join(f"- {o['fuente']} — {o['link']}" for o in oficiales) or "(ninguna: no pongas enlaces externos)"
+    mensaje = (f"TEMA: {candidata['titular']}\n\nFICHA DE HECHOS (lo único que sabes):\n{hechos_txt}\n\nFUENTES OFICIALES "
+               f"(las únicas que se citan y enlazan):\n{lista_of}\n\nNOTAS DE NPC LATINO (enlaces internos):\n{lista_int}")
+    nota, modelo = ia.chat_json(SISTEMA_FICHA, mensaje, validar)
+    if not nota:
+        return None, imagen, modelo
+    nota["dudas"] = verificar(nota, hechos_txt)
+    nota = corregir_dudas(nota, hechos_txt)
+    con_seo, avisos = pase_seo(nota, oficiales, internas, a["texto"])
+    if not con_seo:
+        return None, imagen, f"SEO de Yoast sin cumplir: {avisos}"
+    nota = con_seo
+    final = re.sub(r"<[^>]+>|https?://\S+", " ", nota["cuerpo_html"] + " " + nota["titulo"] + " " + nota.get("meta_descripcion", ""))
+    extra = [n for n in _numeros(final) if n not in permitidos and len(n) > 1]
+    extra_n = [w for w in nombres_sin_fuente(final, base) if _plano(w) not in ("npc", "latino", "npclatino")]
+    if extra or extra_n:  # el pase de SEO no puede meter datos nuevos
+        return None, imagen, f"el pase de SEO agregó datos sin ficha: {(extra + extra_n)[:6]}"
+    if ficha["rapida"]:  # ficha rápida arriba de la nota (datos con cita comprobada)
+        filas = "".join(f"<li><strong>{r['etiqueta']}:</strong> {r['valor']}</li>" for r in ficha["rapida"][:5])
+        nota["cuerpo_html"] = f'<ul class="npc-ficha-rapida">{filas}</ul>' + nota["cuerpo_html"]
+    nota["copia_pct"] = round(100 * copia(nota["cuerpo_html"], a["texto"]), 1)
+    nota["avisos_yoast"] = avisos
+    nota["etiqueta"] = "ESPORTS" if str(nota.get("etiqueta", "")).strip().upper() == "ESPORTS" else "NOTICIAS"
+    nota["es_esports"] = nota["etiqueta"] == "ESPORTS"
+    nota["cuerpo_html"] = re.sub(r"[^.!?¡>]*link en la bio[^<]*", "", nota["cuerpo_html"], flags=re.I)
+    nota["extracto"] = nota.get("meta_descripcion") or nota["extracto"]
+    nota["hashtags"] = [h if h.startswith("#") else "#" + h for h in (nota.get("hashtags") or [])]
+    if "#NPCLatino" not in nota["hashtags"]:
+        nota["hashtags"].insert(0, "#NPCLatino")
+    nota["hashtags"] = nota["hashtags"][:5]
+    nota["fuentes"] = oficiales
+    nota["fuentes_material"] = [{"fuente": f.get("fuente", ""), "link": link}]
+    nota["videos"] = a["videos"][:2]
+    nota["modo"] = "ficha"
+    nota["ficha"] = ficha
+    nota["material_texto"] = a["texto"][:12000]
+    return nota, imagen, modelo

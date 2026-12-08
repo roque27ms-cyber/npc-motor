@@ -651,7 +651,8 @@ def nota_manual(c):
 
 def producir(c):
     """Redacta, genera la imagen y deja el borrador. Devuelve los campos para la bandeja."""
-    nota, foto_url, modelo = nota_manual(c) or redactor.redactar(c)
+    # Sin nota del editor (Claude), el motor escribe en modo ficha: solo hechos con cita comprobada en la fuente.
+    nota, foto_url, modelo = nota_manual(c) or redactor.redactar_con_ficha(c)
     if not nota:
         return {"Estado": f"No se redactó: {modelo}"[:300]}
     guardar(f"notas/{c['id']}.json", {**nota, "modelo": modelo, "foto": foto_url})
