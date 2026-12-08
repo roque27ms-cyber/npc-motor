@@ -11615,5 +11615,51 @@
    "https://www.vidaextra.com/rpg/path-of-exile-2-se-podra-jugar-completamente-gratis-esta-semana-abandonar-su-acceso-anticipado-version-1-0",
    "https://www.gamespot.com/videos/path-of-exile-2-1-0-everything-to-know/"
   ]
+ },
+ "1cca90f4b3": {
+  "puntaje": 8.8,
+  "titular": "Marvel dice que Avengers: Doomsday no tuvo IA, pero que ya la andan considerando",
+  "motivo": "3 fuentes · 2 en las últimas 6 h",
+  "fuentes": [
+   {
+    "fuente": "IGN Latinoamérica",
+    "titulo": "Kevin Feige confirma que no se usó IA en Avengers: Doomsday, pero no descarta implementarla en futuros proyectos de Marvel",
+    "link": "https://latam.ign.com/avengers-doomsday/115620/kevin-feige-confirma-que-no-se-uso-ia-en-avengers-doomsday-pero-no-descarta-implementarla-en-futuros",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-08T00:27+00:00",
+    "resumen": "El presidente de Marvel Studios aseguró que no tienen interés en generar guiones, historias o actuaciones mediante inteligencia artificial. El uso de la inteligencia artificial continúa generando debate dentro de Hollywood y Marvel Studios ya fijó su postura al respecto. Durante una entrevista con YTN, Kevin Feige confirmó que no se empleó IA en la producción de Avengers: Doomsday, aunque reconoció que el estudio podría considerarla más adelante si …",
+    "imagen": "https://sm.ign.com/ign_latam/screenshot/default/marvel-boss-kevin-feige-says-ai-wasnt-used-in-avengers-dooms_tsmc.jpg"
+   },
+   {
+    "fuente": "TierraGamer",
+    "titulo": "Marvel dice que Avengers: Doomsday no tuvo IA, pero que ya la andan considerando",
+    "link": "https://tierragamer.com/noticias/cine/avengers-doomsday-no-tuvo-ia-marvel-dice/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-08T00:00+00:00",
+    "resumen": "Marvel asegura que Avengers: Doomsday no usó IA, aunque Kevin Feige admite que la tecnología podría formar parte del futuro del MCU La entrada Marvel dice que Avengers: Doomsday no tuvo IA, pero que ya la andan considerando la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
+    "imagen": null
+   },
+   {
+    "fuente": "Kotaku",
+    "titulo": "Marvel Says There Was No AI Used In Avengers: Doomsday, But That Might Change For Future MCU Projects",
+    "link": "https://kotaku.com/avengers-doomsday-marvel-studios-ai-genai-kevin-feige-2001005524",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-07T14:30+00:00",
+    "resumen": "Marvel Studios president Kevin Feige says the company has ‘no interest in AI-generated script or story or performance’",
+    "imagen": "https://kotaku.com/app/uploads/2026/07/steve-rogers-1280x720.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.1,
+  "id": "1cca90f4b3",
+  "creada": "2026-12-08T01:30+00:00",
+  "links": [
+   "https://latam.ign.com/avengers-doomsday/115620/kevin-feige-confirma-que-no-se-uso-ia-en-avengers-doomsday-pero-no-descarta-implementarla-en-futuros",
+   "https://tierragamer.com/noticias/cine/avengers-doomsday-no-tuvo-ia-marvel-dice/",
+   "https://kotaku.com/avengers-doomsday-marvel-studios-ai-genai-kevin-feige-2001005524"
+  ]
  }
 }
