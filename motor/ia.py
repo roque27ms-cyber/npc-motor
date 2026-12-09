@@ -181,11 +181,12 @@ def chat_json(sistema, mensaje, validar, max_tokens=4500, temperatura=0.4):
     return None, " || ".join(dict.fromkeys(fallas))
 
 
+VISION_CF = ["@cf/meta/llama-4-scout-17b-16e-instruct", "@cf/mistralai/mistral-small-3.1-24b-instruct"]
+
+
 def ver_imagenes(sistema, texto, imagenes, validar, max_tokens=2000):
     """Gemini con visión: manda texto + imágenes (bytes PNG/JPEG) y devuelve (json, modelo) o (None, error).
     Se usa para la segunda revisión de las piezas de Instagram (portada y láminas)."""
-    if not GEMINI_CLAVE:
-        return None, "sin clave de Gemini"
     import base64
     partes = [{"text": texto}]
     import io
@@ -200,7 +201,7 @@ def ver_imagenes(sistema, texto, imagenes, validar, max_tokens=2000):
               "generationConfig": {"temperature": 0.1, "maxOutputTokens": max(max_tokens, 4000),
                                    "responseMimeType": "application/json"}}
     fallas = []
-    for modelo in _gemini_lista():
+    for modelo in (_gemini_lista() if GEMINI_CLAVE else []):
         for intento in range(4):
             try:
                 r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
@@ -224,4 +225,23 @@ def ver_imagenes(sistema, texto, imagenes, validar, max_tokens=2000):
                 return j, "gemini/" + modelo
             fallas.append(f"{modelo}: {problema}")
             break
+    # Respaldo: visión de Cloudflare Workers AI (cuenta de NPC) cuando Gemini agotó su cuota.
+    if disponible():
+        jpgs = [p["inline_data"]["data"] for p in partes if "inline_data" in p]
+        contenido = [{"type": "text", "text": texto}] + [
+            {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + d}} for d in jpgs]
+        for modelo in VISION_CF:
+            try:
+                res = _run(modelo, {"messages": [{"role": "system", "content": sistema},
+                                                 {"role": "user", "content": contenido}],
+                                    "max_tokens": max_tokens, "temperature": 0.1}, timeout=180)
+            except Exception as e:
+                fallas.append(str(e)[:120])
+                continue
+            resp = res.get("response")
+            j = resp if isinstance(resp, dict) else json_de(resp)
+            problema = validar(j) if j else "respuesta sin JSON válido"
+            if not problema:
+                return j, modelo
+            fallas.append(f"{modelo.split('/')[-1]}: {problema}")
     return None, " || ".join(fallas) or "sin respuesta"
