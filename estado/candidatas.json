@@ -13489,5 +13489,75 @@
   "links": [
    "https://esportsinsider.com/2026/12/xipto-esports-recover-from-a-map-down-to-beat-oasis-gaming-in-sea-kickoff-qualifier"
   ]
+ },
+ "6934c32e4b": {
+  "puntaje": 9.8,
+  "titular": "GTA VI reabre el debate del doblaje y Rockstar tiene algo que decir: no es falta de ganas, son las \"cerca de 500 horas de diálogos\"",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vida Extra",
+    "titulo": "GTA VI reabre el debate del doblaje y Rockstar tiene algo que decir: no es falta de ganas, son las \"cerca de 500 horas de diálogos\"",
+    "link": "https://www.vidaextra.com/accion/gta-vi-reabre-debate-doblaje-rockstar-tiene-algo-que-decir-no-falta-ganas-cerca-500-horas-dialogos",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-09T10:02+00:00",
+    "resumen": "Que Grand Theft Auto VI llegue solo con voces en inglés y subtítulos al castellano no es ninguna sorpresa para los fans de Rockstar Games. Ha sido así en todas las entregas de la franquicia. Sin embargo, la gran cantidad de diálogos que se disparan en plena acción (especialmente mientras conducimos) ha puesto el foco sobre el doblaje y la accesibilidad. Un miembro del estudio se ha pronunciado ante las críticas por parte de ciertos sectores de la comunidad por la dificultad de seguir la historia y el hecho de que ni siquiera todas las conversaciones ambientales están subtituladas. Según ha exp",
+    "imagen": "https://i.blogs.es/c77458/gta-6/1024_2000.jpeg"
+   },
+   {
+    "fuente": "Xataka Videojuegos",
+    "titulo": "GTA VI reabre el debate del doblaje y Rockstar tiene algo que decir: no es falta de ganas, son las \"cerca de 500 horas de diálogos\"",
+    "link": "https://www.xataka.com/videojuegos/gta-vi-reabre-debate-doblaje-rockstar-tiene-algo-que-decir-no-falta-ganas-cerca-500-horas-dialogos",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-09T11:36+00:00",
+    "resumen": "Unas 15.000 líneas de diálogo adicional para un personaje secundario. Es lo que dice haber grabado Stephen Root, la voz de Brian en 'GTA VI'. Es el perfecto caso práctico que nos ayuda a entender, si lo multiplicamos por el número de personajes del juego y sus líneas de diálogo, por qué una vez más Rockstar lanza un juego tan esperado como este sin el menor atisbo de doblaje. Idiomas disponibles. 'GTA VI' salió el 19 de noviembre con voces únicamente en inglés y con 13 idiomas disponibles, español de España incluido. Esta semana Alastair MacGregor, vicepresidente de audio de Rockstar, ha conta",
+    "imagen": "https://i.blogs.es/2c27bc/jason_and_lucia_08/1024_2000.jpeg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.9,
+  "id": "6934c32e4b",
+  "creada": "2026-12-09T12:30+00:00",
+  "links": [
+   "https://www.vidaextra.com/accion/gta-vi-reabre-debate-doblaje-rockstar-tiene-algo-que-decir-no-falta-ganas-cerca-500-horas-dialogos",
+   "https://www.xataka.com/videojuegos/gta-vi-reabre-debate-doblaje-rockstar-tiene-algo-que-decir-no-falta-ganas-cerca-500-horas-dialogos"
+  ]
+ },
+ "012bc12ae7": {
+  "puntaje": 8.3,
+  "titular": "Samsung Now Lets You Play GTA 6 Without A Console",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "GameSpot",
+    "titulo": "Samsung Now Lets You Play GTA 6 Without A Console",
+    "link": "https://www.gamespot.com/articles/samsung-now-lets-you-play-gta-6-without-a-console/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-08T18:51+00:00",
+    "resumen": "Just before The Game Awards kicks off and Rockstar Games' latest open-world crime sim likely sweeps up the competition, Samsung is giving everyone the opportunity to play Grand Theft Auto 6 without a console. But there's a catch: You'll need a Smart TV and the Xbox app. The technology company posted the news on its official website on December 8 , confirming that Samsung is \"bringing Grand Theft Auto 6 to millions\" of Smart TVs thanks to the Xbox Cloud Gaming app. Because there's no console involved, you don't have to download anything. Just turn on your Samsung Smart TV, navigate to the Samsu",
+    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-image-1.jpg?w=300"
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "It's now possible to play GTA 6 on Samsung TVs without owning a console",
+    "link": "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-09T11:33+00:00",
+    "resumen": "Up until this point, owning a gaming console was the only way to play Grand Theft Auto 6 . While you could stream the game through the cloud on Xbox consoles - including last-gen console Xbox One - there was no way to stream it to other devices. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/ULTIMATE_EDITION_STOCK_305_01.jpg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.0,
+  "id": "012bc12ae7",
+  "creada": "2026-12-09T12:30+00:00",
+  "links": [
+   "https://www.gamespot.com/articles/samsung-now-lets-you-play-gta-6-without-a-console/",
+   "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming"
+  ]
  }
 }
