@@ -14982,5 +14982,86 @@
    "https://www.hobbyconsolas.com/videojuegos/epic-defiende-uso-ia-generativa-fortnite-su-manera-sus-directivos-se-enzarzan-con-los-detractores-redes-sociales_7071405_0.html",
    "https://kotaku.com/epic-games-senior-staff-damage-control-fortnite-ai-vogel-sweeney-rein-2001006621"
   ]
+ },
+ "cff06eafec": {
+  "puntaje": 16.8,
+  "titular": "El nuevo GTA Online se hará de rogar y no llegaría a GTA 6 hasta verano de 2027, o incluso más tarde",
+  "motivo": "4 fuentes · 4 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "El nuevo GTA Online se hará de rogar y no llegaría a GTA 6 hasta verano de 2027, o incluso más tarde",
+    "link": "https://www.hobbyconsolas.com/videojuegos/nuevo-gta-online-se-hara-rogar-no-llegaria-gta-6-hasta-verano-2027-incluso-mas-tarde_7071435_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-09T20:17+00:00",
+    "resumen": "Fuentes cercanas a Rockstar avanzan que tardaremos en ver GTA Online en GTA 6, con un posible estreno al cabo de un año desde el lanzamiento del juego.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/09/6b19b4f203ae05-99951525.jpeg"
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "GTA 6 Online reportedly at least 6 months away",
+    "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-online-reportedly-at-least-6-months-away/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-09T20:16+00:00",
+    "resumen": "It's looking like a long wait for the next-gen online mode",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/NnRLcujy7xjWDUq5xRqoCG-1920-80.jpg"
+   },
+   {
+    "fuente": "Kotaku",
+    "titulo": "Sources: Grand Theft Auto 6′s Multiplayer Mode Might Not Arrive Until Summer 2027 Or Later",
+    "link": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-09T19:30+00:00",
+    "resumen": "The next version of GTA Online is still being developed and isn't ready to launch soon, according to multiple sources",
+    "imagen": "https://kotaku.com/app/uploads/2026/01/gta6-1280x720.jpg"
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
+    "link": "https://www.eurogamer.net/gta-6-online-summer-2027",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-09T20:19+00:00",
+    "resumen": "Don't expect GTA 6 Online to come out until next summer at the earliest, according to a new report. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.4,
+  "id": "cff06eafec",
+  "creada": "2026-12-09T20:45+00:00",
+  "links": [
+   "https://www.hobbyconsolas.com/videojuegos/nuevo-gta-online-se-hara-rogar-no-llegaria-gta-6-hasta-verano-2027-incluso-mas-tarde_7071435_0.html",
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-online-reportedly-at-least-6-months-away/",
+   "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+   "https://www.eurogamer.net/gta-6-online-summer-2027"
+  ]
+ },
+ "f1caf52d26": {
+  "puntaje": 13.3,
+  "titular": "FGC left confused after U.S. Army announces Super Smash Bros. Ultimate tryouts",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "EventHubs (Street Fighter)",
+    "titulo": "FGC left confused after U.S. Army announces Super Smash Bros. Ultimate tryouts",
+    "link": "https://www.eventhubs.com/news/2026/dec/09/us-army-ultimate/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-09T19:57+00:00",
+    "resumen": "The FGC has been (unsurprisingly) in-fighting after the U.S. Army revealed its plans to sign a Super Smash Bros. Ultimate player. According to the U.S. Army Esports Team X account , Active Duty, Reserve and National Guard Soldiers can send applications for the tryouts by December 20.",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.8,
+  "id": "f1caf52d26",
+  "creada": "2026-12-09T20:45+00:00",
+  "links": [
+   "https://www.eventhubs.com/news/2026/dec/09/us-army-ultimate/"
+  ]
  }
 }
