@@ -14983,65 +14983,8 @@
    "https://kotaku.com/epic-games-senior-staff-damage-control-fortnite-ai-vogel-sweeney-rein-2001006621"
   ]
  },
- "cff06eafec": {
-  "puntaje": 16.8,
-  "titular": "El nuevo GTA Online se hará de rogar y no llegaría a GTA 6 hasta verano de 2027, o incluso más tarde",
-  "motivo": "4 fuentes · 4 en las últimas 6 h · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Hobby Consolas",
-    "titulo": "El nuevo GTA Online se hará de rogar y no llegaría a GTA 6 hasta verano de 2027, o incluso más tarde",
-    "link": "https://www.hobbyconsolas.com/videojuegos/nuevo-gta-online-se-hara-rogar-no-llegaria-gta-6-hasta-verano-2027-incluso-mas-tarde_7071435_0.html",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-09T20:17+00:00",
-    "resumen": "Fuentes cercanas a Rockstar avanzan que tardaremos en ver GTA Online en GTA 6, con un posible estreno al cabo de un año desde el lanzamiento del juego.",
-    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/09/6b19b4f203ae05-99951525.jpeg"
-   },
-   {
-    "fuente": "GamesRadar+",
-    "titulo": "GTA 6 Online reportedly at least 6 months away",
-    "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-online-reportedly-at-least-6-months-away/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-09T20:16+00:00",
-    "resumen": "It's looking like a long wait for the next-gen online mode",
-    "imagen": "https://cdn.mos.cms.futurecdn.net/NnRLcujy7xjWDUq5xRqoCG-1920-80.jpg"
-   },
-   {
-    "fuente": "Kotaku",
-    "titulo": "Sources: Grand Theft Auto 6′s Multiplayer Mode Might Not Arrive Until Summer 2027 Or Later",
-    "link": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-09T19:30+00:00",
-    "resumen": "The next version of GTA Online is still being developed and isn't ready to launch soon, according to multiple sources",
-    "imagen": "https://kotaku.com/app/uploads/2026/01/gta6-1280x720.jpg"
-   },
-   {
-    "fuente": "Eurogamer",
-    "titulo": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
-    "link": "https://www.eurogamer.net/gta-6-online-summer-2027",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-09T20:19+00:00",
-    "resumen": "Don't expect GTA 6 Online to come out until next summer at the earliest, according to a new report. Read more",
-    "imagen": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=690&quality=85&format=jpg&auto=webp"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.4,
-  "id": "cff06eafec",
-  "creada": "2026-12-09T20:45+00:00",
-  "links": [
-   "https://www.hobbyconsolas.com/videojuegos/nuevo-gta-online-se-hara-rogar-no-llegaria-gta-6-hasta-verano-2027-incluso-mas-tarde_7071435_0.html",
-   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-online-reportedly-at-least-6-months-away/",
-   "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
-   "https://www.eurogamer.net/gta-6-online-summer-2027"
-  ]
- },
  "f1caf52d26": {
-  "puntaje": 13.3,
+  "puntaje": 13.2,
   "titular": "FGC left confused after U.S. Army announces Super Smash Bros. Ultimate tryouts",
   "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports",
   "fuentes": [
@@ -15057,11 +15000,59 @@
    }
   ],
   "solo_japon": false,
-  "ultima_hora": 0.8,
+  "ultima_hora": 1.1,
   "id": "f1caf52d26",
-  "creada": "2026-12-09T20:45+00:00",
+  "creada": "2026-12-09T21:05+00:00",
   "links": [
    "https://www.eventhubs.com/news/2026/dec/09/us-army-ultimate/"
+  ]
+ },
+ "e57e74cbb6": {
+  "puntaje": 10.3,
+  "titular": "The Most Requested Online Co-op Feature Comes to Lost Twins 2 in the New Update",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Xbox Wire",
+    "titulo": "The Most Requested Online Co-op Feature Comes to Lost Twins 2 in the New Update",
+    "link": "https://news.xbox.com/en-us/2026/12/09/the-most-requested-online-co-op-feature-comes-to-lost-twins-2/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-09T20:00+00:00",
+    "resumen": "Lost Twins 2 is a puzzle platformer about two siblings, Abi and Ben, trying to find their way home. You slide pieces of the world around to open new paths, and there are no timers, no enemies, and no deaths. Since the game launched on August 14, 2025, you have been able to play it […] The post The Most Requested Online Co-op Feature Comes to Lost Twins 2 in the New Update appeared first on XBOX Wire .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.1,
+  "id": "e57e74cbb6",
+  "creada": "2026-12-09T21:05+00:00",
+  "links": [
+   "https://news.xbox.com/en-us/2026/12/09/the-most-requested-online-co-op-feature-comes-to-lost-twins-2/"
+  ]
+ },
+ "d0097b7f85": {
+  "puntaje": 8.5,
+  "titular": "Sonic 4 revela su primer avance con Amy Rose, Metal Sonic y Luisito Comunica como voz latina",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Latino",
+  "fuentes": [
+   {
+    "fuente": "IGN Latinoamérica",
+    "titulo": "Sonic 4 revela su primer avance con Amy Rose, Metal Sonic y Luisito Comunica como voz latina",
+    "link": "https://latam.ign.com/sonic-4-la-pelicula/115652/sonic-4-revela-su-primer-avance-con-amy-rose-metal-sonic-y-luisito-comunica-como-voz-latina",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-09T15:54+00:00",
+    "resumen": "Llega el primer tráiler de Sonic 4 con viajes en el tiempo, Metal Sonic y el debut de Amy Rose rumbo a su estreno el 19 de marzo de 2027, con Luisito Comunica de vuelta en el doblaje latino.",
+    "imagen": "https://sm.ign.com/ign_latam/screenshot/default/sth4-ff-024r_yv12.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 5.2,
+  "id": "d0097b7f85",
+  "creada": "2026-12-09T21:05+00:00",
+  "links": [
+   "https://latam.ign.com/sonic-4-la-pelicula/115652/sonic-4-revela-su-primer-avance-con-amy-rose-metal-sonic-y-luisito-comunica-como-voz-latina"
   ]
  }
 }
