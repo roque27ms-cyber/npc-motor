@@ -45,5 +45,8 @@
  ],
  "avisos_yoast": [],
  "modelo": "claude (texto del editor)",
- "foto": "https://i.ytimg.com/vi/Pq37R_unrkI/maxresdefault.jpg"
+ "foto": "https://i.ytimg.com/vi/Pq37R_unrkI/maxresdefault.jpg",
+ "zoom": 1.9,
+ "zoom_x": 0.52,
+ "zoom_y": 0.4
 }
