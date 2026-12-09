@@ -1,7 +1,7 @@
 {
- "corrida": "2026-12-09 11:30",
+ "corrida": "2026-12-09 11:49",
  "errores": [],
- "fuentes_ok": 53,
+ "fuentes_ok": 54,
  "fuentes_caidas": [
   {
    "fuente": "Riot Games Press Releases",
@@ -37,21 +37,14 @@
    "ok": false,
    "error": "HTTP 403",
    "noticias": 0
-  },
-  {
-   "fuente": "Google News: \"Tekken 8\" torneo",
-   "tipo": "google",
-   "ok": false,
-   "error": "HTTP 429",
-   "noticias": 0
   }
  ],
- "noticias": 549,
- "temas": 523,
+ "noticias": 548,
+ "temas": 522,
  "nuevas": 3,
- "agregadas": 3,
- "instagram": "@npclatino (2806 posts, 3/50 hoy)",
+ "agregadas": 0,
+ "instagram": "@npclatino (2806 posts, 2/50 hoy)",
  "publicadas_web": 0,
  "publicadas_ig": 0,
- "producidas": 6
+ "producidas": 3
 }
