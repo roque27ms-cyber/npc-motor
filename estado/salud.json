@@ -1,7 +1,7 @@
 {
- "corrida": "2026-12-08 20:16",
+ "corrida": "2026-12-08 20:43",
  "errores": [],
- "fuentes_ok": 53,
+ "fuentes_ok": 54,
  "fuentes_caidas": [
   {
    "fuente": "Riot Games Press Releases",
@@ -37,21 +37,14 @@
    "ok": false,
    "error": "HTTP 403",
    "noticias": 0
-  },
-  {
-   "fuente": "Google News: \"Street Fighter 6\" torneo",
-   "tipo": "google",
-   "ok": false,
-   "error": "HTTP 429",
-   "noticias": 0
   }
  ],
- "noticias": 552,
- "temas": 420,
- "nuevas": 3,
- "agregadas": 1,
+ "noticias": 548,
+ "temas": 415,
+ "nuevas": 1,
+ "agregadas": 0,
  "instagram": "@npclatino (2805 posts, 4/50 hoy)",
  "publicadas_web": 0,
- "publicadas_ig": 1,
+ "publicadas_ig": 0,
  "producidas": 0
 }
