@@ -496,7 +496,7 @@ def refrescar_vistas(filas, tope=6):
         if n >= tope:
             break
         img = f.get("imagen") or ""
-        if img.startswith("http") or f.get("ig_estado") in ("Publicada",) or (f.get("ig_estado") or "").startswith("No va"):
+        if img.startswith("http") or (f.get("ig_estado") or "").strip():  # lo programado lo rehace rehacer_piezas
             continue
         if not (f.get("articulo") or "").startswith("http") or not f["estado"].startswith(("Borrador", "Publicada")):
             continue
