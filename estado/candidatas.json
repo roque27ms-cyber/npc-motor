@@ -12960,5 +12960,53 @@
   "links": [
    "https://news.xbox.com/en-us/2026/12/08/cairn-is-coming-to-xbox-beautiful-survival-climber-adventure/"
   ]
+ },
+ "0094d3df75": {
+  "puntaje": 10.3,
+  "titular": "The Quest to Find GTA VI’s Final Boss: The Eastern Great Horned Owl",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "This Week in Videogames",
+    "titulo": "The Quest to Find GTA VI’s Final Boss: The Eastern Great Horned Owl",
+    "link": "https://thisweekinvideogames.com/feature/the-quest-to-find-gta-vis-final-boss-the-eastern-great-horned-owl/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-08T22:47+00:00",
+    "resumen": "A lengthy birdwatching quest taught us that even when you pursue the lowest-octane approach, GTA VI can still take your breath away. The post The Quest to Find GTA VI’s Final Boss: The Eastern Great Horned Owl appeared first on This Week in Videogames - TWIV .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.0,
+  "id": "0094d3df75",
+  "creada": "2026-12-08T23:46+00:00",
+  "links": [
+   "https://thisweekinvideogames.com/feature/the-quest-to-find-gta-vis-final-boss-the-eastern-great-horned-owl/"
+  ]
+ },
+ "b4c92c673f": {
+  "puntaje": 9.9,
+  "titular": "Dyson Spheres and Magnetism in The Planet Crafter: Magnetaris DLC – Out Today",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Xbox Wire",
+    "titulo": "Dyson Spheres and Magnetism in The Planet Crafter: Magnetaris DLC – Out Today",
+    "link": "https://news.xbox.com/en-us/2026/12/08/dyson-spheres-and-magnetism-in-the-planet-crafter-magnetaris/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-08T21:00+00:00",
+    "resumen": "Build a Dyson Sphere to Tame a Magnetic Planet A New Planet for Terraformers Magnetaris is the first planet where the atmosphere isn’t a terraformer’s biggest problem. The planet’s magnetic field is. In The Planet Crafter, you always start on a barren rock and turn it into a thriving, living world. Since launch, we’ve added […] The post Dyson Spheres and Magnetism in The Planet Crafter: Magnetaris DLC – Out Today appeared first on XBOX Wire .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 2.8,
+  "id": "b4c92c673f",
+  "creada": "2026-12-08T23:46+00:00",
+  "links": [
+   "https://news.xbox.com/en-us/2026/12/08/dyson-spheres-and-magnetism-in-the-planet-crafter-magnetaris/"
+  ]
  }
 }
