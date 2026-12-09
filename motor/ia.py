@@ -202,6 +202,8 @@ def ver_imagenes(sistema, texto, imagenes, validar, max_tokens=2000):
                                    "responseMimeType": "application/json"}}
     fallas = []
     for modelo in (_gemini_lista() if GEMINI_CLAVE else []):
+        if any("HTTP 429" in f for f in fallas):
+            break
         for intento in range(4):
             try:
                 r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
@@ -209,8 +211,11 @@ def ver_imagenes(sistema, texto, imagenes, validar, max_tokens=2000):
             except Exception as e:
                 fallas.append(str(e)[:120])
                 break
-            if r.status_code in (429, 500, 503) and intento < 3:
-                time.sleep(15 * (intento + 1))
+            if r.status_code == 429:  # cuota agotada (es por clave): no esperar, pasar al respaldo de Cloudflare
+                fallas.append(f"{modelo}: HTTP 429 (cuota de Gemini)")
+                break
+            if r.status_code in (500, 503) and intento < 3:
+                time.sleep(10 * (intento + 1))
                 continue
             if r.status_code != 200:
                 fallas.append(f"{modelo}: HTTP {r.status_code} {r.text[:80]}")
