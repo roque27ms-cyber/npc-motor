@@ -13207,5 +13207,40 @@
   "links": [
    "https://latam.ign.com/path-of-exile-2/115648/path-of-exile-2-jonathan-rogers-entrevista"
   ]
+ },
+ "945eac5a33": {
+  "puntaje": 8.9,
+  "titular": "Drinking survival game Drunken Goddess Reflux rises to top of Steam global revenue charts, sells over 500,000 copies on launch day",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial",
+  "fuentes": [
+   {
+    "fuente": "AUTOMATON WEST",
+    "titulo": "Drinking survival game Drunken Goddess Reflux rises to top of Steam global revenue charts, sells over 500,000 copies on launch day",
+    "link": "https://automaton-media.com/en/indie-games/drinking-survival-game-drunken-goddess-reflux-rises-to-top-of-steam-global-revenue-charts-sells-over-500000-copies-on-launch-day/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-09T04:25+00:00",
+    "resumen": "The game has peaked at over 100,000 concurrent players on Steam.",
+    "imagen": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261201-75950-header.jpg"
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "Indie game where you get drunk with anime girl hits Steam with \"Overwhelmingly Positive\" reviews",
+    "link": "https://www.gamesradar.com/games/roguelike/indie-game-where-you-drink-with-an-anime-girl-and-throw-up-a-lot-is-steams-latest-banger-boasts-overwhelmingly-positive-reviews-and-a-concurrent-peak-of-over-100k-players/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-08T17:19+00:00",
+    "resumen": "Drunken Goddess Reflux is exactly what it sounds like",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/KrocDcjmjjSWTDfko2sq5h-1920-80.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 3.1,
+  "id": "945eac5a33",
+  "creada": "2026-12-09T07:30+00:00",
+  "links": [
+   "https://automaton-media.com/en/indie-games/drinking-survival-game-drunken-goddess-reflux-rises-to-top-of-steam-global-revenue-charts-sells-over-500000-copies-on-launch-day/",
+   "https://www.gamesradar.com/games/roguelike/indie-game-where-you-drink-with-an-anime-girl-and-throw-up-a-lot-is-steams-latest-banger-boasts-overwhelmingly-positive-reviews-and-a-concurrent-peak-of-over-100k-players/"
+  ]
  }
 }
