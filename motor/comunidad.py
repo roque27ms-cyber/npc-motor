@@ -59,7 +59,7 @@ def _media():
 
 def _comentarios(media_id):
     out, ruta, params = [], f"{media_id}/comments", {
-        "fields": "id,text,username,timestamp,like_count,hidden,replies{id,text,username,timestamp}", "limit": 50}
+        "fields": "id,text,username,from{username},timestamp,like_count,hidden,replies{id,text,username,from{username},timestamp}", "limit": 50}
     for _ in range(4):
         j = instagram._req("get", ruta, **params)
         out += j.get("data", [])
@@ -88,9 +88,15 @@ def captar(est, ahora):
         cap = (m.get("caption") or "").split("\n")[0][:140]
         for c in _comentarios(m["id"]):
             hilo = [c] + [dict(r, padre=c["id"]) for r in (c.get("replies") or {}).get("data", [])]
+            for x in hilo:  # la API nueva trae el usuario en from{username}
+                x["username"] = x.get("username") or (x.get("from") or {}).get("username", "")
             ya_respondio = any((r.get("username") or "").lower() == CUENTA for r in hilo[1:])
             for x in hilo:
-                if (x.get("username") or "").lower() == CUENTA or x["id"] in coms:
+                if (x.get("username") or "").lower() == CUENTA:
+                    continue
+                if x["id"] in coms:
+                    if not coms[x["id"]].get("usuario") and x.get("username"):
+                        coms[x["id"]]["usuario"] = x["username"]
                     continue
                 coms[x["id"]] = {
                     "post": m["id"], "post_link": m.get("permalink", ""), "post_texto": cap,
