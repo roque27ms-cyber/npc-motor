@@ -15916,5 +15916,108 @@
    "https://www.elotrolado.net/noticias/juegos/profesor-layton-nuevo-mundo-vapor-disponible",
    "https://www.nintenderos.com/nintendo-switch-2/el-profesor-layton-y-el-nuevo-mundo-a-vapor-ya-supera-las-500-000-copias-vendidas/"
   ]
+ },
+ "618a322e8c": {
+  "puntaje": 11.5,
+  "titular": "Control Resonant lanza demo gratuito en Steam con contenido adicional",
+  "motivo": "3 fuentes · 3 en las últimas 6 h · Japón se adelantó",
+  "fuentes": [
+   {
+    "fuente": "TierraGamer",
+    "titulo": "Control Resonant lanza demo gratuito en Steam con contenido adicional",
+    "link": "https://tierragamer.com/noticias/videojuegos/control-resonant-demo-gratuito-steam/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-10T14:00+00:00",
+    "resumen": "Control Resonant ya tiene demo gratuito en Steam con la misión Wake Up, arena de entrenamiento y contenido adicional. La entrada Control Resonant lanza demo gratuito en Steam con contenido adicional la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
+    "imagen": null
+   },
+   {
+    "fuente": "4Gamer",
+    "titulo": "「CONTROL Resonant」，序盤のストーリーや戦闘を楽しめる体験版をSteamで配信開始。製品版にはフォトモードや新衣装を追加",
+    "link": "https://www.4gamer.net/games/668/G066881/20261210039/",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-10T12:00+00:00",
+    "resumen": "RemedyEntertainmentは本日，アクションRPG「CONTROLResonant」の体験版をSteamで配信開始した。メインストーリーの序盤に加え，戦闘を楽しめるアリーナや独立したストーリーミッションを収録する。製品版にはフォトモードや新衣装も追加された。",
+    "imagen": null
+   },
+   {
+    "fuente": "Gamer.ne.jp",
+    "titulo": "「CONTROL Resonant」Steam体験版が配信！序盤や特別に用意されたバトルアリーナ、ストーリーミッション「Sinkhole」を収録",
+    "link": "https://www.gamer.ne.jp/news/202612100079/",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-10T12:00+00:00",
+    "resumen": "Remedy Entertainmentは、「CONTROL Resonant」の無料体験版の配信をSteamで開始した。",
+    "imagen": "https://image.gamer.ne.jp/news/2026/20261210/0079c603de331f58042dc78c00050fb2a904/o/7.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.0,
+  "id": "618a322e8c",
+  "creada": "2026-12-10T14:00+00:00",
+  "links": [
+   "https://tierragamer.com/noticias/videojuegos/control-resonant-demo-gratuito-steam/",
+   "https://www.4gamer.net/games/668/G066881/20261210039/",
+   "https://www.gamer.ne.jp/news/202612100079/"
+  ]
+ },
+ "a782f910e5": {
+  "puntaje": 9.6,
+  "titular": "¿Cuándo se lanzará GTA 6 Online? Tenemos nuevo rumor con información interesante al respecto",
+  "motivo": "4 fuentes · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "Avisan: el multijugador de GTA 6 podría tardar meses en llegar y los más pesimistas apuntan a verano de 2027",
+    "link": "https://vandal.elespanol.com/noticia/2026344006/gta-6-online-se-haria-esperar-el-multijugador-de-rockstar-no-llegaria-hasta-primavera-de-2027-como-pronto/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-10T07:46+00:00",
+    "resumen": "Rockstar no ha anunciado cuándo llegará GTA 6 Online, ni siquiera si existirá, pero varias fuentes señalan que no lo debemos esperar pronto No ha pasado demasiado tiempo desde el lanzamiento de Grand Theft Auto VI y, mientras millones de jugadores seguimos descubriendo todos los secretos que esconde Leónida, Rockstar Games continúa trabajando de forma discreta en uno de los grandes atractivos que esperamos del sandbox : GTA 6 Online (o GTA Online 2 , como queráis llamarlo), el esperado modo multijugador del juego . Con GTA 5 apenas tuvimos que esperar dos semanas para disfrutar de GTA Online y",
+    "imagen": "https://media.vandal.net/m/12-2026/10/202612108153895_1.jpg"
+   },
+   {
+    "fuente": "IGN España",
+    "titulo": "¿Cuándo se lanzará GTA 6 Online? Tenemos nuevo rumor con información interesante al respecto",
+    "link": "https://es.ign.com/grand-theft-auto-vi/236366/cuando-se-lanzara-gta-6-online-tenemos-nuevo-rumor-con-informacion-interesante-al-respecto",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-10T08:00+00:00",
+    "resumen": "Un poco más Un nuevo informe afirma que aún faltan unos seis meses para el lanzamiento de GTA 6 Online , aunque podría tardar incluso más. Según fuentes que han hablado con Kotaku , no se espera que GTA 6 Online salga al mercado hasta el verano de 2027 como muy pronto. …",
+    "imagen": "https://sm.ign.com/ign_es/news/g/gta-6-onli/gta-6-online-reportedly-wont-be-released-until-summer-2027-a_59ww.jpg"
+   },
+   {
+    "fuente": "Kotaku",
+    "titulo": "Sources: Grand Theft Auto 6′s Multiplayer Mode Might Not Arrive Until Summer 2027 Or Later",
+    "link": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-09T19:30+00:00",
+    "resumen": "The next version of GTA Online is still being developed and isn't ready to launch soon, according to multiple sources",
+    "imagen": "https://kotaku.com/app/uploads/2026/01/gta6-1280x720.jpg"
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
+    "link": "https://www.eurogamer.net/gta-6-online-summer-2027",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-09T20:19+00:00",
+    "resumen": "Don't expect GTA 6 Online to come out until next summer at the earliest, according to a new report. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 6.0,
+  "id": "a782f910e5",
+  "creada": "2026-12-10T14:00+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026344006/gta-6-online-se-haria-esperar-el-multijugador-de-rockstar-no-llegaria-hasta-primavera-de-2027-como-pronto/",
+   "https://es.ign.com/grand-theft-auto-vi/236366/cuando-se-lanzara-gta-6-online-tenemos-nuevo-rumor-con-informacion-interesante-al-respecto",
+   "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+   "https://www.eurogamer.net/gta-6-online-summer-2027"
+  ]
  }
 }
