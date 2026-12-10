@@ -889,13 +889,24 @@
    "fecha": "2026-12-05T17:59:06+0000",
    "padre": "",
    "estado": "antiguo"
+  },
+  "18125308139284211": {
+   "post": "18106099013073070",
+   "post_link": "https://www.instagram.com/p/DgxiSSQly24/",
+   "post_texto": "¿Ocarina of Time necesitaba un remake? 🗡️🎶",
+   "usuario": "",
+   "texto": "@chuchoman21 y tú quien eres, su novio? 😍",
+   "fecha": "2026-12-10T20:33:21+0000",
+   "padre": "18118694719859393",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "nuevos": 89,
+  "nuevos": 1,
   "spam_oculto": 0,
-  "pendientes": 51,
-  "t": "2026-12-10T20:31:29.066805+00:00"
- }
+  "pendientes": 52,
+  "t": "2026-12-10T20:33:18.539745+00:00"
+ },
+ "ultima_captura": "2026-12-10T20:33:18.539745+00:00"
 }
