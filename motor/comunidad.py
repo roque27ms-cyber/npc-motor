@@ -131,8 +131,8 @@ def ejecutar_respuestas(est):
         c = coms.get(r.get("id"))
         if not r.get("aprobada") or not c or c["estado"] in ("respondido", "oculto", "oculto_spam", "ignorado"):
             continue
-        if hechas >= MAX_RESP_CORRIDA:
-            break
+        if hechas >= MAX_RESP_CORRIDA and r.get("accion") != "ignorar":
+            continue
         try:
             acc = r.get("accion")
             if acc == "responder" and (r.get("texto") or "").strip():
@@ -148,6 +148,7 @@ def ejecutar_respuestas(est):
                 c["estado"] = "oculto"
             elif acc == "ignorar":
                 c["estado"] = "ignorado"
+                continue
             else:
                 continue
             c["hecho"] = datetime.now(UTC).isoformat()
