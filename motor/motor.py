@@ -20,6 +20,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import bandeja  # noqa: E402
 import liquipedia  # noqa: E402
 import captar  # noqa: E402
+import comunidad  # noqa: E402
 import ia  # noqa: E402
 import imagen  # noqa: E402
 import instagram  # noqa: E402
@@ -907,6 +908,11 @@ def main():
     with ThreadPoolExecutor(max_workers=3) as ex:
         list(ex.map(lambda f: producir_fila(f, previas, salud), pedidas))
     salud["producidas"] = len(pedidas)
+    # 4) community manager: comentarios de Instagram (no rompe el resto si falla)
+    try:
+        salud["comunidad"] = comunidad.correr(ahora)
+    except Exception as e:
+        salud["errores"].append(f"comunidad: {e}")
     guardar("salud.json", salud)
 
 
