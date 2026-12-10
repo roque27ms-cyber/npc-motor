@@ -378,6 +378,33 @@ def noticia_vieja(f, dias=2):
     return datetime.now(RD) - entro > timedelta(days=dias)
 
 
+ESPERA_APROBACION = timedelta(hours=float(os.environ.get("NPC_ESPERA_APROBACION_H", "2")))
+
+
+def aprobar_solas(filas, ahora):
+    """Pedido de Roque (10 dic 2026): lo que Claude verificó (OK) y él no rechazó en 2 horas se aprueba solo.
+    Si lo descarta o lo cambia en la Mesa, deja de cumplir las condiciones y no sale."""
+    vistos = cargar("ok_vistos.json", {})
+    n = 0
+    for f in filas:
+        listo = (f["verificacion"].startswith("OK") and f["estado"].startswith("Borrador")
+                 and f["producir"].lower().startswith("s") and not f["aprobada"].strip())
+        if not listo:
+            vistos.pop(f["id"], None)
+            continue
+        if f["id"] not in vistos:
+            vistos[f["id"]] = ahora.isoformat()
+            continue
+        if ahora - datetime.fromisoformat(vistos[f["id"]]) >= ESPERA_APROBACION:
+            bandeja.actualizar(f["id"], {"¿Publicar?": "Sí"})
+            f["aprobada"] = "Sí"
+            vistos.pop(f["id"], None)
+            print(f"{f['id']}: aprobada sola (verificada y sin rechazo en {ESPERA_APROBACION})")
+            n += 1
+    guardar("ok_vistos.json", vistos)
+    return n
+
+
 def publicar_aprobadas(filas, ahora):
     """Publica en la web lo que se aprobó en la Mesa y le asigna su hora de Instagram (más importante primero)."""
     ocupadas = {f["ig_hora"] for f in filas if f.get("ig_hora")}
@@ -850,6 +877,10 @@ def main():
             salud["errores"].append(f"instagram: {e}")
     print("Instagram:", salud.get("instagram", "sin token"))
     # 1) lo aprobado en la Mesa sale a la web y entra a la cola de Instagram
+    try:
+        aprobar_solas(filas, ahora)
+    except Exception as e:
+        salud["errores"].append(f"aprobación automática: {e}")
     salud["publicadas_web"] = publicar_aprobadas(filas, ahora)
     # 2) lo que ya tiene su hora sale a Instagram (antes, se rehacen las piezas que el editor pidió rehacer)
     try:

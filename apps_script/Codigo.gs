@@ -83,7 +83,7 @@ function doGet(e) {
     return { id: f.id, publicar: f.producir, producir: f.producir, estado: f.estado, aprobada: f.publicar,
              web: f.web, ig_hora: f.ig_hora, ig_estado: f.ig_estado, puntaje: f.puntaje, categoria: f.categoria,
              articulo: f.articulo, imagen: f.imagen, texto_ig: f.texto_ig, foto: f.foto,
-             fecha: f.fecha, motivo: f.motivo, editor: f.editor };
+             fecha: f.fecha, motivo: f.motivo, editor: f.editor, verificacion: f.verificacion };
   });
   return salida_({ filas: filas });
 }
