@@ -16489,5 +16489,40 @@
   "links": [
    "https://www.eventhubs.com/news/2026/dec/10/sf6-8-million-milestone-achieved/"
   ]
+ },
+ "92185cda78": {
+  "puntaje": 9.0,
+  "titular": "Breve: Skull and Bones gratis en la Epic Games Store",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · Japón se adelantó",
+  "fuentes": [
+   {
+    "fuente": "ElOtroLado",
+    "titulo": "Breve: Skull and Bones gratis en la Epic Games Store",
+    "link": "https://www.elotrolado.net/hilo_skull-and-bones-gratis-en-la-epic-games-store_2539514",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-10T18:04+00:00",
+    "resumen": "Epic Games Store ha renovado el juego que regala cada semana y el nuevo es Skull and Bones , que se puede reclamar hasta el 17 de diciembre a las 17:00 horas. El título de Ubisoft sirve como reclamo de las ofertas navideñas, que han empezado hoy con descuentos de hasta un 75 %. Las ofertas terminan el 7 de enero de 2027. La Epic Games Store entrega la Deluxe Edition de Skull and Bones, que además del juego base incluye un potenciador que desbloquea barcos equipados y un pack de recursos y materiales esenciales. Por si alguien lo había olvidado, Skull and Bones es un juego de rol de… Leer notic",
+    "imagen": "https://images.elotrolado.net/headers/breves_news.jpg"
+   },
+   {
+    "fuente": "doope!",
+    "titulo": "Epic Gamesがオープンワールド海賊アクションRPG「Skull and Bones」の期間限定無料配布を開始、次回の無料タイトルはシークレット",
+    "link": "https://doope.jp/2026/12173722.html",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-10T16:10+00:00",
+    "resumen": "先日、“Strange Antiquities”の無料配布を実施したEpic Gamesが、先ほどUbisoft Singaporeが開発を手がけたオープンワールド海賊アクションRPG「Skull and Bones D […]",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.2,
+  "id": "92185cda78",
+  "creada": "2026-12-10T18:15+00:00",
+  "links": [
+   "https://www.elotrolado.net/hilo_skull-and-bones-gratis-en-la-epic-games-store_2539514",
+   "https://doope.jp/2026/12173722.html"
+  ]
  }
 }
