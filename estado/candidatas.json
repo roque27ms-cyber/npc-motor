@@ -15281,5 +15281,64 @@
    "https://www.polygon.com/gta-6-online-summer-2027/",
    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-online-reportedly-at-least-6-months-away/"
   ]
+ },
+ "64d9d60d7b": {
+  "puntaje": 10.4,
+  "titular": "House House Pulls Untitled Goose Game From Xbox in Support of Microsoft Boycott Movement",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "This Week in Videogames",
+    "titulo": "House House Pulls Untitled Goose Game From Xbox in Support of Microsoft Boycott Movement",
+    "link": "https://thisweekinvideogames.com/news/house-house-pulls-untitled-goose-game-from-xbox-in-support-of-microsoft-boycott-movement/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-10T10:45+00:00",
+    "resumen": "This comes several weeks after House House said it wouldn't release 2026 hit Big Walk on Xbox in solidarity with the Palestinian-led BDS movement. The post House House Pulls Untitled Goose Game From Xbox in Support of Microsoft Boycott Movement appeared first on This Week in Videogames - TWIV .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "64d9d60d7b",
+  "creada": "2026-12-10T11:00+00:00",
+  "links": [
+   "https://thisweekinvideogames.com/news/house-house-pulls-untitled-goose-game-from-xbox-in-support-of-microsoft-boycott-movement/"
+  ]
+ },
+ "3b1b37fa72": {
+  "puntaje": 10.0,
+  "titular": "Star Wars: Knights of the Old Republic Remake Trailer Leaks, Revealing a Key Detail",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Polygon",
+    "titulo": "Star Wars: Knights of the Old Republic Remake Trailer Leaks, Revealing a Key Detail",
+    "link": "https://www.polygon.com/kotor-star-wars-knights-of-the-old-republic-remake-trailer-leak/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-10T10:26+00:00",
+    "resumen": "Microsoft accidentally pushed live the Knights of the Old Republic Remake listing on the Xbox Store, revealing a new trailer and more.",
+    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/16007894/malak_kotor.png"
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "Xbox leaks Star Wars: Knights of the Old Republic Remake trailer ahead of The Game Awards",
+    "link": "https://www.gamesradar.com/games/rpg/xbox-leaks-star-wars-knights-of-the-old-republic-remake-trailer-ahead-of-the-game-awards-alongside-new-details-like-re-imagined-rpg-combat-and-more/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-10T10:53+00:00",
+    "resumen": "Still no release window, though",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/iX35irUNSLzwoMjeGAkeKg-1920-80.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.1,
+  "id": "3b1b37fa72",
+  "creada": "2026-12-10T11:00+00:00",
+  "links": [
+   "https://www.polygon.com/kotor-star-wars-knights-of-the-old-republic-remake-trailer-leak/",
+   "https://www.gamesradar.com/games/rpg/xbox-leaks-star-wars-knights-of-the-old-republic-remake-trailer-ahead-of-the-game-awards-alongside-new-details-like-re-imagined-rpg-combat-and-more/"
+  ]
  }
 }
