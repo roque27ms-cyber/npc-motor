@@ -252,7 +252,7 @@ def revisar_enlaces(html, fuentes, internas):
 COMUNES = set("""npc latino npclatino república dominicana rd latinoamérica latam lectura fuentes oficiales te puede interesar
 enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre lunes martes miércoles jueves
 viernes sábado domingo pc playstation xbox nintendo switch steam ps5 ps4 series méxico colombia argentina chile perú
-estados unidos españa japón youtube twitch instagram tiktok x discord gaming gamer gamers este esta estos estas ese esa eso aquí allí además américa latina hispanoamérica centroamérica sudamérica caribe""".split())
+estados unidos españa japón youtube twitch instagram tiktok x discord descubre conoce mira aprende revisa gaming gamer gamers este esta estos estas ese esa eso aquí allí además américa latina hispanoamérica centroamérica sudamérica caribe""".split())
 
 
 def nombres_sin_fuente(html, mat):
@@ -580,7 +580,8 @@ def redactar_con_ficha(candidata):
     else:
         nota["alt_imagen"] = f"{nota['frase_clave'].strip()}: {nota['titulo']}"[:120]
         avisos = revisar_yoast(nota)
-    final = re.sub(r"<[^>]+>|https?://\S+", " ", nota["cuerpo_html"] + " " + nota["titulo"] + " " + nota.get("meta_descripcion", ""))
+    final = re.sub(r"</?(h\d|p|li|ul)[^>]*>", ". ", nota["cuerpo_html"])  # cada bloque empieza frase nueva
+    final = re.sub(r"<[^>]+>|https?://\S+", " ", final + ". " + nota["titulo"] + ". " + nota.get("meta_descripcion", ""))
     extra = [n for n in _numeros(final) if n not in permitidos and len(n) > 1]
     extra_n = [w for w in nombres_sin_fuente(final, base) if _plano(w) not in ("npc", "latino", "npclatino")]
     if extra or extra_n:  # el pase de SEO no puede meter datos nuevos
