@@ -48,7 +48,8 @@
    "texto": "Vamos",
    "fecha": "2026-12-10T19:35:26+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "ignorado",
+   "hecho": "2026-12-10T20:35:52.201522+00:00"
   },
   "18111459809368151": {
    "post": "18120682070091363",
@@ -68,7 +69,8 @@
    "texto": "@javito1193 🙌🙌🙌",
    "fecha": "2026-12-10T19:35:34+0000",
    "padre": "18111459809368151",
-   "estado": "nuevo"
+   "estado": "ignorado",
+   "hecho": "2026-12-10T20:35:52.201535+00:00"
   },
   "18499709071105231": {
    "post": "18120682070091363",
@@ -88,7 +90,8 @@
    "texto": "@carlosgonz8 en el canal de NPC LATINO EN YOUTUBE.",
    "fecha": "2026-12-10T20:22:17+0000",
    "padre": "18111459809368151",
-   "estado": "nuevo"
+   "estado": "ignorado",
+   "hecho": "2026-12-10T20:35:52.201539+00:00"
   },
   "18146726911609301": {
    "post": "18120682070091363",
@@ -138,7 +141,8 @@
    "texto": "🔥🔥🔥🔥🔥",
    "fecha": "2026-12-10T19:52:32+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "ignorado",
+   "hecho": "2026-12-10T20:35:52.201541+00:00"
   },
   "18123032396083579": {
    "post": "18124546253073366",
@@ -148,7 +152,8 @@
    "texto": "FLOW Chucho me debe un hablao",
    "fecha": "2026-12-10T19:40:48+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "ignorado",
+   "hecho": "2026-12-10T20:35:52.201543+00:00"
   },
   "18127559779931447": {
    "post": "18120078515032614",
@@ -168,7 +173,8 @@
    "texto": "Quien?",
    "fecha": "2026-12-10T20:02:40+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "ignorado",
+   "hecho": "2026-12-10T20:35:52.201546+00:00"
   },
   "18511123405099834": {
    "post": "18106099013073070",
@@ -188,7 +194,8 @@
    "texto": "@ccolumna04 waooo",
    "fecha": "2026-12-10T19:36:38+0000",
    "padre": "18511123405099834",
-   "estado": "nuevo"
+   "estado": "ignorado",
+   "hecho": "2026-12-10T20:35:52.201548+00:00"
   },
   "18141333806506495": {
    "post": "18106099013073070",
@@ -208,7 +215,8 @@
    "texto": "@harold.mrcn le tengo envidia a esos nuevos que jugarán OOT por primera vez con esta perspectiva.",
    "fecha": "2026-12-10T19:36:29+0000",
    "padre": "18141333806506495",
-   "estado": "nuevo"
+   "estado": "ignorado",
+   "hecho": "2026-12-10T20:35:52.201550+00:00"
   },
   "18118694719859393": {
    "post": "18106099013073070",
@@ -218,7 +226,8 @@
    "texto": "Ta tarde pai",
    "fecha": "2026-12-10T18:58:43+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "ignorado",
+   "hecho": "2026-12-10T20:35:52.201552+00:00"
   },
   "18141202273632504": {
    "post": "18106099013073070",
@@ -228,7 +237,8 @@
    "texto": "@astradnz ruede",
    "fecha": "2026-12-10T19:36:44+0000",
    "padre": "18118694719859393",
-   "estado": "nuevo"
+   "estado": "ignorado",
+   "hecho": "2026-12-10T20:35:52.201554+00:00"
   },
   "18005007087046168": {
    "post": "18106099013073070",
@@ -238,7 +248,8 @@
    "texto": "Pregúntale a los miles de jugadores que lo recompilamos en su semana de estreno.",
    "fecha": "2026-12-10T18:19:12+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "ignorado",
+   "hecho": "2026-12-10T20:35:52.201556+00:00"
   },
   "18110994419203445": {
    "post": "18106099013073070",
@@ -248,7 +259,8 @@
    "texto": "@gerzonc 😂😂😂😂😂😂",
    "fecha": "2026-12-10T18:22:59+0000",
    "padre": "18005007087046168",
-   "estado": "nuevo"
+   "estado": "ignorado",
+   "hecho": "2026-12-10T20:35:52.201558+00:00"
   },
   "17972485578220893": {
    "post": "18106099013073070",
@@ -268,7 +280,8 @@
    "texto": "@juniorm_arte se responde sola😂",
    "fecha": "2026-12-10T18:23:20+0000",
    "padre": "17972485578220893",
-   "estado": "nuevo"
+   "estado": "ignorado",
+   "hecho": "2026-12-10T20:35:52.201560+00:00"
   },
   "18086636942549647": {
    "post": "18118852934239238",
@@ -278,7 +291,8 @@
    "texto": "el goat 🐐",
    "fecha": "2026-12-10T14:49:28+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "ignorado",
+   "hecho": "2026-12-10T20:35:52.201561+00:00"
   },
   "17974462805960652": {
    "post": "18118852934239238",
@@ -288,7 +302,8 @@
    "texto": "🔥",
    "fecha": "2026-12-10T14:36:00+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "ignorado",
+   "hecho": "2026-12-10T20:35:52.201563+00:00"
   },
   "18080669738765398": {
    "post": "18118852934239238",
@@ -902,11 +917,9 @@
   }
  },
  "resumen": {
-  "respondidas": 0,
-  "nuevos": 1,
-  "spam_oculto": 0,
-  "pendientes": 52,
-  "t": "2026-12-10T20:33:18.539745+00:00"
+  "respondidas": 15,
+  "pendientes": 37,
+  "t": "2026-12-10T20:35:49.314780+00:00"
  },
  "ultima_captura": "2026-12-10T20:33:18.539745+00:00"
 }
