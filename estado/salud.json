@@ -1,62 +1,6 @@
 {
- "corrida": "2026-12-10 12:16",
+ "corrida": "2026-12-10 12:30",
  "errores": [],
- "fuentes_ok": 52,
- "fuentes_caidas": [
-  {
-   "fuente": "Riot Games Press Releases",
-   "tipo": "primaria",
-   "ok": false,
-   "error": "HTTP 403",
-   "noticias": 0
-  },
-  {
-   "fuente": "LevelUp",
-   "tipo": "primaria",
-   "ok": false,
-   "error": "HTTP 404",
-   "noticias": 0
-  },
-  {
-   "fuente": "Famitsu",
-   "tipo": "japon",
-   "ok": false,
-   "error": "HTTP 404",
-   "noticias": 0
-  },
-  {
-   "fuente": "Atomix",
-   "tipo": "medio",
-   "ok": false,
-   "error": "HTTP 403",
-   "noticias": 0
-  },
-  {
-   "fuente": "Dot Esports",
-   "tipo": "medio",
-   "ok": false,
-   "error": "HTTP 403",
-   "noticias": 0
-  },
-  {
-   "fuente": "Google News: \"Street Fighter 6\" torneo",
-   "tipo": "google",
-   "ok": false,
-   "error": "HTTP 429",
-   "noticias": 0
-  },
-  {
-   "fuente": "Google News: \"Tekken 8\" torneo",
-   "tipo": "google",
-   "ok": false,
-   "error": "HTTP 429",
-   "noticias": 0
-  }
- ],
- "noticias": 551,
- "temas": 511,
- "nuevas": 7,
- "agregadas": 6,
  "instagram": "@npclatino (2811 posts, 4/50 hoy)",
  "publicadas_web": 0,
  "publicadas_ig": 0,
