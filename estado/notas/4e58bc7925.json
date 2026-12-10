@@ -1,0 +1,53 @@
+{
+ "titulo": "Reflex 2 llega a The Finals: NVIDIA promete hasta 74 % menos latencia",
+ "frase_clave": "NVIDIA Reflex 2",
+ "titulo_seo": "NVIDIA Reflex 2: hasta 74 % menos latencia en The Finals",
+ "meta_descripcion": "NVIDIA Reflex 2 ya está activo en The Finals con Frame Warp: funciona en cualquier GeForce RTX y NVIDIA promete hasta 74 % menos latencia.",
+ "cuerpo_html": "<p>Si juegas shooters en PC con una tarjeta GeForce RTX, esto te interesa. <strong>NVIDIA Reflex 2</strong> ya está activo en The Finals desde el 10 de diciembre, según <a href=\"https://www.nvidia.com/en-us/geforce/news/reflex-2-the-finals-pc-latency-optimization-guide/\">NVIDIA</a>. Es el debut de Frame Warp, la nueva técnica de NVIDIA para bajar la latencia.</p><h2>Qué hace NVIDIA Reflex 2</h2><p>Primero, un repaso rápido. Mientras la GPU dibuja un cuadro, el procesador calcula dónde estará la cámara con tu último movimiento del mouse. Después, Frame Warp ajusta ese cuadro a la nueva posición justo antes de mostrarlo.</p><p>Ese ajuste deja huecos en la imagen. Por eso NVIDIA usa un algoritmo que los rellena con datos de cuadros anteriores. Sin embargo, hay un límite claro: solo reduce la latencia al girar la cámara, no la del clic.</p><h2>Las cifras de NVIDIA</h2><p>En su prueba a 4K con una RTX 5070 y todo al máximo, la latencia bajó de 50 ms sin Reflex a 26 ms con Reflex normal. Además, con Frame Warp quedó en 13 ms. Así sale el 74 % que promete la compañía.</p><p>También midió un caso limitado por el procesador. Con una RTX 5090 a 1080p, Frame Warp recortó un 21 % extra y dejó la latencia por debajo de 13 ms.</p><h2>Cómo activarlo y qué necesitas</h2><p>Lo bueno es que no hace falta una tarjeta nueva. Según las <a href=\"https://www.reachthefinals.com/patchnotes/12-70\">notas del parche 12.7.0</a> de Embark Studios, funciona en cualquier GeForce RTX o RTX Spark. Primero instala el controlador Game Ready más reciente. Luego actualiza el juego y entra a Ajustes, en la pestaña de video.</p><p>Ahí activas la opción NVIDIA Reflex Frame Warp, que es la que enciende NVIDIA Reflex 2. Además, NVIDIA recomienda dejar los cuadros por segundo sin límite y el V-Sync apagado. Por otro lado, no es compatible con DLSS Frame Generation, aunque sí con DLSS Super Resolution.</p><p>El parche no trae solo esto. También llega el modo temporal Jingle Blast, el evento Yule Breakers y ajustes de balance, como el SR-84, que sube de 122 a 130 de daño.</p><h2>Lectura de NPC</h2><p>Opinión: lo más valioso de NVIDIA Reflex 2 es que no se queda en las tarjetas más caras. Para el jugador latino que compite con una RTX de generaciones anteriores, es una mejora gratis. Ahora falta ver qué otros shooters la suman y si los 13 ms se sienten igual fuera de las pruebas de NVIDIA. ¿Lo vas a activar en tu próxima partida?</p>",
+ "titular_naranja": "Reflex 2 llega",
+ "titular_blanco": "Hasta 74 % menos latencia en The Finals",
+ "etiqueta": "NOTICIAS",
+ "claves": [
+  "NVIDIA Reflex 2 con Frame Warp está activo en The Finals desde el 10 de diciembre",
+  "Funciona en cualquier GeForce RTX o RTX Spark; se activa en Ajustes > Video del juego",
+  "En la prueba de NVIDIA con una RTX 5070 a 4K, la latencia bajó de 50 ms a 13 ms (74 %)"
+ ],
+ "pregunta": "¿Lo vas a activar en tu próxima partida?",
+ "caption": "Reflex 2 por fin llegó, y arranca en The Finals 🎯\n\nNVIDIA activó el 10 de diciembre Reflex 2 con Frame Warp en el shooter de Embark Studios. Funciona en cualquier GeForce RTX o RTX Spark, no solo en las tarjetas nuevas.\n\nFrame Warp ajusta cada cuadro a tu último movimiento del mouse justo antes de mostrarlo. Según NVIDIA, en una RTX 5070 a 4K la latencia bajó de 50 ms a 13 ms: un 74 % menos. Eso sí, solo mejora el giro de cámara, no el clic.\n\nPara usarlo, instala el controlador Game Ready más reciente y activa NVIDIA Reflex Frame Warp en Ajustes > Video. No es compatible con DLSS Frame Generation.\n\n¿Lo vas a activar en tu próxima partida?\n\nLee la nota completa en npclatino.com (link en la bio)",
+ "hashtags": [
+  "#NPCLatino",
+  "#SoloParaGamers",
+  "#NVIDIA",
+  "#TheFinals",
+  "#PCGaming"
+ ],
+ "fuentes": [
+  {
+   "fuente": "NVIDIA",
+   "link": "https://www.nvidia.com/en-us/geforce/news/reflex-2-the-finals-pc-latency-optimization-guide/"
+  },
+  {
+   "fuente": "THE FINALS (Embark Studios) — notas del parche 12.7.0",
+   "link": "https://www.reachthefinals.com/patchnotes/12-70"
+  }
+ ],
+ "fuentes_material": [
+  {
+   "fuente": "NVIDIA",
+   "link": "https://www.nvidia.com/en-us/geforce/news/reflex-2-the-finals-pc-latency-optimization-guide/"
+  },
+  {
+   "fuente": "THE FINALS (Embark Studios)",
+   "link": "https://www.reachthefinals.com/patchnotes/12-70"
+  }
+ ],
+ "videos": [],
+ "fecha_evento": "",
+ "slug": "nvidia-reflex-2",
+ "alt_imagen": "NVIDIA Reflex 2: Reflex 2 llega a The Finals: NVIDIA promete hasta 74 % menos latencia",
+ "extracto": "NVIDIA Reflex 2 ya está activo en The Finals con Frame Warp: funciona en cualquier GeForce RTX y NVIDIA promete hasta 74 % menos latencia.",
+ "es_esports": false,
+ "avisos_yoast": [],
+ "modelo": "claude (texto del editor)",
+ "foto": "https://www.nvidia.com/content/dam/en-zz/nvidiaweb/geforce/news/reflex-2-the-finals-pc-latency-optimization-guide/reflex-2-frame-warp-available-now-in-the-finals-ogimage.jpg"
+}
