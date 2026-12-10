@@ -952,12 +952,34 @@
    "fecha": "2026-12-10T21:31:51+0000",
    "padre": "",
    "estado": "nuevo"
+  },
+  "18114345188244199": {
+   "post": "18106099013073070",
+   "post_link": "https://www.instagram.com/p/DgxiSSQly24/",
+   "post_texto": "¿Ocarina of Time necesitaba un remake? 🗡️🎶",
+   "usuario": "",
+   "texto": "como quiera es malo 😂😂😂",
+   "fecha": "2026-12-10T23:17:53+0000",
+   "padre": "",
+   "estado": "nuevo"
+  },
+  "17899483362427256": {
+   "post": "18106099013073070",
+   "post_link": "https://www.instagram.com/p/DgxiSSQly24/",
+   "post_texto": "¿Ocarina of Time necesitaba un remake? 🗡️🎶",
+   "usuario": "",
+   "texto": "@luisfranjul14 y eso, ese señor e' una leyenda",
+   "fecha": "2026-12-10T23:01:30+0000",
+   "padre": "17996749185066140",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 20,
-  "t": "2026-12-10T23:15:34.676948+00:00"
+  "nuevos": 2,
+  "spam_oculto": 0,
+  "pendientes": 22,
+  "t": "2026-12-10T23:30:37.115253+00:00"
  },
- "ultima_captura": "2026-12-10T22:30:32.213653+00:00"
+ "ultima_captura": "2026-12-10T23:30:37.115253+00:00"
 }
