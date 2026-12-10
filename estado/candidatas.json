@@ -15222,5 +15222,64 @@
   "links": [
    "https://esportsinsider.com/2026/12/sharper-esport-edge-mm-in-deciding-map-to-set-up-oasis-gaming-clash-in-sea-qualifier"
   ]
+ },
+ "e4fc6f16b6": {
+  "puntaje": 9.4,
+  "titular": "Colombia ya custodia en sus museos las primeras piezas del tesoro del galeón San José mientras tensa el litigio de soberanía con España",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Latino",
+  "fuentes": [
+   {
+    "fuente": "3DJuegos",
+    "titulo": "Colombia ya custodia en sus museos las primeras piezas del tesoro del galeón San José mientras tensa el litigio de soberanía con España",
+    "link": "https://www.3djuegos.com/3djuegos-trivia/noticias/colombia-custodia-sus-museos-primeras-piezas-tesoro-galeon-san-jose-tensa-litigio-soberania-espana",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-10T09:39+00:00",
+    "resumen": "Si encontrar un barco hundido repleto de oro y plata ya parece tan difícil como encontrar una aguja en un pajar, lo sorprendente es que el reto ni siquiera acabe ahí. Después toca ponerse de acuerdo con medio mundo para decidir de quién es lo que hay dentro. Colombia se enfrenta a ello desde que en 2015 anunciase el hallazgo del galeón San José, un barco español que se hundió frente a las costas de Cartagena de Indias allá por el 1708 y cuyo tesoro valorado está, moneda arriba moneda abajo, en unos 20.000 millones de dólares . Todos quieren meter mano en el tesoro del galeón San José Estudiánd",
+    "imagen": "https://i.blogs.es/0c301d/colombia-ya-custodia-en-sus-museos-las-primeras-piezas-del-tesoro-del-galeon-san-jose-mientras-tensa-el-litigio-de-soberania-con-espana/1024_2000.jpeg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.4,
+  "id": "e4fc6f16b6",
+  "creada": "2026-12-10T10:00+00:00",
+  "links": [
+   "https://www.3djuegos.com/3djuegos-trivia/noticias/colombia-custodia-sus-museos-primeras-piezas-tesoro-galeon-san-jose-tensa-litigio-soberania-espana"
+  ]
+ },
+ "1682be17b5": {
+  "puntaje": 8.5,
+  "titular": "GTA 6 Online is reportedly still months away",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Polygon",
+    "titulo": "GTA 6 Online is reportedly still months away",
+    "link": "https://www.polygon.com/gta-6-online-summer-2027/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-10T09:47+00:00",
+    "resumen": "A new report from Kotaku suggests that GTA 6 Online could not be coming before summer 2027.",
+    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_02.jpg"
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "GTA 6 Online reportedly at least 6 months away",
+    "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-online-reportedly-at-least-6-months-away/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-09T20:16+00:00",
+    "resumen": "It's looking like a long wait for the next-gen online mode",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/NnRLcujy7xjWDUq5xRqoCG-1920-80.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.2,
+  "id": "1682be17b5",
+  "creada": "2026-12-10T10:00+00:00",
+  "links": [
+   "https://www.polygon.com/gta-6-online-summer-2027/",
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-online-reportedly-at-least-6-months-away/"
+  ]
  }
 }
