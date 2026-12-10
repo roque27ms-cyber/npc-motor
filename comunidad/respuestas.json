@@ -329,6 +329,25 @@
    "texto": "¡Una leyenda de verdad! Esos clubes de barrio formaron a muchos.",
    "aprobada": true,
    "tipo": "Elogio"
+  },
+  {
+   "id": "18105352439426596",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "17899483362427256",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18114345188244199",
+   "accion": "responder",
+   "texto": "Respetamos la opinión 😂 ¿Qué es lo que no te convence de Ocarina?",
+   "aprobada": true,
+   "tipo": "Debate"
   }
  ]
 }
