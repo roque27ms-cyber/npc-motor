@@ -22,16 +22,26 @@ def _dia_cuota():
 _AGOTADO = os.path.join(os.path.dirname(__file__), "..", "estado", "gemini_agotado.json")
 
 
-def gemini_agotado():
+def _agotados():
     try:
-        return json.load(open(_AGOTADO)).get("dia") == _dia_cuota()
+        d = json.load(open(_AGOTADO))
+        return set(d.get("modelos", [])) if d.get("dia") == _dia_cuota() else set()
     except Exception:
-        return False
+        return set()
 
 
-def _marcar_agotado():
+def gemini_agotado(modelo=None):
+    """Sin modelo: True si TODOS los modelos gratis de Gemini agotaron su cuota de hoy."""
+    ag = _agotados()
+    if modelo:
+        return modelo in ag
+    lista = _gemini_lista() if GEMINI_CLAVE else []
+    return not lista or all(m in ag for m in lista)
+
+
+def _marcar_agotado(modelo="?"):
     try:
-        json.dump({"dia": _dia_cuota()}, open(_AGOTADO, "w"))
+        json.dump({"dia": _dia_cuota(), "modelos": sorted(_agotados() | {modelo})}, open(_AGOTADO, "w"))
     except Exception:
         pass
 
@@ -126,7 +136,7 @@ def _gemini_lista():
                          headers={"x-goog-api-key": GEMINI_CLAVE}, params={"pageSize": 200}, timeout=30)
         disponibles = [m["name"].split("/")[-1] for m in r.json().get("models", [])
                        if "generateContent" in m.get("supportedGenerationMethods", [])]
-        flash = [m for m in disponibles if "flash" in m and not re.search(r"image|tts|audio|live|exp|preview|thinking", m)]
+        flash = [m for m in disponibles if "flash" in m and not re.search(r"image|tts|audio|live|exp|thinking", m)]
 
         def version(m):
             v = re.search(r"(\d+(?:\.\d+)?)", m)
@@ -134,7 +144,7 @@ def _gemini_lista():
         _gemini_modelos += [m for m in sorted(flash, key=version, reverse=True) if m not in _gemini_modelos]
     except Exception as e:
         print("Gemini: no pude listar modelos:", e)
-    _gemini_modelos = _gemini_modelos[:3]
+    _gemini_modelos = _gemini_modelos[:8]  # flash y flash-lite: cada uno tiene su propia cuota gratis
     print("Gemini modelos:", _gemini_modelos)
     return _gemini_modelos
 
@@ -152,7 +162,7 @@ def _gemini(modelo, sistema, mensajes, max_tokens, temperatura):
             time.sleep(20 * (intento + 1))
             continue
         if r.status_code == 429 and "quota" in r.text.lower():
-            _marcar_agotado()
+            _marcar_agotado(modelo)
             raise RuntimeError(f"{modelo}: HTTP 429 cuota de Gemini agotada")
         if r.status_code != 200:
             raise RuntimeError(f"{modelo}: HTTP {r.status_code} {r.text[:160]}")
@@ -167,9 +177,8 @@ def chat_json(sistema, mensaje, validar, max_tokens=4500, temperatura=0.4):
     fallas = []
     if GEMINI_CLAVE and not gemini_agotado():
         for modelo in _gemini_lista():
-            if gemini_agotado():
-                fallas.append("cuota de Gemini agotada")
-                break
+            if gemini_agotado(modelo):
+                continue
             msgs = [{"role": "user", "content": mensaje}]
             for intento in range(3):
                 try:
@@ -250,8 +259,8 @@ def ver_imagenes(sistema, texto, imagenes, validar, max_tokens=2000):
                 return j, modelo
             fallas.append(f"{modelo.split('/')[-1]}: {problema}")
     for modelo in (_gemini_lista() if GEMINI_CLAVE and not gemini_agotado() else []):
-        if any("HTTP 429" in f for f in fallas):
-            break
+        if gemini_agotado(modelo):
+            continue
         for intento in range(4):
             try:
                 r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
@@ -261,7 +270,7 @@ def ver_imagenes(sistema, texto, imagenes, validar, max_tokens=2000):
                 break
             if r.status_code == 429:  # cuota agotada (es por clave): no esperar
                 if "quota" in r.text.lower():
-                    _marcar_agotado()
+                    _marcar_agotado(modelo)
                 fallas.append(f"{modelo}: HTTP 429 (cuota de Gemini)")
                 break
             if r.status_code in (500, 503) and intento < 3:

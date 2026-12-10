@@ -547,6 +547,21 @@ def publicar_instagram(filas, ahora):
               and f["ig_hora"] <= ya and f.get("web", "").startswith("http") and not sin_instagram(f)
               and f.get("imagen", "").startswith("http")]
     listas.sort(key=lambda f: f["ig_hora"])
+    # Colchón: Instagram nunca se queda parado. Si no hay noticias listas y lleva más de 3 horas sin publicar
+    # (de 9:00 a. m. a 9:30 p. m.), se adelanta el siguiente carrusel de las series (contenido propio atemporal).
+    if not listas and "09:00" <= ya[11:] <= "21:30":
+        ultima = max((f.get("ig_hora") or "" for f in filas if f.get("ig_estado") == "Publicada"), default="")
+        hace = (ahora.astimezone(RD) - datetime.strptime(ultima, "%Y-%m-%d %H:%M").replace(tzinfo=RD)) if ultima else None
+        if hace is None or hace > timedelta(hours=3):
+            serie = sorted([f for f in filas if f.get("ig_estado") == "Programada" and es_serie(f)
+                            and f.get("imagen", "").startswith("http") and f.get("web", "").startswith("http")],
+                           key=lambda f: f.get("ig_hora") or "")
+            if serie:
+                f = serie[0]
+                print(f"{f['id']}: colchón de Instagram, se adelanta (estaba para {f.get('ig_hora')})")
+                bandeja.actualizar(f["id"], {"Instagram (hora)": ya})
+                f["ig_hora"] = ya
+                listas = [f]
     # Doble revisión: justo antes de salir, la pieza subida (todas sus láminas) pasa por el revisor automático.
     # Lo que no pase queda «Por revisar» y no sale; se toma la siguiente de la cola.
     revisadas = cargar("piezas_revisadas.json", {})

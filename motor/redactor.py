@@ -462,7 +462,10 @@ MODO FICHA (manda sobre todo lo anterior):
   o precio de tu nota tiene que estar en la ficha. Nada de memoria: ni antecedentes, ni otros juegos, ni fechas de
   lanzamiento, ni personajes que no estén en la ficha. Si un dato útil falta, no lo pongas.
 - Lo propio es la redacción, el orden, el ángulo para el jugador latino y la «Lectura de NPC» (opinión marcada).
-- Entre 300 y 500 palabras. No pongas la ficha rápida en el cuerpo: el sistema la agrega solo."""
+- Entre 300 y 500 palabras. No pongas la ficha rápida en el cuerpo: el sistema la agrega solo.
+- SEO (Yoast) en la misma respuesta, agrega al JSON: "frase_clave" (2 a 4 palabras que un latino buscaría en Google),
+  "titulo_seo" (máx. 60 caracteres, EMPIEZA con la frase clave) y "meta_descripcion" (120 a 155 caracteres, con la
+  frase clave). La frase clave va en el primer párrafo, en al menos un <h2> y de 3 a 6 veces en el cuerpo."""
 
 
 def _cita_en(cita, texto_plano):
@@ -564,12 +567,19 @@ def redactar_con_ficha(candidata):
     nota, modelo = ia.chat_json(SISTEMA_FICHA, mensaje, validar)
     if not nota:
         return None, imagen, modelo
-    nota["dudas"] = verificar(nota, hechos_txt)
-    nota = corregir_dudas(nota, hechos_txt)
-    con_seo, avisos = pase_seo(nota, oficiales, internas, a["texto"])
-    if not con_seo:
-        return None, imagen, f"SEO de Yoast sin cumplir: {avisos}"
-    nota = con_seo
+    # Ahorro de cuota: la verificación la hacen el código (cifras y nombres contra la ficha) y Claude; el pase de
+    # SEO solo corre si a la nota le falta algo de Yoast.
+    nota["dudas"] = []
+    if nota.get("frase_clave"):
+        nota["slug"] = _slug(nota["frase_clave"])
+    if revisar_yoast({**nota, "slug": nota.get("slug", "")}, solo_claves=True):
+        con_seo, avisos = pase_seo(nota, oficiales, internas, a["texto"])
+        if not con_seo:
+            return None, imagen, f"SEO de Yoast sin cumplir: {avisos}"
+        nota = con_seo
+    else:
+        nota["alt_imagen"] = f"{nota['frase_clave'].strip()}: {nota['titulo']}"[:120]
+        avisos = revisar_yoast(nota)
     final = re.sub(r"<[^>]+>|https?://\S+", " ", nota["cuerpo_html"] + " " + nota["titulo"] + " " + nota.get("meta_descripcion", ""))
     extra = [n for n in _numeros(final) if n not in permitidos and len(n) > 1]
     extra_n = [w for w in nombres_sin_fuente(final, base) if _plano(w) not in ("npc", "latino", "npclatino")]
