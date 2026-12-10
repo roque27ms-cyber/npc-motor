@@ -13,6 +13,29 @@ MODELOS = [m for m in os.environ.get("NPC_MODELOS", "@cf/meta/llama-3.3-70b-inst
                                      "@cf/openai/gpt-oss-20b").split(",") if m]
 
 
+def _dia_cuota():
+    """Las cuotas gratis de Gemini se reinician a medianoche del Pacífico (08:00 UTC)."""
+    from datetime import datetime, timedelta, timezone
+    return (datetime.now(timezone.utc) - timedelta(hours=8)).strftime("%Y-%m-%d")
+
+
+_AGOTADO = os.path.join(os.path.dirname(__file__), "..", "estado", "gemini_agotado.json")
+
+
+def gemini_agotado():
+    try:
+        return json.load(open(_AGOTADO)).get("dia") == _dia_cuota()
+    except Exception:
+        return False
+
+
+def _marcar_agotado():
+    try:
+        json.dump({"dia": _dia_cuota()}, open(_AGOTADO, "w"))
+    except Exception:
+        pass
+
+
 def disponible():
     return bool(os.environ.get("CF_ACCOUNT_ID") and os.environ.get("CF_API_TOKEN"))
 
@@ -125,9 +148,12 @@ def _gemini(modelo, sistema, mensajes, max_tokens, temperatura):
     for intento in range(3):
         r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
                           headers={"x-goog-api-key": GEMINI_CLAVE}, json=cuerpo, timeout=180)
-        if r.status_code in (429, 503) and intento < 2:
+        if r.status_code in (429, 503) and "quota" not in r.text.lower() and intento < 2:
             time.sleep(20 * (intento + 1))
             continue
+        if r.status_code == 429 and "quota" in r.text.lower():
+            _marcar_agotado()
+            raise RuntimeError(f"{modelo}: HTTP 429 cuota de Gemini agotada")
         if r.status_code != 200:
             raise RuntimeError(f"{modelo}: HTTP {r.status_code} {r.text[:160]}")
         partes = r.json()["candidates"][0]["content"]["parts"]
@@ -139,8 +165,11 @@ def chat_json(sistema, mensaje, validar, max_tokens=4500, temperatura=0.4):
     """Pide JSON primero a Gemini (si hay clave) y si no a Cloudflare; devuelve (json, modelo) del primero que
     pase `validar`. Si falla, la IA ve su respuesta y lo que debe corregir (hasta 3 intentos por modelo)."""
     fallas = []
-    if GEMINI_CLAVE:
+    if GEMINI_CLAVE and not gemini_agotado():
         for modelo in _gemini_lista():
+            if gemini_agotado():
+                fallas.append("cuota de Gemini agotada")
+                break
             msgs = [{"role": "user", "content": mensaje}]
             for intento in range(3):
                 try:
@@ -201,36 +230,7 @@ def ver_imagenes(sistema, texto, imagenes, validar, max_tokens=2000):
               "generationConfig": {"temperature": 0.1, "maxOutputTokens": max(max_tokens, 4000),
                                    "responseMimeType": "application/json"}}
     fallas = []
-    for modelo in (_gemini_lista() if GEMINI_CLAVE else []):
-        if any("HTTP 429" in f for f in fallas):
-            break
-        for intento in range(4):
-            try:
-                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
-                                  headers={"x-goog-api-key": GEMINI_CLAVE}, json=cuerpo, timeout=180)
-            except Exception as e:
-                fallas.append(str(e)[:120])
-                break
-            if r.status_code == 429:  # cuota agotada (es por clave): no esperar, pasar al respaldo de Cloudflare
-                fallas.append(f"{modelo}: HTTP 429 (cuota de Gemini)")
-                break
-            if r.status_code in (500, 503) and intento < 3:
-                time.sleep(10 * (intento + 1))
-                continue
-            if r.status_code != 200:
-                fallas.append(f"{modelo}: HTTP {r.status_code} {r.text[:80]}")
-                break
-            try:
-                partes_r = r.json()["candidates"][0]["content"]["parts"]
-                j = json_de("".join(p.get("text", "") for p in partes_r if not p.get("thought")))
-            except Exception:
-                j = None
-            problema = validar(j) if j else "respuesta sin JSON válido"
-            if not problema:
-                return j, "gemini/" + modelo
-            fallas.append(f"{modelo}: {problema}")
-            break
-    # Respaldo: visión de Cloudflare Workers AI (cuenta de NPC) cuando Gemini agotó su cuota.
+    # Primero la visión de Cloudflare Workers AI (cuenta de NPC): así la cuota gratis de Gemini queda para redactar.
     if disponible():
         jpgs = [p["inline_data"]["data"] for p in partes if "inline_data" in p]
         contenido = [{"type": "text", "text": texto}] + [
@@ -249,4 +249,35 @@ def ver_imagenes(sistema, texto, imagenes, validar, max_tokens=2000):
             if not problema:
                 return j, modelo
             fallas.append(f"{modelo.split('/')[-1]}: {problema}")
+    for modelo in (_gemini_lista() if GEMINI_CLAVE and not gemini_agotado() else []):
+        if any("HTTP 429" in f for f in fallas):
+            break
+        for intento in range(4):
+            try:
+                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
+                                  headers={"x-goog-api-key": GEMINI_CLAVE}, json=cuerpo, timeout=180)
+            except Exception as e:
+                fallas.append(str(e)[:120])
+                break
+            if r.status_code == 429:  # cuota agotada (es por clave): no esperar
+                if "quota" in r.text.lower():
+                    _marcar_agotado()
+                fallas.append(f"{modelo}: HTTP 429 (cuota de Gemini)")
+                break
+            if r.status_code in (500, 503) and intento < 3:
+                time.sleep(10 * (intento + 1))
+                continue
+            if r.status_code != 200:
+                fallas.append(f"{modelo}: HTTP {r.status_code} {r.text[:80]}")
+                break
+            try:
+                partes_r = r.json()["candidates"][0]["content"]["parts"]
+                j = json_de("".join(p.get("text", "") for p in partes_r if not p.get("thought")))
+            except Exception:
+                j = None
+            problema = validar(j) if j else "respuesta sin JSON válido"
+            if not problema:
+                return j, "gemini/" + modelo
+            fallas.append(f"{modelo}: {problema}")
+            break
     return None, " || ".join(fallas) or "sin respuesta"

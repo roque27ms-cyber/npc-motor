@@ -850,6 +850,12 @@ def main():
         salud["errores"].append(f"instagram: {e}")
     # 3) lo que se mandó a producir se redacta (varias a la vez)
     previas = cargar("candidatas.json", {})
+    if not ia.gemini_agotado():  # volvió la cuota: las que fallaron por ella se vuelven a intentar
+        for f in filas:
+            if f["producir"].lower().startswith("s") and f["estado"].startswith("No se redactó") \
+                    and re.search(r"HTTP 429|cuota de Gemini", f["estado"]):
+                bandeja.actualizar(f["id"], {"Estado": ""})
+                f["estado"] = ""
     pedidas = [f for f in filas if f["producir"].lower().startswith("s") and not f["estado"]][:MAX_PRODUCIR]
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(max_workers=3) as ex:

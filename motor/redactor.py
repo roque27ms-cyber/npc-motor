@@ -252,7 +252,7 @@ def revisar_enlaces(html, fuentes, internas):
 COMUNES = set("""npc latino npclatino república dominicana rd latinoamérica latam lectura fuentes oficiales te puede interesar
 enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre lunes martes miércoles jueves
 viernes sábado domingo pc playstation xbox nintendo switch steam ps5 ps4 series méxico colombia argentina chile perú
-estados unidos españa japón youtube twitch instagram tiktok x discord""".split())
+estados unidos españa japón youtube twitch instagram tiktok x discord américa latina hispanoamérica centroamérica sudamérica caribe""".split())
 
 
 def nombres_sin_fuente(html, mat):
@@ -262,7 +262,7 @@ def nombres_sin_fuente(html, mat):
     sueltos = set()
     for frase in re.split(r"(?<=[.!?:¿¡«])\s+|\n", texto):
         palabras = re.findall(r"[A-ZÁÉÍÓÚÑ][\w'’\-]+", frase)
-        for w in palabras[1:] if frase.strip()[:1].isupper() else palabras:
+        for w in palabras[1:] if frase.strip().lstrip("¿¡«\"“(—-– ")[:1].isupper() else palabras:
             pw = _plano(w)
             if len(pw) > 2 and pw not in COMUNES and pw not in base:
                 sueltos.add(w)
@@ -505,6 +505,8 @@ def _fuente_principal(candidata):
 
 def redactar_con_ficha(candidata):
     """Igual que redactar(), pero escribe desde la ficha de hechos verificada. Devuelve (nota, imagen, modelo|error)."""
+    if ia.gemini_agotado():  # los modelos de respaldo escriben corto o sin JSON: mejor esperar a que vuelva la cuota
+        return None, None, "cuota de Gemini agotada: se reintenta sola cuando se reinicie (4:00 a. m.)"
     f, link, a = _fuente_principal(candidata)
     if not f:
         return None, None, "ninguna fuente trae texto suficiente para escribir sin inventar"
