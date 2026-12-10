@@ -1,7 +1,7 @@
 {
- "corrida": "2026-12-10 12:00",
+ "corrida": "2026-12-10 12:16",
  "errores": [],
- "fuentes_ok": 54,
+ "fuentes_ok": 52,
  "fuentes_caidas": [
   {
    "fuente": "Riot Games Press Releases",
@@ -37,14 +37,28 @@
    "ok": false,
    "error": "HTTP 403",
    "noticias": 0
+  },
+  {
+   "fuente": "Google News: \"Street Fighter 6\" torneo",
+   "tipo": "google",
+   "ok": false,
+   "error": "HTTP 429",
+   "noticias": 0
+  },
+  {
+   "fuente": "Google News: \"Tekken 8\" torneo",
+   "tipo": "google",
+   "ok": false,
+   "error": "HTTP 429",
+   "noticias": 0
   }
  ],
- "noticias": 549,
- "temas": 410,
- "nuevas": 4,
- "agregadas": 4,
- "instagram": "@npclatino (2810 posts, 3/50 hoy)",
+ "noticias": 551,
+ "temas": 511,
+ "nuevas": 7,
+ "agregadas": 6,
+ "instagram": "@npclatino (2811 posts, 4/50 hoy)",
  "publicadas_web": 0,
- "publicadas_ig": 1,
- "producidas": 6
+ "publicadas_ig": 0,
+ "producidas": 0
 }

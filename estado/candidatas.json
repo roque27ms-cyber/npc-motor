@@ -16276,45 +16276,58 @@
    "https://www.nintenderos.com/nintendo-switch-2/lanzamientos-de-juegos-y-ofertas-en-la-eshop-de-nintendo-switch-2-y-nintendo-switch-esta-semana-10-12-26-europa-y-america/"
   ]
  },
- "2101eb49e7": {
-  "puntaje": 13.9,
-  "titular": "El cofundador de Rare muestra más de una hora de gameplay del cancelado Twelve Tales: Conker 64",
-  "motivo": "2 fuentes · 2 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+ "eca7dc6bd6": {
+  "puntaje": 10.2,
+  "titular": "Celebrate Avengers: Doomsday with XBOX",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
   "fuentes": [
    {
-    "fuente": "VGC News",
-    "titulo": "Rare co-founder Tim Stamper has shared an hour of gameplay from the cancelled Twelve Tales: Conker 64",
-    "link": "https://www.videogameschronicle.com/news/rare-co-founder-tim-stamper-has-shared-an-hour-of-gameplay-from-the-cancelled-twelve-tales-conker-64/",
+    "fuente": "Xbox Wire",
+    "titulo": "Celebrate Avengers: Doomsday with XBOX",
+    "link": "https://news.xbox.com/en-us/2026/12/10/xbox-avengers-doomsday-doombox-controller/",
     "tipo": "primaria",
     "idioma": "en",
-    "fecha": "2026-12-10T11:45+00:00",
-    "resumen": "Before Conker's Bad Fur Day, Rare was working on a more family-friendly platformer",
-    "imagen": "https://www.videogameschronicle.com/files/2026/12/Screenshot-2026-12-10-111723.jpg"
-   },
-   {
-    "fuente": "Vandal",
-    "titulo": "El cofundador de Rare muestra más de una hora de gameplay del cancelado Twelve Tales: Conker 64",
-    "link": "https://vandal.elespanol.com/noticia/2026344036/el-cofundador-de-rare-muestra-mas-de-una-hora-de-gameplay-del-cancelado-twelve-tales-conker-64/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-10T15:39+00:00",
-    "resumen": "Tim Stamper, el cofundador de Rare, ha publicado un vídeo en el que juega durante una hora al cancelado Twelve Tales: Conker 64, el juego que fue reconvertido en Conker's Bad Fur Day. Tim Stamper , el cofundador de Rare, acaba de publicar un vídeo en el que nos muestra más de una hora de gameplay del cancelado Twelve Tales: Conker 64 , un juego que estaba siendo desarrollado para Nintendo 64 y que fue completamente reiniciado y reconvertido en lo que finalmente acabaría siendo Conker's Bad Fur Day . Más de una hora del juego cancelado de Conker para Nintendo 64 El vídeo nos muestra única y exc",
-    "imagen": "https://media.vandal.net/m/12-2026/10/202612101639204_1.jpg"
+    "fecha": "2026-12-10T15:00+00:00",
+    "resumen": "To celebrate Marvel Studios’ “Avengers: Doomsday,” in theaters December 18, we are bringing the power of Doctor Doom to XBOX. Introducing DOOMBOX, a tribute to Doctor Doom and his commanding persona. One lucky fan will be able to win it through our sweepstakes starting on Thursday, December 10, 9am PT. But the power of Doom […] The post Celebrate Avengers: Doomsday with XBOX appeared first on XBOX Wire .",
+    "imagen": null
    }
   ],
   "solo_japon": false,
-  "ultima_hora": 0.4,
-  "id": "2101eb49e7",
-  "creada": "2026-12-10T16:00+00:00",
+  "ultima_hora": 1.3,
+  "id": "eca7dc6bd6",
+  "creada": "2026-12-10T16:16+00:00",
   "links": [
-   "https://www.videogameschronicle.com/news/rare-co-founder-tim-stamper-has-shared-an-hour-of-gameplay-from-the-cancelled-twelve-tales-conker-64/",
-   "https://vandal.elespanol.com/noticia/2026344036/el-cofundador-de-rare-muestra-mas-de-una-hora-de-gameplay-del-cancelado-twelve-tales-conker-64/"
+   "https://news.xbox.com/en-us/2026/12/10/xbox-avengers-doomsday-doombox-controller/"
+  ]
+ },
+ "4c9e27b357": {
+  "puntaje": 10.2,
+  "titular": "The Game Awards 2026: Here’s where to watch tonight’s big presentation",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "VGC News",
+    "titulo": "The Game Awards 2026: Here’s where to watch tonight’s big presentation",
+    "link": "https://www.videogameschronicle.com/news/the-game-awards-2026-heres-where-to-watch-tonights-big-presentation/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-10T14:46+00:00",
+    "resumen": "A number of big reveals are expected GTA is the favourite to win Game of the Year",
+    "imagen": "https://www.videogameschronicle.com/files/2026/11/56601a04-2026_tga_keyart_16x9-copy-scaled-1.webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.5,
+  "id": "4c9e27b357",
+  "creada": "2026-12-10T16:16+00:00",
+  "links": [
+   "https://www.videogameschronicle.com/news/the-game-awards-2026-heres-where-to-watch-tonights-big-presentation/"
   ]
  },
  "a8923b7d01": {
-  "puntaje": 13.4,
+  "puntaje": 10.0,
   "titular": "Sony’s new black PlayStation Portal in Japan now has 128 GB of storage, but it’s not clear what it’s for yet",
-  "motivo": "2 fuentes · 2 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
   "fuentes": [
    {
     "fuente": "VGC News",
@@ -16325,163 +16338,132 @@
     "fecha": "2026-12-10T14:02+00:00",
     "resumen": "Sony previously said it would be for \"future functionality\"",
     "imagen": "https://www.videogameschronicle.com/files/2026/11/ps-portal-black.jpg"
-   },
-   {
-    "fuente": "GamesRadar+",
-    "titulo": "Sony's new PlayStation Portal has 128GB of internal storage, these are the top theories as to why",
-    "link": "https://www.gamesradar.com/hardware/handhelds/sonys-new-playstation-portal-has-128gb-of-internal-storage-these-are-the-top-theories-as-to-why/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-10T11:02+00:00",
-    "resumen": "Sony launches its revised PlayStation Portal in Japan today, with 128GB of internal storage, but without any further details, fans are left to guess what that upgrade is for.",
-    "imagen": "https://cdn.mos.cms.futurecdn.net/3o6FCEpyAhMo9XZGUFBAi9-1920-80.jpg"
    }
   ],
   "solo_japon": false,
-  "ultima_hora": 2.0,
+  "ultima_hora": 2.2,
   "id": "a8923b7d01",
-  "creada": "2026-12-10T16:00+00:00",
+  "creada": "2026-12-10T16:16+00:00",
   "links": [
-   "https://www.videogameschronicle.com/news/sonys-new-black-playstation-portal-in-japan-now-has-128-gb-of-storage-but-its-not-clear-what-for-yet/",
-   "https://www.gamesradar.com/hardware/handhelds/sonys-new-playstation-portal-has-128gb-of-internal-storage-these-are-the-top-theories-as-to-why/"
+   "https://www.videogameschronicle.com/news/sonys-new-black-playstation-portal-in-japan-now-has-128-gb-of-storage-but-its-not-clear-what-for-yet/"
   ]
  },
- "366ce5b55b": {
-  "puntaje": 12.6,
-  "titular": "Twin Peaks: The Game, el terror retro de Dale Cooper, llega a PC y consolas",
-  "motivo": "4 fuentes · fuente oficial · bono Franquicia grande",
+ "5aaeb83f8e": {
+  "puntaje": 9.5,
+  "titular": "Salt and Sacrilege anunciado, llegará a PS5 el año que viene",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
   "fuentes": [
    {
-    "fuente": "Dekazeta",
-    "titulo": "Twin Peaks: The Game, el terror retro de Dale Cooper, llega a PC y consolas",
-    "link": "https://www.dekazeta.net/twin-peaks-the-game-el-terror-retro-de-dale-cooper-llega-a-pc-y-consolas/",
+    "fuente": "PlayStation.Blog en español",
+    "titulo": "Salt and Sacrilege anunciado, llegará a PS5 el año que viene",
+    "link": "https://blog.es.playstation.com/2026/12/10/salt-and-sacrilege-anunciado-llegara-a-ps5-el-ano-que-viene/",
     "tipo": "primaria",
     "idioma": "es",
-    "fecha": "2026-12-10T08:13+00:00",
-    "resumen": "Twin Peaks: The Game, una aventura de terror retro con Dale Cooper atrapado en sus recuerdos, llegará a PC, PS5, Xbox Series y Switch 2.",
-    "imagen": "https://www.dekazeta.net/wp-content/uploads/2026/12/Twin-Peaks-The-Game-300x195.webp"
-   },
-   {
-    "fuente": "IGN Latinoamérica",
-    "titulo": "Anuncian Twin Peaks The Game, el videojuego oficial con el agente Dale Cooper y el respaldo del patrimonio de David Lynch",
-    "link": "https://latam.ign.com/twin-peaks-1/115664/anuncian-twin-peaks-the-game-videojuego-oficial-agente-dale-cooper-david-lynch",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-09T19:12+00:00",
-    "resumen": "Twin Peaks The Game llega a PS5, Xbox Series X/S, Switch 2 y PC como un título isométrico de detectives y terror psicológico respaldado por el patrimonio de David Lynch. Twin Peaks The Game ya es oficial. El videojuego basado en la serie creada por David Lynch y Mark Frost fue anunciado durante la transmisión virtual Day of the Devs: The Game Awards , con una propuesta descrita como un juego isométrico de detectives con estética retro que llegará a PlayStation …",
-    "imagen": "https://sm.ign.com/ign_latam/screenshot/default/twin-peaks-the-game_n8r4.jpg"
-   },
-   {
-    "fuente": "GameSpot",
-    "titulo": "Twin Peaks: The Game Is A Damn Fine Retro-Horror Announcement",
-    "link": "https://www.gamespot.com/articles/twin-peaks-the-game-is-a-damn-fine-retro-horror-announcement/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-09T17:18+00:00",
-    "resumen": "The latest Day of the Devs showcase has been full of amazing-looking upcoming indie games, but perhaps none is more exciting than Twin Peaks: The Game. Yes, the influential horror series is finally getting a video game adaptation beyond a gimmicky VR experience . Twin Peaks: The Game is developed by Observer Interactive, published by PM Studios, and approved by David Lynch's estate and Paramount; Twin Peaks co-creator Mark Frost says it has his seal of approval . It's set in the 25-year gap between the show's second and third seasons, following a trapped Dale Cooper as he explores his shattere",
-    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/12/Key-Art.png?w=300"
-   },
-   {
-    "fuente": "Kotaku",
-    "titulo": "A Very ’90s-Looking Twin Peaks Video Game And 20 Other Cool Indie Games We Just Saw",
-    "link": "https://kotaku.com/a-very-90s-looking-twin-peaks-video-game-an-14-other-cool-indie-games-we-just-saw-2001002071",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-09T19:00+00:00",
-    "resumen": "And other pleasant surprises from Day of the Devs",
-    "imagen": "https://kotaku.com/app/uploads/2026/12/3601-1280x720.jpg"
+    "fecha": "2026-12-10T11:36+00:00",
+    "resumen": "Acabamos de anunciar la tercera entrega de la serie Salt and Sanctuary: Salt and Sacrilege, un Soulslike en 2D sombrío y macabro con combate intenso con un énfasis en desvíos, un mundo abierto laberíntico y una diversidad sin limites para configurar personajes. Trabajar en este juego ha sido divertido e interesante, y también se trata […]",
+    "imagen": null
    }
   ],
   "solo_japon": false,
-  "ultima_hora": 7.8,
-  "id": "366ce5b55b",
-  "creada": "2026-12-10T16:00+00:00",
+  "ultima_hora": 4.7,
+  "id": "5aaeb83f8e",
+  "creada": "2026-12-10T16:16+00:00",
   "links": [
-   "https://www.dekazeta.net/twin-peaks-the-game-el-terror-retro-de-dale-cooper-llega-a-pc-y-consolas/",
-   "https://latam.ign.com/twin-peaks-1/115664/anuncian-twin-peaks-the-game-videojuego-oficial-agente-dale-cooper-david-lynch",
-   "https://www.gamespot.com/articles/twin-peaks-the-game-is-a-damn-fine-retro-horror-announcement/",
-   "https://kotaku.com/a-very-90s-looking-twin-peaks-video-game-an-14-other-cool-indie-games-we-just-saw-2001002071"
+   "https://blog.es.playstation.com/2026/12/10/salt-and-sacrilege-anunciado-llegara-a-ps5-el-ano-que-viene/"
   ]
  },
- "e2406ea119": {
-  "puntaje": 12.5,
-  "titular": "Disponible el primer DLC gratuito para 007: First Light",
-  "motivo": "3 fuentes · 3 en las últimas 6 h · Japón se adelantó",
+ "4a1e107bae": {
+  "puntaje": 8.7,
+  "titular": "Capcom anuncia que Street Fighter 6 ha vendido 8 millones de copias y lo celebra con un arte especial",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Capcom anuncia que Street Fighter 6 ha vendido 8 millones de copias y lo celebra con un arte especial",
+    "link": "https://www.hobbyconsolas.com/videojuegos/capcom-anuncia-que-street-fighter-6-ha-vendido-8-millones-copias-celebra-con-un-arte-especial_7071613_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-10T12:00+00:00",
+    "resumen": "Las ventas de Street Fighter 6 en PC y consolas ya superan, según desvelan desde Capco, las 8 millones de copias desde su lanzamiento en junio de 2023.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2025/06/11/690491c9a1787.jpeg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 4.3,
+  "id": "4a1e107bae",
+  "creada": "2026-12-10T16:16+00:00",
+  "links": [
+   "https://www.hobbyconsolas.com/videojuegos/capcom-anuncia-que-street-fighter-6-ha-vendido-8-millones-copias-celebra-con-un-arte-especial_7071613_0.html"
+  ]
+ },
+ "9db3683139": {
+  "puntaje": 8.6,
+  "titular": "An AI Cheating Scandal Is Rocking The World Of Digital Card Games",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "Kotaku",
+    "titulo": "An AI Cheating Scandal Is Rocking The World Of Digital Card Games",
+    "link": "https://kotaku.com/shadowverse-worlds-beyond-ai-cheating-cygames-tcg-championship-2001006810",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-10T11:30+00:00",
+    "resumen": "Shadowverse: World's Beyond will reduce online qualification opportunities for World Championships after a player-made AI rose to the top of the game's ranked ladder",
+    "imagen": "https://kotaku.com/app/uploads/2026/12/Shadowverse-Worlds-Beyond-1280x686.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 4.8,
+  "id": "9db3683139",
+  "creada": "2026-12-10T16:16+00:00",
+  "links": [
+   "https://kotaku.com/shadowverse-worlds-beyond-ai-cheating-cygames-tcg-championship-2001006810"
+  ]
+ },
+ "9f06d9d67c": {
+  "puntaje": 8.3,
+  "titular": "Anunciado Salt and Sacrilege",
+  "motivo": "3 fuentes · 1 en las últimas 6 h · Japón se adelantó",
   "fuentes": [
    {
     "fuente": "Eurogamer.es",
-    "titulo": "Disponible el primer DLC gratuito para 007: First Light",
-    "link": "https://www.eurogamer.es/disponible-el-primer-dlc-gratuito-para-007-first-light",
+    "titulo": "Anunciado Salt and Sacrilege",
+    "link": "https://www.eurogamer.es/anunciado-salt-and-sacrilege",
     "tipo": "medio",
     "idioma": "es",
-    "fecha": "2026-12-10T15:16+00:00",
-    "resumen": "IO Interactive ha publicado el primer paquete de contenido descargable gratuito para 007: First Light. Leer más",
-    "imagen": "https://assetsio.gnwcdn.com/007-First-Light-Free-DLC_12-10-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp"
+    "fecha": "2026-12-10T14:59+00:00",
+    "resumen": "Ska Studios y Devoured Studios han anunciado oficialmente Salt and Sacrilege. Leer más",
+    "imagen": "https://assetsio.gnwcdn.com/Salt-Sacrilege-Announce_12-09-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp"
    },
    {
     "fuente": "doope!",
-    "titulo": "「007 First Light」にパーマデスや新モードを導入する無料DLC“You Only Live Once”がリリース",
-    "link": "https://doope.jp/2026/12173735.html",
+    "titulo": "2Dソウルライクアクションのシリーズ3作目「Salt and Sacrilege」がアナウンス、発売は2027年",
+    "link": "https://doope.jp/2026/12173748.html",
     "tipo": "japon",
     "idioma": "ja",
-    "fecha": "2026-12-10T13:35+00:00",
-    "resumen": "先日、冒頭の導入ミッションがプレイできる無料スターターパックがリリースされたIo-Interactiveの新作「007 First Light」ですが、今後のさらなる展開と拡張に期待が掛かるなか、新たにIo-Intera […]",
+    "fecha": "2026-12-10T01:57+00:00",
+    "resumen": "本日放送された“Day of the Devs: The Game Awards Edition”にて、高い評価を獲得した“Salt and Sanctuary”と“Salt and Sacrifice”に続くSka S […]",
     "imagen": null
    },
    {
-    "fuente": "Game Informer",
-    "titulo": "Free 007 First Light 'YOLO' DLC Adds New Gadget, Roguelike And Permadeath Modes, And More",
-    "link": "https://gameinformer.com/2026/12/10/free-007-first-light-yolo-dlc-adds-new-gadget-roguelike-and-permadeath-modes-and-more",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-10T15:53+00:00",
-    "resumen": "007 is getting a new batch of free DLC called You Only Live Once, and it's out today. It adds new game modes to the campaign and TacSim modes, a new gadget, a new difficulty setting, and more. You can check out the announcement trailer below. The headlining feature is You Only Live Once mode, which is probably not named as a reference to the nearly 15-year-old yolo meme, but as a reference to the 1967 Bond film You Only Live Twice . Regardless, this mode is exactly what its name implies – players attempting this extra challenging mode have to beat the game without dying a single time. You can ",
-    "imagen": "https://gameinformer.com/s3/files/styles/body_default/public/2026/12/10/a91c709a/007_first_light_-_you_only_live_once_free_dlc_1-33_screenshot.jpg.webp"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.1,
-  "id": "e2406ea119",
-  "creada": "2026-12-10T16:00+00:00",
-  "links": [
-   "https://www.eurogamer.es/disponible-el-primer-dlc-gratuito-para-007-first-light",
-   "https://doope.jp/2026/12173735.html",
-   "https://gameinformer.com/2026/12/10/free-007-first-light-yolo-dlc-adds-new-gadget-roguelike-and-permadeath-modes-and-more"
-  ]
- },
- "986cb4ca3a": {
-  "puntaje": 9.8,
-  "titular": "GTA 6 decae en Japón y el nuevo Dragon Quest se convierte en el juego más vendido de la semana",
-  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Vandal",
-    "titulo": "GTA 6 decae en Japón y el nuevo Dragon Quest se convierte en el juego más vendido de la semana",
-    "link": "https://vandal.elespanol.com/noticia/2026344035/gta-6-decae-en-japon-y-el-nuevo-dragon-quest-se-convierte-en-el-juego-mas-vendido-de-la-semana/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-10T15:07+00:00",
-    "resumen": "Dragon Quest: El reino marchito ha sido el juego más vendido de la semana en Japón. Por su parte, Switch 2 mantiene el liderato en las ventas de consolas. La revista japonesa Famitsu ha publicado, una vez más, las listas con los juegos en formato físico y las consolas que más han vendido en Japón durante la última semana, correspondiéndose en esta ocasión con el periodo de tiempo que va del 30 de noviembre al 6 de diciembre de 2026 . Esta vez nos encontramos con que Dragon Quest Monsters: El reino marchito se ha hecho fácilmente con el trono tras veder 290.188 copias entre todas sus versiones,",
-    "imagen": "https://media.vandal.net/m/23/235097/dragon-quest-monsters-el-reino-marchito-20261231358499_29.jpg"
-   },
-   {
-    "fuente": "Nintenderos",
-    "titulo": "Dragon Quest Monsters: El reino marchito debuta liderando el top ventas semanales en Japón (10/12/26)",
-    "link": "https://www.nintenderos.com/nintendo-switch-2/dragon-quest-monsters-el-reino-marchito-debuta-liderando-el-top-ventas-semanales-en-japon-10-12-26/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-10T14:50+00:00",
-    "resumen": "¡Una semana más, os traemos el top ventas semanales de de Japón! Una vez más, os traemos las ventas en Japón ofrecidas por Famitsu. La información ha sido compartida hace unos minutos para Nintendo Switch y más. Ventas de Japón Como podéis comprobar, no lideran ni Zelda: Ocarina of Time ni GTA 6 tras el debut de […]",
+    "fuente": "4Gamer",
+    "titulo": "「Salt and Sanctuary」シリーズ第3作となるソウルライク「Salt and Sacrilege」発表，2027年に発売予定。無実の罪を着せられた傭兵団の一員となり，2Dオープンワールドを探索",
+    "link": "https://www.4gamer.net/games/065/G106569/20261210013/",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-10T04:01+00:00",
+    "resumen": "SkaStudiosは本日，「SaltandSanctuary」シリーズ第3作「SaltandSacrilege」を発表した。2027年に発売予定で，シームレスにつながった広大な世界を探索する2Dソウルライクだ。100種類以上の武器や4系統の魔法を組み合わせ，多彩なビルドを構築できる。",
     "imagen": null
    }
   ],
   "solo_japon": false,
-  "ultima_hora": 0.9,
-  "id": "986cb4ca3a",
-  "creada": "2026-12-10T16:00+00:00",
+  "ultima_hora": 1.3,
+  "id": "9f06d9d67c",
+  "creada": "2026-12-10T16:16+00:00",
   "links": [
-   "https://vandal.elespanol.com/noticia/2026344035/gta-6-decae-en-japon-y-el-nuevo-dragon-quest-se-convierte-en-el-juego-mas-vendido-de-la-semana/",
-   "https://www.nintenderos.com/nintendo-switch-2/dragon-quest-monsters-el-reino-marchito-debuta-liderando-el-top-ventas-semanales-en-japon-10-12-26/"
+   "https://www.eurogamer.es/anunciado-salt-and-sacrilege",
+   "https://doope.jp/2026/12173748.html",
+   "https://www.4gamer.net/games/065/G106569/20261210013/"
   ]
  }
 }
