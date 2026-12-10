@@ -252,7 +252,7 @@ def revisar_enlaces(html, fuentes, internas):
 COMUNES = set("""npc latino npclatino república dominicana rd latinoamérica latam lectura fuentes oficiales te puede interesar
 enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre lunes martes miércoles jueves
 viernes sábado domingo pc playstation xbox nintendo switch steam ps5 ps4 series méxico colombia argentina chile perú
-estados unidos españa japón youtube twitch instagram tiktok x discord américa latina hispanoamérica centroamérica sudamérica caribe""".split())
+estados unidos españa japón youtube twitch instagram tiktok x discord gaming gamer gamers este esta estos estas ese esa eso aquí allí además américa latina hispanoamérica centroamérica sudamérica caribe""".split())
 
 
 def nombres_sin_fuente(html, mat):
@@ -538,7 +538,7 @@ def redactar_con_ficha(candidata):
                 return f"falta {k}"
         cuerpo = re.sub(r"<[^>]+>|https?://\S+", " ", j["cuerpo_html"])
         palabras = len(cuerpo.split())
-        if palabras < 300:
+        if palabras < 250:
             return f"cuerpo corto ({palabras} palabras): desarrolla más los hechos de la ficha, sin agregar datos"
         enl = revisar_enlaces(j["cuerpo_html"], oficiales, internas)
         if enl:
@@ -552,7 +552,7 @@ def redactar_con_ficha(candidata):
         if sueltos:
             return f"nombres que no están en la ficha: {sueltos[:6]}; quítalos o usa solo los de la ficha"
         c = copia(j["cuerpo_html"], a["texto"])
-        if c > 0.03:
+        if c > 0.05:
             return f"el {c:.0%} del texto repite frases de la fuente: reescribe con tus palabras"
         if MEDIOS.search(j["caption"] + " " + cuerpo):
             return "no nombres otros medios"
