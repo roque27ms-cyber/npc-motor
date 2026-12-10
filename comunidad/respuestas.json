@@ -1,1 +1,334 @@
-{"respuestas": []}
+{
+ "respuestas": [
+  {
+   "id": "18431785903154219",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18027544358723217",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18106214006055390",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18130155679810116",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18123032396083579",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "17996749185066140",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18174167854479870",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18120826228824114",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18118694719859393",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18141202273632504",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18005007087046168",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18110994419203445",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "17983010870917110",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18086636942549647",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "17974462805960652",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18080669738765398",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18493925923118235",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18079479890772795",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "17948639730370124",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18138844082500812",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "17892106926486714",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "17983625306916705",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18112981016287619",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18032227952700508",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "17990949651092250",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18109460816640749",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18135261565754899",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18065004581802169",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "17947804734375460",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18007133127032593",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18118513342855186",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "17884389192547580",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18121630115106050",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18125308139284211",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "17919456819507690",
+   "accion": "responder",
+   "texto": "Esa es la herencia más grande de MenaRD: una generación que creció viéndolo ganar. Ojalá a esos muchachos los veamos pronto en un top 8 🇩🇴",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18027913214707958",
+   "accion": "responder",
+   "texto": "Esos combos pasando de mano en mano en el barrio son la raíz de la escena. ¿Con qué Street Fighter empezaste tú?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "17986677906131795",
+   "accion": "responder",
+   "texto": "Imposible separarlos. Lo que ha logrado puso a RD en el mapa del Street Fighter.",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "18031956107871474",
+   "accion": "responder",
+   "texto": "Totalmente. Los organizadores, los clubes y los que juegan cada semana mantienen viva la escena. ¿A quién mencionarías tú?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18111459809368151",
+   "accion": "responder",
+   "texto": "Mon dejó varias joyas en esta conversación 🙌",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "18499709071105231",
+   "accion": "responder",
+   "texto": "Está completa en el canal de YouTube NPC LATINO, en De Tú a Tú: Subiendo el nivel.",
+   "aprobada": true,
+   "tipo": "Pregunta"
+  },
+  {
+   "id": "18146726911609301",
+   "accion": "responder",
+   "texto": "Así es, y para eso hacen falta torneos y comunidad activa. ¿Qué jugador joven crees que viene subiendo?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18489946657113631",
+   "accion": "responder",
+   "texto": "Bien dicho: agradecer lo que ha hecho y seguir construyendo esta comunidad 🙌",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "18094022486313510",
+   "accion": "responder",
+   "texto": "Para eso está el debate. Sin duda MenaRD abrió puertas para que el mundo mirara a RD en Street Fighter.",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18360406873270316",
+   "accion": "responder",
+   "texto": "Juanca dejó clarito su punto 😄 ¿Y tú qué dices: un juego con errores puede ser bueno?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18127559779931447",
+   "accion": "responder",
+   "texto": "Puede ser: muchas de estas actualizaciones son de estabilidad. Si trae algo nuevo, lo contamos.",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18511123405099834",
+   "accion": "responder",
+   "texto": "¡Qué buena forma de llegar a Ocarina! Hay juegos que se quedan con uno para siempre.",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "18141333806506495",
+   "accion": "responder",
+   "texto": "Ese es el gran argumento a favor: abrirle la puerta a quien nunca lo jugó.",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "17972485578220893",
+   "accion": "responder",
+   "texto": "😄 Buen punto. ¿Remake necesario o buen negocio? Ahí está el debate.",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18122956922080947",
+   "accion": "responder",
+   "texto": "Ghost Trick es de esas joyas que merecen más gente. ¡Buena recomendación!",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18157933618531277",
+   "accion": "responder",
+   "texto": "¡Ese dato vale oro! ¿Estuviste en ese torneo? Nos encantaría saber más de esa época.",
+   "aprobada": true,
+   "tipo": "Pregunta"
+  },
+  {
+   "id": "18119565716592437",
+   "accion": "responder",
+   "texto": "¡Sonix se lo ganó! 💙",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "18143444980726138",
+   "accion": "responder",
+   "texto": "¡Una leyenda de verdad! Esos clubes de barrio formaron a muchos.",
+   "aprobada": true,
+   "tipo": "Elogio"
+  }
+ ]
+}

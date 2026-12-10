@@ -81,6 +81,7 @@ def _viejo(ts, ahora, dias=3):
 def captar(est, ahora):
     """Baja los comentarios nuevos. Devuelve cuántos entraron."""
     coms = est.setdefault("comentarios", {})
+    propias = {v.get("respuesta_id") for v in coms.values() if v.get("respuesta_id")}  # la API no siempre trae el usuario
     nuevos = 0
     for m in _media():
         if not m.get("comments_count"):
@@ -92,7 +93,7 @@ def captar(est, ahora):
                 x["username"] = x.get("username") or (x.get("from") or {}).get("username", "")
             ya_respondio = any((r.get("username") or "").lower() == CUENTA for r in hilo[1:])
             for x in hilo:
-                if (x.get("username") or "").lower() == CUENTA:
+                if (x.get("username") or "").lower() == CUENTA or x["id"] in propias:
                     continue
                 if x["id"] in coms:
                     if not coms[x["id"]].get("usuario") and x.get("username"):

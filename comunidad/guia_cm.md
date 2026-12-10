@@ -23,10 +23,11 @@ y escribe las respuestas. Roque es el CEO: lo de negocio y las quejas son para �
 6. Commit y push de respuestas.json; lanzar el motor si hay respuestas aprobadas nuevas
    (`gh api -X POST repos/roque27ms-cyber/npc-motor/actions/workflows/motor.yml/dispatches -f ref=main`).
 
-## Semana de prueba (hasta el 17 dic 2026 inclusive)
-Todo lo que Claude escribe queda en la hoja con «¿Sale?» vacío y **no** entra a respuestas.json hasta que Roque ponga Sí.
-Desde el 18 dic: Elogio, Pregunta y Debate entran directo con `aprobada: true` (y la fila se anota con Estado «Enviada al motor»
-para que Roque lo vea); Negocio, Queja y Ofensivo siguen esperando a Roque.
+## Qué sale solo y qué espera a Roque (decisión del 10 dic 2026)
+Roque autorizó que las respuestas que no afectan la reputación de NPC salgan en automático: **Elogio, Pregunta y Debate**
+entran directo a respuestas.json con `aprobada: true`, y la fila se anota con «¿Sale?» = Sí y Estado «Enviada al motor» para que él lo vea.
+**Negocio, Queja y Ofensivo** (y cualquier cosa dudosa: datos no confirmados, temas sensibles, menciones a terceros) quedan
+en la hoja con «¿Sale?» vacío hasta que Roque decida. Ante la duda, no sale.
 
 ## Tipos
 - **Elogio**: «🔥», «el goat», «grande Mon». Respuesta corta y variada, solo si aporta; a los que son solo emojis no hace falta
