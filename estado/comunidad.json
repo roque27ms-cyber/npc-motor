@@ -1023,12 +1023,24 @@
    "fecha": "2026-12-10T23:56:38+0000",
    "padre": "18005007087046168",
    "estado": "nuevo"
+  },
+  "18110298323647335": {
+   "post": "18124546253073366",
+   "post_link": "https://www.instagram.com/p/Dgx2va-Dxmh/",
+   "post_texto": "¿Un juego con errores es un mal juego? 🐛🎮",
+   "usuario": "",
+   "texto": "@neutraliza14 ufff",
+   "fecha": "2026-12-11T01:02:39+0000",
+   "padre": "17892230778691027",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 25,
-  "t": "2026-12-11T01:15:33.238334+00:00"
+  "nuevos": 1,
+  "spam_oculto": 0,
+  "pendientes": 26,
+  "t": "2026-12-11T01:30:33.093669+00:00"
  },
- "ultima_captura": "2026-12-11T00:30:37.081001+00:00"
+ "ultima_captura": "2026-12-11T01:30:33.093669+00:00"
 }

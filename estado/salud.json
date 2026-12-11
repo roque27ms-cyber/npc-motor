@@ -1,54 +1,14 @@
 {
- "corrida": "2026-12-10 21:15",
+ "corrida": "2026-12-10 21:30",
  "errores": [],
- "fuentes_ok": 54,
- "fuentes_caidas": [
-  {
-   "fuente": "Riot Games Press Releases",
-   "tipo": "primaria",
-   "ok": false,
-   "error": "HTTP 403",
-   "noticias": 0
-  },
-  {
-   "fuente": "LevelUp",
-   "tipo": "primaria",
-   "ok": false,
-   "error": "HTTP 404",
-   "noticias": 0
-  },
-  {
-   "fuente": "Famitsu",
-   "tipo": "japon",
-   "ok": false,
-   "error": "HTTP 404",
-   "noticias": 0
-  },
-  {
-   "fuente": "Atomix",
-   "tipo": "medio",
-   "ok": false,
-   "error": "HTTP 403",
-   "noticias": 0
-  },
-  {
-   "fuente": "Dot Esports",
-   "tipo": "medio",
-   "ok": false,
-   "error": "HTTP 403",
-   "noticias": 0
-  }
- ],
- "noticias": 566,
- "temas": 415,
- "nuevas": 5,
- "agregadas": 5,
  "instagram": "@npclatino (2819 posts, 12/50 hoy)",
  "publicadas_web": 0,
  "publicadas_ig": 0,
  "producidas": 0,
  "comunidad": {
   "respondidas": 0,
-  "pendientes": 25
+  "nuevos": 1,
+  "spam_oculto": 0,
+  "pendientes": 26
  }
 }
