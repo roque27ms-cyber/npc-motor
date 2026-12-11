@@ -348,6 +348,69 @@
    "texto": "Respetamos la opinión 😂 ¿Qué es lo que no te convence de Ocarina?",
    "aprobada": true,
    "tipo": "Debate"
+  },
+  {
+   "id": "18459709246133205",
+   "accion": "responder",
+   "texto": "Hay clásicos a los que cada generación quiere volver. ¿Qué le cambiarías tú a Ocarina en un remake?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18127458409921734",
+   "accion": "responder",
+   "texto": "Esa pasión por la pelea competitiva viene de lejos, y Mena la representa como pocos. ¿Desde cuándo sigues la escena?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18117656867131249",
+   "accion": "responder",
+   "texto": "¡Gracias por el fuego! ¿Qué juego con bugs te ganó igual? 🔥",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "17892230778691027",
+   "accion": "responder",
+   "texto": "Perdonar los bugs del juego favorito es amor de verdad 😄 ¿Cuál es ese juego?",
+   "aprobada": false,
+   "tipo": "Debate — dudosa"
+  },
+  {
+   "id": "18478870966190525",
+   "accion": "responder",
+   "texto": "¡Gracias por pasarte! 🙌",
+   "aprobada": false,
+   "tipo": "Elogio — dudoso"
+  },
+  {
+   "id": "17998178730112604",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Entre usuarios"
+  },
+  {
+   "id": "18121121858041326",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Entre usuarios"
+  },
+  {
+   "id": "18017928197969181",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Entre usuarios"
+  },
+  {
+   "id": "18110298323647335",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Entre usuarios"
   }
  ]
 }
