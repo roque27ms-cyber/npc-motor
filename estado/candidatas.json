@@ -17124,5 +17124,40 @@
    "https://automaton-media.com/en/news/sony-music-entertainment-completes-acquisition-of-22-9-gungho-stake-becoming-the-companys-largest-shareholder/",
    "https://www.eurogamer.es/sony-se-convierte-en-la-mayor-accionista-de-gungho-online-entertainment"
   ]
+ },
+ "5d3bb99837": {
+  "puntaje": 9.4,
+  "titular": "Epic Games Store arranca sus ofertas festivas: estos juegos recomendamos",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial",
+  "fuentes": [
+   {
+    "fuente": "Epic Games (YouTube)",
+    "titulo": "Every pirate needs a little holiday plunder 🏴‍☠️",
+    "link": "https://www.youtube.com/shorts/tdUF_o9LLwk",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-10T16:50+00:00",
+    "resumen": "Get the Skull and Bones Deluxe Edition for FREE from the Epic Games Store Holiday Sale. Offer ends December 17 at 11 AM ET.",
+    "imagen": "https://www.youtube.com/v/tdUF_o9LLwk?version=3"
+   },
+   {
+    "fuente": "TierraGamer",
+    "titulo": "Epic Games Store arranca sus ofertas festivas: estos juegos recomendamos",
+    "link": "https://tierragamer.com/noticias/videojuegos/epic-games-store-ofertas-festivas-2026/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-10T23:40+00:00",
+    "resumen": "Epic Games Store inicia sus ofertas festivas con descuentos de hasta 75%, juegos gratis y títulos que vale la pena tener en la mira. La entrada Epic Games Store arranca sus ofertas festivas: estos juegos recomendamos la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.6,
+  "id": "5d3bb99837",
+  "creada": "2026-12-11T00:15+00:00",
+  "links": [
+   "https://www.youtube.com/shorts/tdUF_o9LLwk",
+   "https://tierragamer.com/noticias/videojuegos/epic-games-store-ofertas-festivas-2026/"
+  ]
  }
 }
