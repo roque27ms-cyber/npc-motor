@@ -425,6 +425,20 @@
    "texto": "Los premios abren debate todos los años. Para ti, ¿qué pesa más: la crítica o lo que dice la comunidad que lo juega?",
    "aprobada": false,
    "tipo": "Debate — dudosa"
+  },
+  {
+   "id": "18116655548271225",
+   "accion": "responder",
+   "texto": "Que te siga enamorando aunque te lo sepas de memoria dice mucho del juego. ¿Qué tema de la banda sonora es tu favorito?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18221299174359626",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Elogio — sin respuesta (el post ya tiene más de 2 elogios respondidos)"
   }
  ]
 }
