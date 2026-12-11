@@ -1075,7 +1075,8 @@
    "texto": "Sus argumentos son válidos y estoy muy de acuerdo",
    "fecha": "2026-12-11T17:08:03+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "nuevo",
+   "error": "Instagram 100: (#100) Missing Permission"
   },
   "18652149895031033": {
    "post": "18106099013073070",
@@ -1091,7 +1092,7 @@
  "resumen": {
   "respondidas": 0,
   "pendientes": 27,
-  "t": "2026-12-11T17:45:37.268291+00:00"
+  "t": "2026-12-11T18:00:38.116131+00:00"
  },
  "ultima_captura": "2026-12-11T17:27:51.375458+00:00"
 }
