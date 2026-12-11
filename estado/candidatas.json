@@ -21700,5 +21700,40 @@
    "https://www.dekazeta.net/gta-vi-arrasa-en-the-game-awards-2026-y-se-lleva-siete-premios-incluido-el-goty/",
    "https://latam.ign.com/grand-theft-auto-vi/115713/gta-6-mejor-juego-2026-tga"
   ]
+ },
+ "7b8c6a3ff4": {
+  "puntaje": 8.5,
+  "titular": "Crunchyroll 🤝 Epic Games Store",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial",
+  "fuentes": [
+   {
+    "fuente": "Epic Games (YouTube)",
+    "titulo": "Crunchyroll 🤝 Epic Games Store",
+    "link": "https://www.youtube.com/shorts/VBy8oLh5XRI",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-11T04:04+00:00",
+    "resumen": "",
+    "imagen": "https://www.youtube.com/v/VBy8oLh5XRI?version=3"
+   },
+   {
+    "fuente": "4Gamer",
+    "titulo": "「パルワールド」のEpic Games Store版が12月15日に発売決定。「フォートナイト」のンダコアラコスチュームが購入特典に",
+    "link": "https://www.4gamer.net/games/574/G057444/20261211105/",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-11T13:59+00:00",
+    "resumen": "ポケットペアは本日（2026年12月11日），「Palworld/パルワールド」のEpicGamesStore版を12月15日に発売すると発表した。購入者には「フォートナイト」で使えるンダコアラのコスチュームとエモートが，12月18日9：00（日本時間）から付与される予定だ。",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "7b8c6a3ff4",
+  "creada": "2026-12-11T14:15+00:00",
+  "links": [
+   "https://www.youtube.com/shorts/VBy8oLh5XRI",
+   "https://www.4gamer.net/games/574/G057444/20261211105/"
+  ]
  }
 }
