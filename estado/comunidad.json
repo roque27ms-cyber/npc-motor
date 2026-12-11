@@ -992,7 +992,8 @@
    "texto": "Siempre va a necesitar un remake siempre",
    "fecha": "2026-12-10T23:54:58+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "nuevo",
+   "error": "Instagram 100: (#100) Missing Permission"
   },
   "17998178730112604": {
    "post": "18106099013073070",
@@ -1002,7 +1003,7 @@
    "texto": "@astradnz Somos leyenda ante tí así que ta tarde para ti, vaya rodando",
    "fecha": "2026-12-10T23:55:59+0000",
    "padre": "18118694719859393",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "18017928197969181": {
    "post": "18106099013073070",
@@ -1012,7 +1013,7 @@
    "texto": "@george_1080p pero en su casa son leyendas wannabe 🤙🏻",
    "fecha": "2026-12-11T00:00:58+0000",
    "padre": "18118694719859393",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "18121121858041326": {
    "post": "18106099013073070",
@@ -1022,7 +1023,7 @@
    "texto": "Ve y dile tú ya que opinaste 😂😂😂",
    "fecha": "2026-12-10T23:56:38+0000",
    "padre": "18005007087046168",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "18110298323647335": {
    "post": "18124546253073366",
@@ -1032,7 +1033,7 @@
    "texto": "@neutraliza14 ufff",
    "fecha": "2026-12-11T01:02:39+0000",
    "padre": "17892230778691027",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "18117656867131249": {
    "post": "18124546253073366",
@@ -1042,7 +1043,8 @@
    "texto": "🔥🔥🔥🔥🔥",
    "fecha": "2026-12-11T02:48:12+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "nuevo",
+   "error": "Instagram 100: (#100) Missing Permission"
   },
   "18478870966190525": {
    "post": "18120682070091363",
@@ -1062,13 +1064,14 @@
    "texto": "Sin duda alguna! Mena  Representa esa comunidad tan competitiva y con mucho talento a nivel mundial, pero siempre a existido esa pasión por los juegos de pelea a nivel competitivo 🙌",
    "fecha": "2026-12-11T05:08:24+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "nuevo",
+   "error": "Instagram 100: (#100) Missing Permission"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 29,
-  "t": "2026-12-11T12:45:34.396830+00:00"
+  "pendientes": 25,
+  "t": "2026-12-11T12:50:03.240890+00:00"
  },
  "ultima_captura": "2026-12-11T12:30:39.924577+00:00"
 }
