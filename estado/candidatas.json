@@ -21818,5 +21818,28 @@
    "https://blog.es.playstation.com/2026/12/11/el-nuevo-trailer-de-historia-de-god-of-war-laufey-muestra-la-letal-magia-de-faye/",
    "https://blog.latam.playstation.com/2026/12/11/el-nuevo-trailer-de-historia-de-god-of-war-laufey-muestra-la-magia-letal-de-faye/"
   ]
+ },
+ "tga26esports": {
+  "id": "tga26esports",
+  "creada": "2026-12-11T16:04+00:00",
+  "puntaje": 99,
+  "titular": "Game Awards esports 2026: Team Vitality repite, Yatoro y League of Legends ganan",
+  "motivo": "Encargo del editor: premios de esports de The Game Awards 2026 (pedido de Roque, urgente)",
+  "fuentes": [
+   {
+    "fuente": "The Game Awards",
+    "link": "https://thegameawards.com/",
+    "imagen": "https://raw.githubusercontent.com/roque27ms-cyber/npc-motor/main/fotos/team-vitality-cs2-equipo-vertical.jpg"
+   },
+   {
+    "fuente": "GameSpot",
+    "link": "https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/"
+   }
+  ],
+  "links": [
+   "https://thegameawards.com/",
+   "https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/"
+  ],
+  "solo_japon": false
  }
 }
