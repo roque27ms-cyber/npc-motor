@@ -1066,12 +1066,34 @@
    "padre": "",
    "estado": "nuevo",
    "error": "Instagram 100: (#100) Missing Permission"
+  },
+  "18113534072190848": {
+   "post": "18120682070091363",
+   "post_link": "https://www.instagram.com/p/Dgx22O6odsv/",
+   "post_texto": "¿Por qué Street Fighter pesa tanto en RD? 🥊🇩🇴",
+   "usuario": "",
+   "texto": "Sus argumentos son válidos y estoy muy de acuerdo",
+   "fecha": "2026-12-11T17:08:03+0000",
+   "padre": "",
+   "estado": "nuevo"
+  },
+  "18652149895031033": {
+   "post": "18106099013073070",
+   "post_link": "https://www.instagram.com/p/DgxiSSQly24/",
+   "post_texto": "¿Ocarina of Time necesitaba un remake? 🗡️🎶",
+   "usuario": "",
+   "texto": "Siempre lo he dicho los premios no define un juego y esos premios estan comprando desde hace mucho tiempo",
+   "fecha": "2026-12-11T17:27:06+0000",
+   "padre": "",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 25,
-  "t": "2026-12-11T17:15:38.483663+00:00"
+  "nuevos": 2,
+  "spam_oculto": 0,
+  "pendientes": 27,
+  "t": "2026-12-11T17:27:51.375458+00:00"
  },
- "ultima_captura": "2026-12-11T16:30:46.894887+00:00"
+ "ultima_captura": "2026-12-11T17:27:51.375458+00:00"
 }
