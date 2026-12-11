@@ -21179,5 +21179,40 @@
    "https://www.elotrolado.net/noticias/juegos/turok-origins-game-awards-2026",
    "https://www.gamer.ne.jp/news/202612110045/"
   ]
+ },
+ "b5a1803e7e": {
+  "puntaje": 9.0,
+  "titular": "Breve: Nautus llegará el 11 de marzo de 2027 al acceso anticipado de Steam",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · Japón se adelantó",
+  "fuentes": [
+   {
+    "fuente": "ElOtroLado",
+    "titulo": "Breve: Nautus llegará el 11 de marzo de 2027 al acceso anticipado de Steam",
+    "link": "https://www.elotrolado.net/hilo_nautus-llegara-el-11-de-marzo-de-2027-al-acceso-anticipado-de-steam_2539579",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-11T08:00+00:00",
+    "resumen": "La aventura submarina cooperativa Nautus iniciará su periplo por el acceso anticipado de Steam el 11 de marzo de 2027, según han anunciado el editor Arc Games y el equipo de desarrollo Magic Design Studios (Have a Nice Death). Por ahora, se desconoce cuánto tiempo durará esta fase. Nautus divide su jugabilidad en dos apartados claramente diferenciados. En la superficie, los jugadores mantienen un refugio en el que pueden fabricar, construir y conocer a los habitantes de la isla. En las profundidades, se usa un submarino para explorar el abismo, enfrentarse a criaturas, recolectar… Leer noticia",
+    "imagen": "https://images.elotrolado.net/headers/breves_news.jpg"
+   },
+   {
+    "fuente": "4Gamer",
+    "titulo": "最大4人協力プレイ対応の海洋アドベンチャー「NAUTUS」，2027年3月11日にSteamでアーリーアクセスを開始",
+    "link": "https://www.4gamer.net/games/066/G106648/20261211060/",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-11T04:43+00:00",
+    "resumen": "ArcGamesは本日（2026年12月11日），世界最大級のゲーム表彰式典「TheGameAwards2026」にて，新作海洋アドベンチャーゲーム「NAUTUS」のアーリーアクセス版を，2027年3月11日にSteamで配信開始すると発表した。あわせて，最新ゲームプレイトレイラーが公開されている。",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "b5a1803e7e",
+  "creada": "2026-12-11T08:15+00:00",
+  "links": [
+   "https://www.elotrolado.net/hilo_nautus-llegara-el-11-de-marzo-de-2027-al-acceso-anticipado-de-steam_2539579",
+   "https://www.4gamer.net/games/066/G106648/20261211060/"
+  ]
  }
 }
