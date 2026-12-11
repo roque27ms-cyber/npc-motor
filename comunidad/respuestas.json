@@ -411,6 +411,20 @@
    "texto": "",
    "aprobada": true,
    "tipo": "Entre usuarios"
+  },
+  {
+   "id": "18113534072190848",
+   "accion": "responder",
+   "texto": "Se armó buena conversación en este post. ¿Con cuál argumento te quedas tú?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18652149895031033",
+   "accion": "responder",
+   "texto": "Los premios abren debate todos los años. Para ti, ¿qué pesa más: la crítica o lo que dice la comunidad que lo juega?",
+   "aprobada": false,
+   "tipo": "Debate — dudosa"
   }
  ]
 }
