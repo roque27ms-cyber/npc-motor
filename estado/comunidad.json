@@ -941,7 +941,7 @@
    "texto": "@luisfranjul14 yolanda🤚🏻",
    "fecha": "2026-12-10T20:39:55+0000",
    "padre": "17996749185066140",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "18011115842789417": {
    "post": "18120682070091363",
@@ -961,7 +961,8 @@
    "texto": "como quiera es malo 😂😂😂",
    "fecha": "2026-12-10T23:17:53+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "nuevo",
+   "error": "Instagram 100: (#100) Missing Permission"
   },
   "17899483362427256": {
    "post": "18106099013073070",
@@ -971,13 +972,13 @@
    "texto": "@luisfranjul14 y eso, ese señor e' una leyenda",
    "fecha": "2026-12-10T23:01:30+0000",
    "padre": "17996749185066140",
-   "estado": "nuevo"
+   "estado": "ignorado"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 22,
-  "t": "2026-12-10T23:45:32.580174+00:00"
+  "pendientes": 20,
+  "t": "2026-12-11T00:00:35.156273+00:00"
  },
  "ultima_captura": "2026-12-10T23:30:37.115253+00:00"
 }
