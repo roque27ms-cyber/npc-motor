@@ -1118,12 +1118,34 @@
    "fecha": "2026-12-12T00:22:52+0000",
    "padre": "17972485578220893",
    "estado": "nuevo"
+  },
+  "18083306042725230": {
+   "post": "18119157866611111",
+   "post_link": "https://www.instagram.com/p/Dg0zrA-gRSv/",
+   "post_texto": "Lein y dos décadas de Melee en RD 🎮",
+   "usuario": "",
+   "texto": "Pero ahí falta mucho jugadores de Meele, por ahí está Elier, Cuenti, Guayaba, Glicor, Tono, Triple A, René, y unos cuanto más",
+   "fecha": "2026-12-12T01:43:29+0000",
+   "padre": "",
+   "estado": "nuevo"
+  },
+  "18135590455696261": {
+   "post": "18119157866611111",
+   "post_link": "https://www.instagram.com/p/Dg0zrA-gRSv/",
+   "post_texto": "Lein y dos décadas de Melee en RD 🎮",
+   "usuario": "",
+   "texto": "Es hijo mio ese",
+   "fecha": "2026-12-12T01:19:37+0000",
+   "padre": "",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 29,
-  "t": "2026-12-12T01:30:35.389626+00:00"
+  "nuevos": 2,
+  "spam_oculto": 0,
+  "pendientes": 31,
+  "t": "2026-12-12T01:45:34.323814+00:00"
  },
- "ultima_captura": "2026-12-12T00:45:40.321408+00:00"
+ "ultima_captura": "2026-12-12T01:45:34.323814+00:00"
 }
