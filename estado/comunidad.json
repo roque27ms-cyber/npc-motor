@@ -1211,12 +1211,24 @@
    "fecha": "2026-12-12T17:24:20+0000",
    "padre": "18083306042725230",
    "estado": "ignorado"
+  },
+  "18128606461906024": {
+   "post": "17912566542329798",
+   "post_link": "https://www.instagram.com/reel/Dg3eSwbT2_E/",
+   "post_texto": "El primer 60-0 de Patria al Mando 🔥",
+   "usuario": "",
+   "texto": "En que canal esta la pelea completa?",
+   "fecha": "2026-12-12T23:27:45+0000",
+   "padre": "",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 34,
-  "t": "2026-12-12T23:30:48.701054+00:00"
+  "nuevos": 1,
+  "spam_oculto": 0,
+  "pendientes": 35,
+  "t": "2026-12-12T23:45:35.635402+00:00"
  },
- "ultima_captura": "2026-12-12T22:45:28.437509+00:00"
+ "ultima_captura": "2026-12-12T23:45:35.635402+00:00"
 }
