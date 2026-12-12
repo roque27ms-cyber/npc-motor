@@ -93,3 +93,11 @@ def limite():
         return d[0].get("quota_usage", 0) if d else 0
     except Exception:
         return 0
+
+
+def publicar_historia(image_url):
+    """Publica una historia (imagen JPEG pública 1080x1920). La API no permite stickers de enlace."""
+    cont = _req("post", f"{IG_ID}/media", image_url=image_url, media_type="STORIES")["id"]
+    _esperar(cont)
+    media = _req("post", f"{IG_ID}/media_publish", creation_id=cont)["id"]
+    return media

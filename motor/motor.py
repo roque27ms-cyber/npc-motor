@@ -382,6 +382,36 @@ def noticia_vieja(f, dias=2):
 ESPERA_APROBACION = timedelta(hours=float(os.environ.get("NPC_ESPERA_APROBACION_H", "2")))
 
 
+def publicar_directo(ahora):
+    """Encargos directos de Roque para Instagram (historias y posts del feed fuera de la Bandeja), en
+    estado/ig_directo/<id>.json: {"tipo": "historia"|"feed", "imagen": url, "caption": "...", "colaboradores": [],
+    "hora": "AAAA-MM-DD HH:MM"}. Al publicarse se guarda "publicado"."""
+    carpeta = os.path.join(ESTADO, "ig_directo")
+    if not os.path.isdir(carpeta) or not instagram.disponible():
+        return 0
+    ya = ahora.astimezone(RD).strftime("%Y-%m-%d %H:%M")
+    n = 0
+    for nombre in sorted(os.listdir(carpeta)):
+        if not nombre.endswith(".json"):
+            continue
+        ruta = f"ig_directo/{nombre}"
+        e = cargar(ruta, {})
+        if e.get("publicado") or e.get("error") or e.get("hora", "") > ya:
+            continue
+        try:
+            if e.get("tipo") == "historia":
+                e["publicado"] = instagram.publicar_historia(e["imagen"])
+            else:
+                e["publicado"] = instagram.publicar(e["imagen"], e.get("caption", ""), e.get("colaboradores"))
+            print(f"{nombre}: Instagram directo ({e.get('tipo')}) {e['publicado']}")
+            n += 1
+        except Exception as ex:
+            e["error"] = str(ex)[:300]
+            print(f"{nombre}: Instagram directo falló: {ex}")
+        guardar(ruta, e)
+    return n
+
+
 def aprobar_solas(filas, ahora):
     """Pedido de Roque (10 dic 2026): lo que Claude verificó (OK) y él no rechazó en 2 horas se aprueba solo.
     Si lo descarta o lo cambia en la Mesa, deja de cumplir las condiciones y no sale."""
@@ -878,6 +908,10 @@ def main():
             salud["errores"].append(f"instagram: {e}")
     print("Instagram:", salud.get("instagram", "sin token"))
     # 1) lo aprobado en la Mesa sale a la web y entra a la cola de Instagram
+    try:
+        publicar_directo(ahora)
+    except Exception as e:
+        salud["errores"].append(f"instagram directo: {e}")
     try:
         aprobar_solas(filas, ahora)
     except Exception as e:
