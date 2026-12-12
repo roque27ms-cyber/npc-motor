@@ -439,6 +439,41 @@
    "texto": "",
    "aprobada": true,
    "tipo": "Elogio — sin respuesta (el post ya tiene más de 2 elogios respondidos)"
+  },
+  {
+   "id": "18487467223115503",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Entre usuarios"
+  },
+  {
+   "id": "17921145903517640",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Entre usuarios"
+  },
+  {
+   "id": "18024053138978242",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Sin texto (GIF/sticker) — sin respuesta"
+  },
+  {
+   "id": "18135590455696261",
+   "accion": "responder",
+   "texto": "Lein se ha ganado su lugar en la historia del Melee en RD 🙌",
+   "aprobada": false,
+   "tipo": "Elogio — dudoso"
+  },
+  {
+   "id": "18083306042725230",
+   "accion": "responder",
+   "texto": "¡Gracias por sumar nombres! La escena de Melee en RD tiene mucha historia. ¿A quién de ellos viste jugar primero?",
+   "aprobada": false,
+   "tipo": "Queja — dudosa"
   }
  ]
 }
