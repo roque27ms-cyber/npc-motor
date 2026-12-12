@@ -22933,5 +22933,99 @@
   "links": [
    "https://www.eventhubs.com/news/2026/dec/12/development-katsuhiro-harada-ai-game/"
   ]
+ },
+ "76a3e98d59": {
+  "puntaje": 13.5,
+  "titular": "New Super Smash Bros. Ultimate tier list based on data from each character's best placements at major tournaments",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "EventHubs (Street Fighter)",
+    "titulo": "New Super Smash Bros. Ultimate tier list based on data from each character's best placements at major tournaments",
+    "link": "https://www.eventhubs.com/news/2026/dec/12/ssbu-majors-tier-list-data/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-12T21:27+00:00",
+    "resumen": "Fighting game tier lists are typically based on the opinions on their creators. However, it would seem that Neat_Current_6068 opted to create a tier list based on the data of major tournament placings for every character in Super Smash Bros. Ultimate. Essentially, every fighter is ranked based on their best placement since the launch of the game. It's interesting to note that no character's best placement is below 9th place.",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.1,
+  "id": "76a3e98d59",
+  "creada": "2026-12-12T21:30+00:00",
+  "links": [
+   "https://www.eventhubs.com/news/2026/dec/12/ssbu-majors-tier-list-data/"
+  ]
+ },
+ "b4395d9600": {
+  "puntaje": 9.9,
+  "titular": "Fortnite avanza la llegada de su evento Winterfest 2026",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Nintenderos",
+    "titulo": "Fortnite avanza la llegada de su evento Winterfest 2026",
+    "link": "https://www.nintenderos.com/nintendo-switch-2/fortnite-avanza-la-llegada-de-su-evento-winterfest-2026/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-12T21:04+00:00",
+    "resumen": "Parece que tenemos novedades relacionadas con Fortnite. Tras conocer los códigos activos para el juego, ahora tenemos novedades de este título. Esta información se ha conocido después de que anunciara su asociación con Disney y se relaciona con nuevos contenidos. Fortnite ha presentado el primer tráiler cinemático de Winterfest 2026, un evento que comenzará el 17 de diciembre y que […]",
+    "imagen": null
+   },
+   {
+    "fuente": "Polygon",
+    "titulo": "Fortnite Officially Reveals Winterfest 2026 with 2-Minute Trailer",
+    "link": "https://www.polygon.com/fortnite-winterfest-2026-reveal-trailer/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-12T15:41+00:00",
+    "resumen": "Fortnite's yearly festive event is nearly here, and it's shaping up to be the biggest on yet.",
+    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fortnite-winterfest-art-2026.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.4,
+  "id": "b4395d9600",
+  "creada": "2026-12-12T21:30+00:00",
+  "links": [
+   "https://www.nintenderos.com/nintendo-switch-2/fortnite-avanza-la-llegada-de-su-evento-winterfest-2026/",
+   "https://www.polygon.com/fortnite-winterfest-2026-reveal-trailer/"
+  ]
+ },
+ "f845f689d2": {
+  "puntaje": 8.4,
+  "titular": "Leaked Internal Survey Suggests Xbox Staff Are Losing Confidence With Leadership",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Kotaku",
+    "titulo": "Leaked Internal Survey Suggests Xbox Staff Are Losing Confidence With Leadership",
+    "link": "https://kotaku.com/leaked-internal-survey-suggests-xbox-staff-are-losing-confidence-with-leadership-2001008168",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-12T21:09+00:00",
+    "resumen": "While confidence in the brand remains strong, employee optimism with the higher ups is sinking and their sense of belonging at the company has tanked",
+    "imagen": "https://kotaku.com/app/uploads/2026/02/Asha-Sharma-Matt-Booty-crop-1280x720.jpeg"
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
+    "link": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-12T11:44+00:00",
+    "resumen": "Xbox employees feel less like they belong at the company and have less confidence in its leadership than they did earlier this year, according to the results of an internal Microsoft survey. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/xbox-logo_OJRhRlL.png?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.4,
+  "id": "f845f689d2",
+  "creada": "2026-12-12T21:30+00:00",
+  "links": [
+   "https://kotaku.com/leaked-internal-survey-suggests-xbox-staff-are-losing-confidence-with-leadership-2001008168",
+   "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence"
+  ]
  }
 }
