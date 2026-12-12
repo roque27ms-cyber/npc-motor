@@ -22762,5 +22762,40 @@
    "https://www.hobbyconsolas.com/videojuegos/un-ejecutivo-playstation-studios-cree-que-ia-podria-solucionar-problema-coste-los-aaa-ya-que-esta-siendo-algo-peligroso_7072548_0.html",
    "https://www.gamesradar.com/games/playstation-exec-thinks-ai-could-be-the-cure-to-the-games-industrys-budget-problem/"
   ]
+ },
+ "15d81d8352": {
+  "puntaje": 12.4,
+  "titular": "Metro 2039 muestra nuevo tráiler en The Game Awards antes de su estreno",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Epic Games (YouTube)",
+    "titulo": "METRO 2039 | The Game Awards Trailer",
+    "link": "https://www.youtube.com/watch?v=A1SADJULHU0",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-11T04:27+00:00",
+    "resumen": "If you've been following The Game Awards this evening, you may have already seen our chilling new cinematic trailer that paints a dark picture of the broken world waiting for you in METRO 2039. Pre=purchase now on the Epic Games Store! https://epic.gm/metro2039",
+    "imagen": "https://www.youtube.com/v/A1SADJULHU0?version=3"
+   },
+   {
+    "fuente": "TierraGamer",
+    "titulo": "Metro 2039 muestra nuevo tráiler en The Game Awards antes de su estreno",
+    "link": "https://tierragamer.com/noticias/videojuegos/metro-2039-nuevo-trailer-tga-estreno-2027/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-12T15:00+00:00",
+    "resumen": "Metro 2039 presentó un nuevo tráiler en The Game Awards y confirmó su lanzamiento para el 4 de febrero de 2027 en PS5, Xbox y PC. La entrada Metro 2039 muestra nuevo tráiler en The Game Awards antes de su estreno la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.5,
+  "id": "15d81d8352",
+  "creada": "2026-12-12T15:30+00:00",
+  "links": [
+   "https://www.youtube.com/watch?v=A1SADJULHU0",
+   "https://tierragamer.com/noticias/videojuegos/metro-2039-nuevo-trailer-tga-estreno-2027/"
+  ]
  }
 }
