@@ -1177,7 +1177,8 @@
    "texto": "Kike y monra❤️",
    "fecha": "2026-12-12T13:15:17+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "nuevo",
+   "error": "Instagram 100: (#100) Missing Permission"
   },
   "18111103208215530": {
    "post": "18125314627995012",
@@ -1187,7 +1188,8 @@
    "texto": "Invincible kitana the mask he-man the joker green arrow y black adams",
    "fecha": "2026-12-12T14:15:09+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "nuevo",
+   "error": "Instagram 100: (#100) Missing Permission"
   },
   "18185420002442188": {
    "post": "18047149925841661",
@@ -1197,7 +1199,8 @@
    "texto": "El omart la para",
    "fecha": "2026-12-12T13:47:46+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "nuevo",
+   "error": "Instagram 100: (#100) Missing Permission"
   },
   "18653634838003344": {
    "post": "18119157866611111",
@@ -1207,15 +1210,13 @@
    "texto": "@isaelramirez1530 aunque no nos escuche, estamos trabajando con usted.",
    "fecha": "2026-12-12T17:24:20+0000",
    "padre": "18083306042725230",
-   "estado": "nuevo"
+   "estado": "ignorado"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "nuevos": 1,
-  "spam_oculto": 0,
-  "pendientes": 35,
-  "t": "2026-12-12T17:45:35.774917+00:00"
+  "pendientes": 34,
+  "t": "2026-12-12T17:49:44.574233+00:00"
  },
  "ultima_captura": "2026-12-12T17:45:35.774917+00:00"
 }
