@@ -474,6 +474,41 @@
    "texto": "¡Gracias por sumar nombres! La escena de Melee en RD tiene mucha historia. ¿A quién de ellos viste jugar primero?",
    "aprobada": false,
    "tipo": "Queja — dudosa"
+  },
+  {
+   "id": "18111103208215530",
+   "accion": "responder",
+   "texto": "Ese sería un roster de lujo. Si tuvieras que quedarte con uno solo, ¿cuál sería tu main?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "17932081203430391",
+   "accion": "responder",
+   "texto": "Dos nombres con mucha historia en el Smash dominicano ❤️",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "18185420002442188",
+   "accion": "responder",
+   "texto": "0mart tiene su propio capítulo en esta historia: es el episodio 2 del Documental Smash Bros RD 🎮",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "18049077455835496",
+   "accion": "responder",
+   "texto": "😄 Aquí nadie tira la toalla con el Smash dominicano.",
+   "aprobada": false,
+   "tipo": "Dudoso — para Roque"
+  },
+  {
+   "id": "18653634838003344",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Entre usuarios"
   }
  ]
 }
