@@ -1108,12 +1108,24 @@
    "padre": "",
    "estado": "nuevo",
    "error": "Instagram 100: (#100) Missing Permission"
+  },
+  "18487467223115503": {
+   "post": "18106099013073070",
+   "post_link": "https://www.instagram.com/p/DgxiSSQly24/",
+   "post_texto": "¿Ocarina of Time necesitaba un remake? 🗡️🎶",
+   "usuario": "",
+   "texto": "@chuchoman21 ¿por qué no le hicieron esa pregunta a los fan de The last of Us 1, que tiene como 3 remastere 😂",
+   "fecha": "2026-12-12T00:22:52+0000",
+   "padre": "17972485578220893",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 28,
-  "t": "2026-12-12T00:30:36.305013+00:00"
+  "nuevos": 1,
+  "spam_oculto": 0,
+  "pendientes": 29,
+  "t": "2026-12-12T00:45:40.321408+00:00"
  },
- "ultima_captura": "2026-12-11T23:45:34.251162+00:00"
+ "ultima_captura": "2026-12-12T00:45:40.321408+00:00"
 }
