@@ -1198,12 +1198,24 @@
    "fecha": "2026-12-12T13:47:46+0000",
    "padre": "",
    "estado": "nuevo"
+  },
+  "18653634838003344": {
+   "post": "18119157866611111",
+   "post_link": "https://www.instagram.com/p/Dg0zrA-gRSv/",
+   "post_texto": "Lein y dos décadas de Melee en RD 🎮",
+   "usuario": "",
+   "texto": "@isaelramirez1530 aunque no nos escuche, estamos trabajando con usted.",
+   "fecha": "2026-12-12T17:24:20+0000",
+   "padre": "18083306042725230",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 34,
-  "t": "2026-12-12T17:30:42.025139+00:00"
+  "nuevos": 1,
+  "spam_oculto": 0,
+  "pendientes": 35,
+  "t": "2026-12-12T17:45:35.774917+00:00"
  },
- "ultima_captura": "2026-12-12T16:45:35.063857+00:00"
+ "ultima_captura": "2026-12-12T17:45:35.774917+00:00"
 }
