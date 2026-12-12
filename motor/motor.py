@@ -254,8 +254,8 @@ def armar_pieza(f, nota=None):
         plantilla = "impacto"
     try:
         foto_img = imagen.bajar_foto(foto)
-        if plantilla == "impacto" and len([c for c in nota.get("claves", []) if c.strip()]) >= 3:
-            return imagen.carrusel(foto_img, nota), "carrusel", None
+        if (plantilla == "impacto" or plantilla in imagen.NUEVAS) and len([c for c in nota.get("claves", []) if c.strip()]) >= 3:
+            return imagen.carrusel(foto_img, nota, plantilla), "carrusel", None
         return [imagen.pieza_con(plantilla, foto_img, nota)], plantilla, None
     except Exception as e:
         return None, None, f"Sin pieza de Instagram ({e.__class__.__name__})"
@@ -545,7 +545,7 @@ def colaboradores(id_, nota):
     return todos[:3], fijos
 
 
-VERSION_VISTAS = 2  # sube este número para rehacer las vistas previas pendientes (cambio de plantilla)
+VERSION_VISTAS = 3  # sube este número para rehacer las vistas previas pendientes (cambio de plantilla)
 
 
 def refrescar_vistas(filas, tope=6):

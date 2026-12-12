@@ -196,8 +196,11 @@ def pieza(foto, naranja, blanco, etiqueta="NOTICIAS", seccion="ESPORTS"):
 # ======================= Plantillas alternas (se rotan con la clásica) =======================
 # «impacto»: foto a sangre con titular gigante abajo (estilo portada de medio deportivo / Dexerto).
 # «post»: tarjeta tipo publicación de red social de @npclatino con la foto debajo (formato muy compartido).
-PLANTILLAS = ["clasica", "impacto", "post"]  # todas se pueden pedir con «plantilla» en la nota
-ROTACION = ["impacto"]  # identidad vigente (dic 2026): las piezas nuevas salen en «impacto»
+PLANTILLAS = ["clasica", "impacto", "post", "arriba", "completa", "abajo", "circulos"]  # se pueden pedir con «plantilla»
+# Desde el 12 dic 2026 (pedido de Roque, referencia: feed de IGN): portadas variadas y armónicas (motor/portadas.py).
+# Se turnan los diseños y el color de fondo sale de cada foto.
+ROTACION = ["arriba", "completa", "abajo"]
+NUEVAS = {"arriba", "completa", "abajo", "circulos"}
 NAVY = (7, 22, 52)
 TEXTO_OSCURO = (15, 20, 30)
 GRIS = (96, 104, 118)
@@ -422,9 +425,37 @@ def _png(im):
     return b.getvalue()
 
 
+def _acercar(foto, nota):
+    """Aplica zoom/zoom_x/zoom_y de la nota antes de encuadrar (para que salga solo el protagonista)."""
+    z = float(nota.get("zoom", 1) or 1)
+    if z <= 1:
+        return foto
+    w, h = foto.size
+    cw, ch = int(w / z), int(h / z)
+    cx, cy = float(nota.get("zoom_x", 0.5)) * w, float(nota.get("zoom_y", 0.5)) * h
+    x0 = int(min(max(cx - cw / 2, 0), w - cw)); y0 = int(min(max(cy - ch / 2, 0), h - ch))
+    return foto.crop((x0, y0, x0 + cw, y0 + ch))
+
+
+def portada_nueva(diseno, foto, nota, etiqueta=None):
+    import portadas
+    et = etiqueta or nota.get("etiqueta", "NOTICIAS")
+    pie = nota.get("pie") or f"NPC LATINO  |  {nota.get('tema') or nota.get('etiqueta', 'NOTICIAS')}"
+    caras = None
+    if diseno == "circulos":
+        caras = [(bajar_foto(u), (0.5, 0.35)) for u in nota.get("caras", [])[:2]] or None
+        if not caras:
+            diseno = "abajo"
+    centro = (float(nota.get("foco_x", nota.get("zoom_x", 0.5))), 0.4)
+    return portadas.portada(diseno, _acercar(foto, nota), nota["titular_naranja"], nota["titular_blanco"], et, pie,
+                            caras=caras, centro=centro)
+
+
 def pieza_con(plantilla, foto, nota):
     """Arma la pieza con la plantilla indicada. nota: titular_naranja, titular_blanco, titulo, etiqueta."""
     et = nota.get("etiqueta", "NOTICIAS")
+    if plantilla in NUEVAS:
+        return _png(portada_nueva(plantilla, foto, nota))
     if plantilla == "impacto":
         return _png(pieza_impacto(foto, nota["titular_naranja"], nota["titular_blanco"], et, **_encuadre_de(nota)))
     if plantilla == "post":
@@ -436,7 +467,12 @@ def pieza_con(plantilla, foto, nota):
 def _fondo_oscuro(foto, alfa=215):
     """Fondo de las láminas interiores: la misma foto, desenfocada y oscurecida con el azul de la marca."""
     im = _cubrir(foto, (W, H)).filter(ImageFilter.GaussianBlur(28))
-    capa = Image.new("RGBA", (W, H), NAVY + (alfa,))
+    try:  # mismo color que la portada (sale de la foto), para que el carrusel se vea de una pieza
+        import portadas
+        tono = portadas.color_de(foto)
+    except Exception:
+        tono = NAVY
+    capa = Image.new("RGBA", (W, H), tono + (alfa,))
     im.paste(capa, (0, 0), capa)
     return im
 
@@ -514,12 +550,15 @@ def pregunta_de(nota):
     return m[-1] if m else "¿Qué te parece esta noticia?"
 
 
-def carrusel(foto, nota):
+def carrusel(foto, nota, diseno=None):
     """Devuelve las 3 láminas (PNG) del carrusel. Requiere nota['claves'] con al menos 3 puntos."""
     et = nota.get("etiqueta", "NOTICIAS")
     # foco_x (0 = izquierda, 1 = derecha): dónde está la persona en la foto horizontal, para que no quede fuera del recorte vertical.
     # zoom (p. ej. 1.6) + zoom_x/zoom_y: acerca la portada a ese punto para que solo salga el protagonista
-    portada = pieza_impacto(foto, nota["titular_naranja"], nota["titular_blanco"], et, desliza=True,
-                            **_encuadre_de(nota))
+    if diseno in NUEVAS:  # portada nueva; la etiqueta invita a deslizar, como en el feed de IGN
+        portada = portada_nueva(diseno, foto, nota, etiqueta="DESLIZA →")
+    else:
+        portada = pieza_impacto(foto, nota["titular_naranja"], nota["titular_blanco"], et, desliza=True,
+                                **_encuadre_de(nota))
     _puntos(portada, 0)
     return [_png(portada), _png(lamina_claves(foto, nota["claves"], et)), _png(lamina_pregunta(foto, pregunta_de(nota)))]
