@@ -403,7 +403,7 @@ def publicar_directo(ahora):
                 e["publicado"] = instagram.publicar_historia(e["imagen"])
             elif e.get("tipo") == "reel":
                 e["publicado"] = instagram.publicar_reel(e["video"], e.get("caption", ""), e.get("colaboradores"),
-                                                         e.get("portada_ms"))
+                                                         e.get("portada_ms"), e.get("portada"))
             else:
                 e["publicado"] = instagram.publicar(e["imagen"], e.get("caption", ""), e.get("colaboradores"))
             print(f"{nombre}: Instagram directo ({e.get('tipo')}) {e['publicado']}")

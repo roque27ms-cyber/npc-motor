@@ -95,11 +95,12 @@ def limite():
         return 0
 
 
-def publicar_reel(video_url, caption, colaboradores=None, portada_ms=None):
+def publicar_reel(video_url, caption, colaboradores=None, portada_ms=None, portada_url=None):
     """Publica un reel (MP4 público, 9:16). El video tarda en procesarse: se espera hasta ~5 minutos."""
     if not video_url.startswith("http"):
         raise RuntimeError("el reel no tiene una URL pública")
-    extra = {"thumb_offset": str(int(portada_ms))} if portada_ms is not None else {}
+    # Portada: imagen propia (cover_url) o, si no hay, un cuadro del video (nunca el primero, que puede ser negro).
+    extra = {"cover_url": portada_url} if portada_url else {"thumb_offset": str(int(portada_ms if portada_ms is not None else 2000))}
     cont = _req("post", f"{IG_ID}/media", media_type="REELS", video_url=video_url, caption=caption[:2200],
                 share_to_feed="true", **extra, **_colab(colaboradores))["id"]
     for _ in range(60):
