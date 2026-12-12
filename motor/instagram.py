@@ -95,6 +95,29 @@ def limite():
         return 0
 
 
+def publicar_reel(video_url, caption, colaboradores=None, portada_ms=None):
+    """Publica un reel (MP4 público, 9:16). El video tarda en procesarse: se espera hasta ~5 minutos."""
+    if not video_url.startswith("http"):
+        raise RuntimeError("el reel no tiene una URL pública")
+    extra = {"thumb_offset": str(int(portada_ms))} if portada_ms is not None else {}
+    cont = _req("post", f"{IG_ID}/media", media_type="REELS", video_url=video_url, caption=caption[:2200],
+                share_to_feed="true", **extra, **_colab(colaboradores))["id"]
+    for _ in range(60):
+        estado = _req("get", cont, fields="status_code").get("status_code")
+        if estado == "FINISHED":
+            break
+        if estado in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Instagram no procesó el video ({estado})")
+        time.sleep(5)
+    else:
+        raise RuntimeError("Instagram tardó demasiado procesando el video")
+    media = _req("post", f"{IG_ID}/media_publish", creation_id=cont)["id"]
+    try:
+        return _req("get", media, fields="permalink").get("permalink") or media
+    except Exception:
+        return media
+
+
 def publicar_historia(image_url):
     """Publica una historia (imagen JPEG pública 1080x1920). La API no permite stickers de enlace."""
     cont = _req("post", f"{IG_ID}/media", image_url=image_url, media_type="STORIES")["id"]

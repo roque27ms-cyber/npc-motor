@@ -384,7 +384,7 @@ ESPERA_APROBACION = timedelta(hours=float(os.environ.get("NPC_ESPERA_APROBACION_
 
 def publicar_directo(ahora):
     """Encargos directos de Roque para Instagram (historias y posts del feed fuera de la Bandeja), en
-    estado/ig_directo/<id>.json: {"tipo": "historia"|"feed", "imagen": url, "caption": "...", "colaboradores": [],
+    estado/ig_directo/<id>.json: {"tipo": "historia"|"feed"|"reel", "imagen": url (o "video" para reel), "caption": "...", "colaboradores": [],
     "hora": "AAAA-MM-DD HH:MM"}. Al publicarse se guarda "publicado"."""
     carpeta = os.path.join(ESTADO, "ig_directo")
     if not os.path.isdir(carpeta) or not instagram.disponible():
@@ -401,6 +401,9 @@ def publicar_directo(ahora):
         try:
             if e.get("tipo") == "historia":
                 e["publicado"] = instagram.publicar_historia(e["imagen"])
+            elif e.get("tipo") == "reel":
+                e["publicado"] = instagram.publicar_reel(e["video"], e.get("caption", ""), e.get("colaboradores"),
+                                                         e.get("portada_ms"))
             else:
                 e["publicado"] = instagram.publicar(e["imagen"], e.get("caption", ""), e.get("colaboradores"))
             print(f"{nombre}: Instagram directo ({e.get('tipo')}) {e['publicado']}")
