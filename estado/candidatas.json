@@ -22797,5 +22797,53 @@
    "https://www.youtube.com/watch?v=A1SADJULHU0",
    "https://tierragamer.com/noticias/videojuegos/metro-2039-nuevo-trailer-tga-estreno-2027/"
   ]
+ },
+ "95fa55999d": {
+  "puntaje": 9.4,
+  "titular": "FURIA beat THE ONE 2-0 to reach second straight Major final, against NAVI in Singapore",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "Esports Insider",
+    "titulo": "FURIA beat THE ONE 2-0 to reach second straight Major final, against NAVI in Singapore",
+    "link": "https://esportsinsider.com/2026/12/furia-beat-the-one-2-0-to-reach-second-straight-major-final-against-navi-in-singapore",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-12T15:48+00:00",
+    "resumen": "FURIA will meet NAVI in a best-of-five grand final at PGL Major Singapore on Sunday after winning their semi-final. It gives FalleN's side a second consecutive chance at a first Major title. The post FURIA beat THE ONE 2-0 to reach second straight Major final, against NAVI in Singapore appeared first on Esports Insider .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.7,
+  "id": "95fa55999d",
+  "creada": "2026-12-12T16:30+00:00",
+  "links": [
+   "https://esportsinsider.com/2026/12/furia-beat-the-one-2-0-to-reach-second-straight-major-final-against-navi-in-singapore"
+  ]
+ },
+ "058107c03a": {
+  "puntaje": 9.4,
+  "titular": "Rock Band And Guitar Hero Successor Stage Tour Is Not The Smash-Hit We Were Hoping For",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "GameSpot",
+    "titulo": "Rock Band And Guitar Hero Successor Stage Tour Is Not The Smash-Hit We Were Hoping For",
+    "link": "https://www.gamespot.com/articles/rock-band-and-guitar-hero-successor-stage-tour-is-not-the-smash-hit-we-were-hoping-for/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-12T16:00+00:00",
+    "resumen": "Ahead of its recent release, we got to go hands on with Stage Tour, the much-anticipated successor of sorts to the Guitar Hero and Rock Band franchises. Unfortunately, while there is a decent foundation here, Stage Tour lacks the flair of its predecessors and the community support of other projects that have attempted to keep that flame alive, like Clone Hero. That's the takeaway from GameSpot senior producer Jean-Luc Seipke, who summarizes their impressions of Stage Tour in the video below. The actual hardware itself is very good, with well-built guitars and a modular drum kit, which means it",
+    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/12/stage-tour.jpeg?w=300"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.5,
+  "id": "058107c03a",
+  "creada": "2026-12-12T16:30+00:00",
+  "links": [
+   "https://www.gamespot.com/articles/rock-band-and-guitar-hero-successor-stage-tour-is-not-the-smash-hit-we-were-hoping-for/"
+  ]
  }
 }
