@@ -1,0 +1,24 @@
+name: grabar
+on:
+  workflow_dispatch:
+    inputs:
+      url: {description: "Video o directo de YouTube", required: true}
+      modo: {description: "probar | grabar", required: true, default: "probar"}
+jobs:
+  grabar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q -U yt-dlp && sudo apt-get -qq install -y ffmpeg >/dev/null
+      - name: Probar acceso
+        run: yt-dlp --no-warnings -J "${{ inputs.url }}" | python3 -c "import json,sys;d=json.load(sys.stdin);print(d.get('title'),'| live:',d.get('is_live'),'| dur:',d.get('duration'),'| canal:',d.get('channel'))"
+      - name: Grabar (desde el inicio del directo, 720p)
+        if: inputs.modo == 'grabar'
+        run: |
+          mkdir -p grabacion
+          yt-dlp --no-warnings --live-from-start -f "bv*[height<=720]+ba/b[height<=720]" --merge-output-format mp4 -o "grabacion/directo.%(ext)s" "${{ inputs.url }}" || true
+          ls -la grabacion
+      - uses: actions/upload-artifact@v4
+        if: inputs.modo == 'grabar'
+        with: {name: grabacion, path: grabacion/, retention-days: 7}
