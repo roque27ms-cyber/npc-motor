@@ -1117,7 +1117,7 @@
    "texto": "@chuchoman21 ¿por qué no le hicieron esa pregunta a los fan de The last of Us 1, que tiene como 3 remastere 😂",
    "fecha": "2026-12-12T00:22:52+0000",
    "padre": "17972485578220893",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "18083306042725230": {
    "post": "18119157866611111",
@@ -1147,7 +1147,7 @@
    "texto": "😂😂😂😂😂@jean1mike",
    "fecha": "2026-12-12T02:30:28+0000",
    "padre": "17972485578220893",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "18024053138978242": {
    "post": "17928118533217794",
@@ -1157,15 +1157,13 @@
    "texto": "",
    "fecha": "2026-12-12T09:48:31+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "ignorado"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "nuevos": 0,
-  "spam_oculto": 0,
-  "pendientes": 33,
-  "t": "2026-12-12T12:45:38.906123+00:00"
+  "pendientes": 30,
+  "t": "2026-12-12T13:00:37.405604+00:00"
  },
  "ultima_captura": "2026-12-12T12:45:38.906123+00:00"
 }
