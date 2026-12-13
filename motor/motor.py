@@ -402,6 +402,8 @@ def publicar_directo(ahora):
         try:
             if e.get("tipo") == "historia":
                 e["publicado"] = instagram.publicar_historia(e["imagen"])
+            elif e.get("tipo") == "carrusel":
+                e["publicado"] = instagram.publicar_carrusel(e["imagenes"], e.get("caption", ""), e.get("colaboradores"))
             elif e.get("tipo") == "reel":
                 e["publicado"] = instagram.publicar_reel(e["video"], e.get("caption", ""), e.get("colaboradores"),
                                                          e.get("portada_ms"), e.get("portada"))
