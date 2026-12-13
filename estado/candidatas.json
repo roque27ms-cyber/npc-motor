@@ -23121,5 +23121,40 @@
   "links": [
    "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/"
   ]
+ },
+ "5093b477fe": {
+  "puntaje": 8.3,
+  "titular": "Riot Games está desarrollando un Extraction Shooter en el universo de Valorant y los primeros detalles ya se han filtrado",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Riot Games está desarrollando un Extraction Shooter en el universo de Valorant y los primeros detalles ya se han filtrado",
+    "link": "https://www.hobbyconsolas.com/videojuegos/riot-games-esta-desarrollando-un-extraction-shooter-universo-valorant-los-primeros-detalles-ya-se-han-filtrado_7072719_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-13T08:32+00:00",
+    "resumen": "Los primeros detalles de un aparente Extraction Shooter ambientado en el universo de Valorant se habrían filtrado y, si el proyecto no está cancelado, sería el nuevo juego de Riot.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/13/6b1e525f00d4b9-89143573.jpeg"
+   },
+   {
+    "fuente": "Destructoid",
+    "titulo": "Riot was reportedly working on a VALORANT extraction shooter, but it may be stuck in development hell",
+    "link": "https://www.destructoid.com/valorant-extraction-shooter/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-12T18:24+00:00",
+    "resumen": "There's been no new info on the project for a while. The post Riot was reportedly working on a VALORANT extraction shooter, but it may be stuck in development hell appeared first on Destructoid .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.2,
+  "id": "5093b477fe",
+  "creada": "2026-12-13T09:45+00:00",
+  "links": [
+   "https://www.hobbyconsolas.com/videojuegos/riot-games-esta-desarrollando-un-extraction-shooter-universo-valorant-los-primeros-detalles-ya-se-han-filtrado_7072719_0.html",
+   "https://www.destructoid.com/valorant-extraction-shooter/"
+  ]
  }
 }
