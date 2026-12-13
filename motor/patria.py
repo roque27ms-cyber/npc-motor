@@ -202,7 +202,7 @@ def sincronizar(estado_cargar, estado_guardar, wp):
             r = wp._web.post(f"{wp.SITIO}/wp-json/wp/v2/posts/{pid}", json=datos, headers=wp._auth(), timeout=60)
         else:
             datos.update({"title": p["titulo"], "slug": p["slug"], "status": "draft",
-                          "categories": [wp.CATEGORIAS["noticias"], wp.CATEGORIAS["esports"]],
+                          "categories": [wp.CATEGORIAS["noticias"], wp.CATEGORIAS["esports"], 1101],  # 1101 = Escena Latina,
                           "author": wp.AUTOR_ID, "ppma_author": [wp.AUTOR_TERMINO]})
             datos["meta"]["_yoast_wpseo_focuskw"] = p["focus"]
             r = wp._web.post(f"{wp.SITIO}/wp-json/wp/v2/posts", json=datos, headers=wp._auth(), timeout=60)
