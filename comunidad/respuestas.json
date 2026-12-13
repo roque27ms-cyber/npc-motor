@@ -509,6 +509,36 @@
    "texto": "",
    "aprobada": true,
    "tipo": "Entre usuarios"
+  },
+  {
+   "id": "18128606461906024",
+   "accion": "responder",
+   "texto": "Patria al Mando se transmite los sábados a las 2:00 p. m. por TeleRadioAmérica y por YouTube. Sigue a @efight.clubrd y @canaltrard para el enlace de cada jornada 🥊",
+   "aprobada": true
+  },
+  {
+   "id": "18123969934971571",
+   "accion": "responder",
+   "texto": "Sí, la liga sale en vivo por YouTube y por TeleRadioAmérica, todos los sábados a las 2:00 p. m. Los enlaces los comparten @efight.clubrd y @canaltrard.",
+   "aprobada": true
+  },
+  {
+   "id": "18175908961466757",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "17916002880579799",
+   "accion": "responder",
+   "texto": "Esa es la mejor parte de ver una liga local: te llevas tecnología para tu propio main. ¿Qué es lo primero que vas a probar con Lily?",
+   "aprobada": true
+  },
+  {
+   "id": "18103346687397577",
+   "accion": "responder",
+   "texto": "Así es, se puede ver en YouTube y también por TeleRadioAmérica. Hay jornada nueva cada sábado a las 2:00 p. m. 🔥",
+   "aprobada": true
   }
  ]
 }
