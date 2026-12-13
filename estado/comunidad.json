@@ -1357,13 +1357,16 @@
    "texto": "Donde lo estan trasmitiendo?",
    "fecha": "2026-12-13T02:10:21+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Se transmite los sábados a las 2:00 p. m. por TeleRadioAmérica y por YouTube, en el canal TRA Podcast Studios (@trapodcastrd). Ahí también está la primera jornada completa 🥊",
+   "respuesta_id": "18199467727400383",
+   "hecho": "2026-12-13T02:54:35.073716+00:00"
   }
  },
  "resumen": {
-  "respondidas": 3,
-  "pendientes": 8,
-  "t": "2026-12-13T02:48:20.871262+00:00"
+  "respondidas": 1,
+  "pendientes": 7,
+  "t": "2026-12-13T02:54:19.207062+00:00"
  },
  "ultima_captura": "2026-12-13T02:45:49.586603+00:00"
 }
