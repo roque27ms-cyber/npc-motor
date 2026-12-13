@@ -1274,7 +1274,10 @@
    "texto": "En que canal esta la pelea completa?",
    "fecha": "2026-12-12T23:27:45+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Patria al Mando se transmite los sábados a las 2:00 p. m. por TeleRadioAmérica y por YouTube. Sigue a @efight.clubrd y @canaltrard para el enlace de cada jornada 🥊",
+   "respuesta_id": "18150929155582046",
+   "hecho": "2026-12-13T02:33:53.612807+00:00"
   },
   "18123969934971571": {
    "post": "18100464215146498",
@@ -1284,7 +1287,10 @@
    "texto": "En que canal de YouTube esta ?",
    "fecha": "2026-12-13T00:25:11+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Sí, la liga sale en vivo por YouTube y por TeleRadioAmérica, todos los sábados a las 2:00 p. m. Los enlaces los comparten @efight.clubrd y @canaltrard.",
+   "respuesta_id": "17895808680453515",
+   "hecho": "2026-12-13T02:33:55.568841+00:00"
   },
   "17916002880579799": {
    "post": "17932907586184349",
@@ -1294,7 +1300,10 @@
    "texto": "Aprendí mucho de sovy lo pondré en práctica con mi lily",
    "fecha": "2026-12-12T23:57:58+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Esa es la mejor parte de ver una liga local: te llevas tecnología para tu propio main. ¿Qué es lo primero que vas a probar con Lily?",
+   "respuesta_id": "18440570953147126",
+   "hecho": "2026-12-13T02:33:57.690808+00:00"
   },
   "18175908961466757": {
    "post": "18100464215146498",
@@ -1304,7 +1313,7 @@
    "texto": "@cristian_849 tele radio America los sábados",
    "fecha": "2026-12-13T01:14:38+0000",
    "padre": "18123969934971571",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "18103346687397577": {
    "post": "17901950451654982",
@@ -1314,13 +1323,16 @@
    "texto": "Esto es en Youtube?",
    "fecha": "2026-12-13T01:21:20+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Así es, se puede ver en YouTube y también por TeleRadioAmérica. Hay jornada nueva cada sábado a las 2:00 p. m. 🔥",
+   "respuesta_id": "18108107744653116",
+   "hecho": "2026-12-13T02:34:00.291960+00:00"
   }
  },
  "resumen": {
-  "respondidas": 12,
-  "pendientes": 12,
-  "t": "2026-12-13T02:30:46.648709+00:00"
+  "respondidas": 4,
+  "pendientes": 7,
+  "t": "2026-12-13T02:33:47.837205+00:00"
  },
  "ultima_captura": "2026-12-13T01:45:43.441572+00:00"
 }
