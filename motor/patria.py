@@ -10,7 +10,7 @@ import os
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATOS = os.path.join(RAIZ, "datos", "patria-al-mando.json")
-VERSION = 7  # subir si cambia la plantilla, para que se rehagan las notas
+VERSION = 8  # subir si cambia la plantilla, para que se rehagan las notas
 
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
          "octubre", "noviembre", "diciembre"]
@@ -176,7 +176,7 @@ def perfil(d, k, calc):
     titulo = f"{e['nombre']} en Patria al Mando: plantilla, resultados y números de cada jugador"
     extracto = (f"Perfil de {e['nombre']} en Patria al Mando, la {d['subtitulo']}: puesto {puesto} con {yo['pts']} puntos "
                 f"tras la jornada {ultima['n']}, plantilla y rendimiento de cada jugador.")
-    return {"titulo": titulo, "slug": f"patria-al-mando-{k}", "html": "\n".join(h), "extracto": extracto,
+    return {"titulo": titulo, "slug": f"patria-al-mando-{k}", "html": _externos("\n".join(h)), "extracto": extracto,
             "focus": f"{e['nombre']} Patria al Mando", "metadesc": extracto[:155]}
 
 
@@ -264,6 +264,12 @@ CSS_HUB = """
 @media(max-width:560px){.pam-h1{font-size:26px}.pam-bar .who{width:110px;font-size:13px}.pam-marc .sc{font-size:20px}}
 </style>
 """
+
+
+def _externos(txt):
+    """Enlaces fuera de npclatino.com: pestaña nueva."""
+    import wordpress
+    return wordpress.enlaces_externos_nueva_pestana(txt)
 
 
 def _img(d, k, s):
@@ -414,7 +420,7 @@ def hub(d, calc):
                  + (f'<a class="pam-btn" href="{d["sitio_oficial"]}">Sitio oficial de la liga</a>' if d.get("sitio_oficial") else "") + '</div>')
     h.append(f'<p class="pam-nota" style="margin-top:14px">Actualizado tras la jornada {ultima["n"]} ({_fecha(ultima["fecha"])}).</p></div>')
     h.append("</div>")
-    cuerpo = "<!-- wp:html -->\n" + "\n".join(h) + "\n<!-- /wp:html -->"
+    cuerpo = "<!-- wp:html -->\n" + _externos("\n".join(h)) + "\n<!-- /wp:html -->"
     titulo = "Patria al Mando: tabla y resultados"
     seo = "Patria al Mando: tabla, resultados y calendario de la Liga Dominicana de Street Fighter 6"
     desc = (f"Sigue Patria al Mando, la {d['subtitulo']}: tabla de posiciones, resultados de cada jornada, "

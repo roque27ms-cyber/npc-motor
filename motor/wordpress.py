@@ -177,6 +177,24 @@ def es_opinion(nota):
     return str(nota.get("tipo", "")).lower() in ("opinion", "opinión", "editorial")
 
 
+def enlaces_externos_nueva_pestana(html_txt):
+    """Todo enlace que lleve fuera de npclatino.com abre en pestaña nueva (regla de Roque, 13 dic 2026)."""
+    def arreglar(m):
+        tag = m.group(0)
+        href = re.search(r'href="([^"]+)"', tag)
+        if not href:
+            return tag
+        u = href.group(1)
+        if not u.startswith("http") or "npclatino.com" in u:
+            return tag
+        if "target=" not in tag:
+            tag = tag[:-1] + ' target="_blank">'
+        if "rel=" not in tag:
+            tag = tag[:-1] + ' rel="noopener noreferrer">'
+        return tag
+    return re.sub(r"<a\s[^>]*>", arreglar, html_txt)
+
+
 def crear_entrada(nota, media_id=None, foto_src=None):
     """Borrador en WordPress. media_id = foto original de la noticia (destacada, nunca la pieza de Instagram);
     foto_src = su URL para ponerla también dentro del artículo. Solo se citan las fuentes oficiales."""
@@ -203,6 +221,7 @@ def crear_entrada(nota, media_id=None, foto_src=None):
     cuerpo = _insertar_recursos(nota["cuerpo_html"], foto_src, nota.get("alt_imagen") or nota["titulo"],
                                 nota.get("videos") or [])
     cuerpo = cuerpo + interno + (f"<h2>Fuentes oficiales</h2><ul>{fuentes}</ul>" if fuentes else "")
+    cuerpo = enlaces_externos_nueva_pestana(cuerpo)
     datos = {"title": nota["titulo"], "slug": nota.get("slug") or None, "content": cuerpo,
              "excerpt": nota["extracto"], "status": ESTADO, "categories": cats,
              "author": autor, "ppma_author": [termino],
