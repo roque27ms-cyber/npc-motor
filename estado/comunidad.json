@@ -1391,12 +1391,24 @@
    "fecha": "2026-12-13T03:11:52+0000",
    "padre": "",
    "estado": "ignorado"
+  },
+  "17997768798027641": {
+   "post": "17912566542329798",
+   "post_link": "https://www.instagram.com/reel/Dg3eSwbT2_E/",
+   "post_texto": "El primer 60-0 de Patria al Mando 🔥",
+   "usuario": "fgalva",
+   "texto": "Con eso mango bajito e que el brega😂",
+   "fecha": "2026-12-13T04:17:36+0000",
+   "padre": "",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 0,
-  "t": "2026-12-13T04:30:36.366372+00:00"
+  "nuevos": 1,
+  "spam_oculto": 0,
+  "pendientes": 1,
+  "t": "2026-12-13T04:45:37.571186+00:00"
  },
- "ultima_captura": "2026-12-13T03:45:48.081134+00:00"
+ "ultima_captura": "2026-12-13T04:45:37.571186+00:00"
 }
