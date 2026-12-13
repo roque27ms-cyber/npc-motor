@@ -1421,12 +1421,44 @@
    "fecha": "2026-12-13T15:25:52+0000",
    "padre": "18123969934971571",
    "estado": "nuevo"
+  },
+  "18155763946554654": {
+   "post": "17918368968287420",
+   "post_link": "https://www.instagram.com/reel/Dg5EozgTlTl/",
+   "post_texto": "Los primeros 15 puntos de Patria al Mando 🥊",
+   "usuario": "yefrynolasco",
+   "texto": "Está  en YouTube el torneo ????",
+   "fecha": "2026-12-13T16:14:45+0000",
+   "padre": "",
+   "estado": "nuevo"
+  },
+  "18135368887837794": {
+   "post": "18119595713169454",
+   "post_link": "https://www.instagram.com/p/Dg3vfsLlQAc/",
+   "post_texto": "Los números de la primera noche de Patria al Mando 📊",
+   "usuario": "_raibelespinosa",
+   "texto": "Ah @sanefox11 le deben de regalar una buenas vacaciones luego de ese increíble primer día, el verdadero carry 🔥🔥🔥🔥",
+   "fecha": "2026-12-13T16:14:59+0000",
+   "padre": "",
+   "estado": "nuevo"
+  },
+  "18192145792420677": {
+   "post": "18119595713169454",
+   "post_link": "https://www.instagram.com/p/Dg3vfsLlQAc/",
+   "post_texto": "Los números de la primera noche de Patria al Mando 📊",
+   "usuario": "goproxy",
+   "texto": "Sanefox es una cabra oculta. 🔥",
+   "fecha": "2026-12-13T16:11:31+0000",
+   "padre": "",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 3,
-  "t": "2026-12-13T16:30:48.374337+00:00"
+  "nuevos": 3,
+  "spam_oculto": 0,
+  "pendientes": 6,
+  "t": "2026-12-13T16:45:37.681630+00:00"
  },
- "ultima_captura": "2026-12-13T15:45:46.228107+00:00"
+ "ultima_captura": "2026-12-13T16:45:37.681630+00:00"
 }
