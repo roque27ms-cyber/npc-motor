@@ -646,6 +646,76 @@
    "texto": "",
    "aprobada": true,
    "tipo": "Entre usuarios"
+  },
+  {
+   "id": "17875667760648030",
+   "accion": "responder",
+   "texto": "Ganar su primer torneo en Villa Mella, en su casa y ante más de 60 jugadores, es de anime de verdad 🔥",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "17918804298473238",
+   "accion": "responder",
+   "texto": "¡Felicidades a Droker! Darle vuelta en los últimos segundos no es para cualquiera 💚",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "17942292279126545",
+   "accion": "responder",
+   "texto": "¡Qué orgullo para la familia! Que Droker siga dando de qué hablar en la liga 🥊",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "17937854730224359",
+   "accion": "responder",
+   "texto": "Ese Little Mac de MenaRD le dolió a Stark, hasta que un consejo le dio la revancha. ¿Llegaste a verlo jugar Smash 4? 😂",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "17949718926388059",
+   "accion": "responder",
+   "texto": "¡Gracias por pasarte! Es una historia que vale la pena conocer 🎮",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "17945520393390443",
+   "accion": "responder",
+   "texto": "Esa remontada habla sola. ¡Que siga así en las próximas jornadas! ❤️",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "18193121515410660",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Entre usuarios"
+  },
+  {
+   "id": "17959394496036361",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Entre usuarios"
+  },
+  {
+   "id": "18123096788086870",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Entre usuarios"
+  },
+  {
+   "id": "18137646901752460",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Sin texto (GIF/sticker) — sin respuesta"
   }
  ]
 }
