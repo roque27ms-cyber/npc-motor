@@ -372,16 +372,16 @@
   },
   {
    "id": "17892230778691027",
-   "accion": "responder",
-   "texto": "Perdonar los bugs del juego favorito es amor de verdad 😄 ¿Cuál es ese juego?",
-   "aprobada": false,
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
    "tipo": "Debate — dudosa"
   },
   {
    "id": "18478870966190525",
-   "accion": "responder",
-   "texto": "¡Gracias por pasarte! 🙌",
-   "aprobada": false,
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
    "tipo": "Elogio — dudoso"
   },
   {
@@ -421,9 +421,9 @@
   },
   {
    "id": "18652149895031033",
-   "accion": "responder",
-   "texto": "Los premios abren debate todos los años. Para ti, ¿qué pesa más: la crítica o lo que dice la comunidad que lo juega?",
-   "aprobada": false,
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
    "tipo": "Debate — dudosa"
   },
   {
@@ -463,16 +463,16 @@
   },
   {
    "id": "18135590455696261",
-   "accion": "responder",
-   "texto": "Lein se ha ganado su lugar en la historia del Melee en RD 🙌",
-   "aprobada": false,
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
    "tipo": "Elogio — dudoso"
   },
   {
    "id": "18083306042725230",
-   "accion": "responder",
-   "texto": "¡Gracias por sumar nombres! La escena de Melee en RD tiene mucha historia. ¿A quién de ellos viste jugar primero?",
-   "aprobada": false,
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
    "tipo": "Queja — dudosa"
   },
   {
@@ -498,9 +498,9 @@
   },
   {
    "id": "18049077455835496",
-   "accion": "responder",
-   "texto": "😄 Aquí nadie tira la toalla con el Smash dominicano.",
-   "aprobada": false,
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
    "tipo": "Dudoso — para Roque"
   },
   {
@@ -565,6 +565,12 @@
    "id": "18584837161077691",
    "accion": "responder",
    "texto": "Se transmite los sábados a las 2:00 p. m. por TeleRadioAmérica y por YouTube, en el canal TRA Podcast Studios (@trapodcastrd). Ahí también está la primera jornada completa 🥊",
+   "aprobada": true
+  },
+  {
+   "id": "18011115842789417",
+   "accion": "ignorar",
+   "texto": "",
    "aprobada": true
   }
  ]
