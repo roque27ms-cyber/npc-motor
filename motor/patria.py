@@ -10,7 +10,7 @@ import os
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATOS = os.path.join(RAIZ, "datos", "patria-al-mando.json")
-VERSION = 3  # subir si cambia la plantilla, para que se rehagan las notas
+VERSION = 4  # subir si cambia la plantilla, para que se rehagan las notas
 
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
          "octubre", "noviembre", "diciembre"]
@@ -190,53 +190,138 @@ def _eq_link(d, k, logo=True):
     return f'<a href="{e["perfil"]}" {est}>{txt}</a>' if e.get("perfil") else f"<span {est}>{txt}</span>"
 
 
+CSS_HUB = """
+<style>
+.pam{--nv:#071634;--nv2:#0d2350;--or:#ff6a13;--tx:#0b1020;--mu:#5d6680;--bd:#e3e7f0;font-family:inherit;color:var(--tx)}
+.pam *{box-sizing:border-box}
+.pam a{text-decoration:none;color:inherit}
+.pam img{display:block;max-width:none;margin:0}
+.pam-hero{background:linear-gradient(135deg,var(--nv) 0%,var(--nv2) 100%);color:#fff;border-radius:18px;padding:28px 26px;margin:0 0 28px;position:relative;overflow:hidden}
+.pam-hero:after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:var(--or);opacity:.18}
+.pam-kicker{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--or)}
+.pam-h1{font-size:34px;line-height:1.05;font-weight:900;text-transform:uppercase;margin:6px 0 10px;color:#fff}
+.pam-hero p{color:#d7def0;margin:0 0 16px;font-size:16px;line-height:1.5;max-width:620px}
+.pam-chips{display:flex;flex-wrap:wrap;gap:8px}
+.pam-chip{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:700;color:#fff}
+.pam-chip.or{background:var(--or);border-color:var(--or)}
+.pam-sec{margin:0 0 30px}
+.pam-h2{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:900;text-transform:uppercase;margin:0 0 14px;color:var(--tx)}
+.pam-h2:before{content:"";width:6px;height:24px;border-radius:3px;background:var(--or)}
+.pam-tabla{border:1px solid var(--bd);border-radius:14px;overflow:hidden}
+.pam-fila{display:flex;align-items:center;gap:14px;padding:12px 16px;border-top:1px solid var(--bd);background:#fff}
+.pam-fila:first-child{border-top:0}
+.pam-fila.lider{background:#fff6f0}
+.pam-pos{width:30px;height:30px;border-radius:8px;background:var(--nv);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;flex:none}
+.pam-fila.lider .pam-pos{background:var(--or)}
+.pam-logo{border-radius:50%;flex:none}
+.pam-nom{flex:1;font-weight:800;font-size:17px;min-width:0}
+.pam-nom small{display:block;font-weight:600;color:var(--mu);font-size:13px}
+.pam-pts{font-size:26px;font-weight:900;color:var(--or);text-align:right;line-height:1}
+.pam-pts small{display:block;font-size:11px;color:var(--mu);font-weight:700;letter-spacing:.08em}
+.pam-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.pam-vs{border:1px solid var(--bd);border-radius:14px;padding:16px 12px;display:flex;align-items:center;justify-content:space-between;gap:8px;background:#fff}
+.pam-vs .eq{display:flex;flex-direction:column;align-items:center;gap:6px;font-weight:800;font-size:14px;text-align:center;flex:1}
+.pam-vs .x{font-weight:900;color:var(--or);font-size:18px}
+.pam-mvp{display:flex;gap:16px;align-items:center;background:var(--nv);color:#fff;border-radius:16px;padding:18px;margin:0 0 14px}
+.pam-mvp .tag{font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--or);text-transform:uppercase}
+.pam-mvp .n{font-size:28px;font-weight:900;text-transform:uppercase;line-height:1.1;color:#fff}
+.pam-mvp p{margin:6px 0 0;color:#d7def0;font-size:15px;line-height:1.45}
+.pam-bar{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--bd)}
+.pam-bar .who{width:150px;font-weight:800;font-size:15px;flex:none;display:flex;align-items:center;gap:8px}
+.pam-bar .track{flex:1;height:10px;border-radius:5px;background:#eef1f7;overflow:hidden}
+.pam-bar .fill{height:100%;background:var(--or);border-radius:5px}
+.pam-bar .v{width:34px;text-align:right;font-weight:900}
+.pam-stat{border:1px solid var(--bd);border-radius:14px;padding:16px;background:#fff}
+.pam-stat b{display:block;font-size:34px;font-weight:900;color:var(--nv);line-height:1}
+.pam-stat span{color:var(--mu);font-size:14px;font-weight:600}
+.pam-serie{border:1px solid var(--bd);border-radius:14px;overflow:hidden;margin:0 0 12px;background:#fff}
+.pam-marc{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;background:#f6f8fc}
+.pam-marc .eq{display:flex;align-items:center;gap:10px;font-weight:800;flex:1;min-width:0}
+.pam-marc .eq.der{justify-content:flex-end;text-align:right}
+.pam-marc .sc{font-size:24px;font-weight:900;white-space:nowrap}
+.pam-marc .sc .w{color:var(--or)}
+.pam-enc{list-style:none;margin:0;padding:6px 16px 12px}
+.pam-enc li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed var(--bd);font-size:14px;margin:0}
+.pam-enc li:last-child{border-bottom:0}
+.pam-enc .r{color:var(--mu);white-space:nowrap}
+.pam-badge{background:var(--or);color:#fff;border-radius:6px;padding:1px 7px;font-size:11px;font-weight:800;margin-left:6px}
+.pam-links{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 0}
+.pam-btn{display:inline-block;background:var(--nv);color:#fff!important;border-radius:10px;padding:10px 16px;font-weight:800;font-size:14px}
+.pam-btn.or{background:var(--or)}
+.pam-team{border:1px solid var(--bd);border-radius:14px;padding:16px;text-align:center;background:#fff}
+.pam-team img{margin:0 auto 10px!important}
+.pam-team .n{font-weight:900;font-size:17px}
+.pam-team .c{color:var(--mu);font-size:13px;margin:4px 0 10px}
+.pam-team .pl{font-size:13px;line-height:1.5;margin:0 0 12px}
+.pam-nota{color:var(--mu);font-size:14px;line-height:1.55}
+@media(max-width:560px){.pam-h1{font-size:26px}.pam-bar .who{width:110px;font-size:13px}.pam-marc .sc{font-size:20px}}
+</style>
+"""
+
+
+def _img(d, k, s):
+    u = d["equipos"][k].get("logo")
+    return f'<img class="pam-logo" src="{u}" alt="{html.escape(_n(d, k))}" width="{s}" height="{s}" style="width:{s}px;height:{s}px" />' if u else ""
+
+
 def hub(d, calc):
-    """Página de seguimiento rápido de la liga."""
+    """Página de seguimiento rápido de la liga, con diseño propio (tablero de liga)."""
     eq, jug, tabla, equipo_de = calc
+    E = html.escape
     ultima = d["jornadas"][-1]
-    h = []
-    h.append(f"<p><strong>{d['liga']}</strong> es la {d['subtitulo']}. La organizan {d['organizan']}, "
-             f"con el patrocinio de {d['patrocinan']}. Aquí tienes todo para seguirla de un vistazo: tabla, "
-             f"resultados, próximos duelos, líderes y los perfiles de cada equipo.</p>")
-    h.append(f"<p><em>Actualizado tras la jornada {ultima['n']} ({_fecha(ultima['fecha'])}).</em></p>")
-    dv = d.get("donde_ver") or {}
-    if dv:
-        h.append("<h2>Dónde verla</h2>")
-        h.append(f"<p>{dv['horario']} por <strong>{dv['tv']}</strong> y en YouTube por "
-                 f"<a href=\"{dv['youtube_url']}\">{html.escape(dv['youtube_nombre'])}</a>, donde también queda la grabación completa.</p>")
-
-    h.append("<h2>Tabla de posiciones</h2>")
-    filas = "".join(
-        f"<tr><td>{_puesto(t, eq, tabla)[0]}</td><td>{_eq_link(d, t)}</td><td>{eq[t]['sg']}-{eq[t]['sp']}</td>"
-        f"<td><strong>{eq[t]['pts']}</strong></td></tr>" for t in tabla)
-    h.append('<figure class="wp-block-table"><table><thead><tr><th>#</th><th>Equipo</th><th>Series (G-P)</th>'
-             f'<th>Puntos</th></tr></thead><tbody>{filas}</tbody></table></figure>')
-
     prox = d.get("proxima") or {}
+    dv = d.get("donde_ver") or {}
+    h = [CSS_HUB, '<div class="pam">']
+    # encabezado
+    h.append('<div class="pam-hero"><div class="pam-kicker">Liga Dominicana de Street Fighter 6</div>'
+             f'<div class="pam-h1">{E(d["liga"])}</div>'
+             f'<p>La organizan {E(d["organizan"])}, con el patrocinio de {E(d["patrocinan"])}. '
+             'Tabla, resultados, próximos duelos y líderes, actualizados después de cada jornada.</p><div class="pam-chips">'
+             f'<span class="pam-chip or">Jornada {ultima["n"]} jugada</span>')
+    if prox.get("n"):
+        h.append(f'<span class="pam-chip">Próxima: jornada {prox["n"]}' + (f' · {_fecha(prox["fecha"])}' if prox.get("fecha") else "") + "</span>")
+    if dv:
+        h.append(f'<span class="pam-chip">{E(dv["horario"])} · {E(dv["tv"])}</span>'
+                 f'<a class="pam-chip" href="{dv["youtube_url"]}">▶ YouTube {E(dv["youtube_nombre"].split("(")[-1].rstrip(")"))}</a>')
+    h.append("</div></div>")
+
+    # tabla
+    h.append('<div class="pam-sec"><div class="pam-h2">Tabla de posiciones</div><div class="pam-tabla">')
+    for t_ in tabla:
+        e = d["equipos"][t_]
+        pos, _ = _puesto(t_, eq, tabla)
+        lider = " lider" if pos == 1 else ""
+        h.append(f'<a class="pam-fila{lider}" href="{e.get("perfil", "#")}"><span class="pam-pos">{pos}</span>{_img(d, t_, 44)}'
+                 f'<span class="pam-nom">{E(e["nombre"])}<small>Series {eq[t_]["sg"]}-{eq[t_]["sp"]} · Capitán: {E(e["capitan"])}</small></span>'
+                 f'<span class="pam-pts">{eq[t_]["pts"]}<small>PTS</small></span></a>')
+    h.append("</div></div>")
+
+    # próxima jornada
     if prox.get("series"):
-        cuando = f" · {_fecha(prox['fecha'])}" if prox.get("fecha") else ""
-        h.append(f"<h2>Próxima jornada (jornada {prox['n']}{cuando})</h2><ul>")
+        h.append(f'<div class="pam-sec"><div class="pam-h2">Próxima jornada</div><div class="pam-grid">')
         for a, b in prox["series"]:
-            h.append(f'<li style="margin-bottom:8px">{_eq_link(d, a)} <strong style="margin:0 8px">vs.</strong> {_eq_link(d, b)}</li>')
-        h.append("</ul>")
+            h.append(f'<div class="pam-vs"><a class="eq" href="{d["equipos"][a].get("perfil", "#")}">{_img(d, a, 56)}{E(_n(d, a))}</a>'
+                     f'<span class="x">VS</span><a class="eq" href="{d["equipos"][b].get("perfil", "#")}">{_img(d, b, 56)}{E(_n(d, b))}</a></div>')
+        h.append("</div></div>")
 
     # líderes
-    h.append("<h2>Líderes de la liga</h2>")
-    mvps = [(jo["n"], jo["mvp"]) for jo in d["jornadas"] if jo.get("mvp")]
-    if mvps:
-        h.append("<h3>MVP de cada jornada</h3><ul>")
-        for n, m in mvps:
-            h.append(f"<li><strong>Jornada {n}: {html.escape(m['nick'])}</strong> ({html.escape(_n(d, m['equipo']))}). {html.escape(m['motivo'])}</li>")
-        h.append("</ul>")
+    h.append('<div class="pam-sec"><div class="pam-h2">Líderes</div>')
+    for jo in reversed(d["jornadas"]):
+        m = jo.get("mvp")
+        if m:
+            h.append(f'<div class="pam-mvp">{_img(d, m["equipo"], 64)}<div><div class="tag">MVP de la jornada {jo["n"]}</div>'
+                     f'<div class="n">{E(m["nick"])}</div><p>{E(m["motivo"])}</p></div></div>')
+            break
     rk = sorted(((x["pts"], x["g"], nick) for nick, x in jug.items() if x["pts"] > 0), key=lambda r: (-r[0], -r[1], r[2].lower()))
     if rk:
-        h.append("<h3>Puntos aportados por jugador</h3>")
-        filas = "".join(
-            f"<tr><td>{html.escape(nick)}</td><td>{_eq_link(d, equipo_de[nick]) if nick in equipo_de else ''}</td>"
-            f"<td>{jug[nick]['g']}-{jug[nick]['p']}</td><td><strong>{pts}</strong></td></tr>" for pts, g, nick in rk[:10])
-        h.append('<figure class="wp-block-table"><table><thead><tr><th>Jugador</th><th>Equipo</th><th>Encuentros (G-P)</th>'
-                 f'<th>Puntos</th></tr></thead><tbody>{filas}</tbody></table></figure>')
-    # curiosidades calculadas
+        top = rk[0][0]
+        h.append('<div style="margin:0 0 14px"><div style="font-weight:800;margin:0 0 4px">Puntos aportados por jugador</div>')
+        for pts, g, nick in rk[:8]:
+            k = equipo_de.get(nick)
+            h.append(f'<div class="pam-bar"><span class="who">{_img(d, k, 22) if k else ""}{E(nick)}</span>'
+                     f'<span class="track"><span class="fill" style="display:block;width:{int(100 * pts / top)}%"></span></span>'
+                     f'<span class="v">{pts}</span></div>')
+        h.append("</div>")
     enc = [e for jo in d["jornadas"] for s in jo["series"] for e in s["encuentros"]]
     partidas = sum(sum(int(x) for x in e["marcador"].split("-")) for e in enc if e.get("marcador"))
     rem = sum(1 for e in enc if e.get("remontada"))
@@ -246,62 +331,68 @@ def hub(d, calc):
             pj = e.get("p" + l)
             if pj:
                 u = uso.setdefault(pj, [0, 0]); u[0 if e["gana"] == l else 1] += 1
-    top = max(uso.items(), key=lambda kv: (sum(kv[1]), kv[1][0])) if uso else None
-    barr = sum(1 for jo in d["jornadas"] for s in jo["series"]
-               if len({e["gana"] for e in s["encuentros"]}) == 1)
-    h.append("<h3>Números de la temporada</h3><ul>")
-    h.append(f"<li><strong>{len(enc)}</strong> encuentros y <strong>{partidas}</strong> partidas jugadas.</li>")
-    if rem:
-        h.append(f"<li><strong>{rem}</strong> remontadas: encuentros que ganó quien perdió la primera partida.</li>")
-    if uso:
-        h.append(f"<li><strong>{len(uso)}</strong> personajes distintos. El más usado: <strong>{html.escape(top[0])}</strong> "
-                 f"({sum(top[1])} veces, {top[1][0]}-{top[1][1]}).</li>")
-    if barr:
-        h.append(f"<li><strong>{barr}</strong> {'barrida' if barr == 1 else 'barridas'} (serie ganada sin ceder un encuentro).</li>")
-    h.append("</ul>")
+    topc = max(uso.items(), key=lambda kv: (sum(kv[1]), kv[1][0])) if uso else None
+    tiles = [(len(enc), "encuentros"), (partidas, "partidas"), (rem, "remontadas"), (len(uso), "personajes distintos")]
+    h.append('<div class="pam-grid">' + "".join(f'<div class="pam-stat"><b>{v}</b><span>{l}</span></div>' for v, l in tiles) + "</div>")
+    if topc:
+        h.append(f'<p class="pam-nota" style="margin:10px 0 0">Personaje más usado: <strong>{E(topc[0])}</strong> '
+                 f'({sum(topc[1])} veces, {topc[1][0]}-{topc[1][1]}). Remontada: encuentro que ganó quien perdió la primera partida.</p>')
+    h.append("</div>")
 
-    h.append("<h2>Resultados</h2>")
+    # resultados
     links = d.get("articulo_jornada", {})
+    h.append('<div class="pam-sec"><div class="pam-h2">Resultados</div>')
     for jo in reversed(d["jornadas"]):
-        h.append(f"<h3>Jornada {jo['n']} · {_fecha(jo['fecha'])}</h3>")
+        h.append(f'<div style="font-weight:800;color:var(--mu);margin:0 0 10px">JORNADA {jo["n"]} · {_fecha(jo["fecha"]).upper()}</div>')
         for s in jo["series"]:
             pa = sum(e["pts"] for e in s["encuentros"] if e["gana"] == "a")
             pb = sum(e["pts"] for e in s["encuentros"] if e["gana"] == "b")
-            h.append(f"<p><strong>{_eq_link(d, s['a'])} {pa}-{pb} {_eq_link(d, s['b'])}</strong></p><ul>")
+            wa, wb = ("w", "") if pa > pb else ("", "w")
+            h.append(f'<div class="pam-serie"><div class="pam-marc"><span class="eq">{_img(d, s["a"], 36)}{E(_n(d, s["a"]))}</span>'
+                     f'<span class="sc"><span class="{wa}">{pa}</span> - <span class="{wb}">{pb}</span></span>'
+                     f'<span class="eq der">{E(_n(d, s["b"]))}{_img(d, s["b"], 36)}</span></div><ul class="pam-enc">')
             for e in s["encuentros"]:
-                g = e[e["gana"]]; p_ = e[("b" if e["gana"] == "a" else "a")]
+                g = e[e["gana"]]; p_ = e["b" if e["gana"] == "a" else "a"]
                 m = e.get("marcador") or ""
                 if m and e["gana"] == "b":
                     m = "-".join(reversed(m.split("-")))
-                extra = " · remontada" if e.get("remontada") else ""
-                h.append(f"<li>{html.escape(g)} venció a {html.escape(p_)} {m} ({e['pts']} pts){extra}</li>")
-            h.append("</ul>")
-        extras = []
+                badge = '<span class="pam-badge">REMONTADA</span>' if e.get("remontada") else ""
+                h.append(f'<li><span><strong>{E(g)}</strong> venció a {E(p_)}{badge}</span><span class="r">{m} · {e["pts"]} pts</span></li>')
+            h.append("</ul></div>")
+        btns = []
         if links.get(str(jo["n"])):
-            extras.append(f'<a href="{links[str(jo["n"])]}">Crónica de la jornada</a>')
+            btns.append(f'<a class="pam-btn" href="{links[str(jo["n"])]}">Leer la crónica</a>')
         if jo.get("video"):
-            extras.append(f'<a href="{jo["video"]}">Ver la transmisión completa</a>')
-        if extras:
-            h.append("<p>" + " · ".join(extras) + "</p>")
+            btns.append(f'<a class="pam-btn or" href="{jo["video"]}">▶ Ver la transmisión</a>')
+        if btns:
+            h.append('<div class="pam-links">' + "".join(btns) + "</div>")
+    h.append("</div>")
 
-    h.append("<h2>Los equipos</h2><ul>")
+    # equipos
+    h.append('<div class="pam-sec"><div class="pam-h2">Los equipos</div><div class="pam-grid">')
     for k in tabla:
         e = d["equipos"][k]
-        origen = f", de {e['origen']}" if e.get("origen") else ""
-        h.append(f"<li>{_eq_link(d, k)}{origen}. Capitán: {html.escape(e['capitan'])}. "
-                 f"Plantilla: {', '.join(html.escape(j['nick']) for j in e['jugadores'])}.</li>")
-    h.append("</ul>")
-    h.append(f"<h2>Formato</h2><p>{d['formato']}</p>")
+        origen = f" · {E(e['origen'])}" if e.get("origen") else ""
+        h.append(f'<div class="pam-team">{_img(d, k, 72)}<div class="n">{E(e["nombre"])}</div>'
+                 f'<div class="c">Capitán: {E(e["capitan"])}{origen}</div>'
+                 f'<div class="pl">{", ".join(E(j["nick"]) for j in e["jugadores"])}</div>'
+                 f'<a class="pam-btn" href="{e.get("perfil", "#")}">Ver perfil y números</a></div>')
+    h.append("</div></div>")
+
+    # formato y cierre
+    h.append(f'<div class="pam-sec"><div class="pam-h2">Formato</div><p class="pam-nota">{E(d["formato"])}</p>')
     if d.get("seccion_url"):
-        h.append(f'<p>Todas las noticias de la liga están en nuestra sección <a href="{d["seccion_url"]}">Patria al Mando</a>. '
-                 'Los mejores momentos, en nuestro Instagram <a href="https://www.instagram.com/npclatino/">@npclatino</a>.</p>')
+        h.append(f'<div class="pam-links"><a class="pam-btn" href="{d["seccion_url"]}">Todas las noticias de Patria al Mando</a>'
+                 '<a class="pam-btn or" href="https://www.instagram.com/npclatino/">Momentos en @npclatino</a></div>')
+    h.append(f'<p class="pam-nota" style="margin-top:14px">Actualizado tras la jornada {ultima["n"]} ({_fecha(ultima["fecha"])}).</p></div>')
+    h.append("</div>")
+    cuerpo = "<!-- wp:html -->\n" + "\n".join(h) + "\n<!-- /wp:html -->"
     titulo = "Patria al Mando: tabla y resultados"
     seo = "Patria al Mando: tabla, resultados y calendario de la Liga Dominicana de Street Fighter 6"
     desc = (f"Sigue Patria al Mando, la {d['subtitulo']}: tabla de posiciones, resultados de cada jornada, "
             "próximos duelos, MVP y dónde verla.")
-    return {"titulo": titulo, "seo": seo, "slug": "patria-al-mando", "html": "\n".join(h), "metadesc": desc[:155],
+    return {"titulo": titulo, "seo": seo, "slug": "patria-al-mando", "html": cuerpo, "metadesc": desc[:155],
             "focus": "Patria al Mando"}
-
 
 def todos():
     d = cargar()
