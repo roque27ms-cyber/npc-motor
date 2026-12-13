@@ -7,6 +7,7 @@ y escribe las respuestas. Roque es el CEO: lo de negocio y las quejas son para �
 ## Archivos
 - `estado/comunidad.json` (lo escribe el motor): comentarios con `estado` = nuevo, antiguo, respondido, oculto, oculto_spam, ignorado, respondido_a_mano.
 - `comunidad/respuestas.json` (lo escribe Claude): `{"respuestas": [{"id", "accion": "responder"|"ocultar"|"ignorar", "texto", "aprobada"}]}`.
+  Campo opcional `"extra": "<clave>"`: segunda respuesta (complemento) a un comentario ya respondido; sale una sola vez por clave.
   El motor solo ejecuta lo que tiene `"aprobada": true`. Para no repetir, deja ahí solo lo de los últimos 7 días.
 - Hoja «NPC Latino — Bandeja de noticias» (ID 1OQpFYzlixmS9iBKabzO3ppUzhxJ_P0R4nxsjMRXre8w), pestaña **Comunidad**:
   id (oculta) · Fecha (RD) · Post · Usuario · Comentario · Tipo · Respuesta de Claude · ¿Sale? (Sí / No) · Estado.
@@ -47,3 +48,6 @@ en la hoja con «¿Sale?» vacío hasta que Roque decida. Ante la duda, no sale.
 - Llamar a la gente por su usuario solo cuando se responde dentro del hilo de otro.
 - No hablar de política, religión ni temas ajenos a videojuegos. No prometer nada en nombre de NPC (entrevistas, premios, sorteos).
 - Los entrevistados y colaboradores (@efight.clubrd, @chuchoman21, @mccrooss, @_menard__, invitados) se tratan con cariño y respeto.
+
+## Patria al Mando
+- La transmisión completa de cada jornada queda en YouTube, canal **TRA Podcast Studios Canal 79 / UHF 42.2** (@trapodcastrd). J1: https://www.youtube.com/watch?v=cRitIOly-ig. Si preguntan dónde verla, dar ese canal.

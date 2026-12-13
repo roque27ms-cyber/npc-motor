@@ -539,6 +539,27 @@
    "accion": "responder",
    "texto": "Así es, se puede ver en YouTube y también por TeleRadioAmérica. Hay jornada nueva cada sábado a las 2:00 p. m. 🔥",
    "aprobada": true
+  },
+  {
+   "id": "18128606461906024",
+   "accion": "responder",
+   "extra": "canal-yt",
+   "texto": "La jornada 1 completa quedó grabada en YouTube, en el canal TRA Podcast Studios (@trapodcastrd). Búscala como «PATRIA AL MANDO | Liga Dominicana de Street Fighter 6».",
+   "aprobada": true
+  },
+  {
+   "id": "18123969934971571",
+   "accion": "responder",
+   "extra": "canal-yt",
+   "texto": "Te completo el dato: la transmisión está en el canal de YouTube TRA Podcast Studios Canal 79 (@trapodcastrd), y ahí puedes verla completa.",
+   "aprobada": true
+  },
+  {
+   "id": "18103346687397577",
+   "accion": "responder",
+   "extra": "canal-yt",
+   "texto": "Y si te la perdiste, la jornada completa está en el canal de YouTube @trapodcastrd (TRA Podcast Studios) 🎮",
+   "aprobada": true
   }
  ]
 }

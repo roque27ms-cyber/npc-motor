@@ -129,7 +129,13 @@ def ejecutar_respuestas(est):
     hechas = 0
     for r in _cargar(RESPUESTAS, {}).get("respuestas", []):
         c = coms.get(r.get("id"))
-        if not r.get("aprobada") or not c or c["estado"] in ("respondido", "oculto", "oculto_spam", "ignorado"):
+        extra = r.get("extra")  # complemento: segunda respuesta a un comentario ya respondido (una sola vez por clave)
+        if not r.get("aprobada") or not c:
+            continue
+        if extra:
+            if c["estado"] in ("oculto", "oculto_spam", "ignorado") or extra in c.get("extras", {}):
+                continue
+        elif c["estado"] in ("respondido", "oculto", "oculto_spam", "ignorado"):
             continue
         if hechas >= MAX_RESP_CORRIDA and r.get("accion") != "ignorar":
             continue
@@ -142,6 +148,12 @@ def ejecutar_respuestas(est):
                 if c.get("padre") and not texto.startswith("@"):
                     texto = f"@{c['usuario']} {texto}"
                 res = instagram._req("post", f"{destino}/replies", message=texto[:2200])
+                if extra:
+                    c.setdefault("extras", {})[extra] = {"texto": texto, "respuesta_id": res.get("id", ""),
+                                                         "hecho": datetime.now(UTC).isoformat()}
+                    c.pop("error", None)
+                    hechas += 1
+                    continue
                 c.update(estado="respondido", respuesta=texto, respuesta_id=res.get("id", ""))
             elif acc == "ocultar":
                 instagram._req("post", r["id"], hide="true")
