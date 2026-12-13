@@ -1277,7 +1277,14 @@
    "estado": "respondido",
    "respuesta": "Patria al Mando se transmite los sábados a las 2:00 p. m. por TeleRadioAmérica y por YouTube. Sigue a @efight.clubrd y @canaltrard para el enlace de cada jornada 🥊",
    "respuesta_id": "18150929155582046",
-   "hecho": "2026-12-13T02:33:53.612807+00:00"
+   "hecho": "2026-12-13T02:33:53.612807+00:00",
+   "extras": {
+    "canal-yt": {
+     "texto": "La jornada 1 completa quedó grabada en YouTube, en el canal TRA Podcast Studios (@trapodcastrd). Búscala como «PATRIA AL MANDO | Liga Dominicana de Street Fighter 6».",
+     "respuesta_id": "18123212401792497",
+     "hecho": "2026-12-13T02:48:26.579081+00:00"
+    }
+   }
   },
   "18123969934971571": {
    "post": "18100464215146498",
@@ -1290,7 +1297,14 @@
    "estado": "respondido",
    "respuesta": "Sí, la liga sale en vivo por YouTube y por TeleRadioAmérica, todos los sábados a las 2:00 p. m. Los enlaces los comparten @efight.clubrd y @canaltrard.",
    "respuesta_id": "17895808680453515",
-   "hecho": "2026-12-13T02:33:55.568841+00:00"
+   "hecho": "2026-12-13T02:33:55.568841+00:00",
+   "extras": {
+    "canal-yt": {
+     "texto": "Te completo el dato: la transmisión está en el canal de YouTube TRA Podcast Studios Canal 79 (@trapodcastrd), y ahí puedes verla completa.",
+     "respuesta_id": "18242968276321787",
+     "hecho": "2026-12-13T02:48:28.959267+00:00"
+    }
+   }
   },
   "17916002880579799": {
    "post": "17932907586184349",
@@ -1326,7 +1340,14 @@
    "estado": "respondido",
    "respuesta": "Así es, se puede ver en YouTube y también por TeleRadioAmérica. Hay jornada nueva cada sábado a las 2:00 p. m. 🔥",
    "respuesta_id": "18108107744653116",
-   "hecho": "2026-12-13T02:34:00.291960+00:00"
+   "hecho": "2026-12-13T02:34:00.291960+00:00",
+   "extras": {
+    "canal-yt": {
+     "texto": "Y si te la perdiste, la jornada completa está en el canal de YouTube @trapodcastrd (TRA Podcast Studios) 🎮",
+     "respuesta_id": "17895495387458731",
+     "hecho": "2026-12-13T02:48:31.041553+00:00"
+    }
+   }
   },
   "18584837161077691": {
    "post": "18119595713169454",
@@ -1340,11 +1361,9 @@
   }
  },
  "resumen": {
-  "respondidas": 0,
-  "nuevos": 1,
-  "spam_oculto": 0,
+  "respondidas": 3,
   "pendientes": 8,
-  "t": "2026-12-13T02:45:49.586603+00:00"
+  "t": "2026-12-13T02:48:20.871262+00:00"
  },
  "ultima_captura": "2026-12-13T02:45:49.586603+00:00"
 }
