@@ -10,7 +10,7 @@ import os
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATOS = os.path.join(RAIZ, "datos", "patria-al-mando.json")
-VERSION = 4  # subir si cambia la plantilla, para que se rehagan las notas
+VERSION = 5  # subir si cambia la plantilla, para que se rehagan las notas
 
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
          "octubre", "noviembre", "diciembre"]
@@ -219,6 +219,8 @@ CSS_HUB = """
 .pam-pts{font-size:26px;font-weight:900;color:var(--or);text-align:right;line-height:1}
 .pam-pts small{display:block;font-size:11px;color:var(--mu);font-weight:700;letter-spacing:.08em}
 .pam-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.pam-grid.c4{grid-template-columns:repeat(4,1fr)}
+.pam-grid.c3{grid-template-columns:repeat(3,1fr)}
 .pam-vs{border:1px solid var(--bd);border-radius:14px;padding:16px 12px;display:flex;align-items:center;justify-content:space-between;gap:8px;background:#fff}
 .pam-vs .eq{display:flex;flex-direction:column;align-items:center;gap:6px;font-weight:800;font-size:14px;text-align:center;flex:1}
 .pam-vs .x{font-weight:900;color:var(--or);font-size:18px}
@@ -254,6 +256,7 @@ CSS_HUB = """
 .pam-team .c{color:var(--mu);font-size:13px;margin:4px 0 10px}
 .pam-team .pl{font-size:13px;line-height:1.5;margin:0 0 12px}
 .pam-nota{color:var(--mu);font-size:14px;line-height:1.55}
+@media(max-width:760px){.pam-grid.c4{grid-template-columns:repeat(2,1fr)}.pam-grid.c3{grid-template-columns:1fr}}
 @media(max-width:560px){.pam-h1{font-size:26px}.pam-bar .who{width:110px;font-size:13px}.pam-marc .sc{font-size:20px}}
 </style>
 """
@@ -274,7 +277,7 @@ def hub(d, calc):
     h = [CSS_HUB, '<div class="pam">']
     # encabezado
     h.append('<div class="pam-hero"><div class="pam-kicker">Liga Dominicana de Street Fighter 6</div>'
-             f'<div class="pam-h1">{E(d["liga"])}</div>'
+             f'<div class="pam-h1">Temporada 1</div>'
              f'<p>La organizan {E(d["organizan"])}, con el patrocinio de {E(d["patrocinan"])}. '
              'Tabla, resultados, próximos duelos y líderes, actualizados después de cada jornada.</p><div class="pam-chips">'
              f'<span class="pam-chip or">Jornada {ultima["n"]} jugada</span>')
@@ -298,7 +301,7 @@ def hub(d, calc):
 
     # próxima jornada
     if prox.get("series"):
-        h.append(f'<div class="pam-sec"><div class="pam-h2">Próxima jornada</div><div class="pam-grid">')
+        h.append(f'<div class="pam-sec"><div class="pam-h2">Próxima jornada</div><div class="pam-grid c3">')
         for a, b in prox["series"]:
             h.append(f'<div class="pam-vs"><a class="eq" href="{d["equipos"][a].get("perfil", "#")}">{_img(d, a, 56)}{E(_n(d, a))}</a>'
                      f'<span class="x">VS</span><a class="eq" href="{d["equipos"][b].get("perfil", "#")}">{_img(d, b, 56)}{E(_n(d, b))}</a></div>')
@@ -333,7 +336,7 @@ def hub(d, calc):
                 u = uso.setdefault(pj, [0, 0]); u[0 if e["gana"] == l else 1] += 1
     topc = max(uso.items(), key=lambda kv: (sum(kv[1]), kv[1][0])) if uso else None
     tiles = [(len(enc), "encuentros"), (partidas, "partidas"), (rem, "remontadas"), (len(uso), "personajes distintos")]
-    h.append('<div class="pam-grid">' + "".join(f'<div class="pam-stat"><b>{v}</b><span>{l}</span></div>' for v, l in tiles) + "</div>")
+    h.append('<div class="pam-grid c4">' + "".join(f'<div class="pam-stat"><b>{v}</b><span>{l}</span></div>' for v, l in tiles) + "</div>")
     if topc:
         h.append(f'<p class="pam-nota" style="margin:10px 0 0">Personaje más usado: <strong>{E(topc[0])}</strong> '
                  f'({sum(topc[1])} veces, {topc[1][0]}-{topc[1][1]}). Remontada: encuentro que ganó quien perdió la primera partida.</p>')
@@ -369,7 +372,7 @@ def hub(d, calc):
     h.append("</div>")
 
     # equipos
-    h.append('<div class="pam-sec"><div class="pam-h2">Los equipos</div><div class="pam-grid">')
+    h.append('<div class="pam-sec"><div class="pam-h2">Los equipos</div><div class="pam-grid c4">')
     for k in tabla:
         e = d["equipos"][k]
         origen = f" · {E(e['origen'])}" if e.get("origen") else ""
