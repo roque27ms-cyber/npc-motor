@@ -10,7 +10,7 @@ import os
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATOS = os.path.join(RAIZ, "datos", "patria-al-mando.json")
-VERSION = 2  # subir si cambia la plantilla, para que se rehagan las notas
+VERSION = 3  # subir si cambia la plantilla, para que se rehagan las notas
 
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
          "octubre", "noviembre", "diciembre"]
@@ -179,14 +179,15 @@ def perfil(d, k, calc):
 def _logo(d, k, s=32):
     u = d["equipos"][k].get("logo")
     return (f'<img src="{u}" alt="{html.escape(_n(d, k))}" width="{s}" height="{s}" '
-            f'style="width:{s}px;height:{s}px;border-radius:50%;vertical-align:middle;margin-right:8px" />') if u else ""
+            f'style="display:inline-block;width:{s}px;height:{s}px;border-radius:50%;margin:0 8px 0 0;flex:none" />') if u else ""
 
 
 def _eq_link(d, k, logo=True):
     e = d["equipos"][k]
     nombre = html.escape(e["nombre"])
-    txt = (_logo(d, k) if logo else "") + nombre
-    return f'<a href="{e["perfil"]}">{txt}</a>' if e.get("perfil") else txt
+    txt = (_logo(d, k) if logo else "") + f"<span>{nombre}</span>"
+    est = 'style="display:inline-flex;align-items:center;white-space:nowrap"'
+    return f'<a href="{e["perfil"]}" {est}>{txt}</a>' if e.get("perfil") else f"<span {est}>{txt}</span>"
 
 
 def hub(d, calc):
@@ -216,7 +217,7 @@ def hub(d, calc):
         cuando = f" · {_fecha(prox['fecha'])}" if prox.get("fecha") else ""
         h.append(f"<h2>Próxima jornada (jornada {prox['n']}{cuando})</h2><ul>")
         for a, b in prox["series"]:
-            h.append(f"<li>{_eq_link(d, a)} vs. {_eq_link(d, b)}</li>")
+            h.append(f'<li style="margin-bottom:8px">{_eq_link(d, a)} <strong style="margin:0 8px">vs.</strong> {_eq_link(d, b)}</li>')
         h.append("</ul>")
 
     # líderes
@@ -294,10 +295,11 @@ def hub(d, calc):
     if d.get("seccion_url"):
         h.append(f'<p>Todas las noticias de la liga están en nuestra sección <a href="{d["seccion_url"]}">Patria al Mando</a>. '
                  'Los mejores momentos, en nuestro Instagram <a href="https://www.instagram.com/npclatino/">@npclatino</a>.</p>')
-    titulo = "Patria al Mando: tabla, resultados y calendario de la Liga Dominicana de Street Fighter 6"
+    titulo = "Patria al Mando: tabla y resultados"
+    seo = "Patria al Mando: tabla, resultados y calendario de la Liga Dominicana de Street Fighter 6"
     desc = (f"Sigue Patria al Mando, la {d['subtitulo']}: tabla de posiciones, resultados de cada jornada, "
             "próximos duelos, MVP y dónde verla.")
-    return {"titulo": titulo, "slug": "patria-al-mando", "html": "\n".join(h), "metadesc": desc[:155],
+    return {"titulo": titulo, "seo": seo, "slug": "patria-al-mando", "html": "\n".join(h), "metadesc": desc[:155],
             "focus": "Patria al Mando"}
 
 
@@ -335,7 +337,8 @@ def sincronizar(estado_cargar, estado_guardar, wp):
         reg["posts"][k] = r.json()["id"]
         hechos.append(k)
     hp = hub(d, calc)
-    datos = {"content": hp["html"], "meta": {"_yoast_wpseo_metadesc": hp["metadesc"]}}
+    datos = {"title": hp["titulo"], "content": hp["html"],
+             "meta": {"_yoast_wpseo_metadesc": hp["metadesc"], "_yoast_wpseo_title": hp["seo"] + " - NPC Latino"}}
     pid = reg.get("hub")
     if pid:
         r = wp._web.post(f"{wp.SITIO}/wp-json/wp/v2/pages/{pid}", json=datos, headers=wp._auth(), timeout=60)
