@@ -1,63 +1,53 @@
 [
  {
-  "puntaje": 14.9,
+  "puntaje": 14.6,
   "titular": "Venezuela vence a República Dominicana en duelo de leyendas del béisbol latino en el Monumental",
   "motivo": "1 fuente · bono RD · bono Latino"
  },
  {
-  "puntaje": 12.0,
-  "titular": "New Super Smash Bros. Ultimate tier list based on data from each character's best placements at major tournaments",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports"
- },
- {
-  "puntaje": 10.8,
+  "puntaje": 10.6,
   "titular": "Juegos LIDOM hoy 11 de diciembre: horarios y posiciones",
   "motivo": "2 fuentes · bono RD"
  },
  {
-  "puntaje": 10.0,
+  "puntaje": 10.4,
+  "titular": "New Super Smash Bros. Ultimate tier list based on data from each character's best placements at major tournaments",
+  "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
+ },
+ {
+  "puntaje": 9.8,
   "titular": "Katsuhiro Harada ponders the use of AI in game development: '[...] in some respects AI is actually a very good fit for fighting games'",
   "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
  },
  {
-  "puntaje": 9.6,
+  "puntaje": 9.4,
   "titular": "Firefight Returns in a Free Update to Halo: Campaign Evolved | Official XBOX Podcast",
   "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande"
  },
  {
-  "puntaje": 9.2,
+  "puntaje": 7.6,
   "titular": "Fortnite avanza la llegada de su evento Winterfest 2026",
-  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 9.0,
-  "titular": "El DLC A Hero’s Legacy de Digimon Story: Time Stranger estrena nuevo tráiler",
-  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 7.5,
-  "titular": "Leaked Internal Survey Suggests Xbox Staff Are Losing Confidence With Leadership",
   "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 7.3,
+  "puntaje": 7.5,
+  "titular": "El DLC A Hero’s Legacy de Digimon Story: Time Stranger estrena nuevo tráiler",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande"
+ },
+ {
+  "puntaje": 7.1,
   "titular": "#CDL2027 Kickoff Classic | Day 2 Playoffs",
   "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
  },
  {
-  "puntaje": 7.1,
+  "puntaje": 6.9,
   "titular": "Path of Exile 2 recibe su lanzamiento completo con nuevos actos, clases y una nueva liga",
   "motivo": "4 fuentes · fuente oficial · bono Franquicia grande"
  },
  {
-  "puntaje": 7.0,
+  "puntaje": 6.8,
   "titular": "Cómo acceder al DLC gratuito Hollow Knight: Silksong - Sea of Sorrow",
   "motivo": "4 fuentes"
- },
- {
-  "puntaje": 6.9,
-  "titular": "¿Ha superado GTA 6 a Clair Obsur: Expedition 33 en The Game Awards? Sí, pero hay 'trampa'",
-  "motivo": "4 fuentes · bono Franquicia grande"
  },
  {
   "puntaje": 6.6,
@@ -65,74 +55,59 @@
   "motivo": "1 fuente · bono Latino · bono Pelea/esports · bono Franquicia grande"
  },
  {
-  "puntaje": 6.6,
-  "titular": "Manni L. Pérez, la actriz de origen dominicano que es Lucía en GTA 6, gana Mejor Actuación: quién es",
-  "motivo": "1 fuente · bono RD · bono Franquicia grande"
- },
- {
-  "puntaje": 6.2,
-  "titular": "Rock Band And Guitar Hero Successor Stage Tour Is Not The Smash-Hit We Were Hoping For",
-  "motivo": "1 fuente · bono Pelea/esports"
- },
- {
-  "puntaje": 6.1,
-  "titular": "FURIA beat THE ONE 2-0 to reach second straight Major final, against NAVI in Singapore",
-  "motivo": "1 fuente · bono Pelea/esports"
- },
- {
   "puntaje": 6.0,
   "titular": "How Community Tournaments Inspired Super Animal Royale’s Competitive Mode",
   "motivo": "1 fuente · fuente oficial · bono Pelea/esports · bono Franquicia grande"
  },
  {
-  "puntaje": 5.9,
+  "puntaje": 6.0,
+  "titular": "FURIA beat THE ONE 2-0 to reach second straight Major final, against NAVI in Singapore",
+  "motivo": "1 fuente · bono Pelea/esports"
+ },
+ {
+  "puntaje": 6.0,
+  "titular": "Rock Band And Guitar Hero Successor Stage Tour Is Not The Smash-Hit We Were Hoping For",
+  "motivo": "1 fuente · bono Pelea/esports"
+ },
+ {
+  "puntaje": 6.0,
+  "titular": "Leaked Internal Survey Suggests Xbox Staff Are Losing Confidence With Leadership",
+  "motivo": "2 fuentes · bono Franquicia grande"
+ },
+ {
+  "puntaje": 5.8,
   "titular": "Una de las mejores series de la historia tendrá videojuego. Fue tan buena que inspiró a Alan Wake y a muchos otros títulos de terror",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 5.8,
+  "puntaje": 5.7,
   "titular": "GTA 6’s Boat Chases Do Not Need to Be So Annoying",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 5.8,
+  "puntaje": 5.7,
   "titular": "GTA 6 Is Just A Cozy Life Sim With Guns",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 5.8,
+  "puntaje": 5.7,
   "titular": "Los 5 juegos que han definido Nintendo Switch 2 en 2026 (y por qué el más importante no es el que todos esperaban)",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 5.7,
+  "puntaje": 5.5,
   "titular": "ラグナ参戦の「GUILTY GEAR -STRIVE-」が50％オフ、「ブレイブルー セントラルフィクション」が70％オフとなるASWのセールが開催！",
   "motivo": "1 fuente · bono Pelea/esports · bono Franquicia grande"
  },
  {
-  "puntaje": 5.7,
-  "titular": "Un nuevo juego de Devil May Cry estaría en desarrollo en Capcom, según este rumor",
+  "puntaje": 5.5,
+  "titular": "¿Ha superado GTA 6 a Clair Obsur: Expedition 33 en The Game Awards? Sí, pero hay 'trampa'",
+  "motivo": "3 fuentes · bono Franquicia grande"
+ },
+ {
+  "puntaje": 5.4,
+  "titular": "「GTA6」の拠点襲撃に熱中！シーズン2の制作が発表となった「Dispatch」や「PUKEY GODDESS SHOT TRICK」「シノビNEXUS -閃乱カグラ-」も【編集部が遊んだゲーム】",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 5.7,
-  "titular": "GTA 6 pierde su nota de 99 en Metacritic tras recibir un 7/10 y Zelda: Ocarina of Time conserva el récord histórico",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 5.7,
-  "titular": "Comparativa en vídeo entre Nintendo Switch 2 y PlayStation 5 Pro de Hela: of Mice & Magic",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 5.6,
-  "titular": "Cómo acceder al DLC Sea of Sorrow en Hollow Knight Silksong",
-  "motivo": "5 fuentes · Japón se adelantó · bono Franquicia grande"
- },
- {
-  "puntaje": 4.9,
-  "titular": "James Cameron quiere hacer una tercera película de Terminator para arreglar el desaguisado tras su marcha",
-  "motivo": "2 fuentes · 1 en las últimas 6 h"
  },
  {
   "puntaje": 4.8,
@@ -140,14 +115,9 @@
   "motivo": "2 fuentes · fuente oficial · bono Franquicia grande"
  },
  {
-  "puntaje": 4.6,
+  "puntaje": 4.5,
   "titular": "Injustice 3 opens Creator Engagement Hub, prepares for hype launch in 2027",
   "motivo": "1 fuente · fuente oficial"
- },
- {
-  "puntaje": 4.5,
-  "titular": "El remake de BioShock acaba de ganarse mi confianza: han sabido a quién acudir antes de ponerse manos a la obra",
-  "motivo": "3 fuentes"
  },
  {
   "puntaje": 4.4,
@@ -155,9 +125,9 @@
   "motivo": "4 fuentes · bono Franquicia grande"
  },
  {
-  "puntaje": 4.3,
-  "titular": "OpenAI presenta GPT-6.3 Astra, su nuevo modelo insignia con mejoras en programación, diseño y comprensión audiovisual",
-  "motivo": "1 fuente · fuente oficial"
+  "puntaje": 4.4,
+  "titular": "El remake de BioShock acaba de ganarse mi confianza: han sabido a quién acudir antes de ponerse manos a la obra",
+  "motivo": "3 fuentes"
  },
  {
   "puntaje": 4.3,
@@ -165,38 +135,68 @@
   "motivo": "1 fuente · bono Franquicia grande"
  },
  {
-  "puntaje": 4.1,
+  "puntaje": 4.3,
+  "titular": "Un nuevo juego de Devil May Cry estaría en desarrollo en Capcom, según este rumor",
+  "motivo": "1 fuente · bono Franquicia grande"
+ },
+ {
+  "puntaje": 4.3,
+  "titular": "GTA 6 pierde su nota de 99 en Metacritic tras recibir un 7/10 y Zelda: Ocarina of Time conserva el récord histórico",
+  "motivo": "1 fuente · bono Franquicia grande"
+ },
+ {
+  "puntaje": 4.3,
+  "titular": "Comparativa en vídeo entre Nintendo Switch 2 y PlayStation 5 Pro de Hela: of Mice & Magic",
+  "motivo": "1 fuente · bono Franquicia grande"
+ },
+ {
+  "puntaje": 4.2,
+  "titular": "OpenAI presenta GPT-6.3 Astra, su nuevo modelo insignia con mejoras en programación, diseño y comprensión audiovisual",
+  "motivo": "1 fuente · fuente oficial"
+ },
+ {
+  "puntaje": 4.0,
   "titular": "Nintendo Always Gets Snubbed at the Game Awards",
   "motivo": "1 fuente · bono Franquicia grande"
  },
  {
-  "puntaje": 4.1,
+  "puntaje": 4.0,
   "titular": "Riot was reportedly working on a VALORANT extraction shooter, but it may be stuck in development hell",
   "motivo": "1 fuente · bono Franquicia grande"
  },
  {
-  "puntaje": 4.1,
+  "puntaje": 4.0,
   "titular": "7 juegos de PS5 y PS4 en oferta a precios ridículos que debes jugar para estar al día de todas las novedades anunciadas en The Game Awards",
   "motivo": "1 fuente · bono Franquicia grande"
  },
  {
-  "puntaje": 4.0,
-  "titular": "Resident Evil Requiem - Echoes of Spencer | Reveal Trailer",
-  "motivo": "1 fuente · fuente oficial · bono Franquicia grande"
- },
- {
-  "puntaje": 4.0,
+  "puntaje": 3.9,
   "titular": "The Best PS5 Games Of 2026 According To Metacritic",
   "motivo": "1 fuente · bono Franquicia grande"
  },
  {
-  "puntaje": 3.9,
+  "puntaje": 3.8,
+  "titular": "Resident Evil Requiem - Echoes of Spencer | Reveal Trailer",
+  "motivo": "1 fuente · fuente oficial · bono Franquicia grande"
+ },
+ {
+  "puntaje": 3.8,
   "titular": "Wolverine’s Ending Was Filmed Multiple Ways, Leaving Narrative Room for a Sequel",
   "motivo": "1 fuente · bono Franquicia grande"
  },
  {
-  "puntaje": 3.8,
+  "puntaje": 3.7,
   "titular": "Qué fue de PSP Go, la desgraciada historia de la única consola que las tiendas se negaron a vender",
+  "motivo": "1 fuente · bono Franquicia grande"
+ },
+ {
+  "puntaje": 3.7,
+  "titular": "All Hidden Bunker Locations In GTA 6",
+  "motivo": "1 fuente · bono Franquicia grande"
+ },
+ {
+  "puntaje": 3.7,
+  "titular": "Where To Find All Space Debris For The GTA 6 Powdered Sugar Cheat",
   "motivo": "1 fuente · bono Franquicia grande"
  }
 ]
