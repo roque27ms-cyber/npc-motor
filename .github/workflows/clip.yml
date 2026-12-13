@@ -1,0 +1,43 @@
+name: clip
+# Busca videos o recorta un tramo de un video para usarlo como "clip real" en los reels de curiosidades.
+on:
+  workflow_dispatch:
+    inputs:
+      modo: {description: "buscar | recortar", required: true, default: "buscar"}
+      consulta: {description: "buscar: texto (ytsearch) o URL de canal/lista. recortar: URL del video", required: true}
+      inicio: {description: "recortar: segundo de inicio", required: false, default: "0"}
+      duracion: {description: "recortar: segundos", required: false, default: "30"}
+      nombre: {description: "recortar: nombre del archivo (sin .mp4)", required: false, default: "clip"}
+permissions:
+  contents: write
+jobs:
+  clip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q -U yt-dlp && sudo apt-get -qq install -y ffmpeg >/dev/null
+      - name: Buscar
+        if: inputs.modo == 'buscar'
+        run: |
+          mkdir -p reels/curiosidades/clips
+          Q="${{ inputs.consulta }}"; case "$Q" in http*) ;; *) Q="ytsearch15:$Q";; esac
+          yt-dlp --no-warnings --flat-playlist --playlist-end 30 --print "%(id)s | %(duration_string)s | %(channel)s | %(title)s" "$Q" | tee reels/curiosidades/clips/busqueda.txt
+      - name: Recortar
+        if: inputs.modo == 'recortar'
+        run: |
+          mkdir -p reels/curiosidades/clips
+          FIN=$(( ${{ inputs.inicio }} + ${{ inputs.duracion }} ))
+          yt-dlp --no-warnings -f "bv*[height<=1080][ext=mp4]+ba/b[height<=1080]" --download-sections "*${{ inputs.inicio }}-$FIN" \
+            --force-keyframes-at-cuts --merge-output-format mp4 -o "tmp.%(ext)s" "${{ inputs.consulta }}"
+          ffmpeg -y -loglevel error -i tmp.mp4 -an -c:v libx264 -preset veryfast -crf 20 -r 30 "reels/curiosidades/clips/${{ inputs.nombre }}.mp4"
+          echo "${{ inputs.nombre }} <- ${{ inputs.consulta }} (desde ${{ inputs.inicio }} s, ${{ inputs.duracion }} s)" >> reels/curiosidades/clips/fuentes.txt
+          ls -la reels/curiosidades/clips
+      - name: Guardar
+        run: |
+          git config user.name "NPC Latino reels"
+          git config user.email "motor@npclatino.com"
+          git add reels/curiosidades/clips
+          git diff --cached --quiet && exit 0
+          git commit -q -m "clip: ${{ inputs.modo }} $(TZ=America/Santo_Domingo date '+%Y-%m-%d %H:%M') (hora RD)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
