@@ -1556,12 +1556,44 @@
    "fecha": "2026-12-13T17:52:26+0000",
    "padre": "17997768798027641",
    "estado": "nuevo"
+  },
+  "17949718926388059": {
+   "post": "17919682509552231",
+   "post_link": "https://www.instagram.com/p/Dg5t9cwF7oZ/",
+   "post_texto": "Así empezó el Smash en RD 🎮🇩🇴",
+   "usuario": "fiddy.baez",
+   "texto": "Grande",
+   "fecha": "2026-12-13T20:43:33+0000",
+   "padre": "",
+   "estado": "nuevo"
+  },
+  "17937854730224359": {
+   "post": "18655102114016858",
+   "post_link": "https://www.instagram.com/p/Dg5Xc3LoFS1/",
+   "post_texto": "Stark y su victoria de anime en Villa Mella 🎮",
+   "usuario": "adriel.sfx",
+   "texto": "Ese tiempo Mena andaba en smash con Bowser y Little mac 😂",
+   "fecha": "2026-12-13T19:59:07+0000",
+   "padre": "",
+   "estado": "nuevo"
+  },
+  "18123096788086870": {
+   "post": "18655102114016858",
+   "post_link": "https://www.instagram.com/p/Dg5Xc3LoFS1/",
+   "post_texto": "Stark y su victoria de anime en Villa Mella 🎮",
+   "usuario": "diegocarlson",
+   "texto": "@0mart15 tira la buena, no la mala",
+   "fecha": "2026-12-13T20:06:29+0000",
+   "padre": "18121979852008320",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 7,
-  "t": "2026-12-13T20:30:47.632406+00:00"
+  "nuevos": 3,
+  "spam_oculto": 0,
+  "pendientes": 10,
+  "t": "2026-12-13T20:45:40.404825+00:00"
  },
- "ultima_captura": "2026-12-13T19:45:45.535634+00:00"
+ "ultima_captura": "2026-12-13T20:45:40.404825+00:00"
 }
