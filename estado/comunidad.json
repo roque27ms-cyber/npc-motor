@@ -1401,12 +1401,34 @@
    "fecha": "2026-12-13T04:17:36+0000",
    "padre": "",
    "estado": "nuevo"
+  },
+  "18157152937542131": {
+   "post": "18100464215146498",
+   "post_link": "https://www.instagram.com/reel/Dg3kJRiu-5A/",
+   "post_texto": "Así arrancó Patria al Mando, la Liga Dominicana de Street Fighter 6 🇩🇴🥊",
+   "usuario": "cristian_849",
+   "texto": "@npclatino gracias",
+   "fecha": "2026-12-13T15:25:00+0000",
+   "padre": "18123969934971571",
+   "estado": "nuevo"
+  },
+  "18150173977585151": {
+   "post": "18100464215146498",
+   "post_link": "https://www.instagram.com/reel/Dg3kJRiu-5A/",
+   "post_texto": "Así arrancó Patria al Mando, la Liga Dominicana de Street Fighter 6 🇩🇴🥊",
+   "usuario": "cristian_849",
+   "texto": "",
+   "fecha": "2026-12-13T15:25:52+0000",
+   "padre": "18123969934971571",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 1,
-  "t": "2026-12-13T15:30:46.340401+00:00"
+  "nuevos": 2,
+  "spam_oculto": 0,
+  "pendientes": 3,
+  "t": "2026-12-13T15:45:46.228107+00:00"
  },
- "ultima_captura": "2026-12-13T14:45:38.211766+00:00"
+ "ultima_captura": "2026-12-13T15:45:46.228107+00:00"
 }
