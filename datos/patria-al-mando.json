@@ -29,7 +29,9 @@
      "nick": "La Grasa",
      "nota": "Conocido por su Dee Jay en la liga local."
     }
-   ]
+   ],
+   "logo": "https://npclatino.com/wp-content/uploads/2026/12/patria-al-mando-logo-cross-academy.png",
+   "perfil": "https://npclatino.com/noticias/esports/2026/patria-al-mando-cross-academy/"
   },
   "mentality-og": {
    "nombre": "Mentality OG",
@@ -52,7 +54,9 @@
      "nick": "NamelessXTT",
      "nota": null
     }
-   ]
+   ],
+   "logo": "https://npclatino.com/wp-content/uploads/2026/12/patria-al-mando-logo-mentality-og.png",
+   "perfil": "https://npclatino.com/noticias/esports/2026/patria-al-mando-mentality-og/"
   },
   "perfect-dark": {
    "nombre": "Perfect Dark",
@@ -75,7 +79,9 @@
      "nick": "Abodox",
      "nota": null
     }
-   ]
+   ],
+   "logo": "https://npclatino.com/wp-content/uploads/2026/12/patria-al-mando-logo-perfect-dark.png",
+   "perfil": "https://npclatino.com/noticias/esports/2026/patria-al-mando-perfect-dark/"
   },
   "salary-man": {
    "nombre": "Salary Man",
@@ -98,7 +104,9 @@
      "nick": "Sigalrd",
      "nota": null
     }
-   ]
+   ],
+   "logo": "https://npclatino.com/wp-content/uploads/2026/12/patria-al-mando-logo-salary-man.png",
+   "perfil": "https://npclatino.com/noticias/esports/2026/patria-al-mando-salary-man/"
   }
  },
  "jornadas": [
@@ -117,7 +125,8 @@
        "b": "Edgon",
        "pb": "Rashid",
        "gana": "a",
-       "marcador": "2-1"
+       "marcador": "2-1",
+       "remontada": true
       },
       {
        "pts": 15,
@@ -126,7 +135,8 @@
        "b": "SaneFox",
        "pb": "C. Viper",
        "gana": "b",
-       "marcador": "0-2"
+       "marcador": "0-2",
+       "remontada": false
       },
       {
        "pts": 30,
@@ -135,7 +145,8 @@
        "b": "Crossover RD",
        "pb": "Luke",
        "gana": "a",
-       "marcador": "3-2"
+       "marcador": "3-2",
+       "remontada": true
       }
      ]
     },
@@ -150,7 +161,8 @@
        "b": "Lord Dimos",
        "pb": "Ingrid",
        "gana": "b",
-       "marcador": "0-2"
+       "marcador": "0-2",
+       "remontada": false
       },
       {
        "pts": 15,
@@ -159,7 +171,8 @@
        "b": "Sovy",
        "pb": "Lily",
        "gana": "a",
-       "marcador": "2-1"
+       "marcador": "2-1",
+       "remontada": true
       },
       {
        "pts": 30,
@@ -168,7 +181,8 @@
        "b": "Klauis2915",
        "pb": "JP",
        "gana": "a",
-       "marcador": "3-1"
+       "marcador": "3-1",
+       "remontada": true
       }
      ]
     },
@@ -183,7 +197,8 @@
        "b": "Sigalrd",
        "pb": "Blanka",
        "gana": "a",
-       "marcador": "2-0"
+       "marcador": "2-0",
+       "remontada": false
       },
       {
        "pts": 15,
@@ -192,7 +207,8 @@
        "b": "Klauis2915",
        "pb": "JP",
        "gana": "a",
-       "marcador": "2-1"
+       "marcador": "2-1",
+       "remontada": false
       },
       {
        "pts": 30,
@@ -201,11 +217,18 @@
        "b": "Lord Dimos",
        "pb": "Ingrid",
        "gana": "a",
-       "marcador": "3-1"
+       "marcador": "3-1",
+       "remontada": false
       }
      ]
     }
-   ]
+   ],
+   "video": "https://www.youtube.com/watch?v=cRitIOly-ig",
+   "mvp": {
+    "nick": "SaneFox",
+    "equipo": "cross-academy",
+    "motivo": "El único jugador con dos victorias: 2-0 ante HorakyRD con C. Viper y 2-1 ante Klauis2915 con Akuma. 30 puntos para Cross Academy."
+   }
   }
  ],
  "proxima": {
@@ -225,5 +248,13 @@
     "mentality-og"
    ]
   ]
+ },
+ "categoria_id": 1103,
+ "seccion_url": "https://npclatino.com/escena-latina/patria-al-mando/",
+ "donde_ver": {
+  "tv": "TeleRadioAmérica",
+  "youtube_nombre": "TRA Podcast Studios (@trapodcastrd)",
+  "youtube_url": "https://www.youtube.com/@trapodcastrd",
+  "horario": "Sábados, 2:00 p. m."
  }
 }
