@@ -1,0 +1,39 @@
+{
+ "titulo": "Los fantasmas de Pac-Man no te persiguen igual",
+ "voz": "es-MX-JorgeNeural",
+ "escena": "pacman_fantasmas.py",
+ "lineas": [
+  {
+   "texto": "¿Crees que los fantasmas de Pac-Man te persiguen al azar? Para nada.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Cada uno tiene su propia regla.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "El rojo es el más directo: va justo a donde estás tú.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "El rosado es más listo: apunta cuatro casillas delante de ti, para emboscarte.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "El azul es el caos: calcula su ruta con tu posición… y la del rojo.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Y el naranja te persigue, pero cuando se acerca demasiado… se arrepiente y se va a su esquina.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Truco: ve de frente hacia el rosado y muchas veces se desvía.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "¿Lo sabías? Mándaselo a alguien que todavía juega Pac-Man.",
+   "pausa": 0.8
+  }
+ ]
+}

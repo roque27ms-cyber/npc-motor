@@ -1,0 +1,45 @@
+name: reel-curiosidades
+# Genera un reel de curiosidades: voz (Jorge, es-MX) + video + música, y lo guarda en reels/curiosidades/salida/.
+on:
+  workflow_dispatch:
+    inputs:
+      guion: {description: "Nombre del guion en reels/curiosidades/guiones (sin .json)", required: true, default: "pacman-fantasmas"}
+permissions:
+  contents: write
+concurrency:
+  group: reel-curiosidades
+  cancel-in-progress: false
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg libcairo2 fontconfig >/dev/null
+          pip install -q edge-tts cairocffi numpy pillow
+          mkdir -p ~/.fonts && cp plantilla/BasementGrotesque-Black.otf plantilla/MonaspaceKrypton-Bold.otf ~/.fonts/ && fc-cache -f >/dev/null
+      - name: Voz, video y música
+        working-directory: reels/curiosidades
+        env:
+          GUION: guiones/${{ inputs.guion }}.json
+          TIMINGS: timings.json
+        run: |
+          python voz.py "$GUION"
+          ESC=$(python -c "import json,os;print(json.load(open(os.environ['GUION']))['escena'])")
+          python "$ESC" video.mp4
+          python musica.py "$ESC" musica.wav
+          mkdir -p salida
+          ffmpeg -y -loglevel error -i video.mp4 -i musica.wav -i voz.wav -filter_complex \
+            "[2:a]aresample=44100,asplit=2[v][sc];[1:a]volume=0.55[m];[m][sc]sidechaincompress=threshold=0.02:ratio=10:attack=15:release=350[md];[md][v]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]" \
+            -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -shortest "salida/${{ inputs.guion }}.mp4"
+          ls -la salida
+      - name: Guardar el reel
+        run: |
+          git config user.name "NPC Latino reels"
+          git config user.email "motor@npclatino.com"
+          git add reels/curiosidades/salida
+          git diff --cached --quiet && exit 0
+          git commit -q -m "reel: ${{ inputs.guion }} $(TZ=America/Santo_Domingo date '+%Y-%m-%d %H:%M') (hora RD)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
