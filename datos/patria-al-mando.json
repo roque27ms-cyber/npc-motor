@@ -4,47 +4,222 @@
  "organizan": "eFight Club RD, de la mano de Michael Hamilton, y TeleRadioAmérica",
  "patrocinan": "Primus Gaming, Blink y NPC Latino",
  "formato": "Cada serie tiene hasta cuatro encuentros. Los dos primeros son al mejor de tres y valen 15 puntos cada uno. El tercero, al mejor de cinco, vale 30. Si hace falta, se juega un desempate al mejor de tres por 15 puntos, a cargo del jugador que no haya jugado en la serie.",
- "articulo_jornada": {"1": "https://npclatino.com/patria-al-mando-jornada-1-resultados/"},
+ "articulo_jornada": {
+  "1": "https://npclatino.com/patria-al-mando-jornada-1-resultados/"
+ },
  "equipos": {
-  "cross-academy": {"nombre": "Cross Academy", "capitan": "Crossover RD", "origen": null,
+  "cross-academy": {
+   "nombre": "Cross Academy",
+   "capitan": "Crossover RD",
+   "origen": null,
    "jugadores": [
-    {"nick": "Crossover RD", "nota": "Capitán. Ha jugado con Terry, Dee Jay y C. Viper en Street Fighter 6."},
-    {"nick": "Edgon", "nota": null},
-    {"nick": "SaneFox", "nota": null},
-    {"nick": "La Grasa", "nota": "Conocido por su Dee Jay en la liga local."}]},
-  "mentality-og": {"nombre": "Mentality OG", "capitan": "Luiman20", "origen": null,
+    {
+     "nick": "Crossover RD",
+     "nota": "Capitán. Ha jugado con Terry, Dee Jay, Luke y C. Viper en Street Fighter 6."
+    },
+    {
+     "nick": "Edgon",
+     "nota": null
+    },
+    {
+     "nick": "SaneFox",
+     "nota": null
+    },
+    {
+     "nick": "La Grasa",
+     "nota": "Conocido por su Dee Jay en la liga local."
+    }
+   ]
+  },
+  "mentality-og": {
+   "nombre": "Mentality OG",
+   "capitan": "Luiman20",
+   "origen": null,
    "jugadores": [
-    {"nick": "Luiman20", "nota": "Capitán. Ha sido coach del equipo Bandits en la Street Fighter League de Estados Unidos."},
-    {"nick": "HorakyRD", "nota": "Viene de Santiago."},
-    {"nick": "Lilo", "nota": null},
-    {"nick": "Nameless", "nota": null}]},
-  "perfect-dark": {"nombre": "Perfect Dark", "capitan": "Oscuridad", "origen": "San Pedro de Macorís",
+    {
+     "nick": "Luiman20",
+     "nota": "Capitán. Ha sido coach del equipo Bandits en la Street Fighter League de Estados Unidos."
+    },
+    {
+     "nick": "HorakyRD",
+     "nota": "Viene de Santiago."
+    },
+    {
+     "nick": "Lilo",
+     "nota": null
+    },
+    {
+     "nick": "Nameless",
+     "nota": null
+    }
+   ]
+  },
+  "perfect-dark": {
+   "nombre": "Perfect Dark",
+   "capitan": "Oscuridad",
+   "origen": "San Pedro de Macorís",
    "jugadores": [
-    {"nick": "Oscuridad", "nota": "Capitán. Juega con Kimberly desde el lanzamiento de Street Fighter 6."},
-    {"nick": "Droker", "nota": "Miembro original de los Androides de San Pedro, de la época de Street Fighter 4."},
-    {"nick": "Neshhero", "nota": "Juega con Jamie desde el inicio de Street Fighter 6."}]},
-  "salary-man": {"nombre": "Salary Man", "capitan": "Klauis2915", "origen": null,
+    {
+     "nick": "Oscuridad",
+     "nota": "Capitán. Juega con Kimberly desde el lanzamiento de Street Fighter 6."
+    },
+    {
+     "nick": "Droker",
+     "nota": "Miembro original de los Androides de San Pedro, de la época de Street Fighter 4."
+    },
+    {
+     "nick": "Neshhero",
+     "nota": "Juega con Jamie desde el inicio de Street Fighter 6."
+    }
+   ]
+  },
+  "salary-man": {
+   "nombre": "Salary Man",
+   "capitan": "Klauis2915",
+   "origen": null,
    "jugadores": [
-    {"nick": "Klauis2915", "nota": "Capitán. Juega con JP."},
-    {"nick": "Lord Dimos", "nota": "De Los Alcarrizos. Considerado por muchos la mejor Ingrid del país."},
-    {"nick": "Sovy", "nota": null},
-    {"nick": "Sigalrd", "nota": null}]}
+    {
+     "nick": "Klauis2915",
+     "nota": "Capitán. Juega con JP."
+    },
+    {
+     "nick": "Lord Dimos",
+     "nota": "De Los Alcarrizos. Considerado por muchos la mejor Ingrid del país."
+    },
+    {
+     "nick": "Sovy",
+     "nota": null
+    },
+    {
+     "nick": "Sigalrd",
+     "nota": null
+    }
+   ]
+  }
  },
  "jornadas": [
-  {"n": 1, "fecha": "2026-12-12", "series": [
-   {"a": "mentality-og", "b": "cross-academy", "encuentros": [
-    {"pts": 15, "a": "Luiman20", "pa": "Dhalsim", "b": "Edgon", "pb": "Rashid", "gana": "a", "marcador": "2-1"},
-    {"pts": 15, "a": "HorakyRD", "pa": "Sagat", "b": "SaneFox", "pb": "C. Viper", "gana": "b", "marcador": null},
-    {"pts": 30, "a": "Lilo", "pa": "Alex", "b": "Crossover RD", "pb": null, "gana": "a", "marcador": "3-2"}]},
-   {"a": "perfect-dark", "b": "salary-man", "encuentros": [
-    {"pts": 15, "a": "Oscuridad", "pa": "Kimberly", "b": "Lord Dimos", "pb": "Ingrid", "gana": "b", "marcador": "0-2"},
-    {"pts": 15, "a": "Droker", "pa": "Sagat", "b": "Sovy", "pb": "Lily", "gana": "a", "marcador": "2-1"},
-    {"pts": 30, "a": "Neshhero", "pa": "Jamie", "b": "Klauis2915", "pb": "JP", "gana": "a", "marcador": "3-1"}]},
-   {"a": "cross-academy", "b": "salary-man", "encuentros": [
-    {"pts": 15, "a": "La Grasa", "pa": "Dee Jay", "b": "Sigalrd", "pb": "Blanka", "gana": "a", "marcador": "2-0"},
-    {"pts": 15, "a": "SaneFox", "pa": "Akuma", "b": "Klauis2915", "pb": "JP", "gana": "a", "marcador": "2-0"},
-    {"pts": 30, "a": "Crossover RD", "pa": "C. Viper", "b": "Lord Dimos", "pb": "Ingrid", "gana": "a", "marcador": null}]}
-  ]}
+  {
+   "n": 1,
+   "fecha": "2026-12-12",
+   "series": [
+    {
+     "a": "mentality-og",
+     "b": "cross-academy",
+     "encuentros": [
+      {
+       "pts": 15,
+       "a": "Luiman20",
+       "pa": "Dhalsim",
+       "b": "Edgon",
+       "pb": "Rashid",
+       "gana": "a",
+       "marcador": "2-1"
+      },
+      {
+       "pts": 15,
+       "a": "HorakyRD",
+       "pa": "Sagat",
+       "b": "SaneFox",
+       "pb": "C. Viper",
+       "gana": "b",
+       "marcador": "0-2"
+      },
+      {
+       "pts": 30,
+       "a": "Lilo",
+       "pa": "Alex",
+       "b": "Crossover RD",
+       "pb": "Luke",
+       "gana": "a",
+       "marcador": "3-2"
+      }
+     ]
+    },
+    {
+     "a": "perfect-dark",
+     "b": "salary-man",
+     "encuentros": [
+      {
+       "pts": 15,
+       "a": "Oscuridad",
+       "pa": "Kimberly",
+       "b": "Lord Dimos",
+       "pb": "Ingrid",
+       "gana": "b",
+       "marcador": "0-2"
+      },
+      {
+       "pts": 15,
+       "a": "Droker",
+       "pa": "Sagat",
+       "b": "Sovy",
+       "pb": "Lily",
+       "gana": "a",
+       "marcador": "2-1"
+      },
+      {
+       "pts": 30,
+       "a": "Neshhero",
+       "pa": "Jamie",
+       "b": "Klauis2915",
+       "pb": "JP",
+       "gana": "a",
+       "marcador": "3-1"
+      }
+     ]
+    },
+    {
+     "a": "cross-academy",
+     "b": "salary-man",
+     "encuentros": [
+      {
+       "pts": 15,
+       "a": "La Grasa",
+       "pa": "Dee Jay",
+       "b": "Sigalrd",
+       "pb": "Blanka",
+       "gana": "a",
+       "marcador": "2-0"
+      },
+      {
+       "pts": 15,
+       "a": "SaneFox",
+       "pa": "Akuma",
+       "b": "Klauis2915",
+       "pb": "JP",
+       "gana": "a",
+       "marcador": "2-0"
+      },
+      {
+       "pts": 30,
+       "a": "Crossover RD",
+       "pa": "C. Viper",
+       "b": "Lord Dimos",
+       "pb": "Ingrid",
+       "gana": "a",
+       "marcador": "3-1"
+      }
+     ]
+    }
+   ]
+  }
  ],
- "proxima": {"n": 2, "fecha": null, "series": [["mentality-og", "perfect-dark"], ["cross-academy", "perfect-dark"], ["salary-man", "mentality-og"]]}
+ "proxima": {
+  "n": 2,
+  "fecha": null,
+  "series": [
+   [
+    "mentality-og",
+    "perfect-dark"
+   ],
+   [
+    "cross-academy",
+    "perfect-dark"
+   ],
+   [
+    "salary-man",
+    "mentality-og"
+   ]
+  ]
+ }
 }
