@@ -590,6 +590,62 @@
    "accion": "ignorar",
    "texto": "",
    "aprobada": true
+  },
+  {
+   "id": "18155763946554654",
+   "accion": "responder",
+   "texto": "Sí: la transmisión completa de cada jornada queda en YouTube, en el canal TRA Podcast Studios Canal 79 / UHF 42.2 (@trapodcastrd). Ahí puedes ver la jornada 1 completa 🥊",
+   "aprobada": true,
+   "tipo": "Pregunta"
+  },
+  {
+   "id": "18121979852008320",
+   "accion": "responder",
+   "texto": "Lo que contó Stark es que un amigo le dio el consejo exacto para el matchup contra el Little Mac de MenaRD, y en la revancha le ganó. La anécdota completa está en el episodio 11 del Documental Smash Bros RD, en nuestro canal de YouTube 🎮",
+   "aprobada": true,
+   "tipo": "Pregunta"
+  },
+  {
+   "id": "18135368887837794",
+   "accion": "responder",
+   "texto": "Se las ganó: fue el único jugador con dos victorias en la primera noche y sumó 30 puntos para Cross Academy 🔥",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "18192145792420677",
+   "accion": "responder",
+   "texto": "Ya no tan oculta: 4-1 en partidas con C. Viper y Akuma en la primera noche 🦊",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "18157152937542131",
+   "accion": "responder",
+   "texto": "¡Con gusto! Que disfrutes la liga 🥊",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "18150173977585151",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Sin texto (GIF/sticker) — sin respuesta"
+  },
+  {
+   "id": "18119741246130411",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Elogio — sin respuesta (el post ya tiene 2 elogios respondidos)"
+  },
+  {
+   "id": "17959468362336863",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Entre usuarios"
   }
  ]
 }
