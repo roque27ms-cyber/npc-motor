@@ -10,7 +10,7 @@ import os
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATOS = os.path.join(RAIZ, "datos", "patria-al-mando.json")
-VERSION = 5  # subir si cambia la plantilla, para que se rehagan las notas
+VERSION = 6  # subir si cambia la plantilla, para que se rehagan las notas
 
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
          "octubre", "noviembre", "diciembre"]
@@ -166,6 +166,8 @@ def perfil(d, k, calc):
     else:
         h.append(f"<p>{nombre} descansa en la jornada {prox.get('n', '')}.</p>" if prox else "<p>Por confirmar.</p>")
     h.append(f"<h2>Formato</h2><p>{d['formato']}</p>")
+    if d.get("hub_url"):
+        h.append(f'<p><strong><a href="{d["hub_url"]}">Tabla, resultados y próximos duelos de Patria al Mando</a></strong></p>')
     h.append('<p>En NPC Latino actualizamos este perfil después de cada jornada. Los mejores momentos están en '
              'nuestro Instagram, <a href="https://www.instagram.com/npclatino/">@npclatino</a>.</p>')
 
@@ -417,6 +419,11 @@ def sincronizar(estado_cargar, estado_guardar, wp):
     for k in d["equipos"]:
         p = perfil(d, k, calc)
         pid = reg["posts"].get(k)
+        if not pid:  # misma protección contra duplicados para los perfiles
+            r0 = wp._web.get(f"{wp.SITIO}/wp-json/wp/v2/posts", params={"slug": p["slug"], "status": "publish,draft,private",
+                                                                      "context": "edit", "_fields": "id"}, headers=wp._auth(), timeout=60)
+            if r0.ok and r0.json():
+                pid = r0.json()[0]["id"]
         datos = {"content": p["html"], "excerpt": p["extracto"],
                  "meta": {"_yoast_wpseo_metadesc": p["metadesc"]}}
         if pid:
@@ -431,6 +438,11 @@ def sincronizar(estado_cargar, estado_guardar, wp):
         reg["posts"][k] = r.json()["id"]
         hechos.append(k)
     hp = hub(d, calc)
+    if not reg.get("hub"):  # evita duplicados si otra corrida ya la creó y no alcanzó a guardar el estado
+        r0 = wp._web.get(f"{wp.SITIO}/wp-json/wp/v2/pages", params={"slug": hp["slug"], "status": "publish,draft,private",
+                                                                  "context": "edit", "_fields": "id"}, headers=wp._auth(), timeout=60)
+        if r0.ok and r0.json():
+            reg["hub"] = r0.json()[0]["id"]
     datos = {"title": hp["titulo"], "content": hp["html"],
              "meta": {"_yoast_wpseo_metadesc": hp["metadesc"], "_yoast_wpseo_title": hp["seo"] + " - NPC Latino"}}
     pid = reg.get("hub")
