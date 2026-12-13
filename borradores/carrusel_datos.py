@@ -245,7 +245,7 @@ def s7():
     yy = y + 250
     d.text((70, yy), 'TABLA', font=F(B, 28), fill=NAR); yy += 50
     for i, (eq, n, p) in enumerate([('cross-academy', 'Cross Academy', '75'), ('mentality-og', 'Mentality OG', '45'),
-                                    ('perfect-dark', 'Perfect Dark', '45'), ('salary-man', 'Salary Man', '15')]):
+                                    ('perfect-dark', 'Perfect Dark', '45'), ('salary-man', 'Salary Men', '15')]):
         fila(im, yy, eq, n, p, None, s=70, resalta=(i == 0)); yy += 92
     d.text((72, yy + 10), 'Perfiles y números de cada jugador en npclatino.com', font=F(B, 30), fill=BL)
     im.save(OUT + 'patria-datos-j1-7.jpg', quality=92)
