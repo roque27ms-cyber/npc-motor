@@ -1505,7 +1505,10 @@
    "texto": "Duroooo🔥🔥",
    "fecha": "2026-12-13T18:05:43+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Ganar su primer torneo en Villa Mella, en su casa y ante más de 60 jugadores, es de anime de verdad 🔥",
+   "respuesta_id": "18218016790366100",
+   "hecho": "2026-12-13T23:50:12.421381+00:00"
   },
   "17959394496036361": {
    "post": "18655102114016858",
@@ -1515,7 +1518,7 @@
    "texto": "@0mart15 el mensaje era que quien menos tú crees te puede dar un consejo que te ayude. Que no desestimen recomendaciones solamente porque el otro jugador no tenga resultados",
    "fecha": "2026-12-13T18:08:42+0000",
    "padre": "18121979852008320",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "18137646901752460": {
    "post": "18119595713169454",
@@ -1525,7 +1528,7 @@
    "texto": "",
    "fecha": "2026-12-13T18:26:30+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "17942292279126545": {
    "post": "18100464215146498",
@@ -1535,7 +1538,10 @@
    "texto": "De San Pedro de Macorís para el mundo @droker_fighter  mi hermano👏🏽👏🏽💚",
    "fecha": "2026-12-13T18:20:00+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "¡Qué orgullo para la familia! Que Droker siga dando de qué hablar en la liga 🥊",
+   "respuesta_id": "18137682739741577",
+   "hecho": "2026-12-13T23:50:15.073823+00:00"
   },
   "17918804298473238": {
    "post": "17932907586184349",
@@ -1545,7 +1551,10 @@
    "texto": "Mi hermano triunfando 👏🏽👏🏽👏🏽 💚💚S.P.M brillando",
    "fecha": "2026-12-13T18:16:18+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "¡Felicidades a Droker! Darle vuelta en los últimos segundos no es para cualquiera 💚",
+   "respuesta_id": "18216820630362229",
+   "hecho": "2026-12-13T23:50:13.744636+00:00"
   },
   "18193121515410660": {
    "post": "17912566542329798",
@@ -1555,7 +1564,7 @@
    "texto": "@zackbrown005 En los tiempos de Playe fue eso. Hablame mejor de lo que paso mas reciente.. por ejemplo... La SFL. Alo? Alo?",
    "fecha": "2026-12-13T17:52:26+0000",
    "padre": "17997768798027641",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "17949718926388059": {
    "post": "17919682509552231",
@@ -1565,7 +1574,10 @@
    "texto": "Grande",
    "fecha": "2026-12-13T20:43:33+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "¡Gracias por pasarte! Es una historia que vale la pena conocer 🎮",
+   "respuesta_id": "18654957676052692",
+   "hecho": "2026-12-13T23:50:18.038418+00:00"
   },
   "17937854730224359": {
    "post": "18655102114016858",
@@ -1575,7 +1587,10 @@
    "texto": "Ese tiempo Mena andaba en smash con Bowser y Little mac 😂",
    "fecha": "2026-12-13T19:59:07+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Ese Little Mac de MenaRD le dolió a Stark, hasta que un consejo le dio la revancha. ¿Llegaste a verlo jugar Smash 4? 😂",
+   "respuesta_id": "17938793244143388",
+   "hecho": "2026-12-13T23:50:16.395108+00:00"
   },
   "18123096788086870": {
    "post": "18655102114016858",
@@ -1585,7 +1600,7 @@
    "texto": "@0mart15 tira la buena, no la mala",
    "fecha": "2026-12-13T20:06:29+0000",
    "padre": "18121979852008320",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "17945520393390443": {
    "post": "17932907586184349",
@@ -1595,15 +1610,16 @@
    "texto": "El mejor mi hermano el Droker.❤️",
    "fecha": "2026-12-13T22:29:29+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Esa remontada habla sola. ¡Que siga así en las próximas jornadas! ❤️",
+   "respuesta_id": "18084258803457337",
+   "hecho": "2026-12-13T23:50:19.457458+00:00"
   }
  },
  "resumen": {
-  "respondidas": 0,
-  "nuevos": 0,
-  "spam_oculto": 0,
-  "pendientes": 11,
-  "t": "2026-12-13T23:45:52.999807+00:00"
+  "respondidas": 6,
+  "pendientes": 1,
+  "t": "2026-12-13T23:50:07.669422+00:00"
  },
  "ultima_captura": "2026-12-13T23:45:52.999807+00:00"
 }
