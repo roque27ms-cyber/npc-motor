@@ -27,6 +27,7 @@ import instagram  # noqa: E402
 import puntaje  # noqa: E402
 import redactor  # noqa: E402
 import wordpress  # noqa: E402
+import patria  # noqa: E402
 
 UTC = timezone.utc
 RD = ZoneInfo("America/Santo_Domingo")
@@ -915,6 +916,12 @@ def main():
         publicar_directo(ahora)
     except Exception as e:
         salud["errores"].append(f"instagram directo: {e}")
+    try:  # perfiles de equipo de Patria al Mando: se rehacen solo si cambió datos/patria-al-mando.json
+        hechos = patria.sincronizar(cargar, guardar, wordpress)
+        if hechos:
+            salud["patria"] = hechos
+    except Exception as e:
+        salud["errores"].append(f"patria: {e}")
     try:
         aprobar_solas(filas, ahora)
     except Exception as e:
