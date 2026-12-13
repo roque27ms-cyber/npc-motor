@@ -23156,5 +23156,40 @@
    "https://www.hobbyconsolas.com/videojuegos/riot-games-esta-desarrollando-un-extraction-shooter-universo-valorant-los-primeros-detalles-ya-se-han-filtrado_7072719_0.html",
    "https://www.destructoid.com/valorant-extraction-shooter/"
   ]
+ },
+ "613229b6f7": {
+  "puntaje": 8.4,
+  "titular": "Tales of the Abyss Reprise es el remake de uno de los RPG clásicos más queridos de Bandai Namco",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "IGN Latinoamérica",
+    "titulo": "Tales of the Abyss Reprise es el remake de uno de los RPG clásicos más queridos de Bandai Namco",
+    "link": "https://latam.ign.com/tales-of-the-abyss-reprise/115737/tales-of-the-abyss-reprise-remake-anuncio-bandai-namco",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-12T00:48+00:00",
+    "resumen": "Bandai Namco reconstruye desde cero el clásico RPG de acción de 2005 con un nuevo estilo visual cel-shading, combate en tiempo real sin interrupciones y música regrabada. Durante la transmisión de The Game Awards 2026 , Bandai Namco Entertainment America anunció oficialmente Tales of the Abyss Reprise . Desarrollado en conjunto por Bandai Namco Studios Inc. y TOSE CO., LTD. , este proyecto no es una simple remasterización, sino una reinterpretación moderna …",
+    "imagen": "https://sm.ign.com/ign_latam/screenshot/default/tales-of-the-abyss-reprise-trailer-de-anuncio-0-53-screensho_4nvr.png"
+   },
+   {
+    "fuente": "Nintenderos",
+    "titulo": "Tales of the Abyss Reprise confirma nuevos detalles de su desarrollo y enfoque: es más que un simple remake",
+    "link": "https://www.nintenderos.com/nintendo-switch-2/tales-of-the-abyss-reprise-confirma-nuevos-detalles-de-su-desarrollo-y-enfoque-es-mas-que-un-simple-remake/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-13T10:25+00:00",
+    "resumen": "Tras Tales of Arise – Beyond the Dawn Edition, también recibimos Tales of Eternia Remastered y ahora tenemos anunciado Tales of the Abyss Reprise, una nueva versión del JRPG original de 2005 que llegará a Nintendo Switch 2 en 2027. Tras su lanzamiento en PS2 y su posterior adaptación a Nintendo 3DS, el juego regresará […]",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "613229b6f7",
+  "creada": "2026-12-13T10:45+00:00",
+  "links": [
+   "https://latam.ign.com/tales-of-the-abyss-reprise/115737/tales-of-the-abyss-reprise-remake-anuncio-bandai-namco",
+   "https://www.nintenderos.com/nintendo-switch-2/tales-of-the-abyss-reprise-confirma-nuevos-detalles-de-su-desarrollo-y-enfoque-es-mas-que-un-simple-remake/"
+  ]
  }
 }
