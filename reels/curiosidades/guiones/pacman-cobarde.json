@@ -1,0 +1,16 @@
+{
+ "titulo": "Este fantasma de Pac-Man es un cobarde",
+ "voz": "es-MX-JorgeNeural",
+ "velocidad": "+12%",
+ "escena": "pacman_cobarde.py",
+ "clip": {"archivo": "clips/pacman-arcade.mp4", "inicio": 5},
+ "lineas": [
+  {"texto": "Este fantasma de Pac-Man es un cobarde.", "pausa": 0.15},
+  {"texto": "Cuando se te acerca demasiado… se da la vuelta.", "pausa": 0.25},
+  {"texto": "Y no es el único con personalidad.", "pausa": 0.1},
+  {"texto": "El rojo te persigue directo.", "pausa": 0.1},
+  {"texto": "El rosado apunta cuatro casillas delante de ti.", "pausa": 0.1},
+  {"texto": "Y el azul usa al rojo para encerrarte.", "pausa": 0.3},
+  {"texto": "¿Cuál te mataba más a ti?", "pausa": 1.2}
+ ]
+}

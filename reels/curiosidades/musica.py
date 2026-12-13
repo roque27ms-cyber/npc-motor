@@ -46,9 +46,19 @@ def whoosh(L=0.35):
     x=rng.standard_normal(int(L*SR)); e=np.linspace(0,1,len(x))**2; return lp(x,0.08)*e*3
 def hit():
     x=rng.standard_normal(int(0.4*SR)); return x*env(0.4,0.001,0.08)*0.5
-for st in r.S[1:]:
-    add(whoosh(),st-0.33,0.5); add(boom(),st,0.8); add(hit(),st,0.35)
-add(boom(),0.0,0.6)
+def tone(f0,f1,L,dcy,sq=True):
+    tt=np.arange(int(L*SR))/SR; f=f0+(f1-f0)*tt/L; ph=2*np.pi*np.cumsum(f)/SR
+    x=np.sign(np.sin(ph)) if sq else np.sin(ph); return x*np.exp(-tt/dcy)
+SONIDOS={'boom':lambda:boom()*0.8,'hit':lambda:hit()*0.8+boom()*0.4,'whoosh':lambda:whoosh()*0.5,
+ 'blip':lambda:tone(660,990,0.12,0.05)*0.25,'tick':lambda:tone(1200,1200,0.06,0.02)*0.22,
+ 'boing':lambda:tone(300,90,0.45,0.18,False)*0.7}
+if getattr(r,'SFX',None):
+    for tt,k in r.SFX:
+        s=SONIDOS[k](); add(s, tt-0.33 if k=='whoosh' else tt)
+else:
+    for st in r.S[1:]:
+        add(whoosh(),st-0.33,0.5); add(boom(),st,0.8); add(hit(),st,0.35)
+    add(boom(),0.0,0.6)
 out=np.tanh(out*1.4)/np.tanh(1.4)
 fade=int(1.0*SR); out[-fade:]*=np.linspace(1,0,fade)
 out=out/np.abs(out).max()*0.85
