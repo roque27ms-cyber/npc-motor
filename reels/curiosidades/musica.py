@@ -49,7 +49,7 @@ def hit():
 def tone(f0,f1,L,dcy,sq=True):
     tt=np.arange(int(L*SR))/SR; f=f0+(f1-f0)*tt/L; ph=2*np.pi*np.cumsum(f)/SR
     x=np.sign(np.sin(ph)) if sq else np.sin(ph); return x*np.exp(-tt/dcy)
-SONIDOS={'boom':lambda:boom()*0.8,'hit':lambda:hit()*0.8+boom()*0.4,'whoosh':lambda:whoosh()*0.5,
+SONIDOS={'boom':lambda:boom()*0.8,'hit':lambda:np.r_[hit()*0.8,np.zeros(int(0.5*SR))][:int(0.9*SR)]+boom()[:int(0.9*SR)]*0.4,'whoosh':lambda:whoosh()*0.5,
  'blip':lambda:tone(660,990,0.12,0.05)*0.25,'tick':lambda:tone(1200,1200,0.06,0.02)*0.22,
  'boing':lambda:tone(300,90,0.45,0.18,False)*0.7}
 if getattr(r,'SFX',None):
