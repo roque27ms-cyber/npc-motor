@@ -10,7 +10,7 @@ import os
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATOS = os.path.join(RAIZ, "datos", "patria-al-mando.json")
-VERSION = 6  # subir si cambia la plantilla, para que se rehagan las notas
+VERSION = 7  # subir si cambia la plantilla, para que se rehagan las notas
 
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
          "octubre", "noviembre", "diciembre"]
@@ -168,6 +168,8 @@ def perfil(d, k, calc):
     h.append(f"<h2>Formato</h2><p>{d['formato']}</p>")
     if d.get("hub_url"):
         h.append(f'<p><strong><a href="{d["hub_url"]}">Tabla, resultados y próximos duelos de Patria al Mando</a></strong></p>')
+    if d.get("sitio_oficial"):
+        h.append(f'<p>Calendario, reglas y clasificación oficial en el sitio de la liga: <a href="{d["sitio_oficial"]}">efightclubrd.com</a>.</p>')
     h.append('<p>En NPC Latino actualizamos este perfil después de cada jornada. Los mejores momentos están en '
              'nuestro Instagram, <a href="https://www.instagram.com/npclatino/">@npclatino</a>.</p>')
 
@@ -288,6 +290,8 @@ def hub(d, calc):
     if dv:
         h.append(f'<span class="pam-chip">{E(dv["horario"])} · {E(dv["tv"])}</span>'
                  f'<a class="pam-chip" href="{dv["youtube_url"]}">▶ YouTube {E(dv["youtube_nombre"].split("(")[-1].rstrip(")"))}</a>')
+    if d.get("sitio_oficial"):
+        h.append(f'<a class="pam-chip" href="{d["sitio_oficial"]}">🌐 Sitio oficial de la liga</a>')
     h.append("</div></div>")
 
     # tabla
@@ -303,11 +307,29 @@ def hub(d, calc):
 
     # próxima jornada
     if prox.get("series"):
-        h.append(f'<div class="pam-sec"><div class="pam-h2">Próxima jornada</div><div class="pam-grid c3">')
+        cuando = f" · {_fecha(prox['fecha'])}" if prox.get("fecha") else ""
+        h.append(f'<div class="pam-sec"><div class="pam-h2">Próxima jornada{cuando}</div><div class="pam-grid c3">')
         for a, b in prox["series"]:
             h.append(f'<div class="pam-vs"><a class="eq" href="{d["equipos"][a].get("perfil", "#")}">{_img(d, a, 56)}{E(_n(d, a))}</a>'
                      f'<span class="x">VS</span><a class="eq" href="{d["equipos"][b].get("perfil", "#")}">{_img(d, b, 56)}{E(_n(d, b))}</a></div>')
         h.append("</div></div>")
+
+    # calendario completo
+    cal = [c for c in d.get("calendario", []) if c.get("n") != prox.get("n")]
+    if cal:
+        h.append('<div class="pam-sec"><div class="pam-h2">Calendario</div><div class="pam-tabla">')
+        for c in cal:
+            nombre = "Playoffs" if c["n"] == "playoffs" else f'Jornada {c["n"]}'
+            if c.get("series"):
+                duelos = " · ".join(f'{E(_n(d, a_))} vs. {E(_n(d, b_))}' for a_, b_ in c["series"])
+            else:
+                duelos = E(c.get("nota", ""))
+            h.append(f'<div class="pam-fila"><span class="pam-nom">{nombre}<small>{duelos}</small></span>'
+                     f'<span class="pam-pts" style="font-size:15px;color:var(--nv)">{_fecha(c["fecha"])}</span></div>')
+        h.append("</div>")
+        if d.get("sitio_oficial"):
+            h.append(f'<p class="pam-nota" style="margin:10px 0 0">Calendario oficial: <a href="{d["sitio_oficial"]}" style="color:var(--or);font-weight:800">efightclubrd.com</a>. Todas las jornadas, a las 2:00 p. m. (hora de RD).</p>')
+        h.append("</div>")
 
     # líderes
     h.append('<div class="pam-sec"><div class="pam-h2">Líderes</div>')
@@ -388,7 +410,8 @@ def hub(d, calc):
     h.append(f'<div class="pam-sec"><div class="pam-h2">Formato</div><p class="pam-nota">{E(d["formato"])}</p>')
     if d.get("seccion_url"):
         h.append(f'<div class="pam-links"><a class="pam-btn" href="{d["seccion_url"]}">Todas las noticias de Patria al Mando</a>'
-                 '<a class="pam-btn or" href="https://www.instagram.com/npclatino/">Momentos en @npclatino</a></div>')
+                 '<a class="pam-btn or" href="https://www.instagram.com/npclatino/">Momentos en @npclatino</a>'
+                 + (f'<a class="pam-btn" href="{d["sitio_oficial"]}">Sitio oficial de la liga</a>' if d.get("sitio_oficial") else "") + '</div>')
     h.append(f'<p class="pam-nota" style="margin-top:14px">Actualizado tras la jornada {ultima["n"]} ({_fecha(ultima["fecha"])}).</p></div>')
     h.append("</div>")
     cuerpo = "<!-- wp:html -->\n" + "\n".join(h) + "\n<!-- /wp:html -->"
@@ -424,7 +447,7 @@ def sincronizar(estado_cargar, estado_guardar, wp):
                                                                       "context": "edit", "_fields": "id"}, headers=wp._auth(), timeout=60)
             if r0.ok and r0.json():
                 pid = r0.json()[0]["id"]
-        datos = {"content": p["html"], "excerpt": p["extracto"],
+        datos = {"title": p["titulo"], "content": p["html"], "excerpt": p["extracto"],
                  "meta": {"_yoast_wpseo_metadesc": p["metadesc"]}}
         if pid:
             r = wp._web.post(f"{wp.SITIO}/wp-json/wp/v2/posts/{pid}", json=datos, headers=wp._auth(), timeout=60)

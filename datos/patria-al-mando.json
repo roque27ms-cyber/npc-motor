@@ -3,7 +3,7 @@
  "subtitulo": "Liga Dominicana de Street Fighter 6",
  "organizan": "eFight Club RD, de la mano de Michael Hamilton, y TeleRadioAmérica",
  "patrocinan": "Primus Gaming, Blink y NPC Latino",
- "formato": "Cada serie tiene hasta cuatro encuentros. Los dos primeros son al mejor de tres y valen 15 puntos cada uno. El tercero, al mejor de cinco, vale 30. Si hace falta, se juega un desempate al mejor de tres por 15 puntos, a cargo del jugador que no haya jugado en la serie.",
+ "formato": "Cuatro equipos de cuatro jugadores se enfrentan a doble vuelta, con el formato de Street Fighter League, y los mejores de la tabla pasan a los playoffs. Cada serie tiene hasta cuatro encuentros. Los dos primeros son al mejor de tres y valen 15 puntos cada uno. El tercero, al mejor de cinco, vale 30. Si hace falta, se juega un desempate al mejor de tres por 15 puntos, a cargo del jugador que no haya jugado en la serie.",
  "articulo_jornada": {
   "1": "https://npclatino.com/patria-al-mando-jornada-1-resultados/"
  },
@@ -84,7 +84,7 @@
    "perfil": "https://npclatino.com/noticias/esports/2026/patria-al-mando-perfect-dark/"
   },
   "salary-man": {
-   "nombre": "Salary Man",
+   "nombre": "Salary Men",
    "capitan": "Klauis2915",
    "origen": null,
    "jugadores": [
@@ -233,7 +233,7 @@
  ],
  "proxima": {
   "n": 2,
-  "fecha": null,
+  "fecha": "2026-12-19",
   "series": [
    [
     "mentality-og",
@@ -244,8 +244,8 @@
     "perfect-dark"
    ],
    [
-    "salary-man",
-    "mentality-og"
+    "mentality-og",
+    "salary-man"
    ]
   ]
  },
@@ -257,5 +257,67 @@
   "youtube_url": "https://www.youtube.com/@trapodcastrd",
   "horario": "Sábados, 2:00 p. m."
  },
- "hub_url": "https://npclatino.com/patria-al-mando/"
+ "hub_url": "https://npclatino.com/patria-al-mando/",
+ "sitio_oficial": "https://www.efightclubrd.com",
+ "calendario": [
+  {
+   "n": 2,
+   "fecha": "2026-12-19",
+   "series": [
+    [
+     "mentality-og",
+     "perfect-dark"
+    ],
+    [
+     "cross-academy",
+     "perfect-dark"
+    ],
+    [
+     "mentality-og",
+     "salary-man"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "fecha": "2026-12-26",
+   "series": [
+    [
+     "mentality-og",
+     "cross-academy"
+    ],
+    [
+     "perfect-dark",
+     "salary-man"
+    ],
+    [
+     "salary-man",
+     "cross-academy"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "fecha": "2027-01-23",
+   "series": [
+    [
+     "perfect-dark",
+     "mentality-og"
+    ],
+    [
+     "perfect-dark",
+     "cross-academy"
+    ],
+    [
+     "salary-man",
+     "mentality-og"
+    ]
+   ]
+  },
+  {
+   "n": "playoffs",
+   "fecha": "2027-01-23",
+   "nota": "Clasificados según la tabla final"
+  }
+ ]
 }
