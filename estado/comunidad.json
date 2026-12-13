@@ -1221,12 +1221,34 @@
    "fecha": "2026-12-12T23:27:45+0000",
    "padre": "",
    "estado": "nuevo"
+  },
+  "18123969934971571": {
+   "post": "18100464215146498",
+   "post_link": "https://www.instagram.com/reel/Dg3kJRiu-5A/",
+   "post_texto": "Así arrancó Patria al Mando, la Liga Dominicana de Street Fighter 6 🇩🇴🥊",
+   "usuario": "",
+   "texto": "En que canal de YouTube esta ?",
+   "fecha": "2026-12-13T00:25:11+0000",
+   "padre": "",
+   "estado": "nuevo"
+  },
+  "17916002880579799": {
+   "post": "17932907586184349",
+   "post_link": "https://www.instagram.com/reel/Dg3g_duMIxX/",
+   "post_texto": "Droker le dio vuelta en los últimos segundos ⏱️",
+   "usuario": "",
+   "texto": "Aprendí mucho de sovy lo pondré en práctica con mi lily",
+   "fecha": "2026-12-12T23:57:58+0000",
+   "padre": "",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 35,
-  "t": "2026-12-13T00:31:00.263201+00:00"
+  "nuevos": 2,
+  "spam_oculto": 0,
+  "pendientes": 37,
+  "t": "2026-12-13T00:45:48.551215+00:00"
  },
- "ultima_captura": "2026-12-12T23:45:35.635402+00:00"
+ "ultima_captura": "2026-12-13T00:45:48.551215+00:00"
 }
