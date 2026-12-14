@@ -23296,5 +23296,75 @@
    "https://vandal.elespanol.com/noticia/2026348006/confirmado-por-activision-spyro-a-realm-beyond-sera-una-tarjeta-llave-en-nintendo-switch-2/",
    "https://www.hobbyconsolas.com/videojuegos/activision-confirma-que-spyro-realm-beyond-para-nintendo-switch-2-llega-formato-tarjeta-llave_7072767_0.html"
   ]
+ },
+ "2bac322345": {
+  "puntaje": 14.0,
+  "titular": "Xbox Confirms Users Were “Incorrectly Suspended” For Unlocking GTA VI Achievement",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "This Week in Videogames",
+    "titulo": "Xbox Confirms Users Were “Incorrectly Suspended” For Unlocking GTA VI Achievement",
+    "link": "https://thisweekinvideogames.com/news/xbox-confirms-users-were-incorrectly-suspended-for-unlocking-gta-vi-achievement/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-14T10:37+00:00",
+    "resumen": "Two-day bans were being issued for users automatically sharing the 'T**s Ass Drug Money' achievement, which unlocks after completing Chapter 2. The post Xbox Confirms Users Were “Incorrectly Suspended” For Unlocking GTA VI Achievement appeared first on This Week in Videogames - TWIV .",
+    "imagen": null
+   },
+   {
+    "fuente": "Kotaku",
+    "titulo": "How GTA 6′s ‘Tits Ass Drug Money’ Achievement Led AI To Issue Multiple Xbox Account Suspensions",
+    "link": "https://kotaku.com/grand-theft-auto-vi-gta6-rockstar-achievement-ai-xbox-profile-ban-2001008472",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-14T10:00+00:00",
+    "resumen": "Trolls reporting player profiles took advantage of Microsoft's god-awful AI moderation tools",
+    "imagen": "https://kotaku.com/app/uploads/2026/12/titsass-1280x720.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.1,
+  "id": "2bac322345",
+  "creada": "2026-12-14T10:45+00:00",
+  "links": [
+   "https://thisweekinvideogames.com/news/xbox-confirms-users-were-incorrectly-suspended-for-unlocking-gta-vi-achievement/",
+   "https://kotaku.com/grand-theft-auto-vi-gta6-rockstar-achievement-ai-xbox-profile-ban-2001008472"
+  ]
+ },
+ "6e49a3530c": {
+  "puntaje": 9.9,
+  "titular": "El día sin IVA de MediaMarkt te facilita los regalos de Navidad: Zelda, GTA 6, un ganador de GOTY y más a mínimo histórico",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vida Extra",
+    "titulo": "El día sin IVA de MediaMarkt te facilita los regalos de Navidad: Zelda, GTA 6, un ganador de GOTY y más a mínimo histórico",
+    "link": "https://www.vidaextra.com/seleccion/dia-iva-mediamarkt-te-facilita-regalos-navidad-zelda-gta-6-ganador-goty-a-minimo-historico",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-14T08:01+00:00",
+    "resumen": "Regalar videojuegos durante la Navidad es algo bastante habitual, y una opción que nos puede solucionar muchos quebraderos de cabeza. Aunque muchas de estas compras se suelen realizar con anticipación durante el Black Friday, en MediaMarkt acaban de empezar un día sin IVA con el que han mejorado incluso los precios vistos en la anterior campaña. Por tanto, es una oportunidad fantástica para comprar cualquier regalo (o autorregalo) de cara a las fechas que se acercan. Grand Theft Auto VI PVP en MediaMarkt — 66,03 € Amazon — 79,95 € El precio podría variar. Obtenemos comisión por estos enlaces E",
+    "imagen": "https://i.blogs.es/fe78b2/zelda-y-gta-6/1024_2000.jpeg"
+   },
+   {
+    "fuente": "3DJuegos",
+    "titulo": "Algunos de los mejores juegos del año están a mínimo histórico en el Día sin IVA de MediaMarkt: GTA VI, Ocarina of Time y más",
+    "link": "https://www.3djuegos.com/seleccion/noticias/algunos-mejores-juegos-ano-estan-a-minimo-historico-dia-iva-mediamarkt-gta-vi-ocarina-of-time",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-14T10:31+00:00",
+    "resumen": "Casi en el ecuador del mes de diciembre, MediaMarkt está celebrando su último Día sin IVA del año . Como de costumbre, las consolas no están incluidas en este, pero sí los videojuegos . De hecho, hay una enorme cantidad de ellos a precios mínimos (o casi), dejándonos una gran oportunidad para ampliar nuestra colección o para hacernos con un regalo de Navidad. A continuación, algunos de los más destacados que hemos encontrado. The Legend of Zelda: Ocarina of Time PVP en MediaMarkt — 49,50 € PcComponentes — 62,99 € Carrefour — 64,90 € xtralife — 64,95 € Fnac — 67,90 € El Corte Inglés — 69,90 € N",
+    "imagen": "https://i.blogs.es/10f38c/dia-sin-iva-mediamarkt-portada/1024_2000.jpeg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.2,
+  "id": "6e49a3530c",
+  "creada": "2026-12-14T10:45+00:00",
+  "links": [
+   "https://www.vidaextra.com/seleccion/dia-iva-mediamarkt-te-facilita-regalos-navidad-zelda-gta-6-ganador-goty-a-minimo-historico",
+   "https://www.3djuegos.com/seleccion/noticias/algunos-mejores-juegos-ano-estan-a-minimo-historico-dia-iva-mediamarkt-gta-vi-ocarina-of-time"
+  ]
  }
 }
