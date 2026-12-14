@@ -1,0 +1,91 @@
+{
+ "titulo": "Brecha de datos de EVE Online expone información de jugadores",
+ "slug": "eve-online",
+ "extracto": "Una brecha de datos en EVE Online expone información de cuentas de jugadores tras el robo de una credencial interna de inicio de sesión.",
+ "cuerpo_html": "<ul class=\"npc-ficha-rapida\"><li><strong>Juego:</strong> EVE Online / EVE Vanguard</li><li><strong>Desarrolladora:</strong> Fenris Creations</li><li><strong>Fecha:</strong> 14 de diciembre de 2026</li></ul><p>La seguridad de <strong>EVE Online</strong> y EVE Vanguard encendió las alarmas en la comunidad de este popular universo espacial tras confirmarse un acceso no autorizado a sus sistemas. Según anunció Fenris Creations, un tercero logró obtener una credencial interna del servicio de inicio de sesión de la compañía, lo que permitió recopilar información de cuentas a gran escala.</p>\n\n<h2>¿Qué datos de EVE Online fueron filtrados?</h2>\n\n<p>El incidente ocurrió el 5 de diciembre de 2026, pero la situación no fue identificada por los equipos internos hasta el pasado 9 de diciembre de 2026. Una vez detectada la vulnerabilidad, los responsables lograron cerrarla de inmediato y reemplazaron la credencial comprometida en todos sus sistemas.</p>\n\n<p>De acuerdo con la información oficial, la brecha involucró correos electrónicos, nombres de usuario y nombres de personajes de la mayoría de cuentas. Además, los atacantes tuvieron acceso a nombres reales y fechas de nacimiento en algunas cuentas específicas que fueron creadas antes de junio de 2019.</p>\n\n<h2>¿Están seguros los activos y contraseñas de EVE Online?</h2>\n\n<p>A pesar de la magnitud de la filtración, la empresa aclaró que las contraseñas y los datos de pago de los usuarios no se vieron involucrados en ningún momento. Asimismo, los personajes, los activos dentro del juego y los créditos ISK no resultaron afectados directamente por este acceso no autorizado.</p>\n\n<p>Por otro lado, la compañía indicó que no ha encontrado pruebas de que se hayan tomado el control de las cuentas afectadas. Sin embargo, advirtieron que existe un riesgo latente de que los personajes puedan ser vinculados de vuelta con las identidades reales de los jugadores, además de posibles intentos de acceso no autorizado en el futuro.</p>\n\n<p>Como medida de respuesta, la organización comenzó el proceso formal de notificación a la Autoridad de Protección de Datos de Islandia y recomendó de manera enfática a todos los usuarios que activen la autenticación en dos pasos para proteger sus perfiles.</p>\n\n<p><strong>Lectura de NPC:</strong> Aunque los activos virtuales y las contraseñas se salvaron, la filtración de datos personales como correos y fechas de nacimiento exige máxima precaución por parte de la comunidad. Activar la verificación en dos pasos ya no es opcional.</p>\n\n<p>¿Ya actualizaste la seguridad de tu cuenta tras este aviso?</p>",
+ "titular_naranja": "Brecha en EVE Online",
+ "titular_blanco": "filtra datos de jugadores",
+ "etiqueta": "NOTICIAS",
+ "caption": "Una brecha de seguridad en EVE Online expuso información de cuentas de jugadores tras un acceso no autorizado a los sistemas de la empresa.\n\nEl incidente ocurrió el 5 de diciembre de 2026, cuando un tercero obtuvo una credencial interna del servicio de inicio de sesión para recopilar datos a gran escala. La situación fue identificada el 9 de diciembre de 2026, permitiendo a los equipos cerrar la vulnerabilidad y cambiar la credencial afectada.\n\nLa filtración afectó correos, nombres de usuario y de personajes en la mayoría de cuentas, además de nombres reales y fechas de nacimiento en registros previos a junio de 2019. Las contraseñas, pagos, activos e ISK no sufrieron daños directos y no hay registros de cuentas robadas.\n\nComo parte de las acciones, Fenris notificó a la Autoridad de Protección de Datos de Islandia y recomendó activar la autenticación en dos pasos.\n\n¿Tienes activada la verificación en dos pasos en tus juegos?\n\nLee la nota completa en npclatino.com (link en la bio)",
+ "hashtags": [
+  "#NPCLatino",
+  "#SoloParaGamers",
+  "#EVEOnline",
+  "#NoticiasGamers",
+  "#PCGaming"
+ ],
+ "es_esports": false,
+ "fecha_evento": "",
+ "agenda": [],
+ "frase_clave": "EVE Online",
+ "titulo_seo": "EVE Online sufre brecha de datos de jugadores",
+ "meta_descripcion": "Una brecha de datos en EVE Online expone información de cuentas de jugadores tras el robo de una credencial interna de inicio de sesión.",
+ "dudas": [],
+ "alt_imagen": "EVE Online: Brecha de datos de EVE Online expone información de jugadores",
+ "copia_pct": 0.0,
+ "avisos_yoast": [
+  "11 de 16 frases pasan de 20 palabras (máx. 25 %)"
+ ],
+ "fuentes": [],
+ "fuentes_material": [
+  {
+   "fuente": "This Week in Videogames",
+   "link": "https://thisweekinvideogames.com/news/eve-online-player-identities-compromised-in-data-breach/"
+  }
+ ],
+ "videos": [],
+ "modo": "ficha",
+ "ficha": {
+  "tema": "Fenris Creations sufre una brecha de seguridad que compromete información de cuentas de EVE Online y EVE Vanguard",
+  "hechos": [
+   {
+    "dato": "Fenris Creations confirmó una brecha de datos que expuso información de cuentas de jugadores de EVE Online y EVE Vanguard.",
+    "cita": "Fenris Creations has suffered a data breach compromising some EVE Online and EVE Vanguard player account information"
+   },
+   {
+    "dato": "El 5 de diciembre de 2026, un tercero obtuvo una credencial interna del servicio de inicio de sesión y la usó para recopilar información de cuentas a gran escala.",
+    "cita": "an “internal credential for our login service” was obtained by a third-party and used “to collect account information at scale” on 5 December 2026."
+   },
+   {
+    "dato": "El incidente fue identificado el 9 de diciembre de 2026, lo que permitió a la empresa cerrar la brecha y reemplazar la credencial comprometida.",
+    "cita": "The incident was identified on 9 December 2026, after which Fenris teams were able to close the vulnerability and replace the obtained credential across its systems."
+   },
+   {
+    "dato": "Las contraseñas y los datos de pago no fueron vulnerados, y los personajes, activos y créditos ISK no resultaron afectados directamente.",
+    "cita": "Fenris asserted that players’ passwords and payment information were not involved in the breach, and that characters, assets, and InsterStellar Kredits (ISK) were not “directly affected.”"
+   },
+   {
+    "dato": "La brecha involucró correos, nombres de usuario y nombres de personajes de la mayoría de cuentas, además de nombres reales y fechas de nacimiento en algunas cuentas creadas antes de junio de 2019.",
+    "cita": "email addresses, account usernames, and character names for most accounts were involved in the breach. The full name and date of birth associated with “some accounts” were also involved"
+   },
+   {
+    "dato": "Fenris indicó que no halló pruebas de que se hayan tomado el control de cuentas, aunque advirtió sobre el riesgo de vincular personajes con jugadores reales e intentos de acceso no autorizado.",
+    "cita": "“We have found no evidence of any account being taken over.” It added, however, that there are risks of characters being connected back to players"
+   },
+   {
+    "dato": "La compañía comenzó a notificar a la Autoridad de Protección de Datos de Islandia y recomendó a los usuarios activar la autenticación en dos pasos.",
+    "cita": "began the “process of notifying the Icelandic Data Protection Authority,” and initiated a full review of its systems to fix any other vulnerabilities."
+   }
+  ],
+  "rapida": [
+   {
+    "etiqueta": "Juego",
+    "valor": "EVE Online / EVE Vanguard",
+    "cita": "compromising some EVE Online and EVE Vanguard player account information"
+   },
+   {
+    "etiqueta": "Desarrolladora",
+    "valor": "Fenris Creations",
+    "cita": "EVE Online developer Fenris Creations has reported that it suffered a data breach"
+   },
+   {
+    "etiqueta": "Fecha",
+    "valor": "14 de diciembre de 2026",
+    "cita": "14 December 2026 By Maddie Agne"
+   }
+  ]
+ },
+ "material_texto": "Home > news > EVE Online Player Identities Compromised in Data Breach 14 December 2026 By Maddie Agne EVE Online Player Identities Compromised in Data Breach In Brief: Fenris Creations has suffered a data breach compromising some EVE Online and EVE Vanguard player account information Fenris said that the email addresses, account usernames, and character names for most accounts and the full names and dates of birth associated with “some accounts” were involved in the breach The EVE breach comes after similar incidents at Jagex, Warhorse Studios, and Capcom EVE Online developer Fenris Creations has reported that it suffered a data breach exposing some EVE Online and EVE Vanguard player account information. Per an 11 December 2026 statement , an “internal credential for our login service” was obtained by a third-party and used “to collect account information at scale” on 5 December 2026. The incident was identified on 9 December 2026, after which Fenris teams were able to close the vulnerability and replace the obtained credential across its systems. Fenris asserted that players’ passwords and payment information were not involved in the breach, and that characters, assets, and InsterStellar Kredits (ISK) were not “directly affected.” Instead, email addresses, account usernames, and character names for most accounts were involved in the breach. The full name and date of birth associated with “some accounts” were also involved, with Fenris noting that this “mostly affected accounts created before June 2019.” Fenris said it will be contacting the holders of all affected accounts. “We don’t know how this information might be used, so we’d encourage you to be cautious and take the steps below to protect yourself,” Fenris continued. “We have found no evidence of any account being taken over.” It added, however, that there are risks of characters being connected back to players, and of attempts to access players’ accounts. Fenris advised account holders to activate two-factor authentication, change their EVE password if it had been used on other sites, and avoid login links in emails or messages, among other warnings. For its part, Fenris reasserted that it had closed the vulnerability, added “further protections to the affected services,” began the “process of notifying the Icelandic Data Protection Authority,” and initiated a full review of its systems to fix any other vulnerabilities. The EVE breach is the latest in a long line of security incidents at other games and tech companies. In November 2026 , RuneScape developer Jagex suffered a data breach that took its game services offline for roughly 14 hours, and may have exposed user email addresses, hashed passwords, and authenticator token information. Warhorse Studios was hit with a “serious” cybersecurity attack in October 2026 that “involved unauthorised access to company systems as well as access to company data.” Capcom suffered an incident in the same month that exposed “certain customer information” related to over 11 million Capcom ID accounts. Back in October 2025 , Discord reported that approximately 70,000 users “may have had government-ID photos exposed” in a breach in which an “unauthorised party compromised one of Discord’s third-party customer service providers.” This Week in Videogames is funded entirely by readers , which lets us resist advertising and commercial interests. Become a paid supporter today and get access to original feature articles, comments, a community Discord, newsletters, and more while backing truly independent games coverage. Xbox Staff Losing Confidence in Leadership, Says Internal Survey — Report PREV Per reporting from Vertical Slice, the 'Confidence in Xbox Leadership' score fell by two points since April 2026 to 53/100 Two-day bans were being issued for users automatically sharing the 'T**s Ass Drug Money' achievement, which unlocks after completing Chapter 2. Developers of Big Walk and Mina the Hollower both voiced their support for Palestine during their acceptance speeches. PlayStation Studios Chief Technology Officer Luis Villegas called oversized budgets \"dangerous for us as an industry\"",
+ "modelo": "gemini/gemini-3.5-flash-lite",
+ "foto": "https://d18eg7qiuvh9x6.cloudfront.net/wp-content/uploads/2026/05/06235239/Eve-Online-Screenshot.jpeg"
+}
