@@ -716,6 +716,12 @@
    "texto": "",
    "aprobada": true,
    "tipo": "Sin texto (GIF/sticker) — sin respuesta"
+  },
+  {
+   "id": "18119460908133708",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
   }
  ]
 }
