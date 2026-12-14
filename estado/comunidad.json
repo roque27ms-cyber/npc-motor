@@ -1653,7 +1653,10 @@
    "texto": "LordDimos ta roto",
    "fecha": "2026-12-14T21:38:36+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Su Ingrid tiene a más de uno sufriendo: en la primera jornada le sacó un 2-0 al capitán de Perfect Dark 😮",
+   "respuesta_id": "18040399562897498",
+   "hecho": "2026-12-14T23:50:33.670326+00:00"
   },
   "18145996180613010": {
    "post": "17901950451654982",
@@ -1673,13 +1676,16 @@
    "texto": "🔥",
    "fecha": "2026-12-14T22:58:46+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Gracias por el fuego. La revancha de Stark contra el Little Mac de MenaRD es de las mejores anécdotas del documental 🔥",
+   "respuesta_id": "18124078061000915",
+   "hecho": "2026-12-14T23:50:34.901457+00:00"
   }
  },
  "resumen": {
-  "respondidas": 0,
-  "pendientes": 6,
-  "t": "2026-12-14T23:45:49.231221+00:00"
+  "respondidas": 2,
+  "pendientes": 4,
+  "t": "2026-12-14T23:50:27.201685+00:00"
  },
  "ultima_captura": "2026-12-14T23:15:58.520176+00:00"
 }
