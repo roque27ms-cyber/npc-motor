@@ -1,39 +1,4 @@
 {
- "5a78dbc3ac": {
-  "puntaje": 9.9,
-  "titular": "GTA 6 soundtrack becomes first video game album to ever top Billboard 200",
-  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "GamesRadar+",
-    "titulo": "GTA 6 soundtrack becomes first video game album to ever top Billboard 200",
-    "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-soundtrack-becomes-first-video-game-album-to-ever-top-billboard-200-adding-to-rockstars-growing-record-collection/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-11-30T16:30+00:00",
-    "resumen": "It features Tame Impala, SZA, Lana Del Rey, and more",
-    "imagen": "https://cdn.mos.cms.futurecdn.net/XQnuvvuBRMrQAYbjKieGzm-1920-80.jpg"
-   },
-   {
-    "fuente": "Eurogamer",
-    "titulo": "Even GTA 6: The Album is breaking records after becoming the first video game soundtrack to ever top the Billboard charts",
-    "link": "https://www.eurogamer.net/gta6-album-breaking-records-billboard",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-11-30T21:02+00:00",
-    "resumen": "GTA 6 's record-breaking success has extended well beyond the game itself. GTA 6: The Album just became the first-ever video game project to hit number one on the Billboard 200 chart. Read more",
-    "imagen": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=690&quality=85&format=jpg&auto=webp"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.5,
-  "id": "5a78dbc3ac",
-  "creada": "2026-11-30T21:30+00:00",
-  "links": [
-   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-soundtrack-becomes-first-video-game-album-to-ever-top-billboard-200-adding-to-rockstars-growing-record-collection/",
-   "https://www.eurogamer.net/gta6-album-breaking-records-billboard"
-  ]
- },
  "3ad15da81a": {
   "puntaje": 10.4,
   "titular": "Nintendo President Shuntaro Furukawa reveals the two core principles that guides Nintendo's business activities",
@@ -24115,6 +24080,30 @@
   "links": [
    "https://www.polygon.com/nintendo-switch-eshop-content-guidelines-copycat-slop/",
    "https://kotaku.com/nintendo-makes-a-big-move-in-its-ongoing-war-with-eshop-slop-2001008525"
+  ]
+ },
+ "3d336ca2d4": {
+  "puntaje": 12.3,
+  "titular": "Halo: Campaign Evolved recibe gratis su actualización Firefight Winter Update este 15 de diciembre",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Latino · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "IGN Latinoamérica",
+    "titulo": "Halo: Campaign Evolved recibe gratis su actualización Firefight Winter Update este 15 de diciembre",
+    "link": "https://latam.ign.com/halo-campaign-evolved/115753/halo-campaign-evolved-firefight-fecha-estreno",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-14T21:39+00:00",
+    "resumen": "La actualización gratuita Firefight Winter Update llega este 15 de diciembre de 2026 a Halo: Campaign Evolved, incorporando el modo cooperativo PvE para cuatro jugadores en Xbox Series X|S, PC, Game Pass y PlayStation 5. Disponible a partir del 15 de diciembre a las 10:00 AM PT (12:00 PM hora del centro de México), esta expansión de contenido introduce el clásico modo de supervivencia por oleadas para hasta cuatro Spartan-IIs . La modalidad cuenta con juego cruzado y emparejamiento entre todas las plataformas participantes, además de …",
+    "imagen": "https://sm.ign.com/ign_latam/screenshot/default/halo-campaign-evolved-firefight-fecha-estreno_b2f6.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.6,
+  "id": "3d336ca2d4",
+  "creada": "2026-12-14T22:16+00:00",
+  "links": [
+   "https://latam.ign.com/halo-campaign-evolved/115753/halo-campaign-evolved-firefight-fecha-estreno"
   ]
  }
 }

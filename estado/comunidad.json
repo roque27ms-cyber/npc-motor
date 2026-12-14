@@ -1644,12 +1644,34 @@
    "fecha": "2026-12-14T14:35:27+0000",
    "padre": "",
    "estado": "nuevo"
+  },
+  "17903100462614593": {
+   "post": "17901950451654982",
+   "post_link": "https://www.instagram.com/reel/Dg3kDUzOH-z/",
+   "post_texto": "¿Lord Dimos ganó o no ganó? 😂",
+   "usuario": "jonathanespinal_",
+   "texto": "LordDimos ta roto",
+   "fecha": "2026-12-14T21:38:36+0000",
+   "padre": "",
+   "estado": "nuevo"
+  },
+  "18145996180613010": {
+   "post": "17901950451654982",
+   "post_link": "https://www.instagram.com/reel/Dg3kDUzOH-z/",
+   "post_texto": "¿Lord Dimos ganó o no ganó? 😂",
+   "usuario": "miguel_melenciano",
+   "texto": "El mejor del planeta representando los alcas😂😂😂",
+   "fecha": "2026-12-14T21:33:47+0000",
+   "padre": "",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 3,
-  "t": "2026-12-14T22:00:53.937529+00:00"
+  "nuevos": 2,
+  "spam_oculto": 0,
+  "pendientes": 5,
+  "t": "2026-12-14T22:16:00.170694+00:00"
  },
- "ultima_captura": "2026-12-14T21:15:55.637402+00:00"
+ "ultima_captura": "2026-12-14T22:16:00.170694+00:00"
 }
