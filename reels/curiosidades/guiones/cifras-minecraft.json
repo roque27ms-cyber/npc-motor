@@ -1,0 +1,21 @@
+{
+ "titulo": "Minecraft: 300 mil jugadores nuevos al día",
+ "voz": "es-MX-JorgeNeural",
+ "velocidad": "+12%",
+ "escena": "cifras.py",
+ "fuentes": ["Asha Sharma, CEO de Xbox, durante Minecraft Live (26 sep 2026): 425 millones de copias y más de 300.000 jugadores nuevos al día", "GTA V: casi 235 millones (sep 2026)"],
+ "lineas": [
+  {"texto": "Cada día, más de 300 mil personas juegan Minecraft por primera vez.", "pausa": 0.15,
+   "visual": {"tipo": "contador", "valor": 300000, "prefijo": "+", "etiqueta": "JUGADORES NUEVOS · CADA DÍA"}},
+  {"texto": "Es como si una ciudad entera entrara al juego cada 24 horas.", "pausa": 0.15,
+   "visual": {"tipo": "texto", "grande": "UNA CIUDAD ENTERA", "chico": "CADA 24 HORAS"}},
+  {"texto": "Ya vendió 425 millones de copias.", "pausa": 0.15,
+   "visual": {"tipo": "contador", "valor": 425, "sufijo": " M", "etiqueta": "COPIAS VENDIDAS"}},
+  {"texto": "Casi el doble que GTA 5.", "pausa": 0.2,
+   "visual": {"tipo": "barras", "items": [["MINECRAFT", 425], ["GTA V", 235]], "unidad": " M", "resalta": 0, "nota": "CASI EL DOBLE"}},
+  {"texto": "Y salió hace más de 17 años.", "pausa": 0.2,
+   "visual": {"tipo": "contador", "valor": 17, "prefijo": "+", "sufijo": " AÑOS", "etiqueta": "Y SIGUE CRECIENDO"}},
+  {"texto": "¿Tú todavía lo juegas?", "pausa": 1.2,
+   "visual": {"tipo": "cierre", "grande": "¿TODAVÍA LO JUEGAS?", "chico": "DÍMELO EN LOS COMENTARIOS ↓"}}
+ ]
+}
