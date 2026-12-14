@@ -85,12 +85,12 @@ def fmt(n):
     return f"{int(round(n)):,}".replace(",", ".")
 
 def v_contador(ctx, v, t, t0, d):
-    p = eio((t - t0 - 0.05) / max(0.6, d * 0.55))
+    p = eio((t - t0 - 0.05) / min(1.3, max(0.6, d * 0.4)))
     val = v["valor"] * (0.35 + 0.65 * p) if v["valor"] >= 1000 else v["valor"] * p
     s = v.get("prefijo", "") + fmt(val) + v.get("sufijo", "")
     final = v.get("prefijo", "") + fmt(v["valor"]) + v.get("sufijo", "")
     size = fit(ctx, final, 230, W - 120)
-    land = t - (t0 + 0.05 + max(0.6, d * 0.55))
+    land = t - (t0 + 0.05 + min(1.3, max(0.6, d * 0.4)))
     sc = 1 + (0.12 * math.exp(-land * 10) if land > 0 else 0)
     col = ORANGE if land > 0 else WHITE
     text(ctx, s, W / 2, 900, DISP, size, col, "c", clamp((t - t0) / 0.1), sc, stroke=18, slant=0.08)
@@ -181,7 +181,7 @@ def sfx_list():
         v = l.get("visual", {}); t0 = S[i]; d = dur(i)
         if i > 0: out.append((t0 - 0.25, "whoosh"))
         if v.get("tipo") == "contador":
-            T = max(0.6, d * 0.55)
+            T = min(1.3, max(0.6, d * 0.4))
             for k in range(int(T / 0.07)): out.append((t0 + 0.05 + k * 0.07, "tick"))
             out.append((t0 + 0.05 + T, "hit"))
         elif v.get("tipo") == "barras":
