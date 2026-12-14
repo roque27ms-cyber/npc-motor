@@ -1,0 +1,1 @@
+pacman-arcade <- grabación de pantalla de Roque de la partida oficial del canal PAC-MAN Official (youtube.com/watch?v=01qo6LRxBNM), 14 dic 2026. Sprites de clips/sprites recortados de ese video.

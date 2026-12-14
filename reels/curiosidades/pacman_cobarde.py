@@ -44,6 +44,51 @@ def ease(x): x = clamp(x); return 1 - (1 - x) ** 3
 def eio(x): x = clamp(x); return x * x * (3 - 2 * x)
 def lerp(a, b, u): return a + (b - a) * u
 
+# ---------- video real (grabación de la partida oficial) ----------
+REAL = os.path.join(AQUI, "clips", "pacman-arcade.mp4")
+RW, RH = 470, 564
+GANCHO_T0, READY_T0 = 46.6, 38.4
+class Real:
+    def __init__(s): s.p = None; s.key = None
+    def get(s, t0, k):
+        if s.p is None or s.key != (t0, k - 1):
+            if s.p: s.p.kill()
+            s.p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-ss", f"{t0 + k / FPS:.3f}", "-i", REAL, "-vf", f"fps={FPS}",
+                                    "-f", "rawvideo", "-pix_fmt", "bgra", "-"], stdout=subprocess.PIPE)
+        s.key = (t0, k)
+        b = s.p.stdout.read(RW * RH * 4)
+        if len(b) != RW * RH * 4: return None
+        return cairo.ImageSurface.create_for_data(bytearray(b), cairo.FORMAT_ARGB32, RW, RH)
+REALR = Real()
+def track_clyde():
+    import numpy as _np
+    p = subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", f"{GANCHO_T0}", "-t", "4", "-i", REAL, "-vf", f"fps={FPS}",
+                        "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
+    fr = _np.frombuffer(p, _np.uint8).reshape(-1, RH, RW, 3).astype(int)
+    pts, last = [], (271, 315)
+    for a in fr:
+        m = _np.abs(a - (255, 184, 82)).sum(2) < 70
+        ys, xs = _np.nonzero(m)
+        if len(xs) > 60:
+            cx, cy = _np.median(xs), _np.median(ys)
+            if abs(cx - last[0]) + abs(cy - last[1]) < 60: last = (cx, cy)
+        pts.append(last)
+    # suavizado
+    out = []
+    for i in range(len(pts)):
+        w = pts[max(0, i - 4): i + 5]
+        out.append((sum(p[0] for p in w) / len(w), sum(p[1] for p in w) / len(w)))
+    return out
+TRACK = None
+def real_view(ctx, t0, k, cx, cy, zoom, dim=0.0):
+    sf = REALR.get(t0, k)
+    ctx.set_source_rgb(0, 0, 0); ctx.paint()
+    if sf is None: return None
+    ctx.save(); ctx.translate(W / 2, H * 0.5); ctx.scale(zoom, zoom); ctx.translate(-cx, -cy)
+    ctx.set_source_surface(sf, 0, 0); ctx.get_source().set_filter(cairo.FILTER_GOOD); ctx.paint(); ctx.restore()
+    if dim: ctx.set_source_rgba(0, 0, 0, dim); ctx.paint()
+    return lambda x, y: (W / 2 + (x - cx) * zoom, H * 0.5 + (y - cy) * zoom)
+
 # ---------- clip real (opcional) ----------
 CLIP = G.get("clip")
 if CLIP and not os.path.exists(os.path.join(AQUI, CLIP["archivo"])): CLIP = None
@@ -105,7 +150,33 @@ def world(ctx, cam, t, dim=1.0):
             px, py = cam.p(4 * c, k); ctx.new_sub_path(); ctx.arc(px, py, max(1.5, cam.z * 0.06), 0, 6.2832)
     ctx.set_source_rgba(1, 0.85, 0.65, 0.18 * dim); ctx.fill()
 
-def orb(ctx, cam, x, y, col, a=1.0, size=1.0, trail=None, squash=0.0):
+SPR = {}
+def sprite(name):
+    if name not in SPR:
+        SPR[name] = cairo.ImageSurface.create_from_png(os.path.join(AQUI, "clips", "sprites", name + ".png"))
+    return SPR[name]
+NAME = {RED: "rojo", PINK: "rosado", CYAN: "azul", ORNG: "naranja", YEL: "pacman"}
+
+def draw_sprite(ctx, name, px, py, w, a=1.0, sx=1.0, sy=1.0, flip=False):
+    sp = sprite(name); k = w / sp.get_width()
+    ctx.save(); ctx.translate(px, py); ctx.scale(k * sx * (-1 if flip else 1), k * sy)
+    ctx.set_source_surface(sp, -sp.get_width() / 2, -sp.get_height() / 2)
+    ctx.get_source().set_filter(cairo.FILTER_NEAREST)
+    ctx.paint_with_alpha(a); ctx.restore()
+
+def orb(ctx, cam, x, y, col, a=1.0, size=1.0, trail=None, squash=0.0, flip=False):
+    if a <= 0: return
+    name = NAME.get(col)
+    px, py = cam.p(x, y); w = 1.25 * cam.z * size
+    if trail:
+        for k, (tx, ty) in enumerate(trail[::2]):
+            qx, qy = cam.p(tx, ty); draw_sprite(ctx, name, qx, qy, w, 0.16 * (1 - k / len(trail[::2])) * a)
+    g = cairo.RadialGradient(px, py, 0, px, py, w * 1.3)
+    g.add_color_stop_rgba(0, *col, 0.30 * a); g.add_color_stop_rgba(1, *col, 0)
+    ctx.set_source(g); ctx.new_path(); ctx.arc(px, py, w * 1.3, 0, 6.2832); ctx.fill()
+    draw_sprite(ctx, name, px, py, w, a, 1 + squash, 1 - squash, flip)
+
+def _orb_old(ctx, cam, x, y, col, a=1.0, size=1.0, trail=None, squash=0.0):
     if a <= 0: return
     px, py = cam.p(x, y); r = 0.42 * cam.z * size
     if trail:
@@ -121,8 +192,8 @@ def orb(ctx, cam, x, y, col, a=1.0, size=1.0, trail=None, squash=0.0):
     ctx.restore()
 
 def you(ctx, cam, x, y, a=1.0):
-    orb(ctx, cam, x, y, YEL, a, 0.9)
-    px, py = cam.p(x, y); text(ctx, "TÚ", px, py - 0.42 * cam.z * 2.3, MONO, 30, YEL, "c", a, stroke=7)
+    orb(ctx, cam, x, y, YEL, a, 0.95)
+    px, py = cam.p(x, y); text(ctx, "TÚ", px, py - 0.95 * cam.z, MONO, 30, YEL, "c", a, stroke=7)
 
 def beam(ctx, cam, A, B, col, a, t, w=6):
     if a <= 0: return
@@ -210,7 +281,7 @@ def cam_for(i, t):
     if i == 1: return Cam(16, 18.8, lerp(108, 100, eio(u)))
     if i == 2: return Cam(16, 16, lerp(80, 64, eio(u)))
     if i == 3: return Cam(16, lerp(16.8, 15.5, eio(u)), lerp(125, 135, eio(u)))
-    if i == 4: return Cam(lerp(14, 15.5, eio(u)), 15, 118)
+    if i == 4: return Cam(lerp(14, 15.5, eio(u)), 16.6, 118)
     if i == 5: return Cam(16, 17, lerp(98, 106, eio(u)))
     return Cam(16, 16, 60)
 
@@ -218,13 +289,19 @@ def frame(ctx, t):
     i = max(k for k in range(NL) if t >= S[k]); pi_ = t - S[i]
     cam = cam_for(i, t)
     if i > 0 and pi_ < 0.12: cam.z *= 1.06 - 0.5 * pi_
-    clip_on = i == 2 and CLIP is not None
-    if not clip_on: world(ctx, cam, t, dim=0.55 if i in (0, 6) else 1.0)
+    global TRACK
+    if i not in (0, 2): world(ctx, cam, t, dim=0.55 if i == 6 else 1.0)
     if i == 0:
-        # el naranja se acerca... y se espanta
-        u = pi_ / dur(0)
-        y = lerp(21.5, 19.3, ease(u / 0.7))
-        orb(ctx, cam, 16, y, ORNG, 1, 1.15, squash=0.08 * math.sin(t * 14))
+        if TRACK is None: TRACK = track_clyde()
+        k = int(pi_ * FPS); cx, cy = TRACK[min(k, len(TRACK) - 1)]
+        zoom = lerp(4.2, 5.2, eio(pi_ / dur(0)))
+        P = real_view(ctx, GANCHO_T0, k, cx, cy + 22, zoom)
+        if P:
+            px, py = P(cx, cy); r = 34 * zoom * (1 + 0.05 * math.sin(t * 10))
+            ctx.new_path(); ctx.arc(px, py, r, 0, 6.2832); ctx.set_source_rgba(*ORNG, 0.95); ctx.set_line_width(8); ctx.stroke()
+        g = cairo.LinearGradient(0, 200, 0, 900); g.add_color_stop_rgba(0, 0, 0, 0, 0.75); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+        ctx.set_source(g); ctx.rectangle(0, 0, W, 900); ctx.fill()
+        tag(ctx, "CLIP REAL · PAC-MAN (1980)", 70, 1120)
         big_words(ctx, t, 0, ["cobarde"], y0=400, size=118)
     elif i == 1:
         d1 = dur(1); u = pi_ / d1; tv = (wt("vuelta", 1) - S[1]) / d1
@@ -239,8 +316,20 @@ def frame(ctx, t):
         if u >= tv:
             px, py = cam.p(16, oy); a = clamp((u - tv) * 8)
             text(ctx, "¡NOPE!", px + 150, py - 90, DISP, 70, ORNG, "c", a, 1 + 0.4 * (1 - a), stroke=12, slant=0.12)
+    elif i == 2 and os.path.exists(REAL):
+        k = int(pi_ * FPS)
+        zoom = lerp(4.6, 5.0, eio(pi_ / dur(2)))
+        P = real_view(ctx, READY_T0, k, 238, 318, zoom)
+        if P:
+            for j, (x, y, col, nm) in enumerate(((238, 258, RED, "ROJO"), (204, 311, CYAN, "AZUL"), (238, 311, PINK, "ROSADO"), (272, 311, ORNG, "NARANJA"))):
+                a = clamp((pi_ - 0.1 - 0.2 * j) / 0.12)
+                if a <= 0: continue
+                px, py = P(x, y)
+                dy = -95 if nm == "ROJO" else 115
+                text(ctx, nm, px, py + dy, MONO, 34, col, "c", a, 1 + 0.4 * (1 - a), stroke=9)
+        tag(ctx, "CLIP REAL · PAC-MAN (1980)", 70, 1120)
     elif i == 2:
-        if clip_on:
+        if CLIP is not None:
             ctx.set_source_rgb(0.01, 0.02, 0.06); ctx.paint()
             k = int(pi_ * FPS); b = CR.get(k)
             x0, y0 = (W - CW) // 2, 262
@@ -299,11 +388,10 @@ def frame(ctx, t):
         for k, (col, nm) in enumerate(names):
             a = clamp((pi_ - 0.6 - 0.12 * k) / 0.12)
             x = 150 + k * 260; y = 900
-            c2 = Cam(0, 0, 1)
-            g = cairo.RadialGradient(x, y, 0, x, y, 120); g.add_color_stop_rgba(0, *col, 0.45 * a); g.add_color_stop_rgba(1, *col, 0)
+            g = cairo.RadialGradient(x, y, 0, x, y, 120); g.add_color_stop_rgba(0, *col, 0.35 * a); g.add_color_stop_rgba(1, *col, 0)
             ctx.set_source(g); ctx.new_path(); ctx.arc(x, y, 120, 0, 6.2832); ctx.fill()
-            ctx.new_path(); ctx.arc(x, y, 44 * (1 + 0.3 * (1 - a)), 0, 6.2832); ctx.set_source_rgba(*col, a); ctx.fill()
-            text(ctx, nm, x, y + 100, MONO, 26, col, "c", a, stroke=6)
+            if a > 0: draw_sprite(ctx, NAME[col], x, y, 120 * (1 + 0.3 * (1 - a)), a)
+            text(ctx, nm, x, y + 105, MONO, 26, col, "c", a, stroke=6)
         a = clamp((pi_ - 1.3) / 0.2)
         text(ctx, "DÍMELO EN LOS COMENTARIOS ↓", W / 2, 1080, MONO, 30, YEL, "c", a, stroke=6)
         # loop: al final vuelve el naranja como al inicio
@@ -314,15 +402,20 @@ def frame(ctx, t):
         a = clamp((pi_ - 1.0) / 0.2)
         ctx.new_path(); ctx.arc(W - 110, 1110, 44, 0, 6.2832); ctx.set_source_rgba(*ORANGE, a); ctx.fill()
         text(ctx, "NPC", W - 110, 1122, DISP, 30, NAVY, "c", a)
-    captions(ctx, t, skip={0, 6})
+    captions(ctx, t, skip={0, 2, 6})
     if i > 0 and pi_ < 0.12:
         ctx.set_source_rgba(1, 1, 1, 0.35 * (1 - pi_ / 0.12)); ctx.paint()
+
+def tag(ctx, s, x, y):
+    font(ctx, MONO, 22); w = tw(ctx, s) + 30
+    rrect(ctx, x, y - 30, w, 42, 8); ctx.set_source_rgba(0, 0, 0, 0.7); ctx.fill()
+    text(ctx, s, x + 15, y, MONO, 22, WHITE)
 
 def sfx_list():
     out = [(0.05, "boom")]
     out.append((wt("cobarde", 0), "hit"))
     out.append((wt("vuelta", 1), "boing"))
-    for k in range(4): out.append((S[2] + 0.15 + k * 0.22, "blip"))
+    for k in range(4): out.append((S[2] + 0.1 + k * 0.2, "blip"))
     out.append((S[3] + 0.1, "blip"))
     tc = wt("cuatro", 4)
     for k in range(1, 5): out.append((tc - 0.1 + 0.16 * k, "tick"))
