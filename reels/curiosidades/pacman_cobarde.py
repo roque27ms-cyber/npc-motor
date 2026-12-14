@@ -295,7 +295,7 @@ def frame(ctx, t):
         if TRACK is None: TRACK = track_clyde()
         k = int(pi_ * FPS); cx, cy = TRACK[min(k, len(TRACK) - 1)]
         zoom = lerp(4.2, 5.2, eio(pi_ / dur(0)))
-        P = real_view(ctx, GANCHO_T0, k, cx, cy + 22, zoom)
+        P = real_view(ctx, GANCHO_T0, k, cx, cy - 12, zoom)
         if P:
             px, py = P(cx, cy); r = 34 * zoom * (1 + 0.05 * math.sin(t * 10))
             ctx.new_path(); ctx.arc(px, py, r, 0, 6.2832); ctx.set_source_rgba(*ORNG, 0.95); ctx.set_line_width(8); ctx.stroke()
