@@ -92,7 +92,7 @@ class Fondo:
             if isinstance(tr, (int, float)): tr = {"t": tr, "lado": FONDO.get("lado", "der")}
             x = {"izq": "0", "der": "iw/2", "todo": "0"}[tr.get("lado", "der")]
             cw = "iw/2" if tr.get("lado", "der") != "todo" else "iw"
-            vf = f"crop={cw}:ih:{x}:0,crop='min(iw,ih*9/16)':ih,scale={W}:{H},fps={FPS}"
+            vf = f"crop={cw}:ih:{x}:0,crop='min(iw,ih*9/16)':ih,scale={W}:{H},eq=brightness=0.04:contrast=1.08:saturation=1.25,fps={FPS}"
             s.p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-ss", f"{tr['t'] + k / FPS:.3f}", "-i", os.path.join(AQUI, FONDO["archivo"]),
                                     "-vf", vf, "-f", "rawvideo", "-pix_fmt", "bgra", "-"], stdout=subprocess.PIPE)
         s.key = (beat, k)
@@ -105,9 +105,13 @@ def video_bg(ctx, t, i, pi_):
     if sf:
         ctx.save(); z = 1.04 + 0.04 * pi_ / max(0.5, dur(i)); ctx.translate(W / 2, H / 2); ctx.scale(z, z); ctx.translate(-W / 2, -H / 2)
         ctx.set_source_surface(sf, 0, 0); ctx.paint(); ctx.restore()
-    ctx.set_source_rgba(0.02, 0.05, 0.14, FONDO.get("oscurecer", 0.55)); ctx.paint()
-    g = cairo.RadialGradient(W / 2, 880, 100, W / 2, 880, 900)
-    g.add_color_stop_rgba(0, 0.02, 0.05, 0.14, 0.35); g.add_color_stop_rgba(1, 0, 0, 0, 0.5); ctx.set_source(g); ctx.paint()
+    a = FONDO.get("oscurecer", 0.12)
+    if a: ctx.set_source_rgba(0.02, 0.05, 0.14, a); ctx.paint()
+    # sombra solo donde va el texto (franja central), el resto del video se ve limpio
+    g = cairo.LinearGradient(0, 560, 0, 1300)
+    g.add_color_stop_rgba(0, 0, 0, 0, 0); g.add_color_stop_rgba(0.25, 0.01, 0.03, 0.09, 0.55)
+    g.add_color_stop_rgba(0.75, 0.01, 0.03, 0.09, 0.55); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+    ctx.set_source(g); ctx.rectangle(0, 560, W, 740); ctx.fill()
 
 # ---------- visuales por tipo ----------
 def fmt(n):

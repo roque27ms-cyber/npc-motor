@@ -79,33 +79,33 @@
   }
  ],
  "fondo": {
-  "archivo": "clips/minecraft-npc.mp4",
+  "archivo": "clips/minecraft-npc-dia.mp4",
   "tramos": [
    {
-    "t": 30.5,
-    "lado": "der"
-   },
-   {
-    "t": 0,
+    "t": 16,
     "lado": "izq"
    },
    {
-    "t": 35.5,
+    "t": 17.5,
     "lado": "der"
    },
    {
-    "t": 29,
+    "t": 21.5,
     "lado": "izq"
    },
    {
-    "t": 39.5,
+    "t": 46,
     "lado": "der"
    },
    {
-    "t": 26,
+    "t": 50,
+    "lado": "izq"
+   },
+   {
+    "t": 55.5,
     "lado": "der"
    }
   ],
-  "oscurecer": 0.5
+  "oscurecer": 0.05
  }
 }
