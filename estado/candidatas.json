@@ -1,98 +1,4 @@
 {
- "5e20b0d9a8": {
-  "puntaje": 9.4,
-  "titular": "El nuevo proyecto de MAPPA está más cerca de Las Guerreras K-pop que de Jujutsu Kaisen",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports",
-  "fuentes": [
-   {
-    "fuente": "3DJuegos",
-    "titulo": "El nuevo proyecto de MAPPA está más cerca de Las Guerreras K-pop que de Jujutsu Kaisen",
-    "link": "https://www.3djuegos.com/manga-anime/noticias/nuevo-proyecto-mappa-esta-cerca-guerreras-k-pop-que-jujutsu-kaisen",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-11-30T08:46+00:00",
-    "resumen": "Riot Game s ha unido fuerzas con, ni más ni menos, que MAPPA , el mítico estudio de animación japonés que se encarga de Chainsaw Man, Jujutsu Kaisen o Ataque a los Titanes. Esta colaboración es para dar vida al videoclip de \"SPARKLE\", el primer sencillo de Ionic Spark , un grupo de idols virtuales inspirado en el J-pop que debutará internacionalmente el próximo 1 de diciembre. La canción y su vídeo musical se estrenarán a la vez, con una propuesta que mezcla personajes de videojuegos, animación japonesa y cultura idol. Riot y MAPPA unen fuerzas La formación está compuesta por cuatro campeonas ",
-    "imagen": "https://i.blogs.es/8a4b7c/mappa15anuncios-1-/1024_2000.jpeg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.3,
-  "id": "5e20b0d9a8",
-  "creada": "2026-11-30T09:05+00:00",
-  "links": [
-   "https://www.3djuegos.com/manga-anime/noticias/nuevo-proyecto-mappa-esta-cerca-guerreras-k-pop-que-jujutsu-kaisen"
-  ]
- },
- "7b970ff0a1": {
-  "puntaje": 8.9,
-  "titular": "G2 and FUT reach PGL Major Singapore Stage 3 at 3-0 without dropping a map",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports",
-  "fuentes": [
-   {
-    "fuente": "Esports.net",
-    "titulo": "G2 and FUT reach PGL Major Singapore Stage 3 at 3-0 without dropping a map",
-    "link": "https://www.esports.net/news/gaming/g2-and-fut-reach-pgl-major-singapore-stage-3-at-3-0-without-dropping-a-map/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-11-30T06:13+00:00",
-    "resumen": "G2 and FUT Esports are the first teams through to Stage 3 of the PGL Major Singapore, each finishing Stage 2 at 3-0 without losing a map. FUT's comeback against Astralis adds a new chapter to the cmtry saga, while G2's sweep caps a sharp reversal of form.",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 2.9,
-  "id": "7b970ff0a1",
-  "creada": "2026-11-30T09:05+00:00",
-  "links": [
-   "https://www.esports.net/news/gaming/g2-and-fut-reach-pgl-major-singapore-stage-3-at-3-0-without-dropping-a-map/"
-  ]
- },
- "8ac647d7cb": {
-  "puntaje": 8.7,
-  "titular": "La creación de The Elder Scrolls 6 Sentinel avanza \"a buen ritmo\", según Todd Howard",
-  "motivo": "3 fuentes · 2 en las últimas 6 h",
-  "fuentes": [
-   {
-    "fuente": "Hobby Consolas",
-    "titulo": "La creación de The Elder Scrolls 6 Sentinel avanza \"a buen ritmo\", según Todd Howard",
-    "link": "https://www.hobbyconsolas.com/videojuegos/creacion-the-elder-scrolls-6-sentinel-avanza-buen-ritmo-segun-todd-howard_7067395_0.html",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-11-30T07:16+00:00",
-    "resumen": "Aunque sepamos poco sobre The Elder Scrolls 6, Todd Howard deja claro que su desarrollo avanza \"a buen ritmo\" y que saben desde hace un tiempo que \"se trata de Hammerfell\".",
-    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/11/03/6aea11a3823767-46823609.jpeg"
-   },
-   {
-    "fuente": "IGN España",
-    "titulo": "Todd Howard regresa con una actualización del progreso de The Elder Scrolls VI: Sentinel",
-    "link": "https://es.ign.com/the-elder-scrolls-vi-sentinel/236057/todd-howard-regresa-con-una-actualizacion-del-progreso-de-the-elder-scrolls-vi-sentinel",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-11-30T07:31+00:00",
-    "resumen": "A buen ritmo El director de Bethesda, Todd Howard , ha ofrecido información actualizada sobre el estado de desarrollo de The Elder Scrolls 6: Sentinel y ha asegurado que el equipo se encuentra \"donde teníamos previsto estar\" en esta fase del desarrollo. The Elder Scrolls 6 se anunció en 2018 y, tras todos estos …",
-    "imagen": "https://sm.ign.com/ign_es/news/t/todd-howar/todd-howard-promises-the-elder-scrolls-6-sentinel-progress-i_gt9g.jpg"
-   },
-   {
-    "fuente": "GamesRadar+",
-    "titulo": "The Elder Scrolls 6: Sentinel is progressing \"at a really good clip,\" Todd Howard says",
-    "link": "https://www.gamesradar.com/games/the-elder-scrolls/the-elder-scrolls-6-sentinel-is-progressing-at-a-really-good-clip-todd-howard-says-weve-known-for-a-very-very-very-long-time-that-its-hammerfell/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-11-29T12:09+00:00",
-    "resumen": "Slow and steady",
-    "imagen": "https://cdn.mos.cms.futurecdn.net/HnjzxkWV9n6AANqfi3PUn3-1920-80.jpg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 1.6,
-  "id": "8ac647d7cb",
-  "creada": "2026-11-30T09:05+00:00",
-  "links": [
-   "https://www.hobbyconsolas.com/videojuegos/creacion-the-elder-scrolls-6-sentinel-avanza-buen-ritmo-segun-todd-howard_7067395_0.html",
-   "https://es.ign.com/the-elder-scrolls-vi-sentinel/236057/todd-howard-regresa-con-una-actualizacion-del-progreso-de-the-elder-scrolls-vi-sentinel",
-   "https://www.gamesradar.com/games/the-elder-scrolls/the-elder-scrolls-6-sentinel-is-progressing-at-a-really-good-clip-todd-howard-says-weve-known-for-a-very-very-very-long-time-that-its-hammerfell/"
-  ]
- },
  "6919a94b22": {
   "puntaje": 12.6,
   "titular": "BoogardMG releases new Tekken 8 tier list that ranks each character based on how recommended they are for climbing ranks",
@@ -23273,6 +23179,122 @@
   "creada": "2026-12-14T08:45+00:00",
   "links": [
    "https://esportsinsider.com/2026/12/fnatic-face-bbl-esports-rematch-in-2027-vct-emea-kickoff-with-karmine-corp-next"
+  ]
+ },
+ "ebdcc5b739": {
+  "puntaje": 9.5,
+  "titular": "Halo: Campaign Evolved recibirá la actualización Firefight y tiene fecha",
+  "motivo": "3 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "TierraGamer",
+    "titulo": "Halo: Campaign Evolved recibirá la actualización Firefight y tiene fecha",
+    "link": "https://tierragamer.com/noticias/videojuegos/halo-campaign-evolved-recibira-la-actualizacion-firefight-y-tiene-fecha/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-13T22:00+00:00",
+    "resumen": "La próxima actualización de Halo: Campaign Evolved, Firefight, ya tiene fecha de lanzamiento y te compartimos detalles de lo que ofrece La entrada Halo: Campaign Evolved recibirá la actualización Firefight y tiene fecha la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
+    "imagen": null
+   },
+   {
+    "fuente": "doope!",
+    "titulo": "「Halo: Campaign Evolved」のPvEサバイバル“Firefight”アップデート配信が12月15日に決定",
+    "link": "https://doope.jp/2026/12173842.html",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-14T00:08+00:00",
+    "resumen": "初代“Halo”キャンペーンのUE5リメイクとして、今年7月にローンチを果たした「Halo: Campaign Evolved」ですが、新たに“Halo Studios”（旧：343 Industries）が公式サイトを […]",
+    "imagen": null
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "Halo: Campaign Evolved gets Firefight mode tomorrow, but it feels a bit overshadowed by Halo Studios' grim recent history",
+    "link": "https://www.eurogamer.net/halo-campaign-firefight-update-release-date",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-14T09:43+00:00",
+    "resumen": "Halo: Campaign Evolved is getting a massive update tomorrow, 15th December, on Xbox, PlayStation, and PC. The game - which will seemingly be the final Halo title developed by Halo Studios before Activision takes over stewardship of the franchise - failed to sell particularly well, and many have blamed the lack of multiplayer for its lukewarm reception. Here's hoping, then, that this big update can turn things around. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/Halo-Firefight-header.jpg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.0,
+  "id": "ebdcc5b739",
+  "creada": "2026-12-14T09:45+00:00",
+  "links": [
+   "https://tierragamer.com/noticias/videojuegos/halo-campaign-evolved-recibira-la-actualizacion-firefight-y-tiene-fecha/",
+   "https://doope.jp/2026/12173842.html",
+   "https://www.eurogamer.net/halo-campaign-firefight-update-release-date"
+  ]
+ },
+ "0511bebbdf": {
+  "puntaje": 8.9,
+  "titular": "Escape from Tarkov still unplayable as sudden maintenance \"extended indefinitely\"",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · Japón se adelantó",
+  "fuentes": [
+   {
+    "fuente": "4Gamer",
+    "titulo": "「Escape from Tarkov」，サーバーメンテナンスを無期限に延長。当初は約6時間の予定だったが，追加の対策が必要に",
+    "link": "https://www.4gamer.net/games/375/G037564/20261214020/",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-14T07:47+00:00",
+    "resumen": "BattlestateGamesは本日，「EscapefromTarkov」のサーバーメンテナンスを無期限に延長すると発表した。サービス再開後の安定した動作を確保するため，追加の対策が必要になったという。",
+    "imagen": null
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "Escape from Tarkov still unplayable as sudden maintenance \"extended indefinitely\"",
+    "link": "https://www.eurogamer.net/escape-from-tarkov-servers-down-indefinitely",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-14T09:15+00:00",
+    "resumen": "Escape from Tarkov, the punishing extraction shooter credited with kickstarting the entire extraction subgenre, is currently unplayable. Developer Battlestate Games announced a sudden server maintenance on Sunday , which was initially expected to last around six hours. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/escape-from-tarkov-stylised-screen-1.jpg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.5,
+  "id": "0511bebbdf",
+  "creada": "2026-12-14T09:45+00:00",
+  "links": [
+   "https://www.4gamer.net/games/375/G037564/20261214020/",
+   "https://www.eurogamer.net/escape-from-tarkov-servers-down-indefinitely"
+  ]
+ },
+ "9074062bcc": {
+  "puntaje": 8.5,
+  "titular": "Confirmado por Activision: Spyro A Realm Beyond será una tarjeta llave en Nintendo Switch 2",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "Confirmado por Activision: Spyro A Realm Beyond será una tarjeta llave en Nintendo Switch 2",
+    "link": "https://vandal.elespanol.com/noticia/2026348006/confirmado-por-activision-spyro-a-realm-beyond-sera-una-tarjeta-llave-en-nintendo-switch-2/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-14T09:40+00:00",
+    "resumen": "Spyro A Realm Beyond ha confirmado que utilizará en su versión física un cartucho de tarjeta llave, lo que requiere una descarga del juego completo. Spyro: A Realm Beyond ( 2 de abril ) es el último juego en anunciar que llegará a Nintendo Switch 2 en formato de Tarjeta llave con su edición física. En el caso de PlayStation 5 y Xbox Series sí incluirá el juego en disco -no será un código de descarga-. El uso de Tarjetas llave, los cartuchos que necesitan la descarga del juego de internet , son bastante habituales en los lanzamientos third party por cuestión de costes y en ocasiones por el tama",
+    "imagen": "https://media.vandal.net/m/12-2026/14/2026121410394264_1.jpg"
+   },
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Activision confirma que Spyro: A Realm Beyond para Nintendo Switch 2 llega en formato Tarjeta Llave",
+    "link": "https://www.hobbyconsolas.com/videojuegos/activision-confirma-que-spyro-realm-beyond-para-nintendo-switch-2-llega-formato-tarjeta-llave_7072767_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-13T14:00+00:00",
+    "resumen": "El estreno en formato físico de Spyro: A Realm Beyond se confirma en disco para PlayStation y Xbox, mientras que en Tarjeta Llave para Nintendo Switch 2.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/13/6b1e78ce0c3518-68644884.jpeg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.1,
+  "id": "9074062bcc",
+  "creada": "2026-12-14T09:45+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026348006/confirmado-por-activision-spyro-a-realm-beyond-sera-una-tarjeta-llave-en-nintendo-switch-2/",
+   "https://www.hobbyconsolas.com/videojuegos/activision-confirma-que-spyro-realm-beyond-para-nintendo-switch-2-llega-formato-tarjeta-llave_7072767_0.html"
   ]
  }
 }
