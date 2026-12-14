@@ -1,1 +1,2 @@
 pacman-arcade <- grabación de pantalla de Roque de la partida oficial del canal PAC-MAN Official (youtube.com/watch?v=01qo6LRxBNM), 14 dic 2026. Sprites de clips/sprites recortados de ese video.
+minecraft-npc <- grabación del directo «Aventuras N | Minecraft» del canal NPC LATINO (youtube.com/watch?v=BJpbteB9Pp0, desde 1:30:04, 50 s), 14 dic 2026. Pantalla dividida: mitad derecha más estable.

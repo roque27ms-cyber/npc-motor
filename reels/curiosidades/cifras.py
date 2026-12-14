@@ -80,6 +80,35 @@ def background(ctx, t, energy=1.0):
         yy = (y - t * sp) % (H + 200) - 100
         cube(ctx, x + 20 * math.sin(t * 0.6 + c * 6), yy, s, 0.10 + 0.10 * (s / 70), c)
 
+# ---------- video de fondo (opcional: guion["fondo"]) ----------
+FONDO = G.get("fondo")
+if FONDO and not os.path.exists(os.path.join(AQUI, FONDO["archivo"])): FONDO = None
+class Fondo:
+    def __init__(s): s.p = None; s.key = None
+    def get(s, beat, k):
+        if s.p is None or s.key != (beat, k - 1):
+            if s.p: s.p.kill()
+            tr = FONDO["tramos"][beat % len(FONDO["tramos"])]
+            if isinstance(tr, (int, float)): tr = {"t": tr, "lado": FONDO.get("lado", "der")}
+            x = {"izq": "0", "der": "iw/2", "todo": "0"}[tr.get("lado", "der")]
+            cw = "iw/2" if tr.get("lado", "der") != "todo" else "iw"
+            vf = f"crop={cw}:ih:{x}:0,crop='min(iw,ih*9/16)':ih,scale={W}:{H},fps={FPS}"
+            s.p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-ss", f"{tr['t'] + k / FPS:.3f}", "-i", os.path.join(AQUI, FONDO["archivo"]),
+                                    "-vf", vf, "-f", "rawvideo", "-pix_fmt", "bgra", "-"], stdout=subprocess.PIPE)
+        s.key = (beat, k)
+        b = s.p.stdout.read(W * H * 4)
+        return cairo.ImageSurface.create_for_data(bytearray(b), cairo.FORMAT_ARGB32, W, H) if len(b) == W * H * 4 else None
+FON = Fondo()
+def video_bg(ctx, t, i, pi_):
+    sf = FON.get(i, int(pi_ * FPS))
+    ctx.set_source_rgb(0, 0, 0); ctx.paint()
+    if sf:
+        ctx.save(); z = 1.04 + 0.04 * pi_ / max(0.5, dur(i)); ctx.translate(W / 2, H / 2); ctx.scale(z, z); ctx.translate(-W / 2, -H / 2)
+        ctx.set_source_surface(sf, 0, 0); ctx.paint(); ctx.restore()
+    ctx.set_source_rgba(0.02, 0.05, 0.14, FONDO.get("oscurecer", 0.55)); ctx.paint()
+    g = cairo.RadialGradient(W / 2, 880, 100, W / 2, 880, 900)
+    g.add_color_stop_rgba(0, 0.02, 0.05, 0.14, 0.35); g.add_color_stop_rgba(1, 0, 0, 0, 0.5); ctx.set_source(g); ctx.paint()
+
 # ---------- visuales por tipo ----------
 def fmt(n):
     return f"{int(round(n)):,}".replace(",", ".")
@@ -164,7 +193,8 @@ def caption_small(ctx, t, i):
 
 def frame(ctx, t):
     i = max(k for k in range(NL) if t >= S[k]); pi_ = t - S[i]
-    background(ctx, t)
+    if FONDO: video_bg(ctx, t, i, pi_)
+    else: background(ctx, t)
     ctx.save()
     if i > 0 and pi_ < 0.15:  # entrada con empuje
         k = 1 + 0.06 * (1 - pi_ / 0.15); ctx.translate(W / 2, H / 2); ctx.scale(k, k); ctx.translate(-W / 2, -H / 2)
