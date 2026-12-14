@@ -1664,12 +1664,24 @@
    "fecha": "2026-12-14T21:33:47+0000",
    "padre": "",
    "estado": "nuevo"
+  },
+  "18144317218712517": {
+   "post": "18655102114016858",
+   "post_link": "https://www.instagram.com/p/Dg5Xc3LoFS1/",
+   "post_texto": "Stark y su victoria de anime en Villa Mella 🎮",
+   "usuario": "arinel2",
+   "texto": "🔥",
+   "fecha": "2026-12-14T22:58:46+0000",
+   "padre": "",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 5,
-  "t": "2026-12-14T23:00:54.202910+00:00"
+  "nuevos": 1,
+  "spam_oculto": 0,
+  "pendientes": 6,
+  "t": "2026-12-14T23:15:58.520176+00:00"
  },
- "ultima_captura": "2026-12-14T22:16:00.170694+00:00"
+ "ultima_captura": "2026-12-14T23:15:58.520176+00:00"
 }
