@@ -187,12 +187,6 @@
    "aprobada": true
   },
   {
-   "id": "17884389192547580",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true
-  },
-  {
    "id": "18121630115106050",
    "accion": "ignorar",
    "texto": "",
@@ -757,6 +751,12 @@
    "id": "18118919114114153",
    "accion": "ignorar",
    "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18123829106102442",
+   "accion": "responder",
+   "texto": "Batman no es para todos 😄 Si no es él, ¿con quién te gustaría jugar en Injustice 3?",
    "aprobada": true
   }
  ]
