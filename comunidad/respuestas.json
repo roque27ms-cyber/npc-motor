@@ -740,6 +740,24 @@
    "accion": "responder",
    "texto": "Saludos a Los Alcarrizos 😂 Lord Dimos dejó su marca en la primera jornada de Patria al Mando.",
    "aprobada": true
+  },
+  {
+   "id": "17997768798027641",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18106218923649571",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
+  },
+  {
+   "id": "18118919114114153",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true
   }
  ]
 }
