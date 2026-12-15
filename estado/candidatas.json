@@ -1,50 +1,4 @@
 {
- "d0e6a8ccd9": {
-  "puntaje": 10.4,
-  "titular": "Rockstar se ha cargado el glitch más popular de GTA 6, y la comunidad ha reaccionado como cabría esperar",
-  "motivo": "3 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Vandal",
-    "titulo": "Encuentran otra forma de jugar a GTA 6 en primera persona después de que Rockstar lo arreglase en el último parche",
-    "link": "https://vandal.elespanol.com/noticia/2026335022/encuentran-otra-forma-de-jugar-a-gta-6-en-primera-persona-despues-de-que-rockstar-lo-arreglase-en-el-ultimo-parche/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-01T12:07+00:00",
-    "resumen": "Rockstar corrigió un glitch que permitía jugar a Grand Theft Auto VI en primera persona, pero la comunidad ha encontrado otra manera de forzar esta perspectiva. Grand Theft Auto VI ha recibido algunas actualizaciones tras el lanzamiento para corregir bugs relacionados con el progreso, el clima o una vista en primera persona , aunque eso no ha impedido que se encuentra otra manera de forzar la vista subjetiva . Rockstar Games ha eliminado ciertos errores molestos, como uno que afectaba al clima dinámico . Cuando una actualización bloqueó el glitch sobre la perspectiva la comunidad lo lamentó, y",
-    "imagen": "https://media.vandal.net/m/12-2026/1/2026121136108_1.jpg"
-   },
-   {
-    "fuente": "IGN España",
-    "titulo": "Rockstar se ha cargado el glitch más popular de GTA 6, y la comunidad ha reaccionado como cabría esperar",
-    "link": "https://es.ign.com/grand-theft-auto-vi/236077/rockstar-se-ha-cargado-el-glitch-mas-popular-de-gta-6-y-la-comunidad-ha-reaccionado-como-cabria-espe",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-11-30T13:02+00:00",
-    "resumen": "Mucha gente lo estaba aprovechando El último parche de GTA 6 ha introducido un gran cambio en el juego: ha eliminado el fallo de la perspectiva en primera persona que los jugadores llevaban utilizando desde que salió el juego. La épica saga criminal de Rockstar no se lanzó con un modo oficial en primera persona, …",
-    "imagen": "https://sm.ign.com/ign_es/news/r/rockstar-j/rockstar-just-killed-the-gta-6-first-person-glitch-sparking_jq55.jpg"
-   },
-   {
-    "fuente": "Kotaku",
-    "titulo": "Some GTA 6 Players Are Sad After Rockstar Patches Out First-Person Bug: ‘Why Would They Do That?’",
-    "link": "https://kotaku.com/some-gta-6-players-are-sad-after-rockstar-patches-out-first-person-bug-why-would-they-do-that-2001001904",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-11-30T15:45+00:00",
-    "resumen": "The studio also patched out a less-useful glitch that removed the framerate limit on Xbox as part of a massive update",
-    "imagen": "https://kotaku.com/app/uploads/2025/05/feed8131c865d8e6c207e1b96f96096e-1280x720.jpg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.4,
-  "id": "d0e6a8ccd9",
-  "creada": "2026-12-01T12:30+00:00",
-  "links": [
-   "https://vandal.elespanol.com/noticia/2026335022/encuentran-otra-forma-de-jugar-a-gta-6-en-primera-persona-despues-de-que-rockstar-lo-arreglase-en-el-ultimo-parche/",
-   "https://es.ign.com/grand-theft-auto-vi/236077/rockstar-se-ha-cargado-el-glitch-mas-popular-de-gta-6-y-la-comunidad-ha-reaccionado-como-cabria-espe",
-   "https://kotaku.com/some-gta-6-players-are-sad-after-rockstar-patches-out-first-person-bug-why-would-they-do-that-2001001904"
-  ]
- },
  "c11999f02d": {
   "puntaje": 13.4,
   "titular": "La próxima entrega de la serie Profesor Layton se ambientará en Japón",
@@ -23549,6 +23503,181 @@
   "links": [
    "https://www.hobbyconsolas.com/videojuegos/asha-sharma-muestra-rapido-que-arranca-app-xbox-pc-programada-rust-no-tardan-lloverle-las-criticas-por-uso-ia_7073537_0.html",
    "https://www.gamesradar.com/games/xbox-app-now-opens-in-under-2-seconds-on-pc-and-uses-70-percent-less-memory-leaving-both-epic-launcher-and-steam-in-the-dust/"
+  ]
+ },
+ "64c807bba7": {
+  "puntaje": 13.4,
+  "titular": "Problem X and EndingWalker collaborate to create new Season 4 tier list for Street Fighter 6",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "EventHubs (Street Fighter)",
+    "titulo": "Problem X and EndingWalker collaborate to create new Season 4 tier list for Street Fighter 6",
+    "link": "https://www.eventhubs.com/news/2026/dec/15/problem-x-endingwalker-tiers-sf6/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-15T12:55+00:00",
+    "resumen": "Mouz| Problem X and Mouz| EndingWalker have recently collaborated to create a new tier list for Season 4 of Street Fighter 6 . Every character currently in Street Fighter 6 (including Arjun and Yasmine ) have been divided up into the S tier, A+ tier, A tier, B tier, C tier and D tier groups. Ryu, C. Viper, Luke and Terry are indicated to be the strongest characters in the game right now. They're sitting at the top of the tier ...",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.4,
+  "id": "64c807bba7",
+  "creada": "2026-12-15T13:16+00:00",
+  "links": [
+   "https://www.eventhubs.com/news/2026/dec/15/problem-x-endingwalker-tiers-sf6/"
+  ]
+ },
+ "2db325273e": {
+  "puntaje": 10.3,
+  "titular": "A number of Bandai Namco and FromSoftware titles have been added to Xbox’s disc-to-digital service",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "VGC News",
+    "titulo": "A number of Bandai Namco and FromSoftware titles have been added to Xbox’s disc-to-digital service",
+    "link": "https://www.videogameschronicle.com/news/a-number-of-bandai-namco-and-fromsoftware-titles-have-been-added-to-xboxs-disc-to-digital-service/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-15T12:27+00:00",
+    "resumen": "Square Enix is now one of the few major publishers left which isn't taking part yet",
+    "imagen": "https://www.videogameschronicle.com/files/2024/02/xbox-series-x-disc-drive-and-disc.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.8,
+  "id": "2db325273e",
+  "creada": "2026-12-15T13:16+00:00",
+  "links": [
+   "https://www.videogameschronicle.com/news/a-number-of-bandai-namco-and-fromsoftware-titles-have-been-added-to-xboxs-disc-to-digital-service/"
+  ]
+ },
+ "8911125077": {
+  "puntaje": 10.0,
+  "titular": "As Power Rangers: Battle for the Grid prepares to be delisted, its studio is closing down",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial",
+  "fuentes": [
+   {
+    "fuente": "VGC News",
+    "titulo": "As Power Rangers: Battle for the Grid prepares to be delisted, its studio is closing down",
+    "link": "https://www.videogameschronicle.com/news/as-power-rangers-battle-for-the-grid-prepares-to-be-delisted-its-studio-is-closing-down/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-15T10:54+00:00",
+    "resumen": "\"After 15 years, nWay is closing its doors\", CEO announces",
+    "imagen": "https://www.videogameschronicle.com/files/2026/12/power-ranges-battle-for-the-grid.jpg"
+   },
+   {
+    "fuente": "EventHubs (Street Fighter)",
+    "titulo": "Power Rangers: Battle for the Grid developer nWay is shutting down, thanks players for all of their support",
+    "link": "https://www.eventhubs.com/news/2026/dec/14/power-rangers-nway-shutting-down/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-14T21:09+00:00",
+    "resumen": "We just reported about a week ago on how Power Rangers: Battle for the Grid was being delisted from online stores and closing down its online servers , but unfortunately there's even more bad news coming out. Steve Kuroki, Chief Creative at the game's developer nWay has shared on LinkedIn that the company who made Power Rangers: Battle for the Grid in the first place will be closing its doors after 15 years.",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 2.4,
+  "id": "8911125077",
+  "creada": "2026-12-15T13:16+00:00",
+  "links": [
+   "https://www.videogameschronicle.com/news/as-power-rangers-battle-for-the-grid-prepares-to-be-delisted-its-studio-is-closing-down/",
+   "https://www.eventhubs.com/news/2026/dec/14/power-rangers-nway-shutting-down/"
+  ]
+ },
+ "7bf2e49b6a": {
+  "puntaje": 8.8,
+  "titular": "Entrevista: Lady Gaga nos lo cuenta todo sobre su papel como Aurelia en The Witcher 4",
+  "motivo": "4 fuentes · 1 en las últimas 6 h",
+  "fuentes": [
+   {
+    "fuente": "IGN España",
+    "titulo": "Entrevista: Lady Gaga nos lo cuenta todo sobre su papel como Aurelia en The Witcher 4",
+    "link": "https://es.ign.com/the-witcher-4-polaris/236559/entrevista-lady-gaga-nos-lo-cuenta-todo-sobre-su-papel-como-aurelia-en-the-witcher-4",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-15T09:30+00:00",
+    "resumen": "Entrevistamos a Lady Gaga y hablamos sobre su trayectoria en el arte performativo y su interpretación de la gobernadora de Cintra. Sí, se podría decir que Lady Gaga es la estrella más importante que ha tenido CD Projekt Red en sus juegos, pero eso no significa que la famosa cantautora y actriz no esté dispuesta a darlo todo en su papel de Aurelia en The Witcher 4. «Tengo muchas ganas …",
+    "imagen": "https://sm.ign.com/ign_es/interview/l/lady-gaga-/lady-gaga-on-playing-aurelia-in-the-witcher-4-i-really-want_42xj.jpg"
+   },
+   {
+    "fuente": "GameSpot",
+    "titulo": "Lady Gaga on Her Role as Aurelia in The Witcher 4",
+    "link": "https://www.gamespot.com/videos/lady-gaga-on-her-role-as-aurelia-in-the-witcher-4/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-14T23:00+00:00",
+    "resumen": "We got a chance to catch up with Lady Gaga who plays Aurelia in The Witcher 4 to learn more about her influence on the role, performance capture, and how she wants to help give fans across the world a different experience.",
+    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/12/interview_witcher4_ladygaga_v2.jpg?w=300"
+   },
+   {
+    "fuente": "Kotaku",
+    "titulo": "Lady Gaga Dishes On Being In The Witcher 4: ‘For Me It’s Like A Dance’",
+    "link": "https://kotaku.com/lady-gaga-talks-about-inspiration-for-eating-someones-head-in-the-witcher-4-for-me-its-like-a-dance-2001008560",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-14T19:30+00:00",
+    "resumen": "The singer said she loves motion capture performance and the way it leaves actors bare",
+    "imagen": "https://kotaku.com/app/uploads/2026/12/witcher-411.jpg"
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "The Witcher 4's Lady Gaga has already played the series, but we're \"going to have to wait\" to see if she sings in CD Projekt Red's RPG",
+    "link": "https://www.eurogamer.net/witcher-4-lady-gaga-already-played-the-series",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-14T20:45+00:00",
+    "resumen": "Oscar-nominated actor, noted Bayonetta enjoyer and global pop star Lady Gaga is set to portray what appears to be a central villain in The Witcher 4 . I doubt many people saw that coming at all, but the unexpected collaboration might not be as random as it first looks. Turns out, apparently, the mother of monsters is already familiar with the dark fantasy universe. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 3.8,
+  "id": "7bf2e49b6a",
+  "creada": "2026-12-15T13:16+00:00",
+  "links": [
+   "https://es.ign.com/the-witcher-4-polaris/236559/entrevista-lady-gaga-nos-lo-cuenta-todo-sobre-su-papel-como-aurelia-en-the-witcher-4",
+   "https://www.gamespot.com/videos/lady-gaga-on-her-role-as-aurelia-in-the-witcher-4/",
+   "https://kotaku.com/lady-gaga-talks-about-inspiration-for-eating-someones-head-in-the-witcher-4-for-me-its-like-a-dance-2001008560",
+   "https://www.eurogamer.net/witcher-4-lady-gaga-already-played-the-series"
+  ]
+ },
+ "4064916675": {
+  "puntaje": 8.5,
+  "titular": "Onimusha: Way of the Sword recibe DLC gratis y más novedades para celebrar su éxito en ventas",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Nintenderos",
+    "titulo": "Onimusha: Way of the Sword recibe DLC gratis y más novedades para celebrar su éxito en ventas",
+    "link": "https://www.nintenderos.com/nintendo-switch-2/onimusha-way-of-the-sword-recibe-dlc-gratis-y-mas-novedades-para-celebrar-su-exito-en-ventas/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-15T06:29+00:00",
+    "resumen": "Hoy traemos más contenidos de Onimusha: Way of the Sword para Nintendo Switch 2. Se ha confirmado que el juego está celebrando su éxito con varios contenidos novedosos. Onimusha: Way of the Sword ha superado los 2 millones de unidades vendidas, como ya os comentamos en la web. Para celebrarlo, Capcom ha anunciado varias novedades: […]",
+    "imagen": null
+   },
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Onimusha Way of the Sword celebra su éxito regalando una nueva armadura para Musashi y un DLC con varios materiales extra",
+    "link": "https://www.hobbyconsolas.com/videojuegos/onimusha-way-of-the-sword-celebra-su-exito-regalando-una-nueva-armadura-para-musashi-un-dlc-con-varios-materiales-extra_7073734_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-15T13:08+00:00",
+    "resumen": "Onimusha: Way of the Sword ha vendido dos millones de copias y Capcom lo ha celebrado regalando un DLC con una nueva y bestial armadura y varios extras y materiales.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/15/6b213800d2f992-43326046.jpeg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.1,
+  "id": "4064916675",
+  "creada": "2026-12-15T13:16+00:00",
+  "links": [
+   "https://www.nintenderos.com/nintendo-switch-2/onimusha-way-of-the-sword-recibe-dlc-gratis-y-mas-novedades-para-celebrar-su-exito-en-ventas/",
+   "https://www.hobbyconsolas.com/videojuegos/onimusha-way-of-the-sword-celebra-su-exito-regalando-una-nueva-armadura-para-musashi-un-dlc-con-varios-materiales-extra_7073734_0.html"
   ]
  }
 }
