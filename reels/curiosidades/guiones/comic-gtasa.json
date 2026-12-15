@@ -1,0 +1,23 @@
+{
+ "titulo": "GTA San Andreas: por qué todos tenían tu mismo carro (versión ilustrada)",
+ "voz": "es-MX-JorgeNeural",
+ "velocidad": "+16%",
+ "escena": "comic.py",
+ "fuentes": ["Obbe Vermeij, exdirector técnico de Rockstar North: límite de 8 modelos de vehículo en PS2 para GTA III, Vice City y San Andreas; el tráfico mezcla los modelos cargados, incluido el del jugador; los garajes borran el carro al cerrar la puerta."],
+ "lineas": [
+  {"texto": "Tú en 2004: por fin te robas el carro más raro de San Andreas.", "pausa": 0.1,
+   "imagen": "clips/ilustraciones/gtasa-1.png", "sticker": "YO EN 2004", "mov": "zoom"},
+  {"texto": "Sales a la autopista… y todo el mundo tiene el mismo.", "pausa": 0.1,
+   "imagen": "clips/ilustraciones/gtasa-2.png", "sticker": "¿EN SERIO?", "golpe": "mismo", "mov": "sube"},
+  {"texto": "No era mala suerte: la PS2 solo aguantaba 8 modelos de carro a la vez.", "pausa": 0.1,
+   "imagen": "clips/ilustraciones/gtasa-3.png", "sticker": "SOLO 8 MODELOS", "golpe": "8", "mov": "zoom"},
+  {"texto": "Y uno de esos 8 siempre era el tuyo. Por eso aparecían por todas partes.", "pausa": 0.1,
+   "imagen": "clips/ilustraciones/gtasa-2.png", "sticker": "UNO ERA EL TUYO", "mov": "izq"},
+  {"texto": "Y cuando cerrabas el garaje, el juego borraba tu carro para liberar memoria.", "pausa": 0.1,
+   "imagen": "clips/ilustraciones/gtasa-4.png", "sticker": "EL GARAJE LO BORRA", "golpe": "borraba", "mov": "der"},
+  {"texto": "Lo contó el exdirector técnico de Rockstar.", "pausa": 0.1,
+   "imagen": "clips/ilustraciones/gtasa-3.png", "sticker": "PALABRA DE ROCKSTAR", "mov": "sube"},
+  {"texto": "¿A ti también te pasaba? Cuéntamelo.", "pausa": 1.0,
+   "imagen": "clips/ilustraciones/gtasa-5.png", "sticker": "¿TE PASABA?", "mov": "zoom"}
+ ]
+}
