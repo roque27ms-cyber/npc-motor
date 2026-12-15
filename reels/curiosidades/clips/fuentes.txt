@@ -1,3 +1,4 @@
 pacman-arcade <- grabación de pantalla de Roque de la partida oficial del canal PAC-MAN Official (youtube.com/watch?v=01qo6LRxBNM), 14 dic 2026. Sprites de clips/sprites recortados de ese video.
 minecraft-npc <- grabación del directo «Aventuras N | Minecraft» del canal NPC LATINO (youtube.com/watch?v=BJpbteB9Pp0, desde 1:30:04, 50 s), 14 dic 2026. Pantalla dividida: mitad derecha más estable.
 minecraft-npc-dia <- grabación del directo «Aventuras N | Minecraft» del canal NPC LATINO (BJpbteB9Pp0, desde 12:37, 62 s, de día en el bosque), 14 dic 2026. Pantalla dividida: izquierda = jugador con armadura dorada caminando (16–48 s); derecha = bosque y cielo.
+gtasa-trafico <- grabación de «Driving a Rusty Walton in a Thunderstorm - GTA San Andreas PS2» (youtube.com/watch?v=_NpJO2WZegs, desde 2:52), 14 dic 2026. Útil de 0 a 26 s (después se queda casi quieto).
