@@ -1,18 +1,28 @@
 [
  {
-  "puntaje": 18.6,
+  "puntaje": 21.1,
+  "titular": "Un directivo de Epic afirma que ningún aspecto de GTA 6 está fuera del alcance de la IA, y que en unos meses, un ejército de agentes será capaz de crear juegos similares",
+  "motivo": "5 fuentes · 3 en las últimas 6 h · fuente oficial · bono Franquicia grande"
+ },
+ {
+  "puntaje": 18.1,
   "titular": "Halo: Campaign Evolved recibe su actualización Firefight con nueve modos de juego y diez mapas",
   "motivo": "6 fuentes · fuente oficial · bono Latino · bono Franquicia grande"
  },
  {
   "puntaje": 14.4,
-  "titular": "Epic Games COO Says “None” of GTA VI’s Features “Are Out of Reach of AI”",
+  "titular": "Path of Exile 2 consigue casi un millón de jugadores simultáneos con el estreno de la versión 1.0",
   "motivo": "3 fuentes · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande"
  },
  {
-  "puntaje": 14.4,
+  "puntaje": 14.1,
   "titular": "The Witcher 4 tendrá a Geralt, pero no podrás jugar con él",
   "motivo": "6 fuentes · 2 en las últimas 6 h"
+ },
+ {
+  "puntaje": 13.7,
+  "titular": "El combate de Star Wars: Knights of the Old Republic Remake será diferente al del original",
+  "motivo": "4 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
  },
  {
   "puntaje": 12.9,
@@ -20,183 +30,173 @@
   "motivo": "5 fuentes · 2 en las últimas 6 h"
  },
  {
-  "puntaje": 12.8,
+  "puntaje": 12.5,
   "titular": "Un logro de GTA 6 provocó que XBOX suspendiera a jugadores por una automatización de IA",
   "motivo": "6 fuentes · fuente oficial · bono Franquicia grande"
  },
  {
-  "puntaje": 12.7,
+  "puntaje": 12.4,
   "titular": "Forza Horizon 6 muestra Okinawa y las novedades de la expansión Racers Paradise",
   "motivo": "4 fuentes · 1 en las últimas 6 h · Japón se adelantó · bono Franquicia grande"
  },
  {
-  "puntaje": 12.3,
+  "puntaje": 12.1,
   "titular": "Nintendo Appears to Issue New eShop Guidelines Banning Low-Effort, Misleading Titles",
   "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande"
  },
  {
-  "puntaje": 12.3,
+  "puntaje": 12.0,
   "titular": "Is the Super Smash Bros. Ultimate Switch 2 Edition coming out in 2027... With rollback netcode?",
   "motivo": "1 fuente · fuente oficial · bono Pelea/esports · bono Franquicia grande"
  },
  {
-  "puntaje": 11.8,
-  "titular": "Saber desmiente que Star Wars: Knights of the Old Republic se estrene día uno en Game Pass",
-  "motivo": "4 fuentes · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 11.8,
+  "puntaje": 11.6,
   "titular": "Pokémon Champions parece contar con este error en la descripción de Polvo Brillo",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports · bono Franquicia grande"
  },
  {
   "puntaje": 10.3,
+  "titular": "Las primeras reacciones a Vengadores: Doomsday son malas noticias para Marvel",
+  "motivo": "3 fuentes · 3 en las últimas 6 h"
+ },
+ {
+  "puntaje": 10.1,
   "titular": "Judas – A Fresh Look at Ken Levine’s Next Game Coming to XBOX in 2027",
   "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande"
  },
  {
-  "puntaje": 10.3,
+  "puntaje": 10.1,
   "titular": "Nintendo actualiza sus normas sobre publicación en la eShop para luchar contra el shovelware y los juegos clónicos",
   "motivo": "3 fuentes · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
   "puntaje": 9.9,
+  "titular": "Asha Sharma muestra lo rápido que arranca la app de Xbox en PC programada en Rust, y no tardan en lloverle las críticas por el uso de la IA",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
+ },
+ {
+  "puntaje": 9.7,
   "titular": "Balance changes confirmed for Street Fighter 6 in an update on Wednesday",
   "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
  },
  {
-  "puntaje": 9.9,
+  "puntaje": 9.7,
   "titular": "Ya disponibles para descargar los 9 juegos de PlayStation Plus Extra y Premium, que incluyen Astro Bot",
   "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 9.8,
+  "puntaje": 9.6,
   "titular": "13 mejoras en la calidad de vida de GTA VI que los fans piden desesperadamente",
   "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 9.7,
-  "titular": "El primer gameplay de Divinity se mostrará en la PAX East, el 22 de abril de 2027",
-  "motivo": "7 fuentes"
- },
- {
-  "puntaje": 9.7,
+  "puntaje": 9.5,
   "titular": "Breve: Nintendo Clasics añade a Dragon View, Mr. Nutz y Umihara Kawase de Super NES",
   "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 9.6,
+  "puntaje": 9.4,
+  "titular": "El primer gameplay de Divinity se mostrará en la PAX East, el 22 de abril de 2027",
+  "motivo": "7 fuentes"
+ },
+ {
+  "puntaje": 9.4,
   "titular": "007: First Light es gratis si tienes Amazon Prime y una buena conexión a internet",
   "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 9.4,
+  "puntaje": 9.3,
   "titular": "Host Indonesia opens WEC26 push against Egypt as 157 national teams chase $500,000",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports"
  },
  {
-  "puntaje": 9.2,
+  "puntaje": 8.9,
   "titular": "Tagah teaser trailer for Avatar Legends: The Fighting Game revealed, full trailer to drop this weekend",
   "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
  },
  {
-  "puntaje": 8.9,
+  "puntaje": 8.7,
   "titular": "Fnatic sold out of administration to lender-led group as crowdfunders left in the dark",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports"
  },
  {
-  "puntaje": 8.6,
+  "puntaje": 8.5,
   "titular": "El regreso de Los Simpson: Hit & Run confirma voces en castellano y español latino",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Latino"
  },
  {
-  "puntaje": 8.5,
+  "puntaje": 8.3,
   "titular": "Si pensabas que GTA VI era grande, espera a ver Final Fantasy VII Revelation",
   "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 8.4,
+  "puntaje": 8.2,
   "titular": "Los trabajadores de Xbox están perdiendo la confianza en la dirección, según una encuesta interna de Microsoft",
   "motivo": "2 fuentes · fuente oficial · bono Franquicia grande"
  },
  {
-  "puntaje": 8.4,
-  "titular": "Crunchyroll llega a izzi con una promoción especial para los fans del anime",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Latino"
- },
- {
-  "puntaje": 7.8,
+  "puntaje": 7.6,
   "titular": "Larian pone fecha al gameplay de Divinity y promete que 'eclipsará' a Baldur's Gate 3",
   "motivo": "4 fuentes · fuente oficial"
  },
  {
-  "puntaje": 7.4,
-  "titular": "Confirmada una filtración de datos tras una brecha de seguridad en EVE Online",
-  "motivo": "3 fuentes · fuente oficial"
- },
- {
-  "puntaje": 7.4,
+  "puntaje": 7.3,
   "titular": "日本一ソフトウェアの情報番組「UNTITLED//Lite」が12月17日20時より配信！大型アプデや注目のDLC、最新PVなどを紹介",
   "motivo": "3 fuentes · 3 en las últimas 6 h"
  },
  {
-  "puntaje": 7.4,
+  "puntaje": 7.3,
   "titular": "「鬼滅の刃」初のスマホ向けアプリ『鬼滅の刃 血風剣戟モバイル』来春配信！鬼殺隊と鬼に分かれて戦う“血風剣戟アクション”",
   "motivo": "3 fuentes · 3 en las últimas 6 h"
  },
  {
-  "puntaje": 7.3,
+  "puntaje": 7.2,
+  "titular": "Confirmada una filtración de datos tras una brecha de seguridad en EVE Online",
+  "motivo": "3 fuentes · fuente oficial"
+ },
+ {
+  "puntaje": 7.1,
   "titular": "Light yuri sci-fi game Ember Express releases to “Very Positive” Steam rating. Uncover a megacorp’s secrets together with a “gentle big-sister”-type senior",
   "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
  },
  {
-  "puntaje": 7.2,
+  "puntaje": 7.1,
   "titular": "Spyro: A Realm Beyond no incluye contenido de IA, confirma Toys for Bob: 'Lo hemos hecho todo de forma artesanal'",
   "motivo": "3 fuentes · 1 en las últimas 6 h"
  },
  {
-  "puntaje": 7.2,
+  "puntaje": 7.1,
   "titular": "Entrevista: Lady Gaga nos lo cuenta todo sobre su papel como Aurelia en The Witcher 4",
   "motivo": "3 fuentes · 1 en las últimas 6 h"
  },
  {
-  "puntaje": 7.1,
+  "puntaje": 7.0,
   "titular": "Nihon Falcom issues warning against hosting unauthorized scans and unofficial translations online, citing IP rights infringement",
   "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
  },
  {
-  "puntaje": 7.1,
+  "puntaje": 7.0,
   "titular": "Nanahira, the voice actress of Drunken Goddess Reflux’s Femme Soule, to stream the game",
   "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
  },
  {
-  "puntaje": 7.1,
+  "puntaje": 7.0,
+  "titular": "Crunchyroll llega a izzi con una promoción especial para los fans del anime",
+  "motivo": "1 fuente · bono Latino"
+ },
+ {
+  "puntaje": 6.9,
   "titular": "RPG Maker developers launch new game-sharing platform Game Meguring, welcoming free homemade browser-based games",
   "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
  },
  {
-  "puntaje": 7.1,
-  "titular": "The Goal for Developers in Small Countries is Simple: “Make a Game That is Seen”",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
- },
- {
-  "puntaje": 7.0,
+  "puntaje": 6.9,
   "titular": "Princess Maker-inspired companion game Fenestra: my focus, her future gets January 7 release date on Steam",
   "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
  },
  {
-  "puntaje": 7.0,
-  "titular": "Kodansha author cancels their manga mid-run, citing “series of unacceptable acts” by editorial department",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
- },
- {
   "puntaje": 6.9,
-  "titular": "Vengadores: Doomsday divide a la crítica con sus primeras reacciones: emocionante, pero irregular",
-  "motivo": "2 fuentes · 2 en las últimas 6 h"
- },
- {
-  "puntaje": 6.8,
-  "titular": "Persona composer Shoji Meguro’s stealth JRPG Guns Undarkness seemingly delayed again, 2027 listed as new release window",
+  "titular": "The Goal for Developers in Small Countries is Simple: “Make a Game That is Seen”",
   "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
  }
 ]

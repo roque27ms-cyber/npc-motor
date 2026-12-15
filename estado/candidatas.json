@@ -23515,5 +23515,40 @@
    "https://thisweekinvideogames.com/news/xbox-staff-losing-confidence-in-leadership-says-internal-survey-report/",
    "https://www.eurogamer.es/los-trabajadores-de-xbox-estan-perdiendo-la-confianza-en-la-direccion-segun-una-encuesta-interna-de-microsoft"
   ]
+ },
+ "e11da604f9": {
+  "puntaje": 9.9,
+  "titular": "Asha Sharma muestra lo rápido que arranca la app de Xbox en PC programada en Rust, y no tardan en lloverle las críticas por el uso de la IA",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Asha Sharma muestra lo rápido que arranca la app de Xbox en PC programada en Rust, y no tardan en lloverle las críticas por el uso de la IA",
+    "link": "https://www.hobbyconsolas.com/videojuegos/asha-sharma-muestra-rapido-que-arranca-app-xbox-pc-programada-rust-no-tardan-lloverle-las-criticas-por-uso-ia_7073537_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-15T08:59+00:00",
+    "resumen": "Asha Sharma sigue mejorando la relación con su comunidad y decide presentar lo rápido que arranca la app de Xbox en PC programada en Rust, aunque no l e sale del todo bien.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/15/6b20fc5bae43c2-07131394.jpeg"
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "Xbox app opens in under 2 seconds on PC and uses 70% less memory, leaving Epic and Steam in dust",
+    "link": "https://www.gamesradar.com/games/xbox-app-now-opens-in-under-2-seconds-on-pc-and-uses-70-percent-less-memory-leaving-both-epic-launcher-and-steam-in-the-dust/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-15T11:51+00:00",
+    "resumen": "Xbox CEO Asha Sharma says \"a small team rewrote it in Rust\"",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/EaWCoiqfSPnESFFAHLUfr9-1920-80.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.4,
+  "id": "e11da604f9",
+  "creada": "2026-12-15T12:16+00:00",
+  "links": [
+   "https://www.hobbyconsolas.com/videojuegos/asha-sharma-muestra-rapido-que-arranca-app-xbox-pc-programada-rust-no-tardan-lloverle-las-criticas-por-uso-ia_7073537_0.html",
+   "https://www.gamesradar.com/games/xbox-app-now-opens-in-under-2-seconds-on-pc-and-uses-70-percent-less-memory-leaving-both-epic-launcher-and-steam-in-the-dust/"
+  ]
  }
 }
