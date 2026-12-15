@@ -1666,7 +1666,10 @@
    "texto": "El mejor del planeta representando los alcas😂😂😂",
    "fecha": "2026-12-14T21:33:47+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Saludos a Los Alcarrizos 😂 Lord Dimos dejó su marca en la primera jornada de Patria al Mando.",
+   "respuesta_id": "18112578047347312",
+   "hecho": "2026-12-15T00:18:14.452354+00:00"
   },
   "18144317218712517": {
    "post": "18655102114016858",
@@ -1683,11 +1686,11 @@
   }
  },
  "resumen": {
-  "respondidas": 0,
+  "respondidas": 1,
   "nuevos": 0,
   "spam_oculto": 0,
-  "pendientes": 4,
-  "t": "2026-12-15T00:15:59.288965+00:00"
+  "pendientes": 3,
+  "t": "2026-12-15T00:17:34.492506+00:00"
  },
- "ultima_captura": "2026-12-15T00:15:59.288965+00:00"
+ "ultima_captura": "2026-12-15T00:17:34.492506+00:00"
 }
