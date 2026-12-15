@@ -1,28 +1,4 @@
 {
- "44f3dba9e7": {
-  "puntaje": 10.4,
-  "titular": "The Marvel Tokon: Fighting Souls player count on PS5 is very likely a lot lower than previously expected",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "EventHubs (Street Fighter)",
-    "titulo": "The Marvel Tokon: Fighting Souls player count on PS5 is very likely a lot lower than previously expected",
-    "link": "https://www.eventhubs.com/news/2026/dec/01/marvel-tokon-ps5-player-expectations/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-01T20:53+00:00",
-    "resumen": "We usually get the Steam numbers when it comes to player count. And that can sometimes not tell the complete story. However, Sony added a Community Activity widget to the PlayStation 5's Welcome Hub that gives us more insight into who is playing what. And it's still not looking that hot for Marvel Tokon.",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.6,
-  "id": "44f3dba9e7",
-  "creada": "2026-12-01T21:30+00:00",
-  "links": [
-   "https://www.eventhubs.com/news/2026/dec/01/marvel-tokon-ps5-player-expectations/"
-  ]
- },
  "7434efc77d": {
   "puntaje": 10.3,
   "titular": "Inside The Eternal Castle’s Strange and Surreal Post-AI World",
@@ -23602,6 +23578,41 @@
   "creada": "2026-12-15T19:16+00:00",
   "links": [
    "https://news.xbox.com/en-us/2026/12/15/xbox-family-settings-holiday-2026/"
+  ]
+ },
+ "286b8b3681": {
+  "puntaje": 10.1,
+  "titular": "Breve: Ubisoft pone a un veterano de Total War al frente de Beyond Good and Evil, Might & Magic, Prince of Persia y Rayman",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · fuente oficial",
+  "fuentes": [
+   {
+    "fuente": "VGC News",
+    "titulo": "Ubisoft hires Total War boss for Beyond Good & Evil, Rayman, and Prince of Persia division",
+    "link": "https://www.videogameschronicle.com/news/ubisoft-hires-total-war-boss-for-beyond-good-evil-rayman-and-prince-of-persia-division/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-15T16:45+00:00",
+    "resumen": "Creative Assembly VP Roger Collum will oversee Ubisoft's Creative House 4",
+    "imagen": "https://www.videogameschronicle.com/files/2023/11/beyond-good-evil-20th-anniversary-edition-cropped.jpg"
+   },
+   {
+    "fuente": "ElOtroLado",
+    "titulo": "Breve: Ubisoft pone a un veterano de Total War al frente de Beyond Good and Evil, Might & Magic, Prince of Persia y Rayman",
+    "link": "https://www.elotrolado.net/hilo_ubisoft-pone-a-un-veterano-de-total-war-al-frente-de-beyond-good-and-evil-might-magic-prince-of-persia-y-rayman_2539737",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-15T18:26+00:00",
+    "resumen": "Ubisoft ha anunciado la contratación de Roger Collum como máximo responsable de la Creative House 4. Su primer día de trabajo será el 11 de enero de 2027. Collum es un veterano de la industria que ha participado en el desarrollo de Gears of War, Bulletstorm y Frotnite durante su etapa en Epic Games, fue uno de los responsables de DICE y su último rol antes de fichar por la compañía francesa era el de vicepresidente de Total War. Como líder de la Creative House 4, Collum gestionará los equipos de Ubisoft Mainz, Milán y Montpellier, que son los responsables de las sagas Anno, Beyond… Leer notici",
+    "imagen": "https://images.elotrolado.net/headers/breves_news.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 3.8,
+  "id": "286b8b3681",
+  "creada": "2026-12-15T22:16+00:00",
+  "links": [
+   "https://www.videogameschronicle.com/news/ubisoft-hires-total-war-boss-for-beyond-good-evil-rayman-and-prince-of-persia-division/",
+   "https://www.elotrolado.net/hilo_ubisoft-pone-a-un-veterano-de-total-war-al-frente-de-beyond-good-and-evil-might-magic-prince-of-persia-y-rayman_2539737"
   ]
  }
 }
