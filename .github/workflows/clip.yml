@@ -3,7 +3,7 @@ name: clip
 on:
   workflow_dispatch:
     inputs:
-      modo: {description: "buscar | recortar", required: true, default: "buscar"}
+      modo: {description: "buscar | recortar | bajar", required: true, default: "buscar"}
       consulta: {description: "buscar: texto (ytsearch) o URL de canal/lista. recortar: URL del video", required: true}
       inicio: {description: "recortar: segundo de inicio", required: false, default: "0"}
       duracion: {description: "recortar: segundos", required: false, default: "30"}
@@ -33,6 +33,11 @@ jobs:
           ffmpeg -y -loglevel error -i tmp.mp4 -an -c:v libx264 -preset veryfast -crf 20 -r 30 "reels/curiosidades/clips/${{ inputs.nombre }}.mp4"
           echo "${{ inputs.nombre }} <- ${{ inputs.consulta }} (desde ${{ inputs.inicio }} s, ${{ inputs.duracion }} s)" >> reels/curiosidades/clips/fuentes.txt
           ls -la reels/curiosidades/clips
+      - name: Bajar
+        if: inputs.modo == 'bajar'
+        run: |
+          mkdir -p reels/curiosidades/clips
+          curl -sSL --fail -o "reels/curiosidades/clips/${{ inputs.nombre }}" "${{ inputs.consulta }}" && ls -la reels/curiosidades/clips/${{ inputs.nombre }} && file reels/curiosidades/clips/${{ inputs.nombre }}
       - name: Guardar
         run: |
           git config user.name "NPC Latino reels"
