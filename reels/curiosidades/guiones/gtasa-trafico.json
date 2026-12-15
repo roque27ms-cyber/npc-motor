@@ -1,0 +1,27 @@
+{
+ "titulo": "GTA San Andreas: por qué todos tienen tu mismo carro",
+ "voz": "es-MX-JorgeNeural",
+ "velocidad": "+12%",
+ "escena": "cifras.py",
+ "fuentes": [
+  "Obbe Vermeij, exdirector técnico de Rockstar North (en X): por la memoria de la PS2, GTA III, Vice City y San Andreas limitaban a 8 los modelos de vehículo usados a la vez; su código descargaba un modelo cuando no quedaba ninguno en el mapa; los garajes borran el carro al cerrar la puerta para liberar el modelo.",
+  "Vermeij: el juego crea autos mezclando los modelos cargados, incluido el del jugador."
+ ],
+ "fondo": {"archivo": "clips/gtasa-trafico.mp4", "lado": "todo", "tramos": [{"t": 2, "lado": "todo"}, {"t": 14, "lado": "todo"}, {"t": 26, "lado": "todo"}, {"t": 40, "lado": "todo"}, {"t": 55, "lado": "todo"}, {"t": 70, "lado": "todo"}], "oscurecer": 0.05},
+ "lineas": [
+  {"texto": "¿Te robabas un carro raro en San Andreas… y de repente toda la calle tenía el mismo?", "pausa": 0.15,
+   "visual": {"tipo": "texto", "grande": "TODOS TIENEN TU CARRO", "chico": "GTA SAN ANDREAS · PS2"}},
+  {"texto": "No era casualidad: la PS2 solo podía tener 8 modelos de carro cargados a la vez.", "pausa": 0.15,
+   "visual": {"tipo": "contador", "valor": 8, "sufijo": " MODELOS", "etiqueta": "CARGADOS A LA VEZ"}},
+  {"texto": "Y uno de esos 8 siempre era el tuyo.", "pausa": 0.15,
+   "visual": {"tipo": "texto", "grande": "UNO ERA EL TUYO", "chico": "EL TRÁFICO SE ARMA CON LO QUE HAY EN MEMORIA"}},
+  {"texto": "Por eso el juego llenaba el tráfico con tu mismo carro.", "pausa": 0.15,
+   "visual": {"tipo": "texto", "grande": "COPIAS EN LA CALLE", "chico": "NO ERA MALA SUERTE"}},
+  {"texto": "Y por eso los garajes borran tu carro cuando cierras la puerta: para liberar memoria.", "pausa": 0.15,
+   "visual": {"tipo": "texto", "grande": "EL GARAJE LO BORRA", "chico": "Y LO VUELVE A CREAR AL ABRIR"}},
+  {"texto": "Lo contó Obbe Vermeij, director técnico de Rockstar en esa época.", "pausa": 0.2,
+   "visual": {"tipo": "texto", "grande": "PALABRA DE ROCKSTAR", "chico": "OBBE VERMEIJ · EXDIRECTOR TÉCNICO"}},
+  {"texto": "¿A ti también te pasaba?", "pausa": 1.2,
+   "visual": {"tipo": "cierre", "grande": "¿TE PASABA?", "chico": "CUÉNTAME EN LOS COMENTARIOS ↓"}}
+ ]
+}
