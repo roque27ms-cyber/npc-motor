@@ -1400,7 +1400,7 @@
    "texto": "Con eso mango bajito e que el brega😂",
    "fecha": "2026-12-13T04:17:36+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "18157152937542131": {
    "post": "18100464215146498",
@@ -1633,7 +1633,7 @@
    "texto": "El mejor del planeta es Lilo sin k😂😂😂😂",
    "fecha": "2026-12-14T09:09:47+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "18118919114114153": {
    "post": "17919682509552231",
@@ -1643,7 +1643,7 @@
    "texto": "El primero que en peso con esa visión fue Conor TV, y nadie lo apoyó y él tuvo que dejar la escena",
    "fecha": "2026-12-14T14:35:27+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "17903100462614593": {
    "post": "17901950451654982",
@@ -1686,11 +1686,9 @@
   }
  },
  "resumen": {
-  "respondidas": 1,
-  "nuevos": 0,
-  "spam_oculto": 0,
-  "pendientes": 3,
-  "t": "2026-12-15T00:17:34.492506+00:00"
+  "respondidas": 0,
+  "pendientes": 0,
+  "t": "2026-12-15T00:31:14.031369+00:00"
  },
  "ultima_captura": "2026-12-15T00:17:34.492506+00:00"
 }
