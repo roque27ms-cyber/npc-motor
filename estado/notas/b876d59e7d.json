@@ -1,92 +1,95 @@
 {
- "titulo": "Gameplay de Divinity: Larian fecha su presentación para abril de 2027",
- "slug": "gameplay-de-divinity",
- "extracto": "El primer gameplay de Divinity se mostrará el 22 de abril de 2027 en la PAX East. Larian Studios revela nuevos detalles.",
- "cuerpo_html": "<ul class=\"npc-ficha-rapida\"><li><strong>Juego:</strong> Divinity</li><li><strong>Fecha:</strong> 22 de abril de 2027</li><li><strong>Desarrolladora:</strong> Larian Studios</li></ul><p>La comunidad de los juegos de fantasía ya tiene una fecha marcada en rojo en el calendario. El esperado <strong>gameplay de Divinity</strong> verá la luz en abril durante la celebración de la PAX East en Boston, según anunciaron los desarrolladores del estudio belga.</p>\n\n<h2>¿Cuándo se verá el gameplay de Divinity?</h2>\n\n<p>La cita oficial quedó fijada para el 22 de abril de 2027. Durante esta transmisión en directo, que durará noventa minutos, el equipo encabezado por Swen Vincke, fundador y director del juego, jugará en tiempo real para mostrar las novedades de este nuevo proyecto.</p>\n\n<p>Este título es el siguiente gran paso del estudio tras su anterior obra. Sin embargo, los creadores aclararon que este nuevo Divinity no es Original Sin 3 ni tampoco una secuela directa de Divinity: Original Sin II, abriendo la puerta a nuevas experiencias dentro de su conocido universo de fantasía.</p>\n\n<h2>¿Qué sabemos de este nuevo proyecto?</h2>\n\n<p>Por ahora, los detalles sobre las mecánicas exactas son escasos. El proyecto fue anunciado originalmente en The Game Awards 2025, generando una enorme expectativa entre los fanáticos de las aventuras debido a las grandes promesas del estudio sobre su escala y ambición.</p>\n\n<p>Lectura de NPC: Desde nuestra perspectiva, que Larian muestre noventa minutos seguidos de juego en directo demuestra una confianza absoluta en su propuesta. Aunque todavía falta bastante para el evento del 22 de abril de 2027, ver el motor en movimiento nos dirá si realmente puede superar lo visto en sus entregas pasadas.</p>\n\n<p>¿Qué esperas ver en esta primera demostración en directo de Divinity?</p>",
- "titular_naranja": "Gameplay de Divinity",
- "titular_blanco": "fecha su presentación para abril de 2027",
- "etiqueta": "NOTICIAS",
- "caption": "El primer gameplay de Divinity ya tiene fecha oficial de presentación para todos los seguidores.\n\nEl estudio belga Larian Studios confirmó que mostrarán noventa minutos de juego en directo el próximo 22 de abril de 2027 durante la PAX East en Boston, con Swen Vincke a la cabeza.\n\nEste ambicioso proyecto fue anunciado en The Game Awards 2025 como el siguiente paso del estudio, aunque ya aclararon que no se trata de Original Sin 3 ni de una continuación directa de Divinity: Original Sin II.\n\nLa transmisión especial se podrá seguir por internet para conocer las primeras impresiones en movimiento de este esperado universo de fantasía.\n\n¿Qué esperas ver en este esperado gameplay de Divinity?\n\nLee la nota completa en npclatino.com (link en la bio)",
- "hashtags": [
-  "#NPCLatino",
-  "#SoloParaGamers",
-  "#Divinity",
-  "#LarianStudios",
-  "#PAXEast"
- ],
- "es_esports": false,
- "fecha_evento": "2027-04-22",
- "agenda": [
-  {
-   "nombre": "PAX East 2027 - Gameplay de Divinity",
-   "inicio": "2027-04-22",
-   "fin": "",
-   "hora": "90 minutos",
-   "lugar": "Boston, Estados Unidos",
-   "ambito": "internacional",
-   "juego": "Divinity",
-   "enlace": "",
-   "resumen": "Presentación en directo de hora y media del primer gameplay del nuevo juego de Larian Studios."
-  }
- ],
- "frase_clave": "gameplay de Divinity",
- "titulo_seo": "Gameplay de Divinity: Larian fecha su directo para 2027",
- "meta_descripcion": "El primer gameplay de Divinity se mostrará el 22 de abril de 2027 en la PAX East. Larian Studios revela nuevos detalles.",
- "dudas": [],
- "alt_imagen": "gameplay de Divinity: Gameplay de Divinity: Larian fecha su presentación para abril de 2027",
- "copia_pct": 0.4,
- "avisos_yoast": [
-  "6 de 13 frases pasan de 20 palabras (máx. 25 %)",
-  "usa palabras de transición en al menos 3 de cada 10 frases"
- ],
- "fuentes": [],
- "fuentes_material": [
-  {
-   "fuente": "Vandal",
-   "link": "https://vandal.elespanol.com/noticia/2026348015/larian-pone-fecha-al-gameplay-de-divinity-y-promete-que-eclipsara-a-baldurs-gate-3/"
-  }
- ],
- "videos": [],
- "modo": "ficha",
- "ficha": {
-  "tema": "El primer gameplay de Divinity, el nuevo juego de rol de Larian Studios, se mostrará en abril de 2027 durante la PAX East.",
-  "hechos": [
-   {
-    "dato": "El primer gameplay de Divinity se mostrará en abril durante la PAX East en Boston.",
-    "cita": "El primer gameplay de Divinity , el nuevo juego de rol de Larian Studios , se mostrará en abril durante la PAX East"
-   },
-   {
-    "dato": "La presentación será de hora y media y se podrá seguir por internet el 22 de abril de 2027.",
-    "cita": "el 22 de abril de 2027 . Los desarrolladores del estudio belga, con Swen Vincke, fundador y director del juego, a la cabeza, jugarán en directo durante 90 minutos"
-   },
-   {
-    "dato": "Divinity fue anunciado en The Game Awards 2025 como el próximo gran proyecto del estudio.",
-    "cita": "anunciado en The Game Awards 2025 como su próximo gran proyecto ambientado en el universo de fantasía"
-   },
-   {
-    "dato": "Divinity no es Original Sin 3 ni una secuela directa de Divinity: Original Sin II.",
-    "cita": "No es Original Sin 3 ni una secuela directa de Divinity: Original Sin II"
-   }
+  "titulo": "Gameplay de Divinity: Larian fecha su presentación para abril de 2027",
+  "slug": "gameplay-de-divinity",
+  "extracto": "El primer gameplay de Divinity se mostrará el 22 de abril de 2027 en la PAX East. Larian Studios revela nuevos detalles.",
+  "cuerpo_html": "<ul class=\"npc-ficha-rapida\"><li><strong>Juego:</strong> Divinity</li><li><strong>Fecha:</strong> 22 de abril de 2027</li><li><strong>Desarrolladora:</strong> Larian Studios</li></ul><p>La comunidad de los juegos de fantasía ya tiene una fecha marcada en rojo en el calendario. El esperado <strong>gameplay de Divinity</strong> verá la luz en abril durante la celebración de la PAX East en Boston, según anunciaron los desarrolladores del estudio belga.</p>\n\n<h2>¿Cuándo se verá el gameplay de Divinity?</h2>\n\n<p>La cita oficial quedó fijada para el 22 de abril de 2027. Durante esta transmisión en directo, que durará noventa minutos, el equipo encabezado por Swen Vincke, fundador y director del juego, jugará en tiempo real para mostrar las novedades de este nuevo proyecto.</p>\n\n<p>Este título es el siguiente gran paso del estudio tras su anterior obra. Sin embargo, los creadores aclararon que este nuevo Divinity no es Original Sin 3 ni tampoco una secuela directa de Divinity: Original Sin II, abriendo la puerta a nuevas experiencias dentro de su conocido universo de fantasía.</p>\n\n<h2>¿Qué sabemos de este nuevo proyecto?</h2>\n\n<p>Por ahora, los detalles sobre las mecánicas exactas son escasos. El proyecto fue anunciado originalmente en The Game Awards 2025, generando una enorme expectativa entre los fanáticos de las aventuras debido a las grandes promesas del estudio sobre su escala y ambición.</p>\n\n<p>Lectura de NPC: Desde nuestra perspectiva, que Larian muestre noventa minutos seguidos de juego en directo demuestra una confianza absoluta en su propuesta. Aunque todavía falta bastante para el evento del 22 de abril de 2027, ver el motor en movimiento nos dirá si realmente puede superar lo visto en sus entregas pasadas.</p>\n\n<p>¿Qué esperas ver en esta primera demostración en directo de Divinity?</p>",
+  "titular_naranja": "Gameplay de Divinity",
+  "titular_blanco": "fecha su presentación para abril de 2027",
+  "etiqueta": "NOTICIAS",
+  "caption": "El primer gameplay de Divinity ya tiene fecha oficial de presentación para todos los seguidores.\n\nEl estudio belga Larian Studios confirmó que mostrarán noventa minutos de juego en directo el próximo 22 de abril de 2027 durante la PAX East en Boston, con Swen Vincke a la cabeza.\n\nEste ambicioso proyecto fue anunciado en The Game Awards 2025 como el siguiente paso del estudio, aunque ya aclararon que no se trata de Original Sin 3 ni de una continuación directa de Divinity: Original Sin II.\n\nLa transmisión especial se podrá seguir por internet para conocer las primeras impresiones en movimiento de este esperado universo de fantasía.\n\n¿Qué esperas ver en este esperado gameplay de Divinity?\n\nLee la nota completa en npclatino.com (link en la bio)",
+  "hashtags": [
+    "#NPCLatino",
+    "#SoloParaGamers",
+    "#Divinity",
+    "#LarianStudios",
+    "#PAXEast"
   ],
-  "rapida": [
-   {
-    "etiqueta": "Juego",
-    "valor": "Divinity",
-    "cita": "El primer gameplay de Divinity"
-   },
-   {
-    "etiqueta": "Fecha",
-    "valor": "22 de abril de 2027",
-    "cita": "el 22 de abril de 2027"
-   },
-   {
-    "etiqueta": "Desarrolladora",
-    "valor": "Larian Studios",
-    "cita": "el nuevo juego de rol de Larian Studios"
-   }
-  ]
- },
- "material_texto": "12 Comparte en Facebook Comparte en Twitter Comparte en Whatsapp Fran G. Matas · 16:26 14/12/2026 Actualizado: 17:10 14/12/2026 El primer gameplay de Divinity , el nuevo juego de rol de Larian Studios , se mostrará en abril durante la PAX East , el evento presencial de videojuegos y juegos de mesa que se celebra en Boston (Massachusetts, Estados Unidos). Los creadores de Baldur's Gate 3 prometen que su próximo RPG \"eclipsará\" a su aclamado anterior trabajo . Larian Studios mostrará la jugabilidad de Divinity mediante una presentación de hora y media que tendrá lugar en el evento anteriormente conocido como Penny Arcade Expo y que se podrá seguir a través de internet , en diferentes plataformas, el 22 de abril de 2027 . Los desarrolladores del estudio belga, con Swen Vincke, fundador y director del juego, a la cabeza, jugarán en directo durante 90 minutos a \"una partida en directo, pura y sin editar\" . Además, quienes asistan a PAX East, podrán acceder a una zona privada para ver en exclusiva diferentes variaciones de la misma experiencia de juego. En un comunicado de prensa, Vincke asegura que han \"trabajado sin descanso para convertir Divinity en lo que creemos que será un juego que eclipsará a Baldurs Gate 3 en prácticamente todos los aspectos \". \"Tenemos un montón de ideas y juguetes nuevos, y hay muchísimas cosas que ahora sí podemos hacer \", añade el director, quien asegura que habrá una cantidad de elecciones y consecuencias tan \"inmensa\" que, en comparación, Baldur's Gate 3 parecerá \"un juego lineal\". \"El desarrollo va por buen camino y estamos deseando enseñaros lo que tenemos preparado en la PAX East de Boston ante un público en abril\", continúa Vincke. \" No habrá tráileres ni trucos; solo una partida en directo, pura y sin editar , en la que nada saldrá mal. Probablemente. Enseñarles el juego directamente a los jugadores siempre ha sido una de mis partes favoritas del desarrollo y tanto el equipo como yo estamos deseando saber qué os parece\". Divinity es el nuevo y ambicioso RPG de Larian Studios, el estudio belga responsable de Baldurs Gate 3 , anunciado en The Game Awards 2025 como su próximo gran proyecto ambientado en el universo de fantasía propia del estudio. No es Original Sin 3 ni una secuela directa de Divinity: Original Sin II , sino un nuevo inicio dentro de la marca Divinity, con un mundo renovado, historia independiente y libertad creativa total para el equipo al no depender ya de la licencia de Dungeons & Dragons.",
- "modelo": "gemini/gemini-3.5-flash-lite",
- "foto": "https://media.vandal.net/ivandal/12/63/1200x630/12/12-2026/14/202612141626623_1.jpg"
+  "es_esports": false,
+  "fecha_evento": "2027-04-22",
+  "agenda": [
+    {
+      "nombre": "PAX East 2027 - Gameplay de Divinity",
+      "inicio": "2027-04-22",
+      "fin": "",
+      "hora": "90 minutos",
+      "lugar": "Boston, Estados Unidos",
+      "ambito": "internacional",
+      "juego": "Divinity",
+      "enlace": "",
+      "resumen": "Presentación en directo de hora y media del primer gameplay del nuevo juego de Larian Studios."
+    }
+  ],
+  "frase_clave": "gameplay de Divinity",
+  "titulo_seo": "Gameplay de Divinity: Larian fecha su directo para 2027",
+  "meta_descripcion": "El primer gameplay de Divinity se mostrará el 22 de abril de 2027 en la PAX East. Larian Studios revela nuevos detalles.",
+  "dudas": [],
+  "alt_imagen": "gameplay de Divinity: Gameplay de Divinity: Larian fecha su presentación para abril de 2027",
+  "copia_pct": 0.4,
+  "avisos_yoast": [
+    "6 de 13 frases pasan de 20 palabras (máx. 25 %)",
+    "usa palabras de transición en al menos 3 de cada 10 frases"
+  ],
+  "fuentes": [],
+  "fuentes_material": [
+    {
+      "fuente": "Vandal",
+      "link": "https://vandal.elespanol.com/noticia/2026348015/larian-pone-fecha-al-gameplay-de-divinity-y-promete-que-eclipsara-a-baldurs-gate-3/"
+    }
+  ],
+  "videos": [],
+  "modo": "ficha",
+  "ficha": {
+    "tema": "El primer gameplay de Divinity, el nuevo juego de rol de Larian Studios, se mostrará en abril de 2027 durante la PAX East.",
+    "hechos": [
+      {
+        "dato": "El primer gameplay de Divinity se mostrará en abril durante la PAX East en Boston.",
+        "cita": "El primer gameplay de Divinity , el nuevo juego de rol de Larian Studios , se mostrará en abril durante la PAX East"
+      },
+      {
+        "dato": "La presentación será de hora y media y se podrá seguir por internet el 22 de abril de 2027.",
+        "cita": "el 22 de abril de 2027 . Los desarrolladores del estudio belga, con Swen Vincke, fundador y director del juego, a la cabeza, jugarán en directo durante 90 minutos"
+      },
+      {
+        "dato": "Divinity fue anunciado en The Game Awards 2025 como el próximo gran proyecto del estudio.",
+        "cita": "anunciado en The Game Awards 2025 como su próximo gran proyecto ambientado en el universo de fantasía"
+      },
+      {
+        "dato": "Divinity no es Original Sin 3 ni una secuela directa de Divinity: Original Sin II.",
+        "cita": "No es Original Sin 3 ni una secuela directa de Divinity: Original Sin II"
+      }
+    ],
+    "rapida": [
+      {
+        "etiqueta": "Juego",
+        "valor": "Divinity",
+        "cita": "El primer gameplay de Divinity"
+      },
+      {
+        "etiqueta": "Fecha",
+        "valor": "22 de abril de 2027",
+        "cita": "el 22 de abril de 2027"
+      },
+      {
+        "etiqueta": "Desarrolladora",
+        "valor": "Larian Studios",
+        "cita": "el nuevo juego de rol de Larian Studios"
+      }
+    ]
+  },
+  "material_texto": "12 Comparte en Facebook Comparte en Twitter Comparte en Whatsapp Fran G. Matas · 16:26 14/12/2026 Actualizado: 17:10 14/12/2026 El primer gameplay de Divinity , el nuevo juego de rol de Larian Studios , se mostrará en abril durante la PAX East , el evento presencial de videojuegos y juegos de mesa que se celebra en Boston (Massachusetts, Estados Unidos). Los creadores de Baldur's Gate 3 prometen que su próximo RPG \"eclipsará\" a su aclamado anterior trabajo . Larian Studios mostrará la jugabilidad de Divinity mediante una presentación de hora y media que tendrá lugar en el evento anteriormente conocido como Penny Arcade Expo y que se podrá seguir a través de internet , en diferentes plataformas, el 22 de abril de 2027 . Los desarrolladores del estudio belga, con Swen Vincke, fundador y director del juego, a la cabeza, jugarán en directo durante 90 minutos a \"una partida en directo, pura y sin editar\" . Además, quienes asistan a PAX East, podrán acceder a una zona privada para ver en exclusiva diferentes variaciones de la misma experiencia de juego. En un comunicado de prensa, Vincke asegura que han \"trabajado sin descanso para convertir Divinity en lo que creemos que será un juego que eclipsará a Baldurs Gate 3 en prácticamente todos los aspectos \". \"Tenemos un montón de ideas y juguetes nuevos, y hay muchísimas cosas que ahora sí podemos hacer \", añade el director, quien asegura que habrá una cantidad de elecciones y consecuencias tan \"inmensa\" que, en comparación, Baldur's Gate 3 parecerá \"un juego lineal\". \"El desarrollo va por buen camino y estamos deseando enseñaros lo que tenemos preparado en la PAX East de Boston ante un público en abril\", continúa Vincke. \" No habrá tráileres ni trucos; solo una partida en directo, pura y sin editar , en la que nada saldrá mal. Probablemente. Enseñarles el juego directamente a los jugadores siempre ha sido una de mis partes favoritas del desarrollo y tanto el equipo como yo estamos deseando saber qué os parece\". Divinity es el nuevo y ambicioso RPG de Larian Studios, el estudio belga responsable de Baldurs Gate 3 , anunciado en The Game Awards 2025 como su próximo gran proyecto ambientado en el universo de fantasía propia del estudio. No es Original Sin 3 ni una secuela directa de Divinity: Original Sin II , sino un nuevo inicio dentro de la marca Divinity, con un mundo renovado, historia independiente y libertad creativa total para el equipo al no depender ya de la licencia de Dungeons & Dragons.",
+  "modelo": "gemini/gemini-3.5-flash-lite",
+  "foto": "https://media.vandal.net/ivandal/12/63/1200x630/12/12-2026/14/202612141626623_1.jpg",
+  "zoom": 1.35,
+  "zoom_x": 0.5,
+  "zoom_y": 0.62
 }

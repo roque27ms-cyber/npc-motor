@@ -36,9 +36,11 @@
   "videos": [],
   "foto": "https://media.vandal.net/ivandal/12/63/1200x630/12/12-2026/14/2026121410394264_1.jpg",
   "fecha_evento": "",
-  "zoom": 1.12,
+  "zoom": 1.15,
   "zoom_x": 0.5,
-  "zoom_y": 0.56,
+  "zoom_y": 0.6,
   "alt_imagen": "Spyro A Realm Beyond: Spyro A Realm Beyond en Switch 2 no tendrá cartucho completo",
-  "agenda": []
+  "agenda": [],
+  "plantilla": "impacto",
+  "foco_x": 0.62
 }

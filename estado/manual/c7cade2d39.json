@@ -1,0 +1,54 @@
+{
+  "titulo": "Street Fighter V vuelve online y regresa a PlayStation Store y Steam",
+  "frase_clave": "Street Fighter V online",
+  "titulo_seo": "Street Fighter V online: vuelve tras siete semanas",
+  "meta_descripcion": "Street Fighter V online está de vuelta: Capcom terminó su trabajo de seguridad y el juego regresó a PlayStation Store y Steam. Esto es lo que falta.",
+  "extracto": "Street Fighter V online está de vuelta: Capcom terminó el trabajo de seguridad y el juego regresó a PlayStation Store y Steam.",
+  "titular_naranja": "Street Fighter V",
+  "titular_blanco": "vuelve online y a las tiendas",
+  "etiqueta": "NOTICIAS",
+  "claves": [
+    "Capcom restauró el online de Street Fighter V el 14 de diciembre a las 5:30 p. m. (hora del Pacífico).",
+    "El juego vuelve a venderse en PlayStation Store y Steam tras unas siete semanas fuera.",
+    "El trabajo en Shadaloo C.R.I. sigue y el contenido del Dojo aún no está disponible."
+  ],
+  "pregunta": "¿Vuelves a SFV o ya te quedaste en Street Fighter 6?",
+  "hashtags": [
+    "#NPCLatino",
+    "#SoloParaGamers",
+    "#StreetFighterV",
+    "#Capcom",
+    "#FGC"
+  ],
+  "cuerpo_html": "<p>Street Fighter V online está de vuelta. Capcom terminó el trabajo para reforzar la seguridad de los servidores del juego. Además, el título volvió a venderse en PlayStation Store y Steam.</p>\n<h2>Qué anunció Capcom sobre Street Fighter V online</h2>\n<p>Primero, el aviso salió en la cuenta oficial de Street Fighter en X. Según Capcom, las funciones en línea quedaron restauradas el 14 de diciembre a las 5:30 p. m., hora del Pacífico. En República Dominicana eso fue a las 9:30 p. m. del mismo día.</p>\n<p>Sin embargo, no todo volvió. Capcom aclaró que el trabajo en Shadaloo C.R.I. sigue en curso. Por eso, el contenido ligado al Dojo todavía no está disponible. Eso sí, el escenario Dojo dentro del juego se puede usar.</p>\n<h2>Por qué se apagó el juego</h2>\n<p>Todo empezó a finales de octubre. En ese momento, Capcom <a href=\"https://x.com/StreetFighter/status/2114884844912074843\">avisó en X</a> que el contenido en línea quedaba fuera para reforzar la seguridad ligada a PHP, el lenguaje de programación que usan las versiones de PS4 y Steam. Después, confirmó que las ventas en PlayStation Store y Steam se suspenderían por etapas.</p>\n<p>En concreto, el problema venía de dos vulnerabilidades críticas en PHP. The PHP Foundation las calificó con 9.2 en la escala CVSSv4. Mientras tanto, el modo sin conexión siguió activo para quien ya tenía el juego. En resumen, Street Fighter V online pasó unas siete semanas apagado.</p>\n<h2>Lo que significa para el jugador</h2>\n<p>Si tienes el juego en PS4 o PC, ya puedes volver a buscar partidas en línea. Además, quien no lo tenía puede comprarlo otra vez en las tiendas digitales. Como contexto, Street Fighter V salió el 16 de febrero de 2016 y cerró su plantel con 46 luchadores.</p>\n<p>Por otro lado, falta el contenido del Dojo. Sin embargo, Capcom no dio fecha para su regreso. Por lo tanto, si lo usabas para practicar combos, toca esperar otro aviso oficial.</p>\n<h2>Lectura de NPC</h2>\n<p>Opinión: es una buena señal que Capcom arreglara Street Fighter V online en lugar de dejarlo morir. Para muchos jugadores latinos, SFV sigue siendo una entrada barata a la FGC. Por eso, ahora falta ver si la comunidad vuelve a llenar sus salas. ¿Vuelves a SFV o ya te quedaste en Street Fighter 6?</p>",
+  "caption": "Street Fighter V vuelve online y regresa a las tiendas digitales. 🥊\n\nCapcom terminó el trabajo de seguridad en los servidores del juego. Según su aviso oficial, el online quedó restaurado el 14 de diciembre a las 5:30 p. m. hora del Pacífico (9:30 p. m. en RD), y el juego volvió a PlayStation Store y Steam.\n\nEl apagón empezó a finales de octubre por dos vulnerabilidades críticas en PHP, el lenguaje que usan las versiones de PS4 y Steam. Durante unas siete semanas solo se pudo jugar sin conexión y la venta se suspendió por etapas.\n\nOjo: el trabajo en Shadaloo C.R.I. sigue y el contenido del Dojo todavía no está disponible, aunque el escenario Dojo sí se puede usar.\n\n¿Vuelves a SFV o ya te quedaste en Street Fighter 6?\n\nLee la nota completa en npclatino.com (link en la bio)",
+  "fuentes": [
+    {
+      "fuente": "Street Fighter en X (aviso de Capcom)",
+      "link": "https://x.com/StreetFighter/status/2114884844912074843"
+    }
+  ],
+  "fuentes_material": [
+    {
+      "fuente": "EventHubs",
+      "link": "https://www.eventhubs.com/news/2026/dec/15/server-security-sf5-back-online/"
+    },
+    {
+      "fuente": "VGTimes",
+      "link": "https://vgtimes.com/gaming-news/177948-street-fighter-v-returns-online-after-seven-weeks-offline-for-server-security-work.html"
+    },
+    {
+      "fuente": "VGC",
+      "link": "https://videogameschronicle.com/news/capcom-has-temporarily-delisted-street-fighter-5-and-turned-off-its-servers-as-it-works-on-php-security-issue"
+    }
+  ],
+  "liquipedia": [],
+  "videos": [],
+  "alt_imagen": "Street Fighter V online: arte oficial de Ryu",
+  "fecha_evento": "",
+  "agenda": [],
+  "es_esports": false,
+  "foto": "https://shared.steamstatic.com/store_item_assets/steam/apps/310950/library_hero.jpg",
+  "foco_x": 0.5,
+  "slug": "street-fighter-v-online"
+}
