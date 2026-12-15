@@ -16,23 +16,19 @@
     "lado": "todo"
    },
    {
-    "t": 3.5,
+    "t": 4,
     "lado": "todo"
    },
    {
-    "t": 7,
+    "t": 8,
     "lado": "todo"
    },
    {
-    "t": 10.5,
+    "t": 12,
     "lado": "todo"
    },
    {
-    "t": 14,
-    "lado": "todo"
-   },
-   {
-    "t": 17.5,
+    "t": 17,
     "lado": "todo"
    },
    {
@@ -40,7 +36,10 @@
     "lado": "todo"
    }
   ],
-  "oscurecer": 0.05
+  "oscurecer": 0,
+  "modo": "banda",
+  "recorte": "crop=ih*4/3:ih",
+  "banda_y": 40
  },
  "lineas": [
   {
@@ -50,7 +49,8 @@
     "tipo": "texto",
     "grande": "TODOS TIENEN TU CARRO",
     "chico": "GTA SAN ANDREAS · PS2"
-   }
+   },
+   "titulo": "¿TODOS CON TU CARRO?"
   },
   {
    "texto": "No era casualidad: la PS2 solo podía tener 8 modelos de carro cargados a la vez.",
@@ -60,7 +60,8 @@
     "valor": 8,
     "sufijo": " MODELOS",
     "etiqueta": "CARGADOS A LA VEZ"
-   }
+   },
+   "titulo": "SOLO 8 MODELOS"
   },
   {
    "texto": "Y uno de esos 8 siempre era el tuyo.",
@@ -72,22 +73,14 @@
    }
   },
   {
-   "texto": "Por eso el juego llenaba el tráfico con tu mismo carro.",
-   "pausa": 0.15,
-   "visual": {
-    "tipo": "texto",
-    "grande": "COPIAS EN LA CALLE",
-    "chico": "NO ERA MALA SUERTE"
-   }
-  },
-  {
    "texto": "Y por eso los garajes borran tu carro cuando cierras la puerta: para liberar memoria.",
    "pausa": 0.15,
    "visual": {
     "tipo": "texto",
     "grande": "EL GARAJE LO BORRA",
     "chico": "Y LO VUELVE A CREAR AL ABRIR"
-   }
+   },
+   "titulo": "EL GARAJE LO BORRA"
   },
   {
    "texto": "Lo contó Obbe Vermeij, director técnico de Rockstar en esa época.",
@@ -96,7 +89,8 @@
     "tipo": "texto",
     "grande": "PALABRA DE ROCKSTAR",
     "chico": "OBBE VERMEIJ · EXDIRECTOR TÉCNICO"
-   }
+   },
+   "titulo": "PALABRA DE ROCKSTAR"
   },
   {
    "texto": "¿A ti también te pasaba?",
@@ -107,5 +101,6 @@
     "chico": "CUÉNTAME EN LOS COMENTARIOS ↓"
    }
   }
- ]
+ ],
+ "estilo": "limpio"
 }

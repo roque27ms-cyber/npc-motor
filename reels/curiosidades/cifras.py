@@ -92,9 +92,17 @@ class Fondo:
             if isinstance(tr, (int, float)): tr = {"t": tr, "lado": FONDO.get("lado", "der")}
             x = {"izq": "0", "der": "iw/2", "todo": "0"}[tr.get("lado", "der")]
             cw = "iw/2" if tr.get("lado", "der") != "todo" else "iw"
-            vf = f"crop={cw}:ih:{x}:0,crop='min(iw,ih*9/16)':ih,scale={W}:{H},eq=brightness=0.04:contrast=1.08:saturation=1.25,fps={FPS}"
+            pre = FONDO.get("recorte")
+            pre = (pre + ",") if pre else ""
+            if FONDO.get("modo") == "banda":
+                bh = FONDO.get("banda_y", 120)
+                vf = (f"{pre}eq=brightness=0.05:contrast=1.1:saturation=1.3,split[a][b];"
+                      f"[a]scale=-2:{H},crop={W}:{H},boxblur=28:2,eq=brightness=-0.18:saturation=1.1[bg];"
+                      f"[b]scale={W}:-2[fg];[bg][fg]overlay=0:(H-h)/2-{bh},fps={FPS}")
+            else:
+                vf = f"{pre}crop={cw}:ih:{x}:0,crop='min(iw,ih*9/16)':ih,scale={W}:{H},eq=brightness=0.04:contrast=1.08:saturation=1.25,fps={FPS}"
             s.p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-ss", f"{tr['t'] + k / FPS:.3f}", "-i", os.path.join(AQUI, FONDO["archivo"]),
-                                    "-vf", vf, "-f", "rawvideo", "-pix_fmt", "bgra", "-"], stdout=subprocess.PIPE)
+                                    ("-filter_complex" if FONDO.get("modo") == "banda" else "-vf"), vf, "-f", "rawvideo", "-pix_fmt", "bgra", "-"], stdout=subprocess.PIPE)
         s.key = (beat, k)
         b = s.p.stdout.read(W * H * 4)
         return cairo.ImageSurface.create_for_data(bytearray(b), cairo.FORMAT_ARGB32, W, H) if len(b) == W * H * 4 else None
@@ -177,6 +185,43 @@ def v_cierre(ctx, v, t, t0, d):
     ctx.new_path(); ctx.arc(W / 2, 1225, 52 * (0.6 + 0.4 * ease(a2)), 0, 6.2832); ctx.set_source_rgba(*ORANGE, a2); ctx.fill()
     text(ctx, "NPC", W / 2, 1238, DISP, 34, NAVY, "c", a2)
 
+LIMPIO = G.get("estilo") == "limpio"
+def titulo_corto(ctx, s, t, t0, col2=ORANGE, y0=345):
+    words = s.split(); font(ctx, DISP, 100); rows, cur = [], ""
+    for w in words:
+        test = (cur + " " + w).strip()
+        if cur and tw(ctx, test) > W - 160: rows.append(cur); cur = w
+        else: cur = test
+    rows.append(cur); rows = rows[:2]
+    g = cairo.LinearGradient(0, 250, 0, 620); g.add_color_stop_rgba(0, 0, 0, 0, 0.55); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+    ctx.set_source(g); ctx.rectangle(0, 250, W, 370); ctx.fill()
+    for k, row in enumerate(rows):
+        tk = t0 + 0.06 * k; a = clamp((t - tk) / 0.08)
+        size = fit(ctx, row, 100, W - 150)
+        text(ctx, row, 70, y0 + k * 104, DISP, size, col2 if k == len(rows) - 1 else WHITE, "l", a, back((t - tk) / 0.25) if t > tk else 0.01, stroke=12, slant=0.08)
+def subtitulos(ctx, t):
+    cur = None
+    for i, c in enumerate(CHUNKS):
+        end = min(CHUNKS[i + 1][0]["t"] if i + 1 < len(CHUNKS) else 1e9, c[-1]["t"] + c[-1]["d"] + 0.35)
+        if c[0]["t"] - 0.04 <= t < end: cur = c
+    if not cur: return
+    font(ctx, DISP, 60); sp = 24; ws = [tw(ctx, w["w"]) for w in cur]
+    x = (W - (sum(ws) + sp * (len(cur) - 1))) / 2
+    for w, wd in zip(cur, ws):
+        act = w["t"] <= t < w["t"] + w["d"] + 0.04; on = w["t"] <= t
+        text(ctx, w["w"], x + wd / 2, 1232, DISP, 60, YEL if act else WHITE, "c", 1.0 if on else 0.5, 1 + (0.05 if act else 0), stroke=12)
+        x += wd + sp
+def _chunks():
+    out = []
+    for li in range(NL):
+        cur = []
+        for w in [w for w in WORDS if w["line"] == li]:
+            cur.append(w)
+            if len(cur) >= 4 or w["w"][-1] in ",.:?…": out.append(cur); cur = []
+        if cur: out.append(cur)
+    return out
+CHUNKS = _chunks()
+
 VIS = {"contador": v_contador, "texto": v_texto, "barras": v_barras, "cierre": v_cierre}
 
 def caption_small(ctx, t, i):
@@ -203,9 +248,14 @@ def frame(ctx, t):
     if i > 0 and pi_ < 0.15:  # entrada con empuje
         k = 1 + 0.06 * (1 - pi_ / 0.15); ctx.translate(W / 2, H / 2); ctx.scale(k, k); ctx.translate(-W / 2, -H / 2)
     v = L[i].get("visual", {"tipo": "texto", "grande": L[i]["texto"].upper()})
-    VIS[v["tipo"]](ctx, v, t, S[i], dur(i))
-    ctx.restore()
-    if v["tipo"] not in ("cierre", "texto", "barras"): caption_small(ctx, t, i)
+    if LIMPIO and v["tipo"] != "cierre":
+        tit = L[i].get("titulo")
+        if tit: titulo_corto(ctx, tit, t, S[i] + 0.05)
+        ctx.restore(); subtitulos(ctx, t)
+    else:
+        VIS[v["tipo"]](ctx, v, t, S[i], dur(i))
+        ctx.restore()
+        if v["tipo"] not in ("cierre", "texto", "barras"): caption_small(ctx, t, i)
     if i > 0 and pi_ < 0.1:
         ctx.set_source_rgba(1, 1, 1, 0.3 * (1 - pi_ / 0.1)); ctx.paint()
 
