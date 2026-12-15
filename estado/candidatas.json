@@ -1,39 +1,4 @@
 {
- "a75f94a37a": {
-  "puntaje": 12.0,
-  "titular": "Helldivers 2 anuncia un nuevo bono de guerra esencial, Helldrivers, disponible el 8 de diciembre",
-  "motivo": "2 fuentes · 2 en las últimas 6 h · fuente oficial",
-  "fuentes": [
-   {
-    "fuente": "PlayStation.Blog en español",
-    "titulo": "Helldivers 2 anuncia un nuevo bono de guerra esencial, Helldrivers, disponible el 8 de diciembre",
-    "link": "https://blog.es.playstation.com/2026/12/01/helldivers-2-anuncia-un-nuevo-bono-de-guerra-esencial-helldrivers-disponible-el-8-de-diciembre/",
-    "tipo": "primaria",
-    "idioma": "es",
-    "fecha": "2026-12-01T14:02+00:00",
-    "resumen": "Helldivers, este bono de guerra es un poco diferente a lo que habéis visto hasta ahora. Queríamos explorar una selección de armas, armaduras y elementos altamente concentrada, compacta y tan espectacular como siempre, lista para desbloquearse a lo largo de dos páginas en lugar de tres. Y estamos impacientes por compartir el resultado con vosotros. […]",
-    "imagen": null
-   },
-   {
-    "fuente": "PlayStation.Blog LATAM",
-    "titulo": "Helldivers 2 anuncia un nuevo Bono de guerra esencial, Helldrivers, disponible el 8 de diciembre",
-    "link": "https://blog.latam.playstation.com/2026/12/01/helldivers-2-anuncia-un-nuevo-bono-de-guerra-esencial-helldrivers-disponible-el-8-de-diciembre/",
-    "tipo": "primaria",
-    "idioma": "es",
-    "fecha": "2026-12-01T15:26+00:00",
-    "resumen": "Helldivers, este Bono de guerra es un poco distinto de lo que ya han visto. Queríamos explorar una selección de armas, armaduras y objetos concentrada, compacta y rimbombante, disponible para desbloquear en dos páginas en lugar de tres. Nos llena de emoción compartir con ustedes nuestras ideas. Presentamos el nuevo “Bono de guerra esencial”. Esta […]",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.1,
-  "id": "a75f94a37a",
-  "creada": "2026-12-01T15:30+00:00",
-  "links": [
-   "https://blog.es.playstation.com/2026/12/01/helldivers-2-anuncia-un-nuevo-bono-de-guerra-esencial-helldrivers-disponible-el-8-de-diciembre/",
-   "https://blog.latam.playstation.com/2026/12/01/helldivers-2-anuncia-un-nuevo-bono-de-guerra-esencial-helldrivers-disponible-el-8-de-diciembre/"
-  ]
- },
  "6768d4ece0": {
   "puntaje": 10.4,
   "titular": "Players’ Choice: Votad por el mejor lanzamiento de noviembre",
@@ -23628,6 +23593,102 @@
    "https://tierragamer.com/noticias/videojuegos/remake-de-knights-of-the-old-republic-no-usa-ia-generativa-aclara-desarrollador/",
    "https://www.gamespot.com/articles/kotor-remake-does-not-use-genai-dev-claims-only-humans/",
    "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai"
+  ]
+ },
+ "ca94f3d455": {
+  "puntaje": 9.8,
+  "titular": "Astro Bot se une hoy al catálogo de juegos mientras echamos la vista atrás a PlayStation Plus en 2026",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "PlayStation.Blog en español",
+    "titulo": "Astro Bot se une hoy al catálogo de juegos mientras echamos la vista atrás a PlayStation Plus en 2026",
+    "link": "https://blog.es.playstation.com/2026/12/15/astro-bot-se-une-hoy-al-catalogo-de-juegos-mientras-echamos-la-vista-atras-a-playstation-plus-en-2026/",
+    "tipo": "primaria",
+    "idioma": "es",
+    "fecha": "2026-12-15T13:12+00:00",
+    "resumen": "Las fiestas ya están aquí y 2026 está a punto de terminar, pero todavía hay tiempo para una última aventura. A partir de hoy, Astro Bot se une al catálogo de juegos de PlayStation Plus para suscriptores Extra y Premium, brindando la oportunidad a más jugadores para que se unan a su aventura espacial gigante. […]",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 3.1,
+  "id": "ca94f3d455",
+  "creada": "2026-12-15T16:16+00:00",
+  "links": [
+   "https://blog.es.playstation.com/2026/12/15/astro-bot-se-une-hoy-al-catalogo-de-juegos-mientras-echamos-la-vista-atras-a-playstation-plus-en-2026/"
+  ]
+ },
+ "2ed666ec86": {
+  "puntaje": 9.6,
+  "titular": "Path of Exile 2 Sees Over 958,000 Concurrent Players Following 1.0 Launch",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "This Week in Videogames",
+    "titulo": "Path of Exile 2 Sees Over 958,000 Concurrent Players Following 1.0 Launch",
+    "link": "https://thisweekinvideogames.com/news/path-of-exile-2-sees-over-958000-concurrent-players-following-1-0-launch/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-15T11:59+00:00",
+    "resumen": "The game has been in early access on PC, PS5, and Xbox for over two years, and alongside the 1.0 update it also went free-to-play. The post Path of Exile 2 Sees Over 958,000 Concurrent Players Following 1.0 Launch appeared first on This Week in Videogames - TWIV .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 4.3,
+  "id": "2ed666ec86",
+  "creada": "2026-12-15T16:16+00:00",
+  "links": [
+   "https://thisweekinvideogames.com/news/path-of-exile-2-sees-over-958000-concurrent-players-following-1-0-launch/"
+  ]
+ },
+ "faebb0827c": {
+  "puntaje": 9.3,
+  "titular": "Nintendo Appears to Issue New eShop Guidelines Banning Low-Effort, Misleading Titles",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "This Week in Videogames",
+    "titulo": "Nintendo Appears to Issue New eShop Guidelines Banning Low-Effort, Misleading Titles",
+    "link": "https://thisweekinvideogames.com/news/nintendo-appears-to-issue-new-eshop-guidelines-banning-low-effort-misleading-titles/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-15T10:38+00:00",
+    "resumen": "The updated guidelines bans content that contains \"asset repetition\" or \"materially misrepresents\" its gameplay in marketing The post Nintendo Appears to Issue New eShop Guidelines Banning Low-Effort, Misleading Titles appeared first on This Week in Videogames - TWIV .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 5.6,
+  "id": "faebb0827c",
+  "creada": "2026-12-15T16:16+00:00",
+  "links": [
+   "https://thisweekinvideogames.com/news/nintendo-appears-to-issue-new-eshop-guidelines-banning-low-effort-misleading-titles/"
+  ]
+ },
+ "ee30d92969": {
+  "puntaje": 9.2,
+  "titular": "Three more SNES games arrive on Switch Online, including one Japanese game getting its first Western release",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "VGC News",
+    "titulo": "Three more SNES games arrive on Switch Online, including one Japanese game getting its first Western release",
+    "link": "https://www.videogameschronicle.com/news/three-more-snes-games-arrive-on-switch-online-including-one-japanese-game-getting-its-first-western-release/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-15T10:33+00:00",
+    "resumen": "Dragon View, Mr Nutz and Umihara Kawase are now available on Nintendo Classics",
+    "imagen": "https://www.videogameschronicle.com/files/2026/12/mr-nutz.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 5.7,
+  "id": "ee30d92969",
+  "creada": "2026-12-15T16:16+00:00",
+  "links": [
+   "https://www.videogameschronicle.com/news/three-more-snes-games-arrive-on-switch-online-including-one-japanese-game-getting-its-first-western-release/"
   ]
  }
 }
