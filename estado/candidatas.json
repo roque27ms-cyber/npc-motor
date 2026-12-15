@@ -1,87 +1,4 @@
 {
- "6768d4ece0": {
-  "puntaje": 10.4,
-  "titular": "Players’ Choice: Votad por el mejor lanzamiento de noviembre",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "PlayStation.Blog en español",
-    "titulo": "Players’ Choice: Votad por el mejor lanzamiento de noviembre",
-    "link": "https://blog.es.playstation.com/2026/12/01/players-choice-votad-por-el-mejor-lanzamiento-de-noviembre/",
-    "tipo": "primaria",
-    "idioma": "es",
-    "fecha": "2026-12-01T16:01+00:00",
-    "resumen": "El mes pasado estuvo repleto de lanzamientos que han batido récords. Algunos de los mayores lanzamientos incluyeron Grand Theft Auto VI y Warhammer Survivors. ¿Cuál ha sido vuestro juego favorito? ¿Cómo funciona? Al final de cada mes, PlayStation Blog abrirá una encuesta en la que podrás votar por el mejor juego nuevo lanzado durante ese mes. […]",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.5,
-  "id": "6768d4ece0",
-  "creada": "2026-12-01T16:30+00:00",
-  "links": [
-   "https://blog.es.playstation.com/2026/12/01/players-choice-votad-por-el-mejor-lanzamiento-de-noviembre/"
-  ]
- },
- "a8284a4644": {
-  "puntaje": 10.1,
-  "titular": "Hideo Kojima says OD is so scary that ‘not just number one, but number two will come out’",
-  "motivo": "2 fuentes · 2 en las últimas 6 h · fuente oficial",
-  "fuentes": [
-   {
-    "fuente": "VGC News",
-    "titulo": "Hideo Kojima says OD is so scary that ‘not just number one, but number two will come out’",
-    "link": "https://www.videogameschronicle.com/news/hideo-kojima-says-od-is-so-scary-that-not-just-number-one-but-number-two-will-come-out/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-01T12:23+00:00",
-    "resumen": "The Death Stranding creator joked that he wanted to include diapers with a special edition",
-    "imagen": "https://www.videogameschronicle.com/files/2026/12/od-kojima.jpg"
-   },
-   {
-    "fuente": "Kotaku",
-    "titulo": "Hideo Kojima Jokes That OD: Knock Is So Scary You’ll Do ‘Not Just Number One, But Number Two’",
-    "link": "https://kotaku.com/hideo-kojima-od-knock-death-stranding-xbox-horror-games-2001002012",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-01T11:30+00:00",
-    "resumen": "However, there will also be a mode for those who can't handle horror",
-    "imagen": "https://kotaku.com/app/uploads/2026/12/OD-KNOCK.jpeg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 4.1,
-  "id": "a8284a4644",
-  "creada": "2026-12-01T16:30+00:00",
-  "links": [
-   "https://www.videogameschronicle.com/news/hideo-kojima-says-od-is-so-scary-that-not-just-number-one-but-number-two-will-come-out/",
-   "https://kotaku.com/hideo-kojima-od-knock-death-stranding-xbox-horror-games-2001002012"
-  ]
- },
- "fe12dc5d1c": {
-  "puntaje": 10.0,
-  "titular": "Kirby and the World Beyond release date and special Joy-Con controllers confirmed by Nintendo",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "VGC News",
-    "titulo": "Kirby and the World Beyond release date and special Joy-Con controllers confirmed by Nintendo",
-    "link": "https://www.videogameschronicle.com/news/kirby-and-the-world-beyond-release-date-and-special-joy-con-controllers-confirmed-by-nintendo/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-01T14:04+00:00",
-    "resumen": "The 3D Kirby platformer will be released in March",
-    "imagen": "https://www.videogameschronicle.com/files/2026/12/Screenshot-2026-12-01-140146.jpg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 2.4,
-  "id": "fe12dc5d1c",
-  "creada": "2026-12-01T16:30+00:00",
-  "links": [
-   "https://www.videogameschronicle.com/news/kirby-and-the-world-beyond-release-date-and-special-joy-con-controllers-confirmed-by-nintendo/"
-  ]
- },
  "9debf4e8a1": {
   "puntaje": 10.4,
   "titular": "Bluey's Happy Snaps | Christmas Update Trailer",
@@ -23689,6 +23606,157 @@
   "creada": "2026-12-15T16:16+00:00",
   "links": [
    "https://www.videogameschronicle.com/news/three-more-snes-games-arrive-on-switch-online-including-one-japanese-game-getting-its-first-western-release/"
+  ]
+ },
+ "c7cade2d39": {
+  "puntaje": 16.4,
+  "titular": "Server security work for Street Fighter 5 is now complete, once again available for the PlayStation Store and Steam",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "EventHubs (Street Fighter)",
+    "titulo": "Server security work for Street Fighter 5 is now complete, once again available for the PlayStation Store and Steam",
+    "link": "https://www.eventhubs.com/news/2026/dec/15/server-security-sf5-back-online/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-15T16:59+00:00",
+    "resumen": "Back in October, Street Fighter 5 and Dragon Ball FighterZ were shutdown for emergency maintenance. It was suspected that this was due to something known as the \"PHP vulnerability.\" \"The PHP security team is giving advance notice: Upcoming security release Wed, Oct 21st 2026, 14:00UTC, two critical vulnerabilities, both rated CVSSv4 9.2. PHP users are encouraged to prepare to update. Earlier release if details become public or active exploit evidence,\" said The PHP Foundation with regards to the ...",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "c7cade2d39",
+  "creada": "2026-12-15T17:16+00:00",
+  "links": [
+   "https://www.eventhubs.com/news/2026/dec/15/server-security-sf5-back-online/"
+  ]
+ },
+ "0a91786946": {
+  "puntaje": 14.2,
+  "titular": "Las primeras reacciones a Vengadores: Doomsday son malas noticias para Marvel",
+  "motivo": "5 fuentes · 3 en las últimas 6 h",
+  "fuentes": [
+   {
+    "fuente": "Vida Extra",
+    "titulo": "Primeras reacciones a Vengadores: Doomsday: \"alocada y ambiciosa\", con exceso de fan service y un Robert Downey Jr. que da \"auténtico miedo\"",
+    "link": "https://www.vidaextra.com/cine/primeras-reacciones-a-vengadores-doomsday-alocada-ambiciosa-exceso-fan-service-robert-downey-jr-que-da-autentico-miedo",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-15T08:53+00:00",
+    "resumen": "Parece mentira, pero estamos a punto de poder acudir a las salas de cine para disfrutar de Vengadores: Doomsday . Siete años han pasado desde el estreno de la última cinta del grupo de superhéroes de Marvel y los hermanos Anthony y Joe Russo han preparado el siguiente gran salto para el UCM. Como ya sabéis, el argumento reúne a héroes de distintos universos —entre ellos los Vengadores, los Nuevos Vengadores, los Cuatro Fantásticos y los X-Men clásicos— frente a una amenaza multiversal encabezada por Doctor Doom, el cual es interpretado por el mismísimo Robert Downey Jr. Lo llamativo es que muc",
+    "imagen": "https://i.blogs.es/83f70b/mcdavdo_wd028/1024_2000.jpeg"
+   },
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Vengadores: Doomsday divide a la crítica con sus primeras reacciones: emocionante, pero irregular",
+    "link": "https://www.hobbyconsolas.com/hobbycine/vengadores-doomsday-divide-critica-con-sus-primeras-reacciones-emocionante-pero-irregular_7073479_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-15T07:15+00:00",
+    "resumen": "El embargo a las primeras reacciones de Vengadores: Doomsday se ha levantado y la crítica no perdona las flaquezas que presenta la película de Marvel.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/07/12/6a533e4baccf33-66850905.jpeg"
+   },
+   {
+    "fuente": "TierraGamer",
+    "titulo": "Avengers: Doomsday recibe sus primeras críticas y parece una de las cintas más divisivas de Marvel",
+    "link": "https://tierragamer.com/noticias/cine/avengers-doomsday-recibe-sus-primeras-criticas-y-parece-una-de-las-cintas-mas-divisivas-de-marvel/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-15T16:20+00:00",
+    "resumen": "Avengers: Doomsday recibió sus primeras impresiones y parece que tendremos un espectáculo visual, pero con una historia que no cumple. La entrada Avengers: Doomsday recibe sus primeras críticas y parece una de las cintas más divisivas de Marvel la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
+    "imagen": null
+   },
+   {
+    "fuente": "IGN España",
+    "titulo": "Las primeras reacciones a Vengadores: Doomsday son malas noticias para Marvel",
+    "link": "https://es.ign.com/avengers-the-kang-dynasty/236580/las-primeras-reacciones-a-vengadores-doomsday-son-malas-noticias-para-marvel",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-15T11:25+00:00",
+    "resumen": "Pánico El estreno de Vengadores: Doomsday está a la vuelta de la esquina. ¿Sabes lo que significa? Además de que pronto podrás disfrutar de una de las películas más esperadas del año, que los críticos ya han tenido la oportunidad de ver la nueva entrega de los hermanos Russo. La nueva …",
+    "imagen": "https://sm.ign.com/ign_es/screenshot/default/sin-titulo-1_ju6b.jpg"
+   },
+   {
+    "fuente": "Kotaku",
+    "titulo": "Avengers: Doomsday Is Already Getting Hammered As ‘The Worst Movie In The MCU By A Considerable Margin’",
+    "link": "https://kotaku.com/avengers-doomsday-early-review-social-media-impressions-2001009318",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-15T14:42+00:00",
+    "resumen": "A giant cast of old faves can't outweigh some glaring issues in the latest MCU crossover",
+    "imagen": "https://kotaku.com/app/uploads/2026/11/cyclops-1280x705.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.9,
+  "id": "0a91786946",
+  "creada": "2026-12-15T17:16+00:00",
+  "links": [
+   "https://www.vidaextra.com/cine/primeras-reacciones-a-vengadores-doomsday-alocada-ambiciosa-exceso-fan-service-robert-downey-jr-que-da-autentico-miedo",
+   "https://www.hobbyconsolas.com/hobbycine/vengadores-doomsday-divide-critica-con-sus-primeras-reacciones-emocionante-pero-irregular_7073479_0.html",
+   "https://tierragamer.com/noticias/cine/avengers-doomsday-recibe-sus-primeras-criticas-y-parece-una-de-las-cintas-mas-divisivas-de-marvel/",
+   "https://es.ign.com/avengers-the-kang-dynasty/236580/las-primeras-reacciones-a-vengadores-doomsday-son-malas-noticias-para-marvel",
+   "https://kotaku.com/avengers-doomsday-early-review-social-media-impressions-2001009318"
+  ]
+ },
+ "c623b4bf4f": {
+  "puntaje": 10.4,
+  "titular": "Saludos de temporada 2026 de parte del Blog de PlayStation y amigos",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "PlayStation.Blog LATAM",
+    "titulo": "Saludos de temporada 2026 de parte del Blog de PlayStation y amigos",
+    "link": "https://blog.latam.playstation.com/2026/12/15/saludos-de-temporada-2026-de-parte-del-blog-de-playstation-y-amigos/",
+    "tipo": "primaria",
+    "idioma": "es",
+    "fecha": "2026-12-15T17:01+00:00",
+    "resumen": "2026 se acerca a su fin, pero no podemos evitar mirar atrás para celebrar este increíble año para los videojuegos.",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "c623b4bf4f",
+  "creada": "2026-12-15T17:16+00:00",
+  "links": [
+   "https://blog.latam.playstation.com/2026/12/15/saludos-de-temporada-2026-de-parte-del-blog-de-playstation-y-amigos/"
+  ]
+ },
+ "2249dcb5f5": {
+  "puntaje": 9.8,
+  "titular": "Sony confirma que Until Dawn 2 no tendrá modos gráficos en PS5 ni en PS5 Pro",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "Sony confirma que Until Dawn 2 no tendrá modos gráficos en PS5 ni en PS5 Pro",
+    "link": "https://vandal.elespanol.com/noticia/2026349017/sony-confirma-que-until-dawn-2-no-tendra-modos-graficos-en-ps5-ni-en-ps5-pro/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-15T16:06+00:00",
+    "resumen": "Until Dawn 2, el juego de terror narrativo con decisiones exclusivo de PS5, funcionará a 30 fotogramas por segundo en todas las versiones de la consola de Sony. Sony aclara que Until Dawn 2 , el juego de terror narrativo para PS5 , funcionará a 30 fotogramas por segundo en la versión estándar de la consola y en PlayStation 5 Pro . Así, el drama interactivo desarrollado por Firesprite se suma a Grand Theft Auto VI y otros pocos juegos que están limitados a 30 FPS en PS5 Pro. El videojuego desarrollado por Firesprite, los creadores de Horizon Call of the Mountain para PS VR2 y adquiridos por Pla",
+    "imagen": "https://media.vandal.net/m/12-2026/15/202612151754138_1.jpg"
+   },
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Until Dawn 2 se sube al carro de GTA 6 y solo ofrecerá un modo gráfico a 30 fps, incluso en PS5 Pro, además de detallar otras funciones",
+    "link": "https://www.hobbyconsolas.com/videojuegos/until-dawn-2-se-sube-carro-gta-6-solo-ofrecera-un-modo-grafico-30-fps-incluso-ps5-pro-ademas-detallar-otras-funciones_7073849_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-15T16:22+00:00",
+    "resumen": "Se han dado a conocer las especificaciones técnicas de GTA 6 en PS5, que se verá limitado a 30 frames por segundo, pero ofrecerá también ray tracing.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/15/6b216925131df4-38099159.jpeg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.9,
+  "id": "2249dcb5f5",
+  "creada": "2026-12-15T17:16+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026349017/sony-confirma-que-until-dawn-2-no-tendra-modos-graficos-en-ps5-ni-en-ps5-pro/",
+   "https://www.hobbyconsolas.com/videojuegos/until-dawn-2-se-sube-carro-gta-6-solo-ofrecera-un-modo-grafico-30-fps-incluso-ps5-pro-ademas-detallar-otras-funciones_7073849_0.html"
   ]
  }
 }
