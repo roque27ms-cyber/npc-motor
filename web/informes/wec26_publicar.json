@@ -1,0 +1,85 @@
+{
+ "yoast": {
+  "articulo": [],
+  "junn": [],
+  "desz": [],
+  "instnct": [],
+  "panini": [],
+  "ricky": [],
+  "loyal": []
+ },
+ "pasada1": {
+  "articulo": {
+   "http": 200,
+   "link": "https://npclatino.com/noticias/esports/2026/seleccion-dominicana-mundial-de-mobile-legends-wec26/",
+   "status": "publish"
+  },
+  "junn": {
+   "http": 200,
+   "link": "https://npclatino.com/noticias/esports/2026/capitan-junn-seleccion-dominicana-mobile-legends/",
+   "status": "publish"
+  },
+  "desz": {
+   "http": 200,
+   "link": "https://npclatino.com/noticias/esports/2026/jugador-desz-seleccion-dominicana-mobile-legends/",
+   "status": "publish"
+  },
+  "instnct": {
+   "http": 200,
+   "link": "https://npclatino.com/noticias/esports/2026/jugador-instnct-seleccion-dominicana-mobile-legends/",
+   "status": "publish"
+  },
+  "panini": {
+   "http": 200,
+   "link": "https://npclatino.com/noticias/esports/2026/jugador-panini-seleccion-dominicana-mobile-legends/",
+   "status": "publish"
+  },
+  "ricky": {
+   "http": 200,
+   "link": "https://npclatino.com/noticias/esports/2026/jugador-ricky-seleccion-dominicana-mobile-legends/",
+   "status": "publish"
+  },
+  "loyal": {
+   "http": 200,
+   "link": "https://npclatino.com/noticias/esports/2026/entrenador-loyal-seleccion-dominicana-mobile-legends/",
+   "status": "publish"
+  }
+ },
+ "pasada2": {
+  "articulo": {
+   "http": 200,
+   "link": "https://npclatino.com/noticias/esports/2026/seleccion-dominicana-mundial-de-mobile-legends-wec26/",
+   "status": "publish"
+  },
+  "junn": {
+   "http": 200,
+   "link": "https://npclatino.com/noticias/esports/2026/capitan-junn-seleccion-dominicana-mobile-legends/",
+   "status": "publish"
+  },
+  "desz": {
+   "http": 200,
+   "link": "https://npclatino.com/noticias/esports/2026/jugador-desz-seleccion-dominicana-mobile-legends/",
+   "status": "publish"
+  },
+  "instnct": {
+   "http": 200,
+   "link": "https://npclatino.com/noticias/esports/2026/jugador-instnct-seleccion-dominicana-mobile-legends/",
+   "status": "publish"
+  },
+  "panini": {
+   "http": 200,
+   "link": "https://npclatino.com/noticias/esports/2026/jugador-panini-seleccion-dominicana-mobile-legends/",
+   "status": "publish"
+  },
+  "ricky": {
+   "http": 200,
+   "link": "https://npclatino.com/noticias/esports/2026/jugador-ricky-seleccion-dominicana-mobile-legends/",
+   "status": "publish"
+  },
+  "loyal": {
+   "http": 200,
+   "link": "https://npclatino.com/noticias/esports/2026/entrenador-loyal-seleccion-dominicana-mobile-legends/",
+   "status": "publish"
+  }
+ }
+}
