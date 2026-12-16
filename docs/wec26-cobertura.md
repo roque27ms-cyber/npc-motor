@@ -48,4 +48,7 @@ NPC va con RD: tono de hinchada dominicana, sin faltar a los datos. Todo en espa
 - Al terminar: agrega una línea a «Bitácora» abajo (qué salió, a qué hora) y manda un resumen corto a Roque (SendUserMessage y PushNotification).
 
 ## Bitácora
-- 16 dic: previa lista (feed + historia mié 6:30 p. m.; «EN VIVO» jue 4:50 a. m.); artículo actualizable y 6 perfiles en borrador.
+- 16 dic: previa lista (feed + historia mié 6:30 p. m.; «EN VIVO» jue 4:50 a. m.).
+- 16 dic, 1:20 a. m.: PUBLICADOS en la web (filtros de Yoast OK): artículo actualizable https://npclatino.com/noticias/esports/2026/seleccion-dominicana-mundial-de-mobile-legends-wec26/ ,
+  6 perfiles (…/2026/capitan-junn-, jugador-desz-, jugador-instnct-, jugador-panini-, jugador-ricky-, entrenador-loyal-seleccion-dominicana-mobile-legends/)
+  y la previa https://npclatino.com/noticias/esports/2026/rd-vs-turquia-mobile-legends-mundial-iesf/ . Toda nota nueva de la cobertura pasa redactor.revisar_yoast_todo sin fallas antes de subirse.
