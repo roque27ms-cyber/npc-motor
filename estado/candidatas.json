@@ -1,28 +1,4 @@
 {
- "4e02c1b258": {
-  "puntaje": 9.1,
-  "titular": "Nongshim RedForce recover from opening-map loss to beat Not Outdone Anywhere in Korea qualifier",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports",
-  "fuentes": [
-   {
-    "fuente": "Esports Insider",
-    "titulo": "Nongshim RedForce recover from opening-map loss to beat Not Outdone Anywhere in Korea qualifier",
-    "link": "https://esportsinsider.com/2026/12/nongshim-redforce-fight-back-to-edge-not-outdone-anywhere-in-vct-korea-qualifier",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-02T07:21+00:00",
-    "resumen": "Nongshim RedForce dropped the first map to open-qualifier side Not Outdone Anywhere before winning 2-1 in the upper bracket semi-final of the VCT Pacific Kickoff: Korea Closed Qualifier 2027. The result puts them in the upper final at WDG Studio Hongdae in Seoul, with Korea's single place at the Pacific Kickoff still to be decided. The post Nongshim RedForce recover from opening-map loss to beat Not Outdone Anywhere in Korea qualifier appeared first on Esports Insider .",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 2.2,
-  "id": "4e02c1b258",
-  "creada": "2026-12-02T09:30+00:00",
-  "links": [
-   "https://esportsinsider.com/2026/12/nongshim-redforce-fight-back-to-edge-not-outdone-anywhere-in-vct-korea-qualifier"
-  ]
- },
  "6326dd8920": {
   "puntaje": 26.6,
   "titular": "Puede que haya esperanzas para Blade al fin y al cabo",
@@ -23969,6 +23945,100 @@
   "links": [
    "https://vandal.elespanol.com/noticia/2026349012/sony-actualiza-ps5-y-ps4-que-cambia-exactamente-en-los-firmwares-2608144200-y-1405/",
    "https://es.ign.com/playstation-5-2/236623/playstation-5-se-actualiza-a-una-nueva-version-estas-son-las-novedades"
+  ]
+ },
+ "b270bc9000": {
+  "puntaje": 9.9,
+  "titular": "Fire Emblem: Fortune’s Weave se actualiza a la versión 1.2.0 con todo este contenido",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Nintenderos",
+    "titulo": "Fire Emblem: Fortune’s Weave se actualiza a la versión 1.2.0 con todo este contenido",
+    "link": "https://www.nintenderos.com/nintendo-switch-2/fire-emblem-fortunes-weave-se-actualiza-a-la-version-1-2-0-con-todo-este-contenido/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-16T06:34+00:00",
+    "resumen": "Hoy tenemos más contenido disponible para Fire Emblem: Fortune’s Weave, que ya ha llegado a Nintendo Switch 2. Ya compartimos nuestra guía para reclutar personajes, y esta vez, tras el anuncio de su Pase de expansión dividido en tres rondas de contenidos, parece que Nintendo ha lanzado ya la versión 1.2.0, que acompaña a la segunda parte del […]",
+    "imagen": null
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "Fire Emblem: Fortunes Weave's second Expansion Pass update is live now, and lets you \"enlist the aid of powerful gods\", but there's a catch",
+    "link": "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass-gods-restrictions",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-16T09:39+00:00",
+    "resumen": "As Nintendo teased last week , Wave 2 of the Fire Emblem: Fortune's Weave Expansion Pass is now live. The downloadable content, which arrives as part of the 1.2.0 update, is available to add to your game right now. As promised in previous updates, this new bit of the Expansion Pass allows you to recruit Aurora, Smyrnos, and Jurah into your teams and make use of them in battle. But there's a pretty big catch. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/fire-emblem-dlc-2.jpg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.4,
+  "id": "b270bc9000",
+  "creada": "2026-12-16T10:01+00:00",
+  "links": [
+   "https://www.nintenderos.com/nintendo-switch-2/fire-emblem-fortunes-weave-se-actualiza-a-la-version-1-2-0-con-todo-este-contenido/",
+   "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass-gods-restrictions"
+  ]
+ },
+ "b4cd041d58": {
+  "puntaje": 9.4,
+  "titular": "Suikoden Star Leap, la nueva entrega para móviles de la saga JRPG, abre hoy sus registros, aunque sigue habiendo dudas sobre la fecha de lanzamiento",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial",
+  "fuentes": [
+   {
+    "fuente": "AUTOMATON WEST",
+    "titulo": "Suikoden STAR LEAP opens global pre-registrations, release date to be announced soon",
+    "link": "https://automaton-media.com/en/news/suikoden-star-leap-opens-global-pre-registrations-release-date-to-be-announced-soon/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-16T03:54+00:00",
+    "resumen": "Konami has opened Android and iOS pre-registrations for the global version of Suikoden STAR LEAP on December 15.",
+    "imagen": "https://automaton-media.com/en/wp-content/uploads/2025/03/20250305-45218-header.jpg"
+   },
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Suikoden Star Leap, la nueva entrega para móviles de la saga JRPG, abre hoy sus registros, aunque sigue habiendo dudas sobre la fecha de lanzamiento",
+    "link": "https://www.hobbyconsolas.com/videojuegos/suikoden-star-leap-nueva-entrega-para-moviles-saga-jrpg-abre-hoy-sus-registros-aunque-sigue-habiendo-dudas-sobre-fecha-lanzamiento_7074084_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-16T09:32+00:00",
+    "resumen": "La icónica saga JRPG llega a dispositivos móviles por primera vez, aunque ya lo hizo en Japón hace unos meses y ahora se confirma para todo el mundo con iOS y Android.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/16/6b2252bf1c4356-20693024.jpeg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.5,
+  "id": "b4cd041d58",
+  "creada": "2026-12-16T10:01+00:00",
+  "links": [
+   "https://automaton-media.com/en/news/suikoden-star-leap-opens-global-pre-registrations-release-date-to-be-announced-soon/",
+   "https://www.hobbyconsolas.com/videojuegos/suikoden-star-leap-nueva-entrega-para-moviles-saga-jrpg-abre-hoy-sus-registros-aunque-sigue-habiendo-dudas-sobre-fecha-lanzamiento_7074084_0.html"
+  ]
+ },
+ "11048be1be": {
+  "puntaje": 9.2,
+  "titular": "BASED and 1win expand Private Club to six Belgrade LANs, with one before Major cutoff",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "Esports Insider",
+    "titulo": "BASED and 1win expand Private Club to six Belgrade LANs, with one before Major cutoff",
+    "link": "https://esportsinsider.com/2026/12/based-and-1win-expand-private-club-to-six-belgrade-lans-with-one-before-major-cutoff",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-16T08:28+00:00",
+    "resumen": "BASED Esports and title partner 1win will run six 1win Private Club CS2 LANs in Belgrade in 2027, up from two in 2026. Only one of them comes before the ranking cutoff for Buenos Aires Major invites, which raises the stakes for teams below the top tier. The post BASED and 1win expand Private Club to six Belgrade LANs, with one before Major cutoff appeared first on Esports Insider .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.6,
+  "id": "11048be1be",
+  "creada": "2026-12-16T10:01+00:00",
+  "links": [
+   "https://esportsinsider.com/2026/12/based-and-1win-expand-private-club-to-six-belgrade-lans-with-one-before-major-cutoff"
   ]
  }
 }
