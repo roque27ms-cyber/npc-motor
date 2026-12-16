@@ -502,3 +502,55 @@ def feed_resultado(rd_pts, rival_pts, rival_cod, lineas_naranja, lineas_blancas,
     return feed_fecha(lineas_naranja, lineas_blancas, estado, detalle.split("·")[0].strip(),
                       nota_hora=(detalle.split("·")[1].strip() if "·" in detalle else ""), antetitulo=antetitulo,
                       rival=rival_cod)
+
+
+def destacada_vs(rival="TR", texto_rival="TURQUÍA", fecha="JUEVES 17 · 5:00 AM (HORA RD)"):
+    """Destacada de previa (1200×675), distinta de la del artículo: la selección a la izquierda,
+    la bandera del rival ondeando a la derecha y el VS en el centro."""
+    import numpy as np
+    w, h, BASE = 1200, 675, 600
+    im = _kv(w, h, foco_y=0.22).convert("RGBA")
+    # bandera del rival grande a la derecha, dibujada en vector (la oficial es de 144 px)
+    if rival == "TR":
+        b = bandera_tr(620, 413).convert("RGBA")
+    else:
+        b = Image.open(bajar_bandera(rival)).convert("RGBA").resize((620, 413), Image.LANCZOS)
+    b = b.rotate(-6, expand=True, resample=Image.BICUBIC)
+    m = Image.new("L", b.size, 0)
+    g = np.linspace(0, 1, b.size[0])[None, :] ** 0.7
+    m = Image.fromarray((np.repeat(g, b.size[1], axis=0) * 210).astype(np.uint8))
+    m = Image.composite(m, Image.new("L", b.size, 0), b.split()[3])
+    capa = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    capa.paste(b, (w - b.size[0] + 60, 70), m)
+    im.alpha_composite(capa)
+    # la selección, más compacta, a la izquierda
+    centros = [0.10, 0.22, 0.34, 0.46, 0.58]
+    tams = [0.30, 0.33, 0.37, 0.33, 0.30]
+    for k in [0, 4, 1, 3, 2]:
+        r = recorte(ALINEACION[k][0])
+        lado = int(w * tams[k])
+        r = r.resize((lado, lado), Image.LANCZOS)
+        if k != 2:
+            osc = Image.new("RGBA", r.size, I.NAVY + (0,))
+            osc.putalpha(r.split()[3].point(lambda v: int(v * 0.22)))
+            r = Image.alpha_composite(r, osc)
+        im.alpha_composite(r, (int(w * centros[k] - lado / 2), BASE - lado))
+    fund = Image.new("RGBA", (w, 140), I.NAVY + (0,))
+    fund.putalpha(Image.fromarray(np.repeat((np.linspace(0, 1, 140) ** 0.8 * 255).astype(np.uint8)[:, None], w, axis=1)))
+    im.alpha_composite(fund, (0, BASE - 130))
+    im = im.convert("RGB")
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, BASE + 10, w, h], fill=I.NAVY)
+    # VS al centro-derecha
+    cx, cy = 905, 250
+    d.ellipse([cx - 78, cy - 78, cx + 78, cy + 78], fill=I.NAVY, outline="white", width=6)
+    d.text((cx, cy + 4), "VS", font=I.fuente(I.TITULAR, 78), fill=I.NARANJA, anchor="mm")
+    d.text((w - 56, 470), texto_rival, font=I.fuente(I.TITULAR, 64), fill="white", anchor="rs")
+    lg = _logo_wec(200)
+    im.paste(lg, (w - 56 - lg.width, 40), lg)
+    d.text((56, BASE + 42), "RD", font=I.fuente(I.TITULAR, 40), fill=I.NARANJA, anchor="lm")
+    d.text((56 + d.textlength("RD ", font=I.fuente(I.TITULAR, 40)), BASE + 42), "· SELECCIÓN DOMINICANA",
+           font=I.fuente(I.INTER["b"], 22), fill=(225, 231, 242), anchor="lm")
+    d.rounded_rectangle([w - 56 - 420, BASE + 16, w - 56, BASE + 66], 14, fill=ROJO_WEC)
+    d.text((w - 56 - 210, BASE + 42), fecha, font=I.fuente(I.INTER["b"], 22), fill="white", anchor="mm")
+    return im
