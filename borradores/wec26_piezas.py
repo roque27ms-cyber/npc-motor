@@ -459,3 +459,27 @@ def feed_fecha(lineas_naranja, lineas_blancas, fecha, hora, nota_hora="HORA RD",
     d.line([(sep, y0 + 22), (sep, y1 - 22)], fill=(255, 255, 255), width=3)
     d.text((W // 2, 1325), "NPCLATINO.COM", font=I.fuente(I.INTER["b"], 22), fill=I.NARANJA, anchor="mm")
     return im
+
+
+def perfil_jugador(clave, nick, rol):
+    """Imagen destacada del perfil en la web (1200×675): el jugador recortado sobre el key visual del WEC26."""
+    w, h = 1200, 675
+    im = _kv(w, h, foco_y=0.25).convert("RGBA")
+    _brillo(im, 820, 380, 330, I.NARANJA, 70)
+    r = recorte(clave).resize((640, 640), Image.LANCZOS)
+    im.alpha_composite(r, (500, h - 640))
+    im = im.convert("RGB")
+    d = ImageDraw.Draw(im)
+    lg = _logo_wec(220)
+    im.paste(lg, (64, 52), lg)
+    tam = 110
+    while d.textlength(nick.upper(), font=I.fuente(I.TITULAR, tam)) > 470:
+        tam -= 4
+    d.rectangle([64, 300, 184, 312], fill=I.NARANJA)
+    d.text((64, 340 + tam * 0.8), nick.upper(), font=I.fuente(I.TITULAR, tam), fill=I.NARANJA, anchor="ls")
+    d.text((66, 340 + tam + 34), rol.upper(), font=I.fuente(I.INTER["b"], 30), fill="white", anchor="ls")
+    rd = _bandera_of("DO", 72)
+    im.paste(rd, (66, 340 + tam + 62))
+    d.text((66 + 72 + 16, 340 + tam + 62 + rd.height // 2), "SELECCIÓN DOMINICANA", font=I.fuente(I.INTER["b"], 22),
+           fill=(225, 231, 242), anchor="lm")
+    return im

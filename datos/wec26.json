@@ -1,0 +1,200 @@
+{
+ "evento": {
+  "nombre": "IESF World Esports Championship 2026 (WEC26)",
+  "corto": "Mundial de la IESF",
+  "juego": "Mobile Legends: Bang Bang",
+  "edicion": 18,
+  "sede": "Indonesia Convention Exhibition (ICE), BSD City, Banten, Indonesia",
+  "fechas": "del 15 al 20 de diciembre de 2026",
+  "bolsa": "US$50,000 en Mobile Legends",
+  "formato": "Ocho selecciones en dos grupos de cuatro, en formato de doble eliminación (GSL) al mejor de 3. Pasan dos por grupo a las semifinales (19 de diciembre). El 20 de diciembre se juegan el tercer lugar y la gran final.",
+  "grupo": "B",
+  "grupo_equipos": [
+   "Malasia",
+   "Myanmar",
+   "República Dominicana",
+   "Turquía"
+  ],
+  "iesf_gg_evento": 288,
+  "iesf_gg_url": "https://iesf.gg/public/event/284/sub/288?tab=overview",
+  "programa": "https://wec.iesf.org/editions/wec-2026/programme",
+  "ficha_oficial": "https://wec.iesf.org/es/editions/wec-2026/teams/DOM",
+  "liquipedia": "https://liquipedia.net/mobilelegends/IESF/World_Esports_Championship/2026",
+  "donde_ver": [
+   {
+    "nombre": "Twitch oficial de la IESF (iesf_mlbb)",
+    "url": "https://www.twitch.tv/iesf_mlbb"
+   },
+   {
+    "nombre": "YouTube oficial de la IESF",
+    "url": "https://www.youtube.com/@iesf_official"
+   },
+   {
+    "nombre": "Co-stream en español de Pulse Latam (aprobado por la IESF)",
+    "url": "https://www.youtube.com/channel/UCGUK9AX5ONJRwphLVO1VSUQ"
+   }
+  ],
+  "federacion": {
+   "nombre": "Federación Dominicana de Deporte Electrónico (FDDE)",
+   "instagram": "fdde.do",
+   "web": "https://fdde.do"
+  }
+ },
+ "nombres_es": {
+  "Dominican Republic": "República Dominicana",
+  "Türkiye": "Turquía",
+  "Malaysia": "Malasia",
+  "Myanmar": "Myanmar",
+  "Indonesia": "Indonesia",
+  "Egypt": "Egipto",
+  "Cambodia": "Camboya",
+  "Nepal": "Nepal"
+ },
+ "articulo": {
+  "slug": "seleccion-dominicana-mobile-legends-mundial-iesf-wec26",
+  "titulo": "Selección dominicana en el Mundial de Mobile Legends (WEC26): resultados y desempeño",
+  "focus": "selección dominicana Mobile Legends",
+  "seo": "Selección dominicana de Mobile Legends en el WEC26: resultados",
+  "metadesc": "Resultados, calendario y desempeño de la selección dominicana de Mobile Legends en el Mundial de la IESF (WEC26) en Indonesia, partido a partido."
+ },
+ "plantilla": [
+  {
+   "clave": "junn",
+   "nick": "Junn",
+   "nombre": "José Ramón Peña Ortiz",
+   "rol": "Carril medio",
+   "capitan": true,
+   "foto": "fotos/wec26/junn_hd.jpg",
+   "historial": [],
+   "frase": "juega en el carril medio y es el capitán"
+  },
+  {
+   "clave": "desz",
+   "nick": "Desz",
+   "nombre": "Jean Carlos Pérez Espinal",
+   "rol": "Jungla",
+   "foto": "fotos/wec26/desz_gpt.jpg",
+   "historial": [
+    {
+     "torneo": "Esports Nations Cup 2026, clasificatorio de Norteamérica",
+     "detalle": "Campeón con RD (2-0 a Bahamas en la final, 16 de agosto de 2026)",
+     "fuente": "https://liquipedia.net/mobilelegends/Esports_Nations_Cup/2026/North_America"
+    },
+    {
+     "torneo": "Esports Nations Cup 2026",
+     "detalle": "Jugó con la selección dominicana",
+     "fuente": "https://liquipedia.net/mobilelegends/Esports_Nations_Cup/2026"
+    },
+    {
+     "torneo": "MLBB Championship Tour Americas 2026 (Splits 1 y 2)",
+     "detalle": "Grupo Norte",
+     "fuente": "https://liquipedia.net/mobilelegends/MCT/2026/Americas/Split_2"
+    }
+   ],
+   "frase": "es el jungla"
+  },
+  {
+   "clave": "instnct",
+   "nick": "INSTNCT",
+   "nombre": "Elio Enmanuel Olivero",
+   "rol": "Carril de experiencia",
+   "foto": "fotos/wec26/instnct_hd.jpg",
+   "historial": [
+    {
+     "torneo": "IESF World Esports Championship 2025 (Kuala Lumpur)",
+     "detalle": "RD terminó entre los puestos 9 y 12",
+     "fuente": "https://liquipedia.net/mobilelegends/IESF/World_Esports_Championships/2025"
+    },
+    {
+     "torneo": "Esports Nations Cup 2026, clasificatorio de Norteamérica",
+     "detalle": "Campeón con RD (2-0 a Bahamas en la final)",
+     "fuente": "https://liquipedia.net/mobilelegends/Esports_Nations_Cup/2026/North_America"
+    },
+    {
+     "torneo": "Esports Nations Cup 2026",
+     "detalle": "Jugó con la selección dominicana",
+     "fuente": "https://liquipedia.net/mobilelegends/Esports_Nations_Cup/2026"
+    },
+    {
+     "torneo": "MLBB Championship Tour Americas 2026, Split 1",
+     "detalle": "Grupo Norte; entre los MVP de los playoffs del grupo",
+     "fuente": "https://liquipedia.net/mobilelegends/MCT/2026/Americas/Split_1"
+    },
+    {
+     "torneo": "MLBB Championship Tour Americas 2026, Split 2",
+     "detalle": "Grupo Norte",
+     "fuente": "https://liquipedia.net/mobilelegends/MCT/2026/Americas/Split_2"
+    }
+   ],
+   "frase": "juega en el carril de experiencia"
+  },
+  {
+   "clave": "panini",
+   "nick": "PANINI.",
+   "nombre": "Deivis Orlando Bido Figuereo",
+   "rol": "Carril de oro",
+   "foto": "fotos/wec26/panini_gpt.jpg",
+   "historial": [
+    {
+     "torneo": "MLBB Championship Tour Americas 2026, Split 2",
+     "detalle": "Grupo Norte",
+     "fuente": "https://liquipedia.net/mobilelegends/MCT/2026/Americas/Split_2"
+    }
+   ],
+   "frase": "juega en el carril de oro"
+  },
+  {
+   "clave": "ricky",
+   "nick": "Ricky",
+   "nombre": "Ricky Manuel Aristy Consuegra",
+   "rol": "Roamer",
+   "foto": "fotos/wec26/ricky_hd.jpg",
+   "historial": [
+    {
+     "torneo": "IESF World Esports Championship 2025 (Kuala Lumpur)",
+     "detalle": "RD terminó entre los puestos 9 y 12",
+     "fuente": "https://liquipedia.net/mobilelegends/IESF/World_Esports_Championships/2025"
+    },
+    {
+     "torneo": "Esports Nations Cup 2026, clasificatorio de Norteamérica",
+     "detalle": "Campeón con RD (2-0 a Bahamas en la final)",
+     "fuente": "https://liquipedia.net/mobilelegends/Esports_Nations_Cup/2026/North_America"
+    },
+    {
+     "torneo": "Esports Nations Cup 2026",
+     "detalle": "Jugó con la selección dominicana",
+     "fuente": "https://liquipedia.net/mobilelegends/Esports_Nations_Cup/2026"
+    },
+    {
+     "torneo": "MLBB Championship Tour Americas 2026, Split 1",
+     "detalle": "Grupo Norte",
+     "fuente": "https://liquipedia.net/mobilelegends/MCT/2026/Americas/Split_1"
+    }
+   ],
+   "frase": "es el roamer"
+  },
+  {
+   "clave": "loyal",
+   "nick": "LOYAL",
+   "nombre": "Ribel Eduardo Javier De La Cruz",
+   "rol": "Entrenador",
+   "foto": "fotos/wec26/loyal_hd.jpg",
+   "historial": [
+    {
+     "torneo": "IESF World Esports Championship 2025 (Kuala Lumpur)",
+     "detalle": "En la plantilla dominicana",
+     "fuente": "https://liquipedia.net/mobilelegends/IESF/World_Esports_Championships/2025"
+    },
+    {
+     "torneo": "Esports Nations Cup 2026, clasificatorio de Norteamérica",
+     "detalle": "En la plantilla dominicana, campeona del clasificatorio",
+     "fuente": "https://liquipedia.net/mobilelegends/Esports_Nations_Cup/2026/North_America"
+    }
+   ],
+   "frase": "es el entrenador"
+  }
+ ],
+ "partidas": {},
+ "lectura": "Es el segundo Mundial seguido de la IESF para la base de esta selección: en Kuala Lumpur 2025 RD quedó entre los puestos 9 y 12. Ahora llega con un año de competencia internacional encima (clasificó a la Esports Nations Cup y jugó la MLBB Championship Tour Americas). El debut contra Malasia, que llegó a defender el título, dejó un 2-0 en contra; el jueves 17 RD se juega la vida contra Turquía, tercera en 2025.",
+ "piezas_publicadas": []
+}

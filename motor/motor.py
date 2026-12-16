@@ -28,6 +28,7 @@ import puntaje  # noqa: E402
 import redactor  # noqa: E402
 import wordpress  # noqa: E402
 import patria  # noqa: E402
+import wec26  # noqa: E402
 
 UTC = timezone.utc
 RD = ZoneInfo("America/Santo_Domingo")
@@ -924,6 +925,12 @@ def main():
             salud["patria"] = hechos
     except Exception as e:
         salud["errores"].append(f"patria: {e}")
+    try:  # RD en el Mundial de la IESF (WEC26): artículo actualizable y perfiles; resultados de la API de IESF.GG
+        hechos = wec26.sincronizar(cargar, guardar, wordpress)
+        if hechos:
+            salud["wec26"] = hechos
+    except Exception as e:
+        salud["errores"].append(f"wec26: {str(e)[:200]}")
     try:
         aprobar_solas(filas, ahora)
     except Exception as e:
