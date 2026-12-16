@@ -1,28 +1,4 @@
 {
- "7434efc77d": {
-  "puntaje": 10.3,
-  "titular": "Inside The Eternal Castle’s Strange and Surreal Post-AI World",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Xbox Wire",
-    "titulo": "Inside The Eternal Castle’s Strange and Surreal Post-AI World",
-    "link": "https://news.xbox.com/en-us/2026/12/01/inside-the-eternal-castles-strange-and-surreal-post-ai-world/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-01T22:30+00:00",
-    "resumen": "The surreal adventure, The Eternal Castle, arrives today on XBOX. We spoke with creative director Leonard Menchiari about the mysterious world behind the game. 1. The World After the AI AG: The game takes place in a future shaped by an AI-related catastrophe, but players discover its consequences rather than witnessing the events themselves. What […] The post Inside The Eternal Castle’s Strange and Surreal Post-AI World appeared first on XBOX Wire .",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 1.0,
-  "id": "7434efc77d",
-  "creada": "2026-12-01T23:30+00:00",
-  "links": [
-   "https://news.xbox.com/en-us/2026/12/01/inside-the-eternal-castles-strange-and-surreal-post-ai-world/"
-  ]
- },
  "b3a34dc9be": {
   "puntaje": 10.4,
   "titular": "Ember and Blade | Official Pre-Purchase & Fortnite Collab Trailer",
@@ -23718,6 +23694,76 @@
   "links": [
    "https://www.dekazeta.net/redsys-sufre-un-ciberataque-que-habria-expuesto-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias/",
    "https://www.elotrolado.net/noticias/internet/redsys-ciberataque-blackfriday"
+  ]
+ },
+ "0b96ff98fc": {
+  "puntaje": 13.3,
+  "titular": "Reina's character guide details how to play the Tekken rep in Fatal Fury: City of the Wolves",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "EventHubs (Street Fighter)",
+    "titulo": "Reina's character guide details how to play the Tekken rep in Fatal Fury: City of the Wolves",
+    "link": "https://www.eventhubs.com/news/2026/dec/15/ffcotw-reina-character-guide-tekken/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-15T23:26+00:00",
+    "resumen": "Reina from Tekken 8 is due to join Fatal Fury: City of the Wolves on December 17, 2026. She's the last character joining via Season 3, meaning that more details about Season 4 are likely around the corner. In preparation for her arrival, SNK has provided a detailed breakdown of Reina's moveset within City of the Wolves in the form of a character guide.",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.8,
+  "id": "0b96ff98fc",
+  "creada": "2026-12-16T00:16+00:00",
+  "links": [
+   "https://www.eventhubs.com/news/2026/dec/15/ffcotw-reina-character-guide-tekken/"
+  ]
+ },
+ "e457a0ed9d": {
+  "puntaje": 10.3,
+  "titular": "Avengers: Doomsday debuta con calificación reprobatoria en RT y divide radicalmente a la crítica especializada",
+  "motivo": "3 fuentes · 3 en las últimas 6 h",
+  "fuentes": [
+   {
+    "fuente": "IGN Latinoamérica",
+    "titulo": "Avengers: Doomsday debuta con calificación reprobatoria en RT y divide radicalmente a la crítica especializada",
+    "link": "https://latam.ign.com/avengers-doomsday/115775/avengers-doomsday-rotten-tomatoes",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-15T23:30+00:00",
+    "resumen": "Con sus primeras reseñas contabilizadas, Avengers: Doomsday debutó con calificación podrida en Rotten Tomatoes, situándose por debajo del umbral positivo y marcando una fuerte polarización entre la crítica. La nueva superproducción dirigida por los hermanos Joe y Anthony Russo , que reúne a héroes de diversas realidades frente al Doctor Doom interpretado por Robert Downey Jr ., arrancó su recorrido en el agregador Rotten Tomatoes por debajo del 60% necesario para obtener la certificación \"Fresh\". Este porcentaje coloca al filme …",
+    "imagen": "https://sm.ign.com/ign_latam/screenshot/default/avengers-doosmday-rotten-tomatoes_3fmx.jpg"
+   },
+   {
+    "fuente": "Polygon",
+    "titulo": "Avengers: Doomsday Reviews Are Officially In — and They're Not Pretty",
+    "link": "https://www.polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-15T23:29+00:00",
+    "resumen": "Avengers: Doomsday reviews are live and it's looking like a disastrous revival for Marvel Studios, with a series-low Rotten Tomatoes score.",
+    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-doctor-doom.jpeg"
+   },
+   {
+    "fuente": "Kotaku",
+    "titulo": "Avengers: Doomsday Is The Worst-Reviewed Avengers Movie By A Lot",
+    "link": "https://kotaku.com/avengers-doomsday-is-the-worst-reviewed-avengers-movie-by-a-lot-2001009493",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-15T23:25+00:00",
+    "resumen": "The new MCU flick is on track to become one of the worst rated movies in the franchise according to Rotten Tomatoes",
+    "imagen": "https://kotaku.com/app/uploads/2026/07/doomsday-1.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.8,
+  "id": "e457a0ed9d",
+  "creada": "2026-12-16T00:16+00:00",
+  "links": [
+   "https://latam.ign.com/avengers-doomsday/115775/avengers-doomsday-rotten-tomatoes",
+   "https://www.polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score/",
+   "https://kotaku.com/avengers-doomsday-is-the-worst-reviewed-avengers-movie-by-a-lot-2001009493"
   ]
  }
 }
