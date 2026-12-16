@@ -1,202 +1,202 @@
 [
  {
-  "puntaje": 28.3,
+  "puntaje": 27.7,
   "titular": "Nintendo anuncia un Direct dedicado a Metroid Ravenous para enero",
   "motivo": "8 fuentes · 1 en las últimas 6 h · fuente oficial · bono Latino · bono Franquicia grande"
  },
  {
-  "puntaje": 21.8,
+  "puntaje": 20.3,
   "titular": "007 First Light viene en Prime y así lo puedes reclamar",
-  "motivo": "6 fuentes · 2 en las últimas 6 h · fuente oficial · bono Franquicia grande"
+  "motivo": "6 fuentes · 3 en las últimas 6 h · fuente oficial"
+ },
+ {
+  "puntaje": 17.4,
+  "titular": "Breve: Until Dawn 2 se ejecutará a 30 fps tanto en PS5 como en PS5 Pro",
+  "motivo": "5 fuentes · 3 en las últimas 6 h · bono Franquicia grande"
+ },
+ {
+  "puntaje": 15.5,
+  "titular": "Is Injustice 3 the end of the series?",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports"
  },
  {
   "puntaje": 13.8,
+  "titular": "Tainted Grail: A King Foretold – Tráiler oficial de presentación",
+  "motivo": "4 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
+ },
+ {
+  "puntaje": 13.6,
   "titular": "The Witcher 4 también podría llegar a Nintendo Switch 2 después de otras consolas",
   "motivo": "4 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 13.1,
-  "titular": "Pragmata supera los 3 millones de copias vendidas y lo celebra con esta ilustración",
+  "puntaje": 13.2,
+  "titular": "Pragmata supera los 3 millones de unidades vendidas",
   "motivo": "3 fuentes · 3 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 13.0,
-  "titular": "Se confirman las sospechas: las reviews de Doomsday son un jarro de agua fría para Marvel",
+  "puntaje": 12.7,
+  "titular": "Las primeras reacciones a Vengadores: Doomsday son malas noticias para Marvel",
   "motivo": "5 fuentes · 2 en las últimas 6 h"
  },
  {
-  "puntaje": 12.8,
+  "puntaje": 12.4,
   "titular": "Directivo de Epic Games asegura que la IA podría crear un juego como GTA 6 en pocos meses",
   "motivo": "6 fuentes · fuente oficial · bono Franquicia grande"
  },
  {
-  "puntaje": 10.6,
+  "puntaje": 11.3,
+  "titular": "Ubisoft ficha al exjefe de Total War para liderar Rayman, Prince of Persia o Beyond Good and Evil",
+  "motivo": "3 fuentes · 1 en las últimas 6 h · fuente oficial"
+ },
+ {
+  "puntaje": 10.4,
+  "titular": "Quieren que Star Wars KOTOR sea \"el mayor remake de la historia\"",
+  "motivo": "3 fuentes · 1 en las últimas 6 h · bono Franquicia grande"
+ },
+ {
+  "puntaje": 10.3,
   "titular": "Astro Bot se une hoy al catálogo de juegos mientras echamos la vista atrás a PlayStation Plus en 2026",
   "motivo": "4 fuentes · fuente oficial · bono Franquicia grande"
  },
  {
-  "puntaje": 10.0,
-  "titular": "Is Injustice 3 the end of the series?",
-  "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
- },
- {
-  "puntaje": 10.0,
-  "titular": "Tainted Grail: A King Foretold – Tráiler oficial de presentación",
-  "motivo": "3 fuentes · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 9.7,
-  "titular": "Sony confirma que Until Dawn 2 no tendrá modos gráficos en PS5 ni en PS5 Pro",
-  "motivo": "3 fuentes · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 9.7,
+  "puntaje": 9.5,
   "titular": "Fire Emblem: Fortune’s Weave se actualiza a la versión 1.2.0 con todo este contenido",
   "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 9.4,
+  "puntaje": 9.2,
   "titular": "El director de Ace Combat 8 agradece el cariño de los fans tras regresar de The Game Awards sin premios, y se suma a la tendencia \"la mano de la esperanza\"",
   "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial"
  },
  {
-  "puntaje": 9.4,
+  "puntaje": 9.2,
   "titular": "Ya disponible el Resumen de Steam 2026: así puedes consultar tus estadísticas, juegos más disfrutados y logros",
   "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 9.3,
+  "puntaje": 9.1,
   "titular": "Super Smash Bros. Ultimate player facing life in prison after being found guilty of murdering mother",
   "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
  },
  {
-  "puntaje": 9.3,
-  "titular": "Server security work for Street Fighter 5 is now complete, once again available for the PlayStation Store and Steam",
-  "motivo": "1 fuente · fuente oficial · bono Pelea/esports · bono Franquicia grande"
- },
- {
-  "puntaje": 9.2,
+  "puntaje": 9.0,
   "titular": "Suikoden Star Leap, la nueva entrega para móviles de la saga JRPG, abre hoy sus registros, aunque sigue habiendo dudas sobre la fecha de lanzamiento",
   "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial"
  },
  {
-  "puntaje": 9.1,
-  "titular": "Breve: Los usuarios de Xbox ya pueden digitalizar los juegos de Bandai Namco y FromSoftware",
-  "motivo": "3 fuentes · fuente oficial · bono Franquicia grande"
+  "puntaje": 9.0,
+  "titular": "Server security work for Street Fighter 5 is now complete, once again available for the PlayStation Store and Steam",
+  "motivo": "1 fuente · fuente oficial · bono Pelea/esports · bono Franquicia grande"
  },
  {
-  "puntaje": 9.1,
+  "puntaje": 8.9,
   "titular": "Reina's character guide details how to play the Tekken rep in Fatal Fury: City of the Wolves",
   "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
  },
  {
-  "puntaje": 9.0,
+  "puntaje": 8.8,
+  "titular": "Breve: Los usuarios de Xbox ya pueden digitalizar los juegos de Bandai Namco y FromSoftware",
+  "motivo": "3 fuentes · fuente oficial · bono Franquicia grande"
+ },
+ {
+  "puntaje": 8.8,
   "titular": "BASED and 1win expand Private Club to six Belgrade LANs, with one before Major cutoff",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports"
  },
  {
-  "puntaje": 8.8,
+  "puntaje": 8.7,
   "titular": "La escena poscréditos de Vengadores: Doomsday se está emitiendo con una limitación importante",
   "motivo": "3 fuentes · 2 en las últimas 6 h"
  },
  {
-  "puntaje": 8.4,
+  "puntaje": 8.2,
   "titular": "Tras triunfar en The Game Awards, fans descubren los papeles ocultos de Manni L. Perez antes de GTA 6",
   "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 8.0,
-  "titular": "PlayStation 5 se actualiza a una nueva versión: estas son las novedades",
-  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 7.9,
+  "puntaje": 7.8,
   "titular": "「NGS ver.2」，緊急クエスト「深遠に甦りし巨なる躯」を追加",
   "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 7.9,
+  "puntaje": 7.8,
   "titular": "PS5/Switch 2版「イントゥ・ザ・デッド：ダーケスト・デイズ」の発売日が2027年3月12日に決定！",
   "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
  },
  {
   "puntaje": 7.8,
+  "titular": "PlayStation 5 se actualiza a una nueva versión: estas son las novedades",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande"
+ },
+ {
+  "puntaje": 7.7,
   "titular": "1999年発売のアドベンチャーゲーム「猫侍」がコンソールアーカイブスとして12月17日に配信！",
   "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 7.6,
-  "titular": "Until Dawn 2 quiere dominar el terror en 2027. Vemos el juego y hablamos con los actores de la próxima apuesta de PS5",
-  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
   "puntaje": 7.5,
-  "titular": "Saludos de temporada 2026 de parte del Blog de PlayStation y amigos",
-  "motivo": "2 fuentes · fuente oficial · bono Franquicia grande"
+  "titular": "Splitgate Developer 1047 Games Publishes “Postmortem” on FPS Failures",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
  },
  {
-  "puntaje": 7.4,
+  "puntaje": 7.3,
   "titular": "Roblox Hits 138 Million Daily Active Users in 2026 Despite “Safety Products and Policies That Impacted User Numbers”",
   "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
  },
  {
-  "puntaje": 7.0,
+  "puntaje": 7.2,
+  "titular": "Saludos de temporada 2026 de parte del Blog de PlayStation y amigos",
+  "motivo": "2 fuentes · fuente oficial · bono Franquicia grande"
+ },
+ {
+  "puntaje": 6.9,
   "titular": "Wide Dark: MicroProse anuncia un sandbox espacial con 13.000 sistemas",
   "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
  },
  {
-  "puntaje": 6.8,
-  "titular": "Gantz author Hiroya Oku says there are Hollywood adaptations of two of his manga in the works",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
- },
- {
-  "puntaje": 6.7,
+  "puntaje": 6.6,
   "titular": "Warriors of the Nile 2 – A Crash Course in Egyptian Tactics",
   "motivo": "1 fuente · fuente oficial · bono Franquicia grande"
  },
  {
+  "puntaje": 6.6,
+  "titular": "Gantz author Hiroya Oku says there are Hollywood adaptations of two of his manga in the works",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
+ },
+ {
   "puntaje": 6.5,
-  "titular": "Problem X and EndingWalker collaborate to create new Season 4 tier list for Street Fighter 6",
-  "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
+  "titular": "Los fans de GTA 6 han creado la web definitiva para encontrar ropa, saber dónde comprarla y hasta copiarle el modelito a otro jugador",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
+ },
+ {
+  "puntaje": 6.5,
+  "titular": "Between the recording-breaking launch of GTA 6 and a renewed love for single-player, CD Projekt Red feels confident in The Witcher 4",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
   "puntaje": 6.4,
-  "titular": "Breve: Nintendo Clasics añade a Dragon View, Mr. Nutz y Umihara Kawase de Super NES",
-  "motivo": "3 fuentes · fuente oficial · bono Franquicia grande"
+  "titular": "Qué tarjeta microSD Express comprar para Nintendo Switch 2",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 6.4,
+  "puntaje": 6.3,
   "titular": "Persona 4 Revival nos muestra algunos de los trajes alternativos en un nuevo gameplay",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 6.4,
+  "puntaje": 6.3,
   "titular": "Ratchet and Clank, el clásico que inició la extensa saga de Insomniac Games, ya está disponible en PS5 y PS4",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 6.4,
-  "titular": "How To Drive Giorgio’s Granforma Zorrusso In GTA 6 Chapter 5",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
+  "puntaje": 6.2,
+  "titular": "Problem X and EndingWalker collaborate to create new Season 4 tier list for Street Fighter 6",
+  "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
  },
  {
-  "puntaje": 6.4,
-  "titular": "The Meteorites In GTA 6 May Hold The Secret To Immortality",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 6.4,
-  "titular": "Capri In GTA 6 Has Corrupt Cops And Cursed Compounds",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 6.4,
-  "titular": "Cómo vaciar el lago del monte Kalaga de GTA 6 y qué recompensas puedes conseguir al hacerlo",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 6.4,
-  "titular": "El mundo del metal tiene un culebrón enorme con GTA 6: ¿qué ha pasado con algunas de las bandas seleccionadas?",
+  "puntaje": 6.2,
+  "titular": "Se burlaron de Call of Duty con un lema de Trump y fracasaron con sus 3 juegos. Casi cierran, pero han aprendido la lección",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  }
 ]
