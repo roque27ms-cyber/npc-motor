@@ -1,4 +1,4 @@
-"""WEC26: sube la versión final de la previa RD vs Turquía (26600, filtros OK) y la publica."""
+"""WEC26: sube la versión final de la previa RD vs Turquía (26600, filtros OK) y la publica (v2)."""
 import json, os, sys, types
 sys.path.insert(0, os.path.dirname(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "motor"))
