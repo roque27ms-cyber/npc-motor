@@ -1,0 +1,49 @@
+{
+ "http": 200,
+ "post": {
+  "id": 26607,
+  "status": "draft",
+  "link": "https://npclatino.com/?p=26607",
+  "title": {
+   "raw": "Selección dominicana en el Mundial de Mobile Legends (WEC26): resultados y desempeño",
+   "rendered": "Selección dominicana en el Mundial de Mobile Legends (WEC26): resultados y desempeño"
+  },
+  "featured_media": 26606
+ },
+ "26609": {
+  "id": 26609,
+  "slug": "junn-seleccion-dominicana-mobile-legends",
+  "status": "draft",
+  "featured_media": 26608
+ },
+ "26611": {
+  "id": 26611,
+  "slug": "desz-seleccion-dominicana-mobile-legends",
+  "status": "draft",
+  "featured_media": 26610
+ },
+ "26613": {
+  "id": 26613,
+  "slug": "instnct-seleccion-dominicana-mobile-legends",
+  "status": "draft",
+  "featured_media": 26612
+ },
+ "26615": {
+  "id": 26615,
+  "slug": "panini-seleccion-dominicana-mobile-legends",
+  "status": "draft",
+  "featured_media": 26614
+ },
+ "26617": {
+  "id": 26617,
+  "slug": "ricky-seleccion-dominicana-mobile-legends",
+  "status": "draft",
+  "featured_media": 26616
+ },
+ "26619": {
+  "id": 26619,
+  "slug": "loyal-seleccion-dominicana-mobile-legends",
+  "status": "draft",
+  "featured_media": 26618
+ }
+}
