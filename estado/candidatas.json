@@ -1,28 +1,4 @@
 {
- "b3a34dc9be": {
-  "puntaje": 10.4,
-  "titular": "Ember and Blade | Official Pre-Purchase & Fortnite Collab Trailer",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Epic Games (YouTube)",
-    "titulo": "Ember and Blade | Official Pre-Purchase & Fortnite Collab Trailer",
-    "link": "https://www.youtube.com/watch?v=sEShpai0Qo0",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-02T00:14+00:00",
-    "resumen": "⚔️ Pre-purchase Ember and Blade on the Epic Games Store and receive an exclusive bonus skin! Get ready to dive into the dark fantasy world of Ember and Blade, featuring intense hack-and-slash combat and powerful angelic abilities. 📅 Pre-Purchase Period: December 2, 2026 – January 7, 2027 🎮 Early Access Release: January 8, 2027 Wishlist Ember and Blade and prepare for the battle! https://epic.gm/ember-and-blade",
-    "imagen": "https://www.youtube.com/v/sEShpai0Qo0?version=3"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.3,
-  "id": "b3a34dc9be",
-  "creada": "2026-12-02T00:30+00:00",
-  "links": [
-   "https://www.youtube.com/watch?v=sEShpai0Qo0"
-  ]
- },
  "79f9bbe49a": {
   "puntaje": 13.4,
   "titular": "Invincible VS - Tráiler oficial de jugabilidad de Agent Spider",
@@ -23764,6 +23740,135 @@
    "https://latam.ign.com/avengers-doomsday/115775/avengers-doomsday-rotten-tomatoes",
    "https://www.polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score/",
    "https://kotaku.com/avengers-doomsday-is-the-worst-reviewed-avengers-movie-by-a-lot-2001009493"
+  ]
+ },
+ "de83fa0303": {
+  "puntaje": 13.3,
+  "titular": "Palworld: Side by Side | Update Launch Trailer",
+  "motivo": "3 fuentes · 1 en las últimas 6 h · fuente oficial · Japón se adelantó",
+  "fuentes": [
+   {
+    "fuente": "Epic Games (YouTube)",
+    "titulo": "Palworld: Side by Side | Update Launch Trailer",
+    "link": "https://www.youtube.com/watch?v=9MdXwnv0jWo",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-16T00:30+00:00",
+    "resumen": "Palworld v1.1: Side by Side is out now! Recruit every Tower Boss as a companion, discover new stories, take on Extreme boss battles, and give your favorite Pals a new look with 22 new skins. The update also introduces new furniture and community-requested improvements to base management, Pal training, and exploration. Get Palworld on the Epic Games Store, now 30% off during our Holiday Sale: https://epic.gm/palworld",
+    "imagen": "https://www.youtube.com/v/9MdXwnv0jWo?version=3"
+   },
+   {
+    "fuente": "4Gamer",
+    "titulo": "すべての塔ボスが冒険の仲間に！ 「パルワールド」，バージョン1.1アップデート“Side by Side”が本日配信開始",
+    "link": "https://www.4gamer.net/games/574/G057444/20261215008/",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-15T04:22+00:00",
+    "resumen": "ポケットペアは本日（2026年12月15日），モンスター育成オープンワールドサバイバルクラフトゲーム「Palworld/パルワールド」のバージョン1.1アップデート「パルワールド：SidebySide」を配信した。",
+    "imagen": null
+   },
+   {
+    "fuente": "Destructoid",
+    "titulo": "Everything new in Palworld Side by Side update",
+    "link": "https://www.destructoid.com/palworld-side-by-side-update-patch-notes/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-15T05:22+00:00",
+    "resumen": "Power packed! The post Everything new in Palworld Side by Side update appeared first on Destructoid .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.8,
+  "id": "de83fa0303",
+  "creada": "2026-12-16T01:16+00:00",
+  "links": [
+   "https://www.youtube.com/watch?v=9MdXwnv0jWo",
+   "https://www.4gamer.net/games/574/G057444/20261215008/",
+   "https://www.destructoid.com/palworld-side-by-side-update-patch-notes/"
+  ]
+ },
+ "806634dfec": {
+  "puntaje": 13.2,
+  "titular": "Super Smash Bros. Ultimate player facing life in prison after being found guilty of murdering mother",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "EventHubs (Street Fighter)",
+    "titulo": "Super Smash Bros. Ultimate player facing life in prison after being found guilty of murdering mother",
+    "link": "https://www.eventhubs.com/news/2026/dec/15/smash-player-guilty-verdict/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-16T00:17+00:00",
+    "resumen": "Banned Super Smash Bros. Ultimate player Collin \"Sweets\" Boldizsar could be facing life in prison after being found guilty of murdering his mother in 2022. According to records reviewed by EventHubs from the King County Superior Court, Sweets was found guilty of first-degree premeditated murder, felony violation of a protection order, deadly weapon enhancement and deliberate cruelty, all involving someone from his family. In Washington, premeditated murder has a maximum sentence of life in prison.",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.0,
+  "id": "806634dfec",
+  "creada": "2026-12-16T01:16+00:00",
+  "links": [
+   "https://www.eventhubs.com/news/2026/dec/15/smash-player-guilty-verdict/"
+  ]
+ },
+ "4ff33cfbd6": {
+  "puntaje": 10.0,
+  "titular": "Warriors of the Nile 2 – A Crash Course in Egyptian Tactics",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Xbox Wire",
+    "titulo": "Warriors of the Nile 2 – A Crash Course in Egyptian Tactics",
+    "link": "https://news.xbox.com/en-us/2026/12/15/warriors-of-the-nile-2-a-crash-course-in-egyptian-tactics/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-15T23:00+00:00",
+    "resumen": "The fast-paced Roguelite strategy game Warriors of the Nile 2, is out today on XBOX Series X|S and XBOX on PC with XBOX Play Anywhere. There are no sprawling maps or forty-unit armies here, just three fighters, a small grid, and a Roman wave that never stops coming. Here a few things to internalize before […] The post Warriors of the Nile 2 – A Crash Course in Egyptian Tactics appeared first on XBOX Wire .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 2.3,
+  "id": "4ff33cfbd6",
+  "creada": "2026-12-16T01:16+00:00",
+  "links": [
+   "https://news.xbox.com/en-us/2026/12/15/warriors-of-the-nile-2-a-crash-course-in-egyptian-tactics/"
+  ]
+ },
+ "40b215b7bb": {
+  "puntaje": 8.4,
+  "titular": "CD Projekt RED habla sobre lanzar The Witcher 4 en Nintendo Switch 2: “Todavía es demasiado pronto”",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Nintenderos",
+    "titulo": "CD Projekt RED habla sobre lanzar The Witcher 4 en Nintendo Switch 2: “Todavía es demasiado pronto”",
+    "link": "https://www.nintenderos.com/nintendo-switch-2/cd-projekt-red-habla-sobre-lanzar-the-witcher-4-en-nintendo-switch-2-todavia-es-demasiado-pronto/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-15T16:12+00:00",
+    "resumen": "Tenemos más novedades del siguiente juego tras The Witcher 3. Recordad que ya tenemos anunciada la cuarta entrega. Hoy nos llega información oficial sobre The Witcher 4, tras conocer que está confirmado para “todas” las plataformas pero sin mencionar a Switch 2. CD Projekt RED ha hablado sobre la posibilidad de llevar The Witcher 4 a […]",
+    "imagen": null
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "CD Projekt Red says it's \"too early\" to say if The Witcher 4 will be on Switch 2",
+    "link": "https://www.gamesradar.com/games/the-witcher/cd-projekt-red-says-its-too-early-to-say-if-the-witcher-4-will-be-on-switch-2-but-we-want-our-releases-to-reach-the-broadest-possible-audiences/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-16T00:53+00:00",
+    "resumen": "The Witcher 4's Game Awards trailer didn't include a Switch 2 logo",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/b8nyaGhHxxyrYLuenzgzej-1920-80.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.4,
+  "id": "40b215b7bb",
+  "creada": "2026-12-16T01:16+00:00",
+  "links": [
+   "https://www.nintenderos.com/nintendo-switch-2/cd-projekt-red-habla-sobre-lanzar-the-witcher-4-en-nintendo-switch-2-todavia-es-demasiado-pronto/",
+   "https://www.gamesradar.com/games/the-witcher/cd-projekt-red-says-its-too-early-to-say-if-the-witcher-4-will-be-on-switch-2-but-we-want-our-releases-to-reach-the-broadest-possible-audiences/"
   ]
  }
 }
