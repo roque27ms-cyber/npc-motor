@@ -80,5 +80,9 @@
  },
  "material_texto": "14 Comparte en Facebook Comparte en Twitter Comparte en Whatsapp Ramón Varela · 11:15 16/12/2026 Insomniac Games ha celebrado que el primer Ratchet & Clank de 2002 ya está disponible para PS5 y PS4 como clásico en PS Store por 9,99 euros y como parte de la suscripción PS Plus Premium . La aventura de acción y plataformas 3D inició una larga saga con multitud de títulos en todas las PlayStation, y aunque en la última década Ratchet & Clank ha dejado de ser una prioridad para el estudio, en 2021 se lanzó Ratchet & Clank: Una Dimensión Aparte . Este primer juego fue reimaginado en 2016 con un juego para PlayStation 4 que conectaba con una película animada. La serie destaca por la cantidad y originalidad de sus armas y artilugios , que podemos combinar para crear efectos inesperados con las oleadas de enemigos. Este Ratchet & Clank no es una remasterización para PS5 y PS4, sino que utiliza el mismo emulador de otros clásicos de PS2 o PSP. Eso no significa que no ofrezca algunas ventajas: permite j ugar con mayor resolución, hay opción para rebobinar la partida , guardado rápido, filtros de vídeo y trofeos. Right back to the beginning 🔧🚀 The original Ratchet & Clank officially lands on PS4 and PS5 today, enhanced with up-rendering, rewind, quick save, custom video filters, and trophies! 🏆 Download via PlayStation Plus Premium or get it separately in supported regions: https://t.co/XmJ9asea0n Insomniac Games (@insomniacgames) December 15, 2026 Es de esperar que en los próximos meses veamos más entregas de la saga , al menos las secuelas lanzadas en PlayStation 2: Ratchet & Clank 2: Totalmente a tope , Ratchet & Clank 3 y Ratchet: Gladiator .",
  "modelo": "gemini/gemini-3.5-flash-lite",
- "foto": "https://media.vandal.net/ivandal/12/63/1200x630/12/12-2026/16/20261216956277_1.jpg"
+ "foto": "https://media.vandal.net/ivandal/12/63/1200x630/12/12-2026/16/20261216956277_1.jpg",
+ "zoom": 1.25,
+ "zoom_x": 0.5,
+ "zoom_y": 0.65,
+ "plantilla": "arriba"
 }
