@@ -1,1 +1,1 @@
-wec26_publicar.py
+wec26_previa_publicar.py
