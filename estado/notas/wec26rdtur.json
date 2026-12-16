@@ -1,0 +1,66 @@
+{
+ "titulo": "RD vs Turquía: a todo o nada en el Mundial de Mobile Legends",
+ "frase_clave": "RD vs Turquía Mobile Legends",
+ "slug": "rd-vs-turquia-mobile-legends-mundial-iesf",
+ "titulo_seo": "RD vs Turquía Mobile Legends: a todo o nada en el WEC26",
+ "meta_descripcion": "RD vs Turquía en Mobile Legends: partido de eliminación del Grupo B en el Mundial de IESF (WEC26). Jueves 17 a las 5:00 a. m., hora dominicana, por Twitch.",
+ "cuerpo_html": "<p>La selección dominicana de Mobile Legends se juega la vida este jueves. <strong>RD vs Turquía</strong> es el partido de eliminación del Grupo B en el <strong>World Esports Championship 2026 (WEC26)</strong> de la IESF, en Indonesia: el que pierda se va a casa. Arranca a las <strong>5:00 a. m., hora dominicana</strong>, y se transmite por Twitch.</p>\n<p>El <a href=\"https://wec.iesf.org/es\">Mundial de la IESF</a> se juega del 15 al 20 de diciembre en el ICE BSD City de Banten. Es la edición 18 del campeonato de selecciones nacionales de la International Esports Federation, con siete competencias en cinco juegos.</p>\n<h2>Cómo llega RD al partido contra Turquía en Mobile Legends</h2>\n<p>RD abrió el martes contra Malasia, que llegó a Indonesia a defender el título, y cayó 2-0. Turquía también perdió 2-0 en su estreno, ante Myanmar. Por eso los dos se ven las caras en la llave de perdedores del grupo.</p>\n<p>El grupo se juega en formato GSL al mejor de tres. Pasan dos equipos por grupo a los playoffs del 19 y 20 de diciembre, que son de eliminación directa con final al mejor de cinco. Quien gane el jueves todavía tiene que jugar el partido decisivo contra el perdedor de Malasia–Myanmar por el segundo boleto.</p>\n<h2>La selección dominicana</h2>\n<ul>\n<li><strong>INSTNCT</strong>, carril de experiencia</li>\n<li><strong>Desz</strong>, jungla</li>\n<li><strong>Junn</strong>, carril medio y capitán</li>\n<li><strong>PANINI.</strong>, carril de oro</li>\n<li><strong>Ricky</strong>, roamer</li>\n<li><strong>LOYAL</strong>, entrenador</li>\n</ul>\n<p>Es un núcleo con experiencia: INSTNCT y Ricky ya estuvieron en el Mundial de 2025 en Kuala Lumpur, con LOYAL en el banquillo, y Desz e INSTNCT jugaron este año la Esports Nations Cup. La plantilla y los resultados están en la <a href=\"https://liquipedia.net/mobilelegends/IESF/World_Esports_Championship/2026\">página del torneo en Liquipedia</a>.</p>\n<h2>Turquía, el rival que viene de un podio</h2>\n<p>Turquía no es un rival cualquiera. En el Mundial de 2025 terminó tercera, mientras que RD se quedó entre los puestos 9 y 12. Además, la escena turca de Mobile Legends tiene liga propia y ya ha mandado equipos a torneos de Moonton como el M6. Sin embargo, este año empezó con una derrota igual que la nuestra, así que llega con la misma presión.</p>\n<h2>Lectura de NPC</h2>\n<p>A nuestro juicio, es el partido más importante del año para la selección. Turquía tiene más recorrido internacional, pero llega igual de golpeada y con la misma presión de quedar fuera. Ganar este jueves pondría a RD a un partido de los playoffs de un Mundial. Además, ver a la bandera dominicana en un Mundial de Mobile Legends ya dice mucho del crecimiento de la escena, como contamos en nuestra guía de <a href=\"https://npclatino.com/noticias/videojuegos/guias/2026/esports-en-republica-dominicana/\">esports en República Dominicana</a>.</p>\n<p>¿Le alcanza a RD para sacar a Turquía y seguir vivo en el Mundial?</p>",
+ "titular_naranja": "RD vs Turquía",
+ "titular_blanco": "a todo o nada en el Mundial de Mobile Legends",
+ "etiqueta": "ESPORTS",
+ "claves": [
+  "RD cayó 2-0 ante Malasia y Turquía 2-0 ante Myanmar",
+  "El jueves 17 a las 5:00 a. m. (hora RD), el que pierda queda eliminado",
+  "INSTNCT, Desz, Junn, PANINI. y Ricky defienden la bandera"
+ ],
+ "pregunta": "¿Le alcanza a RD para sacar a Turquía?",
+ "caption": "",
+ "hashtags": [
+  "#NPCLatino",
+  "#MobileLegends",
+  "#MLBB",
+  "#EsportsRD",
+  "#WEC26"
+ ],
+ "fuentes": [
+  {
+   "fuente": "IESF",
+   "link": "https://wec.iesf.org/es"
+  },
+  {
+   "fuente": "Liquipedia",
+   "link": "https://liquipedia.net/mobilelegends/IESF/World_Esports_Championship/2026"
+  }
+ ],
+ "liquipedia": [
+  {
+   "wiki": "mobilelegends",
+   "pagina": "IESF/World Esports Championship/2026"
+  }
+ ],
+ "videos": [],
+ "agenda": [],
+ "categorias_extra": [
+  "escena-latina"
+ ],
+ "plantilla": "impacto",
+ "instagram": false,
+ "alt_imagen": "RD vs Turquía Mobile Legends: RD vs Turquía: a todo o nada en el Mundial de Mobile Legends",
+ "extracto": "RD vs Turquía en Mobile Legends: partido de eliminación del Grupo B en el Mundial de IESF (WEC26). Jueves 17 a las 5:00 a. m., hora dominicana, por Twitch.",
+ "es_esports": true,
+ "fuentes_material": [
+  {
+   "fuente": "IESF",
+   "link": "https://wec.iesf.org/es"
+  },
+  {
+   "fuente": "Liquipedia",
+   "link": "https://liquipedia.net/mobilelegends/IESF/World_Esports_Championship/2026"
+  }
+ ],
+ "avisos_yoast": [
+  "la frase clave debe tener de 2 a 4 palabras"
+ ],
+ "modelo": "claude (texto del editor)",
+ "foto": "https://raw.githubusercontent.com/roque27ms-cyber/npc-motor/main/fotos/wec26-rd-turquia.jpg"
+}

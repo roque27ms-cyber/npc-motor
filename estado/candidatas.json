@@ -23811,5 +23811,28 @@
   "links": [
    "https://www.eventhubs.com/news/2026/dec/15/series-end-injustice-3/"
   ]
+ },
+ "wec26rdtur": {
+  "id": "wec26rdtur",
+  "creada": "2026-12-16T03:16+00:00",
+  "puntaje": 99,
+  "titular": "RD vs Turquía en el Mundial de IESF de Mobile Legends: partido de eliminación",
+  "motivo": "Encargo del editor: cobertura de RD en el WEC26 (como Patria al Mando)",
+  "fuentes": [
+   {
+    "fuente": "IESF",
+    "link": "https://wec.iesf.org/es",
+    "imagen": "https://raw.githubusercontent.com/roque27ms-cyber/npc-motor/main/fotos/wec26-rd-turquia.jpg"
+   },
+   {
+    "fuente": "Liquipedia",
+    "link": "https://liquipedia.net/mobilelegends/IESF/World_Esports_Championship/2026"
+   }
+  ],
+  "links": [
+   "https://wec.iesf.org/es",
+   "https://liquipedia.net/mobilelegends/IESF/World_Esports_Championship/2026"
+  ],
+  "solo_japon": false
  }
 }
