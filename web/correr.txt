@@ -1,1 +1,1 @@
-wec26_destacada_articulo.py
+wec26_publicar.py

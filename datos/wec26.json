@@ -51,11 +51,11 @@
   "Nepal": "Nepal"
  },
  "articulo": {
-  "slug": "seleccion-dominicana-mobile-legends-mundial-iesf-wec26",
+  "slug": "seleccion-dominicana-mundial-de-mobile-legends-wec26",
   "titulo": "Selección dominicana en el Mundial de Mobile Legends (WEC26): resultados y desempeño",
-  "focus": "selección dominicana Mobile Legends",
-  "seo": "Selección dominicana de Mobile Legends en el WEC26: resultados",
-  "metadesc": "Resultados, calendario y desempeño de la selección dominicana de Mobile Legends en el Mundial de la IESF (WEC26) en Indonesia, partido a partido.",
+  "focus": "Mundial de Mobile Legends",
+  "seo": "Mundial de Mobile Legends: así va RD en el WEC26",
+  "metadesc": "Mundial de Mobile Legends (WEC26): resultados, calendario y desempeño de la selección dominicana en Indonesia, partido a partido y al día.",
   "foto": "fotos/wec26-seleccion-rd.jpg"
  },
  "plantilla": [
@@ -67,7 +67,8 @@
    "capitan": true,
    "foto": "fotos/wec26/junn_hd.jpg",
    "historial": [],
-   "frase": "juega en el carril medio y es el capitán"
+   "frase": "juega en el carril medio y lleva la banda",
+   "focus": "capitán Junn"
   },
   {
    "clave": "desz",
@@ -92,7 +93,8 @@
      "fuente": "https://liquipedia.net/mobilelegends/MCT/2026/Americas/Split_2"
     }
    ],
-   "frase": "es el jungla"
+   "frase": "es el jungla",
+   "focus": "jugador Desz"
   },
   {
    "clave": "instnct",
@@ -127,7 +129,8 @@
      "fuente": "https://liquipedia.net/mobilelegends/MCT/2026/Americas/Split_2"
     }
    ],
-   "frase": "juega en el carril de experiencia"
+   "frase": "juega en el carril de experiencia",
+   "focus": "jugador INSTNCT"
   },
   {
    "clave": "panini",
@@ -142,7 +145,8 @@
      "fuente": "https://liquipedia.net/mobilelegends/MCT/2026/Americas/Split_2"
     }
    ],
-   "frase": "juega en el carril de oro"
+   "frase": "juega en el carril de oro",
+   "focus": "jugador PANINI"
   },
   {
    "clave": "ricky",
@@ -172,7 +176,8 @@
      "fuente": "https://liquipedia.net/mobilelegends/MCT/2026/Americas/Split_1"
     }
    ],
-   "frase": "es el roamer"
+   "frase": "es el roamer",
+   "focus": "jugador Ricky"
   },
   {
    "clave": "loyal",
@@ -192,10 +197,17 @@
      "fuente": "https://liquipedia.net/mobilelegends/Esports_Nations_Cup/2026/North_America"
     }
    ],
-   "frase": "es el entrenador"
+   "frase": "dirige desde el banquillo",
+   "focus": "entrenador LOYAL"
   }
  ],
- "partidas": {},
- "lectura": "Es el segundo Mundial seguido de la IESF para la base de esta selección: en Kuala Lumpur 2025 RD quedó entre los puestos 9 y 12. Ahora llega con un año de competencia internacional encima (clasificó a la Esports Nations Cup y jugó la MLBB Championship Tour Americas). El debut contra Malasia, que llegó a defender el título, dejó un 2-0 en contra; el jueves 17 RD se juega la vida contra Turquía, tercera en 2025.",
+ "partidas": {
+  "4457": {
+   "resumen": "Malasia, que llegó a Indonesia a defender el título, abrió el grupo con un 2-0 sobre RD.",
+   "juegos": [],
+   "video": "https://www.youtube.com/watch?v=p8Hwvuqz5OA"
+  }
+ },
+ "lectura": "En nuestra opinión, este Mundial mide cuánto creció la base de la selección. Primero, en Kuala Lumpur 2025 RD quedó entre los puestos 9 y 12. Después, llegó un año de competencia internacional: clasificó a la Esports Nations Cup y jugó la MLBB Championship Tour Americas. Sin embargo, el debut ante Malasia, que llegó a defender el título, terminó 2-0 en contra. Por eso, el jueves 17 RD se juega la vida contra Turquía, tercera en 2025.",
  "piezas_publicadas": []
 }
