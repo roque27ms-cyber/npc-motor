@@ -417,7 +417,7 @@ def destacada_wec():
 
 
 def feed_fecha(lineas_naranja, lineas_blancas, fecha, hora, nota_hora="HORA RD", etiqueta="ESPORTS",
-               antetitulo="MUNDIAL IESF · MOBILE LEGENDS · GRUPO B"):
+               antetitulo="MUNDIAL IESF · MOBILE LEGENDS · GRUPO B", rival="TR"):
     """Versión con la fecha protagonista: franja roja del evento con día y hora en grande."""
     import numpy as np
     BASE = 790
@@ -435,7 +435,7 @@ def feed_fecha(lineas_naranja, lineas_blancas, fecha, hora, nota_hora="HORA RD",
     # antetítulo + banderas
     d.rectangle([64, 812, 184, 824], fill=I.NARANJA)
     d.text((64, 852), antetitulo, font=I.fuente(I.INTER["b"], 25), fill=(225, 231, 242), anchor="lm")
-    rd, tr = _bandera_of("DO", 60), _bandera_of("TR", 60)
+    rd, tr = _bandera_of("DO", 60), _bandera_of(rival, 60)
     x = W - 64 - 60 * 2 - 62
     im.paste(rd, (x, 832)); im.paste(tr, (x + 60 + 62, 832))
     d.text((x + 60 + 31, 832 + rd.height // 2), "VS", font=I.fuente(I.TITULAR, 28), fill="white", anchor="mm")
@@ -483,3 +483,22 @@ def perfil_jugador(clave, nick, rol):
     d.text((66 + 72 + 16, 340 + tam + 62 + rd.height // 2), "SELECCIÓN DOMINICANA", font=I.fuente(I.INTER["b"], 22),
            fill=(225, 231, 242), anchor="lm")
     return im
+
+
+def bajar_bandera(cod):
+    """Banderas oficiales del WEC26 para otros rivales (MY, MM, ID, EG, KH, NP...)."""
+    import urllib.request
+    ruta = os.path.join(MARCA, f"{cod}-144.webp")
+    if not os.path.exists(ruta):
+        urllib.request.urlretrieve(f"https://wec.iesf.org/flags/hd/{cod}-144.webp", ruta)
+    return ruta
+
+
+def feed_resultado(rd_pts, rival_pts, rival_cod, lineas_naranja, lineas_blancas, estado, detalle,
+                   antetitulo="MUNDIAL IESF · MOBILE LEGENDS · GRUPO B"):
+    """Post de resultado: la franja roja lleva el marcador (RD primero) y lo que sigue.
+    Ej.: feed_resultado(2, 1, "TR", ["¡RD sigue vivo!"], ["2-1 a Turquía", "en el Mundial"], "RD 2-1 TUR", "7:00 AM · DECISIVO")"""
+    bajar_bandera(rival_cod)
+    return feed_fecha(lineas_naranja, lineas_blancas, estado, detalle.split("·")[0].strip(),
+                      nota_hora=(detalle.split("·")[1].strip() if "·" in detalle else ""), antetitulo=antetitulo,
+                      rival=rival_cod)
