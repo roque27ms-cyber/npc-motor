@@ -199,8 +199,10 @@ def recorte(clave, tol=14):
     """RGBA del jugador sin el fondo liso: relleno desde los bordes (no toca ropa oscura del centro) y borde suave."""
     import cv2
     import numpy as np
-    hd = os.path.join(RAIZ, "fotos", "wec26", clave + "_hd.jpg")  # escalado fiel x4 (EDSR), mismas caras
-    ruta = hd if os.path.exists(hd) else os.path.join(RAIZ, "fotos", "wec26", clave + ".webp")
+    carpeta = os.path.join(RAIZ, "fotos", "wec26")
+    # orden de preferencia: restaurada en ChatGPT (revisada a mano: misma cara) > escalado fiel x4 (EDSR) > original
+    ruta = next(os.path.join(carpeta, clave + suf) for suf in ("_gpt.jpg", "_hd.jpg", ".webp")
+                if os.path.exists(os.path.join(carpeta, clave + suf)))
     im = cv2.cvtColor(np.array(Image.open(ruta).convert("RGB")), cv2.COLOR_RGB2BGR)
     h, w = im.shape[:2]
     e = max(1, w // 480)  # escala de los pasos y filtros
@@ -218,7 +220,7 @@ def recorte(clave, tol=14):
     alfa = 255 - fondo
     alfa = cv2.morphologyEx(alfa, cv2.MORPH_OPEN, np.ones((3 * e, 3 * e), np.uint8))
     # las camisetas negras se confunden con el fondo en los bordes: se cierran las muescas del contorno
-    k = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (13 * e, 13 * e))
+    k = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (21 * e, 21 * e))
     alfa = cv2.morphologyEx(alfa, cv2.MORPH_CLOSE, k)
     # solo la silueta principal, sin islas sueltas
     n, lab, st, _ = cv2.connectedComponentsWithStats(alfa)

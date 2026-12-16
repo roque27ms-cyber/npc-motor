@@ -1,4 +1,4 @@
-"""WEC26: pone como imagen destacada del borrador de la previa (26600) la foto de la selección dominicana (v3: fotos escaladas en HD)."""
+"""WEC26: pone como imagen destacada del borrador de la previa (26600) la foto de la selección dominicana (v4: Desz y PANINI restauradas)."""
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from comun import req, guardar
