@@ -169,12 +169,6 @@
    "aprobada": true
   },
   {
-   "id": "17947804734375460",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true
-  },
-  {
    "id": "18007133127032593",
    "accion": "ignorar",
    "texto": "",
@@ -182,12 +176,6 @@
   },
   {
    "id": "18118513342855186",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true
-  },
-  {
-   "id": "18121630115106050",
    "accion": "ignorar",
    "texto": "",
    "aprobada": true
@@ -758,6 +746,13 @@
    "accion": "responder",
    "texto": "Batman no es para todos 😄 Si no es él, ¿con quién te gustaría jugar en Injustice 3?",
    "aprobada": true
+  },
+  {
+   "id": "18158858527541280",
+   "accion": "responder",
+   "texto": "Y no es su primer Batman: ya le había dado voz en Batman: Arkham Origins. Llega al papel con experiencia 🦇",
+   "aprobada": true,
+   "tipo": "Debate"
   }
  ]
 }
