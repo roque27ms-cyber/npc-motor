@@ -323,3 +323,94 @@ def destacada_alineacion():
     im = escena(w, h, base=BASE, tams=[0.36, 0.40, 0.46, 0.40, 0.36])
     nombres(im, BASE, w=w, y=BASE - 36, tam=26)
     return im
+
+
+# ---- Identidad del evento (WEC26 Banten): key visual, logo y banderas oficiales de wec.iesf.org ----
+MARCA = os.path.join(RAIZ, "fotos", "wec26", "marca")
+ROJO_WEC = (218, 28, 92)   # #da1c5c, color principal de la web del WEC26
+
+
+def _kv(w, h, foco_y=0.30):
+    """Key visual vertical del WEC26 (torre-trofeo, banderines, batik) recortado al tamaño pedido."""
+    import numpy as np
+    kv = Image.open(os.path.join(MARCA, "kv-m-1280.webp")).convert("RGB")
+    esc = w / kv.width
+    kv = kv.resize((w, round(kv.height * esc)), Image.LANCZOS)
+    y0 = int(max(0, min(kv.height - h, kv.height * foco_y - h * 0.35)))
+    kv = kv.crop((0, y0, w, y0 + h))
+    # el KV es muy claro: se oscurece y se lleva hacia el azul de NPC abajo para que mande el titular
+    arr = np.asarray(kv).astype(np.float32)
+    navy = np.array(I.NAVY, np.float32)
+    lum = (arr @ np.array([0.299, 0.587, 0.114], np.float32) / 255)[..., None]
+    g = np.linspace(0, 1, h)[:, None, None]
+    # los blancos del KV se van al azul de NPC y los rojos/negros se conservan (el rojo es la marca del evento)
+    peso = np.clip(0.88 - 0.70 * lum ** 1.4 - 0.15 * g, 0.12, 1)
+    arr = arr * peso + navy * (1 - peso)
+    return Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8))
+
+
+def _logo_wec(ancho):
+    lg = Image.open(os.path.join(MARCA, "logo-wec26-white.webp")).convert("RGBA")
+    return lg.resize((ancho, round(lg.height * ancho / lg.width)), Image.LANCZOS)
+
+
+def _bandera_of(cod, ancho):
+    b = Image.open(os.path.join(MARCA, f"{cod}-144.webp")).convert("RGB")
+    return b.resize((ancho, round(b.height * ancho / b.width)), Image.LANCZOS)
+
+
+def escena_wec(w=W, h=H, base=812, centros=None, tams=None):
+    import numpy as np
+    im = _kv(w, h).convert("RGBA")
+    _brillo(im, w // 2, int(base * 0.58), int(w * 0.38), I.NARANJA, 70)
+    centros = centros or [0.15, 0.32, 0.5, 0.68, 0.85]
+    tams = tams or [0.50, 0.55, 0.62, 0.55, 0.50]
+    for k in [0, 4, 1, 3, 2]:
+        r = recorte(ALINEACION[k][0])
+        lado = int(w * tams[k])
+        r = r.resize((lado, lado), Image.LANCZOS)
+        if k != 2:
+            oscuro = Image.new("RGBA", r.size, I.NAVY + (0,))
+            oscuro.putalpha(r.split()[3].point(lambda v: int(v * 0.22)))
+            r = Image.alpha_composite(r, oscuro)
+        im.alpha_composite(r, (int(w * centros[k] - lado / 2), base - lado))
+    fund = Image.new("RGBA", (w, 260), I.NAVY + (0,))
+    curva = (np.linspace(0, 1, 260) ** 0.8 * 255).astype(np.uint8)
+    fund.putalpha(Image.fromarray(np.repeat(curva[:, None], w, axis=1)))
+    im.alpha_composite(fund, (0, base - 250))
+    if base < h:
+        ImageDraw.Draw(im).rectangle([0, base + 10, w, h], fill=I.NAVY)
+    return im.convert("RGB")
+
+
+def feed_wec(naranja, blanco, pie, etiqueta="ESPORTS"):
+    BASE = 790
+    im = I.pieza_impacto(escena_wec(base=BASE), naranja, blanco, etiqueta)
+    im.paste(escena_wec(base=BASE).crop((0, 0, W, BASE + 8)), (0, 0))
+    # franja superior oscura para que lean los logos sobre el KV
+    import numpy as np
+    top = Image.new("RGBA", (W, 190), I.NAVY + (0,))
+    top.putalpha(Image.fromarray(np.repeat(np.linspace(200, 0, 190).astype(np.uint8)[:, None], W, axis=1)))
+    im = im.convert("RGBA"); im.alpha_composite(top, (0, 0)); im = im.convert("RGB")
+    I._logo_en(im, 56, 48, 132)
+    I._pildora(im, etiqueta, W - 56, 64)
+    lg = _logo_wec(250)
+    im.paste(lg, ((W - lg.width) // 2, 44), lg)          # logo del evento al centro
+    nombres(im, BASE, y=BASE - 62)
+    # banderas oficiales RD vs TUR sobre el acento naranja del titular
+    d = ImageDraw.Draw(im)
+    rd, tr = _bandera_of("DO", 66), _bandera_of("TR", 66)
+    x = W - 64 - 66 * 2 - 70
+    im.paste(rd, (x, 806)); im.paste(tr, (x + 66 + 70, 806))
+    d.text((x + 66 + 35, 806 + rd.height // 2), "VS", font=I.fuente(I.TITULAR, 30), fill="white", anchor="mm")
+    pie_derecho(im, pie)
+    return im
+
+
+def destacada_wec():
+    w, h, BASE = 1200, 675, 640
+    im = escena_wec(w, h, base=BASE, tams=[0.36, 0.40, 0.46, 0.40, 0.36])
+    lg = _logo_wec(230)
+    im.paste(lg, ((w - lg.width) // 2, 24), lg)
+    nombres(im, BASE, w=w, y=BASE - 36, tam=26)
+    return im
