@@ -1,28 +1,4 @@
 {
- "6966ed0b34": {
-  "puntaje": 9.3,
-  "titular": "Castlevania expande las fechas de su concierto de 40 aniversario y llegará a la Ciudad de México",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Latino",
-  "fuentes": [
-   {
-    "fuente": "TierraGamer",
-    "titulo": "Castlevania expande las fechas de su concierto de 40 aniversario y llegará a la Ciudad de México",
-    "link": "https://tierragamer.com/noticias/videojuegos/castlevania-expande-las-fechas-de-su-concierto-de-40-aniversario-y-llegara-a-la-ciudad-de-mexico/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-02T02:40+00:00",
-    "resumen": "El concierto para celebrar los 40 años de Castlevania también llegará a la ciudad de México el 30 de marzo y lo boletos saldrán a la venta pronto. La entrada Castlevania expande las fechas de su concierto de 40 aniversario y llegará a la Ciudad de México la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.8,
-  "id": "6966ed0b34",
-  "creada": "2026-12-02T03:30+00:00",
-  "links": [
-   "https://tierragamer.com/noticias/videojuegos/castlevania-expande-las-fechas-de-su-concierto-de-40-aniversario-y-llegara-a-la-ciudad-de-mexico/"
-  ]
- },
  "3cf8475cd4": {
   "puntaje": 12.5,
   "titular": "Pokémon Champions confirma más eventos competitivos para este diciembre, incluyendo distribución de Greninja y más",
@@ -23834,5 +23810,73 @@
    "https://liquipedia.net/mobilelegends/IESF/World_Esports_Championship/2026"
   ],
   "solo_japon": false
+ },
+ "f0c99a8070": {
+  "puntaje": 10.1,
+  "titular": "El combate de Star Wars: Knights of the Old Republic Remake será diferente al del original",
+  "motivo": "5 fuentes · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "Star Wars KOTOR Remake recupera a un clásico y en Saber prometen que será 'el mayor remake de la historia'",
+    "link": "https://vandal.elespanol.com/noticia/2026349010/star-wars-kotor-remake-recupera-a-un-clasico-y-en-saber-prometen-que-sera-el-mayor-remake-de-la-historia/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-15T11:20+00:00",
+    "resumen": "En Saber Interactive son muy ambiciosos con Star Wars: Knights of the Old Republic - Remake y creen que será 'el mayor remake de la historia'. Star Wars: Knights of the Old Republic - Remake estrenó tráiler hace unos días con motivo de The Game Awards 2026, confirmando todas sus plataformas y revelando por primera vez su gameplay . Saber Interactive tiene unos planes muy ambiciosos con el juego, tanto que lo describen como \"el mayor remake de la historia\" . Matthew Karch, director ejecutivo de la compañía, ha recordado que en 2011 se encargaron de actualizar Halo: Combat Evolved Anniversary y ",
+    "imagen": "https://media.vandal.net/m/12-2026/15/202612151216355_1.jpg"
+   },
+   {
+    "fuente": "Eurogamer.es",
+    "titulo": "Saber desmiente que Star Wars: Knights of the Old Republic se estrene día uno en Game Pass",
+    "link": "https://www.eurogamer.es/saber-desmiente-que-star-wars-knights-of-the-old-republic-se-estrene-dia-uno-en-game-pass",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-14T16:16+00:00",
+    "resumen": "El CCO (chief creative officer) de Saber Interactive ha desmetido las informaciones que apuntaban a que el remake de Star Wars: Knights of the Old Republic se estrenaría desde el día uno en el servicio de suscripción Xbox Game Pass de Microsoft. Leer más",
+    "imagen": "https://assetsio.gnwcdn.com/image_unT5nSm.jpg?width=690&quality=85&format=jpg&auto=webp"
+   },
+   {
+    "fuente": "3DJuegos",
+    "titulo": "Adaptar las reglas de Dungeons & Dragons al universo Star Wars convirtió a KOTOR en el clásico de los RPG que es hoy. Su remake habla ahora de los cambios en su combate",
+    "link": "https://www.3djuegos.com/juegos/star-wars-kotor-remake/noticias/adaptar-reglas-dungeons-dragons-al-universo-star-wars-convirtio-a-kotor-clasico-rpg-que-hoy-su-remake-habla-ahora-cambios-su-combate",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-15T17:01+00:00",
+    "resumen": "Como fan de Star Wars pero, sobre todo, como alguien que adora el clásico KOTOR de PC y Xbox, ver al fin el ansiado remake de Knight of the Old Republic se sintió muy especial. Este RPG, que trae de nuevo a la vida uno de los mejores juegos de BioWare , no solo luce espectacular, sino que además parece ser muy fiel al original en lo estético, por supuesto a nivel de historia, pero también en lo que respecta a su acción y decisiones. La gran duda ha sido desde el mismo momento en el que se anunció, ¿qué pasa con su sistema de combate ? El KOTOR original se inspiraba en las reglas de Dungeons & ",
+    "imagen": "https://i.blogs.es/1c9b2b/star-wars-knights-of-the-old-republic-remake_2026_12-10-26_006/1024_2000.jpeg"
+   },
+   {
+    "fuente": "GameSpot",
+    "titulo": "KOTOR Remake Has No Game Pass Deal Or Release Window, Dev Clarifies",
+    "link": "https://www.gamespot.com/articles/kotor-remake-has-no-game-pass-deal-or-release-window-dev-clarifies/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-15T15:53+00:00",
+    "resumen": "A trailer for the Knights of the Old Republic remake that leaked ahead of schedule showed a 2027 release window and alluded to the game releasing into Xbox Game Pass. When the trailer debuted at The Game Awards , however, there was no mention of a date or a Game Pass launch. So what gives? Tim Willits, the CCO of KOTOR co-developer Saber, said the information in the leaked trailer was \"a simple mistake.\" “We have not announced a release date, and we have not signed any Xbox Game Pass Day One deals yet,” he told IGN . “There are lots of people that interact with the assets that get uploaded so ",
+    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/12/kotoremake.png?w=300"
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "Star Wars: Knights of the Old Republic Remake \"will be the biggest remake ever,\" studio hopes",
+    "link": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever-studio-hopes-even-though-its-ceo-didnt-initially-realize-what-a-big-deal-the-og-rpg-was/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-15T17:23+00:00",
+    "resumen": "Saber boss Matthew Karch is \"proud of our team for moving heaven and earth to get here\"",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/3ausvqxv7YP9dgvDEYZseT-1920-80.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 10.6,
+  "id": "f0c99a8070",
+  "creada": "2026-12-16T04:01+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026349010/star-wars-kotor-remake-recupera-a-un-clasico-y-en-saber-prometen-que-sera-el-mayor-remake-de-la-historia/",
+   "https://www.eurogamer.es/saber-desmiente-que-star-wars-knights-of-the-old-republic-se-estrene-dia-uno-en-game-pass",
+   "https://www.3djuegos.com/juegos/star-wars-kotor-remake/noticias/adaptar-reglas-dungeons-dragons-al-universo-star-wars-convirtio-a-kotor-clasico-rpg-que-hoy-su-remake-habla-ahora-cambios-su-combate",
+   "https://www.gamespot.com/articles/kotor-remake-has-no-game-pass-deal-or-release-window-dev-clarifies/",
+   "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever-studio-hopes-even-though-its-ceo-didnt-initially-realize-what-a-big-deal-the-og-rpg-was/"
+  ]
  }
 }
