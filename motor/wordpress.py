@@ -238,6 +238,50 @@ def crear_entrada(nota, media_id=None, foto_src=None):
     return p["id"], p.get("link"), f"{SITIO}/wp-admin/post.php?post={p['id']}&action=edit"
 
 
+def clave_evento(nombre):
+    """Nombre normalizado para reconocer el mismo evento aunque venga escrito distinto (acentos, mayúsculas,
+    paréntesis, «2027», signos): «Paraíso Gaming Fest 2027» = «Paraiso Gaming Fest» = «PARAÍSO GAMING FEST (RD)»."""
+    import unicodedata
+    t = unicodedata.normalize("NFKD", html.unescape(nombre or "")).encode("ascii", "ignore").decode().lower()
+    t = re.sub(r"\(.*?\)", " ", t)
+    t = re.sub(r"\b(19|20)\d{2}\b", " ", t)
+    t = re.sub(r"[^a-z0-9]+", " ", t)
+    return " ".join(t.split())
+
+
+def _mismo_evento(e, nombre, inicio, fin, enlace):
+    """Mismo evento: igual enlace, o igual nombre normalizado con fechas que se tocan (o sin fechas que comparar)."""
+    m = e.get("meta") or {}
+    if enlace and m.get("npc_ev_enlace") == enlace:
+        return True
+    if clave_evento(e["title"]["rendered"]) != clave_evento(nombre):
+        return False
+    i2, f2 = m.get("npc_ev_inicio") or "", m.get("npc_ev_fin") or m.get("npc_ev_inicio") or ""
+    if not (i2 and inicio):
+        return True
+    return not (fin < i2 or f2 < inicio)
+
+
+_EVENTOS = None
+
+
+def eventos_existentes(refrescar=False):
+    """Todos los eventos de la agenda (una sola lectura por corrida)."""
+    global _EVENTOS
+    if _EVENTOS is None or refrescar:
+        _EVENTOS, p = [], 1
+        while True:
+            r = _web.get(f"{SITIO}/wp-json/wp/v2/eventos", params={"per_page": 100, "page": p, "status": "publish,draft",
+                         "context": "edit", "_fields": "id,title,meta"}, headers=_auth(), timeout=40)
+            if r.status_code != 200:
+                break
+            _EVENTOS += r.json()
+            if p >= int(r.headers.get("X-WP-TotalPages", 1)):
+                break
+            p += 1
+    return _EVENTOS
+
+
 def guardar_eventos(nota, post_id=None):
     """Agenda gamer: crea (o actualiza) los eventos que trae la nota en "agenda".
     Cada evento: {"nombre","inicio":"AAAA-MM-DD","fin","hora","lugar","ambito":"local|internacional","juego","enlace","resumen"}.
@@ -253,15 +297,24 @@ def guardar_eventos(nota, post_id=None):
         if post_id:
             meta["npc_ev_nota"] = int(post_id)
         try:
-            ya = _web.get(f"{SITIO}/wp-json/wp/v2/eventos", params={"search": nombre, "per_page": 5, "status": "publish,draft",
-                          "_fields": "id,title"}, headers=_auth(), timeout=30).json()
-            igual = next((e for e in ya if html.unescape(e["title"]["rendered"]).strip().lower() == nombre.lower()), None)
+            fin = ev.get("fin") or inicio
+            igual = next((e for e in eventos_existentes() if _mismo_evento(e, nombre, inicio, fin, ev["enlace"])), None)
+            if igual:
+                # ya existe: no se duplica; solo se completa lo que le falte (no se pisa el enlace ni las fechas)
+                viejo = igual.get("meta") or {}
+                meta = {k: v for k, v in meta.items() if not viejo.get(k)}
+                if post_id and not viejo.get("npc_ev_nota"):
+                    meta["npc_ev_nota"] = int(post_id)
+                if not meta:
+                    continue
             datos = {"meta": meta}
             if not igual:
                 datos.update({"title": nombre, "status": "publish", "excerpt": ev.get("resumen", "")})
             url = f"{SITIO}/wp-json/wp/v2/eventos" + (f"/{igual['id']}" if igual else "")
             r = _web.post(url, json=datos, headers=_auth(), timeout=30)
             r.raise_for_status()
+            if not igual:
+                eventos_existentes().append(r.json())  # para que la misma corrida no lo vuelva a crear
             hechos.append(nombre)
         except Exception as e:  # la agenda nunca frena la nota
             print(f"agenda: no pude guardar «{nombre}» ({e})")

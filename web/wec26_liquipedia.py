@@ -3,6 +3,7 @@ de la selección dominicana de MLBB y de los torneos donde jugó, para armar per
 import json, os, sys, time
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "motor"))
 import liquipedia as lp
+lp.CACHE = "/tmp/liquipedia_cache.json"  # no ensuciar estado/ (el commit del informe falla con cambios sin guardar)
 
 W = "mobilelegends"
 r = {"cuando": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "busquedas": {}, "paginas": {}}

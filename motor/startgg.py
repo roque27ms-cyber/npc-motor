@@ -71,6 +71,11 @@ def sincronizar(wordpress, ya_enlaces):
             if any(base in (e or "") for e in ya_enlaces):
                 continue
             ev = a_agenda(t)
+            # el mismo torneo puede estar ya en la agenda con otro enlace (p. ej. el post de Instagram del organizador):
+            # guardar_eventos lo reconoce por nombre y fechas y no lo duplica
+            if any(wordpress._mismo_evento(e, ev["nombre"], ev["inicio"], ev["fin"], ev["enlace"])
+                   for e in wordpress.eventos_existentes()):
+                continue
             if wordpress.guardar_eventos({"agenda": [ev]}):
                 nuevos.append(ev["nombre"])
     return nuevos
