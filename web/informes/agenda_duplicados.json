@@ -1,0 +1,50 @@
+{
+ "total": 23,
+ "grupos_repetidos": [
+  {
+   "queda": [
+    23722,
+    "Paraíso Gaming Fest 2027"
+   ],
+   "completado": {},
+   "papelera": [
+    {
+     "id": 24001,
+     "http": 200
+    },
+    {
+     "id": 23991,
+     "http": 200
+    }
+   ]
+  },
+  {
+   "queda": [
+    23999,
+    "Torneo de Smash Ultimate y Marvel Tōkon en Cinema Oasis"
+   ],
+   "completado": {},
+   "papelera": [
+    {
+     "id": 23989,
+     "http": 200
+    }
+   ]
+  },
+  {
+   "queda": [
+    23990,
+    "Road to Paraíso Gaming Fest (todos los jueves)"
+   ],
+   "completado": {
+    "npc_ev_inicio": "2026-12-03"
+   },
+   "papelera": [
+    {
+     "id": 24000,
+     "http": 200
+    }
+   ]
+  }
+ ]
+}
