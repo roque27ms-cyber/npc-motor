@@ -1,1 +1,1 @@
-wec26_destacada_previa.py
+wec26_destacada_articulo2.py

@@ -37,6 +37,10 @@ NPC va con RD: tono de hinchada dominicana, sin faltar a los datos. Todo en espa
   "hora": "AAAA-MM-DD HH:MM" (hora RD)}. El motor publica cada 15 min. Para que salga ya, lanza el motor:
   `gh api -X POST repos/roque27ms-cyber/npc-motor/actions/workflows/motor.yml/dispatches -f ref=main`
 
+## Fotos disponibles
+- `fotos/wec26/seleccion-escenario-original.jpg`: foto real de la selección (los 5 jugadores) en el escenario del WEC26 en Banten, con la camiseta oficial (la pasó Roque). Es la destacada del artículo actualizable; sirve para posts de resultado o de cierre. No inventes quién es quién en ella.
+- Recortes de cada jugador (ficha oficial): `borradores/wec26_piezas.recorte(clave)`.
+
 ## Reglas
 - Colaborador: @fdde.do. Jugadores: sin cuentas validadas → no se etiquetan ni se mencionan con @.
 - Portadas: la selección completa (alineación). Máximo 5 hashtags: #NPCLatino #MobileLegends #MLBB #EsportsRD #WEC26.
