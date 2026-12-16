@@ -38,7 +38,7 @@ NPC va con RD: tono de hinchada dominicana, sin faltar a los datos. Todo en espa
   `gh api -X POST repos/roque27ms-cyber/npc-motor/actions/workflows/motor.yml/dispatches -f ref=main`
 
 ## Fotos disponibles
-- `fotos/wec26/seleccion-escenario-original.jpg`: foto real de la selección (los 5 jugadores) en el escenario del WEC26 en Banten, con la camiseta oficial (la pasó Roque). Es la destacada del artículo actualizable; sirve para posts de resultado o de cierre. No inventes quién es quién en ella.
+- `fotos/wec26/seleccion-escenario-original.jpg`: foto real de la selección (los 5 jugadores) en el escenario del WEC26 en Banten, con la camiseta oficial (foto de la FDDE: dar crédito «Foto: FDDE» en la web y en el caption). Es la destacada del artículo actualizable; sirve para posts de resultado o de cierre. No inventes quién es quién en ella.
 - Recortes de cada jugador (ficha oficial): `borradores/wec26_piezas.recorte(clave)`.
 
 ## Reglas

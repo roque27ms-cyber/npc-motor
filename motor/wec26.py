@@ -230,7 +230,7 @@ def articulo(d, ps):
              f"español aprobado por la IESF en <a href=\"{_e(dv[2]['url'])}\">Pulse Latam</a>.</p>")
     a.append(f"<p><em>Por último, las fuentes: resultados y calendario de <a href=\"{_e(ev['iesf_gg_url'])}\">IESF.GG</a> y del "
              f"<a href=\"{_e(ev['programa'])}\">programa oficial</a>. También usamos <a href=\"{_e(ev['liquipedia'])}\">Liquipedia</a> "
-             f"(CC-BY-SA) para los torneos anteriores. Esta nota se actualiza después de cada partido.</em></p>")
+             f"(CC-BY-SA) para los torneos anteriores. {_e(ar.get('credito_foto', ''))} Esta nota se actualiza después de cada partido.</em></p>")
     a.append("<p>¿Hasta dónde llega RD en este Mundial?</p>")
     return {"titulo": ar["titulo"], "slug": ar["slug"], "html": "\n".join(a), "focus": kw, "seo": ar["seo"],
             "metadesc": ar["metadesc"], "extracto": ar["metadesc"], "foto": ar.get("foto"),
