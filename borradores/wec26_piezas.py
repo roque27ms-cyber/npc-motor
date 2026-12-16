@@ -414,3 +414,48 @@ def destacada_wec():
     im.paste(lg, ((w - lg.width) // 2, 24), lg)
     nombres(im, BASE, w=w, y=BASE - 36, tam=26)
     return im
+
+
+def feed_fecha(lineas_naranja, lineas_blancas, fecha, hora, nota_hora="HORA RD", etiqueta="ESPORTS",
+               antetitulo="MUNDIAL IESF · MOBILE LEGENDS · GRUPO B"):
+    """Versión con la fecha protagonista: franja roja del evento con día y hora en grande."""
+    import numpy as np
+    BASE = 790
+    im = escena_wec(base=BASE).convert("RGBA")
+    top = Image.new("RGBA", (W, 190), I.NAVY + (0,))
+    top.putalpha(Image.fromarray(np.repeat(np.linspace(200, 0, 190).astype(np.uint8)[:, None], W, axis=1)))
+    im.alpha_composite(top, (0, 0))
+    im = im.convert("RGB")
+    I._logo_en(im, 56, 48, 132)
+    I._pildora(im, etiqueta, W - 56, 64)
+    lg = _logo_wec(250)
+    im.paste(lg, ((W - lg.width) // 2, 44), lg)
+    nombres(im, BASE, y=BASE - 62)
+    d = ImageDraw.Draw(im)
+    # antetítulo + banderas
+    d.rectangle([64, 812, 184, 824], fill=I.NARANJA)
+    d.text((64, 852), antetitulo, font=I.fuente(I.INTER["b"], 25), fill=(225, 231, 242), anchor="lm")
+    rd, tr = _bandera_of("DO", 60), _bandera_of("TR", 60)
+    x = W - 64 - 60 * 2 - 62
+    im.paste(rd, (x, 832)); im.paste(tr, (x + 60 + 62, 832))
+    d.text((x + 60 + 31, 832 + rd.height // 2), "VS", font=I.fuente(I.TITULAR, 28), fill="white", anchor="mm")
+    # titular (tamaño fijo, 3 líneas)
+    y = 880
+    for t, c in [(l, I.NARANJA) for l in lineas_naranja] + [(l, (255, 255, 255)) for l in lineas_blancas]:
+        tam = 90
+        while d.textlength(t.upper(), font=I.fuente(I.TITULAR, tam)) > W - 128:
+            tam -= 2
+        d.text((64, y + 90 * 0.8), t.upper(), font=I.fuente(I.TITULAR, tam), fill=c, anchor="ls")
+        y += 92
+    # la fecha, protagonista: franja con el rojo del WEC26
+    y0, y1 = 1190, 1300
+    d.rounded_rectangle([56, y0, W - 56, y1], 22, fill=ROJO_WEC)
+    fd = I.fuente(I.TITULAR, 64)
+    d.text((92, (y0 + y1) // 2 + 2), fecha.upper(), font=fd, fill="white", anchor="lm")
+    xh = W - 92
+    d.text((xh, (y0 + y1) // 2 - 12), hora.upper(), font=I.fuente(I.TITULAR, 56), fill="white", anchor="rm")
+    d.text((xh, (y0 + y1) // 2 + 30), nota_hora, font=I.fuente(I.INTER["b"], 20), fill=(255, 226, 234), anchor="rm")
+    sep = xh - max(d.textlength(hora.upper(), font=I.fuente(I.TITULAR, 56)), 120) - 34
+    d.line([(sep, y0 + 22), (sep, y1 - 22)], fill=(255, 255, 255), width=3)
+    d.text((W // 2, 1325), "NPCLATINO.COM", font=I.fuente(I.INTER["b"], 22), fill=I.NARANJA, anchor="mm")
+    return im
