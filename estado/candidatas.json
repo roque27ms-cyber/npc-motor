@@ -1,164 +1,4 @@
 {
- "baa73ea1ca": {
-  "puntaje": 24.4,
-  "titular": "Marvel’s Iron Man por fin mostrará su primer avance este 3 de diciembre",
-  "motivo": "7 fuentes · 7 en las últimas 6 h",
-  "fuentes": [
-   {
-    "fuente": "Vandal",
-    "titulo": "El nuevo juego de Iron Man es real y se deja ver por primera vez con un tráiler que anticipa cuándo veremos más",
-    "link": "https://vandal.elespanol.com/noticia/2026336032/marvels-iron-man-estrena-su-primer-teaser-y-pone-fecha-al-trailer-completo/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-02T17:13+00:00",
-    "resumen": "Electronic Arts muestra Marvel's Iron Man, el juego de Motive Studio anunciado en 2022 del que recientemente se filtró un vídeo en desarrollo. Electronic Arts ha mostrado el primer teaser de Marvel's Iron Man , el proyecto de Motive Studio anunciado en 2022. El 3 de diciembre a las 17:00 horas en la península española se presentará el tráiler completo. Se esperaba un nuevo vistazo al juego de manera inminente , sobre todo tras la actualización de la web del estudio y la filtración de un tráiler en desarrollo , pero todas las miradas estaban puestas en The Game Awards 2026 -10 de diciembre- por",
-    "imagen": "https://media.vandal.net/m/12-2026/2/202612217231179_1.jpg"
-   },
-   {
-    "fuente": "TierraGamer",
-    "titulo": "Marvel’s Iron Man por fin mostrará su primer avance este 3 de diciembre",
-    "link": "https://tierragamer.com/noticias/videojuegos/marvels-iron-man-primer-trailer-ea-motive/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-02T17:20+00:00",
-    "resumen": "Marvel’s Iron Man mostrará su primer avance oficial el 3 de diciembre de 2026 tras cuatro años de desarrollo en EA Motive. La entrada Marvel’s Iron Man por fin mostrará su primer avance este 3 de diciembre la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
-    "imagen": null
-   },
-   {
-    "fuente": "Polygon",
-    "titulo": "Marvel’s Iron Man Game Returns to the Spotlight in First Official Teaser",
-    "link": "https://www.polygon.com/marvel-iron-man-game-ea-motive-first-teaser/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-02T17:00+00:00",
-    "resumen": "EA Motive's Iron Man game has resurfaced with its first official teaser. A full trailer will debut on Thursday.",
-    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/mcdirma_ec017.jpg"
-   },
-   {
-    "fuente": "GameSpot",
-    "titulo": "Marvel’s Iron Man Is Suiting Up For Its First Trailer This Week",
-    "link": "https://www.gamespot.com/articles/marvel-iron-man-trailer/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-02T16:11+00:00",
-    "resumen": "After being in development for several years, EA's Iron Man game will be officially shown off on December 3. EA Motive announced online that fans of the armored Avenger can tune in at 8 AM PT / 11 AM ET for the game's debut trailer. https://twitter.com/ironmangame/status/2128157439975706825 The first trailer looks like it's pulling inspiration from the first Iron Man--which was almost 20 years ago in case you want to feel old--as it features a quick look at Iron Man's suit-up process: all hydraulic machines, Iron Man's signature red-and-gold color scheme, and what sounds like a lick of a Black",
-    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/12/Marvel-Iron-Man.jpg?w=300"
-   },
-   {
-    "fuente": "GamesRadar+",
-    "titulo": "Marvel's Iron Man set for a re-reveal, 4 years after EA originally announced the game: \"For real this time\"",
-    "link": "https://www.gamesradar.com/games/action/marvels-iron-man-set-for-a-re-reveal-4-years-after-ea-originally-announced-the-game-for-real-this-time/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-02T16:19+00:00",
-    "resumen": "We also get a peek at Tony Stark suiting up",
-    "imagen": "https://cdn.mos.cms.futurecdn.net/5UmNJCXnkceLzkT9abMNNH-1920-80.jpg"
-   },
-   {
-    "fuente": "Game Informer",
-    "titulo": "Reveal Trailer For Motive's Iron Man Game Debuts Tomorrow",
-    "link": "https://gameinformer.com/2026/12/02/reveal-trailer-for-motives-iron-man-game-debuts-tomorrow",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-02T17:11+00:00",
-    "resumen": "It's been over four years since EA and developer Motive ( Dead Space remake , Star Wars: Squadrons ) announced they were making an Iron Man game . After a lengthy silence, Marvel fans will finally get to see the first glimpse of the game via its first reveal trailer. Tomorrow, December 3, the first full trailer for Marvel's Iron Man will premiere at 8 a.m. PT/11 a.m. ET. The game's official X account released a teaser trailer announcing the news, providing a brief look at Tony Stark suiting up. The game's official key art has also been unveiled, posted above. Check out the teaser in the link b",
-    "imagen": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/12/02/fca0f18e/marvels-iron-man-keyart-horizontal.jpg.webp"
-   },
-   {
-    "fuente": "Kotaku",
-    "titulo": "After Leaks, We’re Finally Getting An Officially Sanctioned Iron Man Trailer",
-    "link": "https://kotaku.com/marvel-iron-man-video-game-trailer-announcement-date-2001002661",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-02T17:15+00:00",
-    "resumen": "EA Motive's swing at the superhero was first announced in 2022",
-    "imagen": "https://kotaku.com/app/uploads/2026/12/iron-man-1280x720.jpeg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.2,
-  "id": "baa73ea1ca",
-  "creada": "2026-12-02T17:30+00:00",
-  "links": [
-   "https://vandal.elespanol.com/noticia/2026336032/marvels-iron-man-estrena-su-primer-teaser-y-pone-fecha-al-trailer-completo/",
-   "https://tierragamer.com/noticias/videojuegos/marvels-iron-man-primer-trailer-ea-motive/",
-   "https://www.polygon.com/marvel-iron-man-game-ea-motive-first-teaser/",
-   "https://www.gamespot.com/articles/marvel-iron-man-trailer/",
-   "https://www.gamesradar.com/games/action/marvels-iron-man-set-for-a-re-reveal-4-years-after-ea-originally-announced-the-game-for-real-this-time/",
-   "https://gameinformer.com/2026/12/02/reveal-trailer-for-motives-iron-man-game-debuts-tomorrow",
-   "https://kotaku.com/marvel-iron-man-video-game-trailer-announcement-date-2001002661"
-  ]
- },
- "286fc47686": {
-  "puntaje": 9.9,
-  "titular": "Metro 2039: 18 minutos de gameplay en exclusiva – IGN First",
-  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Vandal",
-    "titulo": "Metro 2039 sorprende con un extenso gameplay de casi 20 minutos repletos de acción y tensión",
-    "link": "https://vandal.elespanol.com/noticia/2026336033/metro-2039-sorprende-con-un-extenso-gameplay-de-casi-20-minutos-repletos-de-accion-y-tension/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-02T16:49+00:00",
-    "resumen": "IGN ha publicado un extenso gameplay sin comentarios en el que nos muestran 18 minutos de Metro 2039, la nueva y esperada entrega de la saga. Hoy os hemos informado de que Metro 2039 ya está por fin terminado y que, por lo tanto, no se retrasará y llegará a las tiendas el próximo 4 de febrero de 2027 para PC, PS5 y Xbox Series X/S, tal y como estaba inicialmente previsto. Ahora, IGN nos ha sorprendido con un nuevo y extenso gameplay sin comentarios que nos permite disfrutar de 18 minutos de juego. Un profundo vistazo al nuevo juego de Metro Según explican en IGN , todo lo que vemos en este víd",
-    "imagen": "https://media.vandal.net/m/23/232738/metro-2039-202610151413093_6.jpg"
-   },
-   {
-    "fuente": "IGN España",
-    "titulo": "Metro 2039: aquí tienes 18 minutos de gameplay exclusivo – IGN First",
-    "link": "https://es.ign.com/metro-2039/236160/metro-2039-aqui-tienes-18-minutos-de-gameplay-exclusivo-ign-first",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-02T15:03+00:00",
-    "resumen": "En las profundidades Metro 2039 es la última entrega de la serie de shooters en primera persona de ambientación postapocalíptica del desarrollador 4A Games. Hoy, IGN da el pistoletazo de salida a un mes de cobertura exclusiva de IGN First con 18 minutazos de gameplay que muestra una versión beta aún en desarrollo, …",
-    "imagen": "https://sm.ign.com/ign_es/screenshot/default/ignfirst-metro2039-1-gameplay-blogroll-1796156455023_p6gq.jpg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.7,
-  "id": "286fc47686",
-  "creada": "2026-12-02T17:30+00:00",
-  "links": [
-   "https://vandal.elespanol.com/noticia/2026336033/metro-2039-sorprende-con-un-extenso-gameplay-de-casi-20-minutos-repletos-de-accion-y-tension/",
-   "https://es.ign.com/metro-2039/236160/metro-2039-aqui-tienes-18-minutos-de-gameplay-exclusivo-ign-first"
-  ]
- },
- "ab9bf4cd38": {
-  "puntaje": 9.9,
-  "titular": "Comparan los gráficos de Rayman Legends Retold con el original: ¿Cuál se ve mejor?",
-  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Vandal",
-    "titulo": "Comparan los gráficos de Rayman Legends Retold con el original: ¿Cuál se ve mejor?",
-    "link": "https://vandal.elespanol.com/noticia/2026336023/comparan-los-graficos-de-rayman-legends-retold-con-el-original-cual-se-ve-mejor/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-02T13:07+00:00",
-    "resumen": "El canal de YouTube especializado en comparativas técnicas 'ElAnalistaDeBits' muestra las diferencias entre Rayman Legends (2013) y el 'remake' para PC, Switch 2, PS5 y XBOX Series. Seis meses después de su anuncio, Rayman Legends Retold llega a las tiendas de España y el resto del mundo el 3 de diciembre . Ubisoft ha rehecho Rayman Legends , uno de los plataformas 2D más aclamados de la historia, con una nueva dirección artística , niveles adicionales , voces en español y otras adiciones, entre las que se incluye una remasterización de Rayman Origins . ElAnalistaDeBits, un canal de YouTube es",
-    "imagen": "https://media.vandal.net/m/12-2026/2/20261221472177_1.jpg"
-   },
-   {
-    "fuente": "Nintenderos",
-    "titulo": "Rayman Legends Retold: Nuevas comparativas en vídeo con la versión original y entre Nintendo Switch 2, PS5 y Xbox Series",
-    "link": "https://www.nintenderos.com/nintendo-switch-2/rayman-legends-retold-nuevas-comparativas-en-video-con-la-version-original-y-entre-nintendo-switch-2-ps5-y-xbox-series/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-02T17:03+00:00",
-    "resumen": "Tal y como hemos estado informando, el siguiente lanzamiento de la franquicia para Nintendo Switch 2 es Rayman Legends Retold, una nueva versión del clásico de 2013, y Rayman Origins: Enhanced Edition, que estaba confirmado para esa misma fecha para Nintendo Switch 2 incluido en varias ediciones de Rayman Legends Retold. Ahora tenemos una nueva comparativa […]",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.5,
-  "id": "ab9bf4cd38",
-  "creada": "2026-12-02T17:30+00:00",
-  "links": [
-   "https://vandal.elespanol.com/noticia/2026336023/comparan-los-graficos-de-rayman-legends-retold-con-el-original-cual-se-ve-mejor/",
-   "https://www.nintenderos.com/nintendo-switch-2/rayman-legends-retold-nuevas-comparativas-en-video-con-la-version-original-y-entre-nintendo-switch-2-ps5-y-xbox-series/"
-  ]
- },
  "365b34aa4f": {
   "puntaje": 13.9,
   "titular": "Es oficial: Dan Clancy deja de ser el CEO de Twitch tras haber \"consumido gran parte de mi tiempo y energía\"",
@@ -23526,6 +23366,199 @@
   "creada": "2026-12-16T17:01+00:00",
   "links": [
    "https://blog.es.playstation.com/2026/12/16/jose-serrano-pol-urra-y-samuel-moreno-las-estrellas-espanolas-de-gran-turismo-visitan-playstation-espana-tras-su-gran-exito-en-las-finales-de-tokio/"
+  ]
+ },
+ "4bd8beaebd": {
+  "puntaje": 29.2,
+  "titular": "Quieren que Star Wars KOTOR sea \"el mayor remake de la historia\"",
+  "motivo": "8 fuentes · 7 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vida Extra",
+    "titulo": "Quieren que Star Wars KOTOR sea \"el mayor remake de la historia\"",
+    "link": "https://www.vidaextra.com/rpg/quieren-que-star-wars-kotor-sea-mayor-remake-historia",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-16T11:33+00:00",
+    "resumen": "Después de años de silencios eternos, bailes de estudios y mil rumores que lo daban casi por muerto, el remake de Star Wars: Knights of the Old Republic volvió a dar señales de vida en The Game Awards 2026 y han pasado de 0 a 100 en cuestión de días. El CEO de Saber Interactive, Matthew Karch, ha compartido un mensaje en LinkedIn donde deja cristalinas las ambiciones del proyecto tras un camino muy difícil. En su publicación, Karch saca pecho de Halo: Combat Evolved Anniversary de 2011: \"15 años después subimos la apuesta con lo que esperamos que sea el mayor remake de la historia\". El directi",
+    "imagen": "https://i.blogs.es/9a3b34/kotor/1024_2000.jpeg"
+   },
+   {
+    "fuente": "Vandal",
+    "titulo": "The Game Awards habría cobrado por el tráiler de Star Wars KOTOR Remake por culpa de la filtración",
+    "link": "https://vandal.elespanol.com/noticia/2026350018/the-game-awards-habria-cobrado-por-el-trailer-de-star-wars-kotor-remake-por-culpa-de-la-filtracion/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-16T16:18+00:00",
+    "resumen": "Star Wars: Knights of the Old Republic - Remake iba a ser el anuncio final de TGA 2026, pero su tráiler se filtró: Geoff Keighley permitió que siguiera, pero pagando. La organización de The Game Awards 2026 cobró a Saber Interactive por la emisión del tráiler de Star Wars: Knights of the Old Republic - Remake debido a la filtración del vídeo horas antes del evento en la XBOX Store. El juego de rol de Star Wars iba a ser la sorpresa final de la cita, pero la difusión del vídeo hizo que Geoff Keighley cambiara los planes, informa Bloomberg . Keighley y el resto de productores de The Game Awards ",
+    "imagen": "https://media.vandal.net/m/12-2026/16/2026121617173928_1.jpg"
+   },
+   {
+    "fuente": "Nintenderos",
+    "titulo": "Geoff Keighley estuvo a punto de retirar el tráiler de Star Wars: Knights of the Old Republic de los Game Awards 2026, según Bloomberg",
+    "link": "https://www.nintenderos.com/nintendo-switch-2/geoff-keighley-estuvo-a-punto-de-retirar-el-trailer-de-star-wars-knights-of-the-old-republic-de-los-game-awards-2026-segun-bloomberg/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-16T17:34+00:00",
+    "resumen": "Nos llegan más novedades para los fans de la franquicia tras la llegada de Star Wars Outlaws en Nintendo Switch 2, ya que ahora tenemos detalles de este otro juego de la franquicia: el remake de Star Wars: Knights of the Old Republic también llegará a Nintendo Switch 2, según ha confirmado Saber Interactive en […]",
+    "imagen": null
+   },
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Tras la filtración del tráiler de Star Wars KOTOR Remake, Geoff Keighley habría exigido dinero a Saber por mantener el juego en The Game Awards 2026",
+    "link": "https://www.hobbyconsolas.com/videojuegos/tras-filtracion-trailer-star-wars-kotor-remake-geoff-keighley-habria-exigido-dinero-saber-por-mantener-juego-the-game-awards-2026_7074391_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-16T16:35+00:00",
+    "resumen": "El remake de Star Wars KOTOR iba a cerrar The Game Awards, pero su filtración trajo un cambio de planes y exigencias monetarias de Geoff Keighley.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/16/6b22bbb16f2906-78530512.jpeg"
+   },
+   {
+    "fuente": "GameSpot",
+    "titulo": "Star Wars: KOTOR Remake Trailer Almost Got Pulled From The Game Awards, Report Says",
+    "link": "https://www.gamespot.com/articles/star-wars-kotor-remake-trailer-almost-got-pulled-from-the-game-awards-report-says/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-16T16:07+00:00",
+    "resumen": "The new trailer for the Star Wars: Knights of the Old Republic remake was a big hit at The Game Awards last week, but hardly a surprise for anyone online that day. The teaser had leaked hours ahead of schedule, and reportedly, the official reveal was almost yanked from The Game Awards schedule. According to a new report by Bloomberg's Jason Schreier, people familiar with the events claimed that TGA host and organizer Geoff Keighley had called publisher Saber Interactive after the trailer had leaked to tell them that it was being pulled from its slot as the final trailer for the night, right be",
+    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/12/KOTOR-Remake.jpg?w=300"
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "KOTOR Remake leak reportedly almost led to its dev having to pay to keep the RPG in The Game Awards",
+    "link": "https://www.gamesradar.com/games/rpg/kotor-remake-leak-reportedly-almost-led-to-its-developer-having-to-pay-a-fee-to-keep-the-star-wars-rpg-in-the-game-awards/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-16T17:00+00:00",
+    "resumen": "It's claimed that the trailer was almost pulled from the show entirely",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/GtHSCeqZQ34EDfa9i3sM8C-1920-80.jpg"
+   },
+   {
+    "fuente": "Kotaku",
+    "titulo": "Report: Geoff Keighley Asked Saber To Pay To Keep The KOTOR Remake In The Game Awards After Leak",
+    "link": "https://kotaku.com/star-wars-knights-of-the-old-republic-remake-game-awards-saber-geoff-keighley-2001009926",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-16T15:10+00:00",
+    "resumen": "The remake of BioWare’s beloved Star Wars RPG was supposed to close out the show",
+    "imagen": "https://kotaku.com/app/uploads/2026/12/carth.jpg"
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early",
+    "link": "https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-16T17:34+00:00",
+    "resumen": "Star Wars: Knights of the Old Republic Remake made a dramatic return at this year's The Game Awards show, but the long-awaited game's big re-re-reveal didn't quite go as planned. A leak before the livestream almost derailed Saber Interactive's trailer slot, and reportedly had event organiser Geoff Keighley asking for payment. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/Star-Wars-KOTOR-remake.jpg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.5,
+  "id": "4bd8beaebd",
+  "creada": "2026-12-16T18:01+00:00",
+  "links": [
+   "https://www.vidaextra.com/rpg/quieren-que-star-wars-kotor-sea-mayor-remake-historia",
+   "https://vandal.elespanol.com/noticia/2026350018/the-game-awards-habria-cobrado-por-el-trailer-de-star-wars-kotor-remake-por-culpa-de-la-filtracion/",
+   "https://www.nintenderos.com/nintendo-switch-2/geoff-keighley-estuvo-a-punto-de-retirar-el-trailer-de-star-wars-knights-of-the-old-republic-de-los-game-awards-2026-segun-bloomberg/",
+   "https://www.hobbyconsolas.com/videojuegos/tras-filtracion-trailer-star-wars-kotor-remake-geoff-keighley-habria-exigido-dinero-saber-por-mantener-juego-the-game-awards-2026_7074391_0.html",
+   "https://www.gamespot.com/articles/star-wars-kotor-remake-trailer-almost-got-pulled-from-the-game-awards-report-says/",
+   "https://www.gamesradar.com/games/rpg/kotor-remake-leak-reportedly-almost-led-to-its-developer-having-to-pay-a-fee-to-keep-the-star-wars-rpg-in-the-game-awards/",
+   "https://kotaku.com/star-wars-knights-of-the-old-republic-remake-game-awards-saber-geoff-keighley-2001009926",
+   "https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak"
+  ]
+ },
+ "3998f60b21": {
+  "puntaje": 11.2,
+  "titular": "Uno de los estudios responsables de Final Fantasy Brave Exvius vuelve al desarrollo de juegos tras perder 85 millones de dólares en el negocio de las criptomonedas",
+  "motivo": "3 fuentes · 1 en las últimas 6 h · fuente oficial",
+  "fuentes": [
+   {
+    "fuente": "AUTOMATON WEST",
+    "titulo": "Japanese developer Gumi to pivot back to games and drastically downsize crypto business following losses of $85 million",
+    "link": "https://automaton-media.com/en/news/japanese-developer-gumi-to-pivot-back-to-games-and-drastically-downsize-crypto-business-following-losses-of-85-million/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-15T06:01+00:00",
+    "resumen": "Gumi is best known as the developer of Square Enix's Final Fantasy: Brave Exvius among other licensed mobile games.",
+    "imagen": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261215-76651-header.jpg"
+   },
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Uno de los estudios responsables de Final Fantasy Brave Exvius vuelve al desarrollo de juegos tras perder 85 millones de dólares en el negocio de las criptomonedas",
+    "link": "https://www.hobbyconsolas.com/videojuegos/uno-los-estudios-responsables-final-fantasy-brave-exvius-vuelve-desarrollo-juegos-tras-perder-85-millones-dolares-negocio-las-criptomonedas_7074404_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-16T16:52+00:00",
+    "resumen": "La desarrolladora Gumi, que colaboró en distintos juegos de Square Enix para móviles, regresa al mundo de los videojuegos tras perder una millonada en el negocio de las criptomonedas.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/16/6b22bdab17a2e8-03398099.jpeg"
+   },
+   {
+    "fuente": "Kotaku",
+    "titulo": "Final Fantasy Brave Exvius Developer Comes Crawling Back To Game Development After $85 Million In Crypto Investing Losses",
+    "link": "https://kotaku.com/final-fantasy-brave-exvius-developer-comes-crawling-back-to-game-development-after-85-million-in-crypto-investing-losses-2001009392",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-15T20:30+00:00",
+    "resumen": "Pivot, pivot!",
+    "imagen": "https://kotaku.com/app/uploads/2026/12/Brave-Exvius-1280x720.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.2,
+  "id": "3998f60b21",
+  "creada": "2026-12-16T18:01+00:00",
+  "links": [
+   "https://automaton-media.com/en/news/japanese-developer-gumi-to-pivot-back-to-games-and-drastically-downsize-crypto-business-following-losses-of-85-million/",
+   "https://www.hobbyconsolas.com/videojuegos/uno-los-estudios-responsables-final-fantasy-brave-exvius-vuelve-desarrollo-juegos-tras-perder-85-millones-dolares-negocio-las-criptomonedas_7074404_0.html",
+   "https://kotaku.com/final-fantasy-brave-exvius-developer-comes-crawling-back-to-game-development-after-85-million-in-crypto-investing-losses-2001009392"
+  ]
+ },
+ "521c69aede": {
+  "puntaje": 10.5,
+  "titular": "Avengers: Doomsday: ¿cuántas escenas postcréditos tiene y qué significan?",
+  "motivo": "3 fuentes · 3 en las últimas 6 h",
+  "fuentes": [
+   {
+    "fuente": "IGN Latinoamérica",
+    "titulo": "Solo podrás ver la escena postcréditos de 'Avengers: Doomsday' en Infinity Vision: qué es y en qué se diferencia de IMAX",
+    "link": "https://latam.ign.com/avengers-doomsday/115783/que-es-infinity-vision-diferencia-imax-escena-postcreditos-doomsday",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-16T17:50+00:00",
+    "resumen": "Descubre qué es la certificación Infinity Vision, en qué se diferencia de IMAX y cómo afecta a quienes busquen la escena postcréditos exclusiva de Avengers: Doomsday. La promoción de ' Avengers: Doomsday' puso en el centro de la conversación el término Infinity Vision , un sello que acompaña a las funciones de la película y que concentra una escena postcréditos exclusiva de este formato. A diferencia de lo que ocurre con otros formatos cinematográficos especializados, …",
+    "imagen": "https://sm.ign.com/ign_latam/screenshot/default/marvel-boss-kevin-feige-says-ai-wasnt-used-in-avengers-dooms_tsmc.jpg"
+   },
+   {
+    "fuente": "TierraGamer",
+    "titulo": "Avengers: Doomsday: ¿cuántas escenas postcréditos tiene y qué significan?",
+    "link": "https://tierragamer.com/noticias/cine/avengers-doomsday-cuantas-escenas-postcreditos-explicacion/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-16T15:20+00:00",
+    "resumen": "Descubre cuántas escenas postcréditos tiene Avengers: Doomsday, qué significan y por qué una de ellas es exclusiva de Infinity Vision. La entrada Avengers: Doomsday: ¿cuántas escenas postcréditos tiene y qué significan? la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
+    "imagen": null
+   },
+   {
+    "fuente": "IGN España",
+    "titulo": "¿Qué es eso de Infinity Vision? Te contamos cómo ver Vengadores: Doomsday de la mejor manera posible",
+    "link": "https://es.ign.com/avengers-the-kang-dynasty/236631/que-es-eso-de-infinity-vision-te-contamos-como-ver-vengadores-doomsday-de-la-mejor-manera-posible",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-16T14:30+00:00",
+    "resumen": "¿Merece la pena el formato prémium de Disney? Infinity Vision. Gran parte de la campaña promocional de Vengadores: Doomsday gira en torno a esas dos palabras, pero ¿qué significan realmente? ¿Estamos ante una forma revolucionaria de ver cine o simplemente ante una estrategia de Disney para llenar más butacas y sacar un dinero extra? Vamos a descubrirlo y …",
+    "imagen": "https://sm.ign.com/ign_es/feature/w/what-is-in/what-is-infinity-vision-and-should-you-worry-about-watching_9b2t.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.2,
+  "id": "521c69aede",
+  "creada": "2026-12-16T18:01+00:00",
+  "links": [
+   "https://latam.ign.com/avengers-doomsday/115783/que-es-infinity-vision-diferencia-imax-escena-postcreditos-doomsday",
+   "https://tierragamer.com/noticias/cine/avengers-doomsday-cuantas-escenas-postcreditos-explicacion/",
+   "https://es.ign.com/avengers-the-kang-dynasty/236631/que-es-eso-de-infinity-vision-te-contamos-como-ver-vengadores-doomsday-de-la-mejor-manera-posible"
   ]
  }
 }
