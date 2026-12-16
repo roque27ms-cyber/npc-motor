@@ -120,11 +120,11 @@ if __name__ == "__main__":
     p = feed("RD vs Turquía", "a todo o nada en el Mundial de Mobile Legends", "JUEVES 17 · 5:00 AM")
     p.save(os.path.join(RAIZ, "fotos", "wec26-previa-feed.jpg"), quality=92)
     historia(p, "JUEVES 5 AM", "Mundial IESF · Mobile Legends",
-             "RD vs Turquía · En vivo por Twitch").save(
+             "RD vs Turquía · Twitch: iesf_mlbb").save(
         os.path.join(RAIZ, "fotos", "wec26-previa-historia.jpg"), quality=92)
     p2 = feed("RD vs Turquía", "a todo o nada en el Mundial de Mobile Legends", "EN VIVO · 5:00 AM")
     historia(p2, "EN VIVO", "Mundial IESF · Mobile Legends",
-             "RD vs Turquía · Twitch · 5:00 AM").save(
+             "RD vs Turquía · Twitch: iesf_mlbb · 5:00 AM").save(
         os.path.join(RAIZ, "fotos", "wec26-envivo-historia.jpg"), quality=92)
     print("listo")
 
