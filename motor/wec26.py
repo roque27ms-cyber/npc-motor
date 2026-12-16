@@ -188,7 +188,8 @@ def articulo(d, ps):
              f"<a href=\"{_e(ev['liquipedia'])}\">Liquipedia</a> (CC-BY-SA). Se actualiza después de cada partido.</em></p>")
     ar = d["articulo"]
     return {"titulo": ar["titulo"], "slug": ar["slug"], "html": "\n".join(a), "focus": ar["focus"], "seo": ar["seo"],
-            "metadesc": ar["metadesc"], "extracto": ar["metadesc"]}
+            "metadesc": ar["metadesc"], "extracto": ar["metadesc"], "foto": ar.get("foto"),
+            "alt": "Selección dominicana de Mobile Legends en el WEC26: Junn, Desz, INSTNCT, PANINI. y Ricky"}
 
 
 def perfil(d, j, ps):

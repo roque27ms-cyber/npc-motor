@@ -1,1 +1,1 @@
-agenda_duplicados.py
+wec26_destacada_articulo.py
