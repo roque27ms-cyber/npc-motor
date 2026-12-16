@@ -199,23 +199,33 @@ def recorte(clave, tol=14):
     """RGBA del jugador sin el fondo liso: relleno desde los bordes (no toca ropa oscura del centro) y borde suave."""
     import cv2
     import numpy as np
-    im = cv2.cvtColor(np.array(Image.open(os.path.join(RAIZ, "fotos", "wec26", clave + ".webp")).convert("RGB")),
-                      cv2.COLOR_RGB2BGR)
+    hd = os.path.join(RAIZ, "fotos", "wec26", clave + "_hd.jpg")  # escalado fiel x4 (EDSR), mismas caras
+    ruta = hd if os.path.exists(hd) else os.path.join(RAIZ, "fotos", "wec26", clave + ".webp")
+    im = cv2.cvtColor(np.array(Image.open(ruta).convert("RGB")), cv2.COLOR_RGB2BGR)
     h, w = im.shape[:2]
+    e = max(1, w // 480)  # escala de los pasos y filtros
     m = np.zeros((h + 2, w + 2), np.uint8)
     flags = 4 | cv2.FLOODFILL_MASK_ONLY | cv2.FLOODFILL_FIXED_RANGE | (255 << 8)
-    for x in range(0, w, 6):
-        for y in (0, 2):
+    for x in range(0, w, 6 * e):
+        for y in (0, 2 * e):
             if m[y + 1, x + 1] == 0:
                 cv2.floodFill(im, m, (x, y), 0, (tol,) * 3, (tol,) * 3, flags)
-    for y in range(0, h - 10, 6):
+    for y in range(0, h - 10 * e, 6 * e):
         for x in (0, w - 1):
             if m[y + 1, x + 1] == 0:
                 cv2.floodFill(im, m, (x, y), 0, (tol,) * 3, (tol,) * 3, flags)
     fondo = m[1:-1, 1:-1]
     alfa = 255 - fondo
-    alfa = cv2.morphologyEx(alfa, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
-    alfa = cv2.GaussianBlur(alfa, (5, 5), 0)
+    alfa = cv2.morphologyEx(alfa, cv2.MORPH_OPEN, np.ones((3 * e, 3 * e), np.uint8))
+    # las camisetas negras se confunden con el fondo en los bordes: se cierran las muescas del contorno
+    k = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (13 * e, 13 * e))
+    alfa = cv2.morphologyEx(alfa, cv2.MORPH_CLOSE, k)
+    # solo la silueta principal, sin islas sueltas
+    n, lab, st, _ = cv2.connectedComponentsWithStats(alfa)
+    if n > 1:
+        mayor = 1 + int(np.argmax(st[1:, cv2.CC_STAT_AREA]))
+        alfa = np.where(lab == mayor, 255, 0).astype(np.uint8)
+    alfa = cv2.GaussianBlur(alfa, (4 * e + 1, 4 * e + 1), 0)
     # quitar el tinte morado del borde (descontaminar): donde el alfa es parcial, se resta el color de fondo
     rgb = cv2.cvtColor(im, cv2.COLOR_BGR2RGB).astype(np.float32)
     a = (alfa.astype(np.float32) / 255)[..., None]
