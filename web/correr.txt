@@ -1,1 +1,1 @@
-wec26_actualizar.py
+wec26_destacada.py

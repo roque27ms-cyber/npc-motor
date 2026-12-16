@@ -134,3 +134,58 @@ def destacada():
     im = fondo_vs(1200, 1350).crop((0, 330, 1200, 1005))
     sello_vs(im, 600, int(1350 * 0.46) - 330)
     return im
+
+
+# Fotos oficiales de la ficha de RD en wec.iesf.org (roster-photo), en el orden de la página.
+SELECCION = [("junn", "JUNN", "Capitán · Medio"), ("desz", "DESZ", "Jungla"), ("instnct", "INSTNCT", "Experiencia"),
+             ("panini", "PANINI.", "Oro"), ("ricky", "RICKY", "Roamer"), ("loyal", "LOYAL", "Entrenador")]
+
+
+def _cara(clave, lado):
+    im = Image.open(os.path.join(RAIZ, "fotos", "wec26", clave + ".webp")).convert("RGB")
+    return im.resize((lado, lado), Image.LANCZOS)
+
+
+def fondo_seleccion(w=W, h=H, cols=3, lado=None, y0=150, margen=40, sep=14):
+    """La selección completa en mosaico (regla de portadas: en noticias de equipo va el equipo completo)."""
+    im = Image.new("RGB", (w, h), I.NAVY)
+    d = ImageDraw.Draw(im)
+    lado = lado or (w - 2 * margen - (cols - 1) * sep) // cols
+    filas = math.ceil(len(SELECCION) / cols)
+    for k, (clave, nick, rol) in enumerate(SELECCION):
+        f, c = divmod(k, cols)
+        x = margen + c * (lado + sep)
+        y = y0 + f * (lado + sep)
+        im.paste(_cara(clave, lado), (x, y))
+        # rótulo del jugador en la parte baja de la foto
+        tira = Image.new("RGBA", (lado, 74), I.NAVY + (215,))
+        im.paste(tira, (x, y + lado - 74), tira)
+        d.text((x + 16, y + lado - 50), nick, font=I.fuente(I.TITULAR, 30), fill=I.NARANJA, anchor="lm")
+        d.text((x + 16, y + lado - 20), rol, font=I.fuente(I.INTER["m"], 20), fill="white", anchor="lm")
+    return im
+
+
+def feed_seleccion(naranja, blanco, pie, etiqueta="ESPORTS"):
+    kw = dict(lado=280, margen=106, y0=150)
+    im = I.pieza_impacto(fondo_seleccion(**kw), naranja, blanco, etiqueta)
+    # se vuelve a pegar el mosaico encima de los degradados (termina en y=724, antes del titular)
+    im.paste(fondo_seleccion(**kw).crop((0, 150, W, 726)), (0, 150))
+    d = ImageDraw.Draw(im)
+    # banderas pequeñas RD vs TUR debajo del mosaico
+    rd, tr = bandera_rd(78, 52), bandera_tr(78, 52)
+    im.paste(rd, (W // 2 - 128, 746)); im.paste(tr, (W // 2 + 50, 746))
+    d.text((W // 2, 772), "VS", font=I.fuente(I.TITULAR, 36), fill="white", anchor="mm")
+    pie_derecho(im, pie)
+    return im
+
+
+def destacada_seleccion():
+    """1200×675 para la web: los seis en fila, sin textos de plantilla de Instagram."""
+    lado = 186
+    im = fondo_seleccion(1200, 675, cols=6, lado=lado, y0=192, margen=(1200 - 6 * lado - 5 * 10) // 2, sep=10)
+    d = ImageDraw.Draw(im)
+    rd, tr = bandera_rd(96, 64), bandera_tr(96, 64)
+    y = 192 + lado + 40
+    im.paste(rd, (600 - 150, y)); im.paste(tr, (600 + 54, y))
+    d.text((600, y + 32), "VS", font=I.fuente(I.TITULAR, 44), fill="white", anchor="mm")
+    return im
