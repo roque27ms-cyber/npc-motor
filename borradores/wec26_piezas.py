@@ -189,3 +189,125 @@ def destacada_seleccion():
     im.paste(rd, (600 - 150, y)); im.paste(tr, (600 + 54, y))
     d.text((600, y + 32), "VS", font=I.fuente(I.TITULAR, 44), fill="white", anchor="mm")
     return im
+
+
+# ---- Recortes: las fotos oficiales traen fondo morado liso (34,22,51); se quita para fundirlas con la marca ----
+FONDO_FOTO = (34, 22, 51)
+
+
+def recorte(clave, tol=14):
+    """RGBA del jugador sin el fondo liso: relleno desde los bordes (no toca ropa oscura del centro) y borde suave."""
+    import cv2
+    import numpy as np
+    im = cv2.cvtColor(np.array(Image.open(os.path.join(RAIZ, "fotos", "wec26", clave + ".webp")).convert("RGB")),
+                      cv2.COLOR_RGB2BGR)
+    h, w = im.shape[:2]
+    m = np.zeros((h + 2, w + 2), np.uint8)
+    flags = 4 | cv2.FLOODFILL_MASK_ONLY | cv2.FLOODFILL_FIXED_RANGE | (255 << 8)
+    for x in range(0, w, 6):
+        for y in (0, 2):
+            if m[y + 1, x + 1] == 0:
+                cv2.floodFill(im, m, (x, y), 0, (tol,) * 3, (tol,) * 3, flags)
+    for y in range(0, h - 10, 6):
+        for x in (0, w - 1):
+            if m[y + 1, x + 1] == 0:
+                cv2.floodFill(im, m, (x, y), 0, (tol,) * 3, (tol,) * 3, flags)
+    fondo = m[1:-1, 1:-1]
+    alfa = 255 - fondo
+    alfa = cv2.morphologyEx(alfa, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
+    alfa = cv2.GaussianBlur(alfa, (5, 5), 0)
+    # quitar el tinte morado del borde (descontaminar): donde el alfa es parcial, se resta el color de fondo
+    rgb = cv2.cvtColor(im, cv2.COLOR_BGR2RGB).astype(np.float32)
+    a = (alfa.astype(np.float32) / 255)[..., None]
+    bg = np.array(FONDO_FOTO, np.float32)
+    limpio = np.where(a > 0.05, (rgb - bg * (1 - a)) / np.maximum(a, 0.05), rgb)
+    limpio = np.clip(limpio, 0, 255).astype(np.uint8)
+    out = Image.fromarray(np.dstack([limpio, alfa]), "RGBA")
+    return out
+
+
+def _brillo(im, cx, cy, r, color, alfa):
+    capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(capa).ellipse([cx - r, cy - r, cx + r, cy + r], fill=color + (alfa,))
+    capa = capa.filter(ImageFilter.GaussianBlur(r * 0.45))
+    im.alpha_composite(capa)
+
+
+ALINEACION = [("desz", "DESZ", "Jungla"), ("instnct", "INSTNCT", "Experiencia"), ("junn", "JUNN", "Capitán"),
+              ("panini", "PANINI.", "Oro"), ("ricky", "RICKY", "Roamer")]
+
+
+def escena(w=W, h=H, base=812, centros=None, tams=None):
+    """Fondo de marca (azul NPC con luz naranja y franjas de las banderas) y los cinco en alineación,
+    el capitán al centro y delante. Devuelve RGB."""
+    import numpy as np
+    im = Image.new("RGBA", (w, h), I.NAVY + (255,))
+    # degradado vertical sutil
+    g = np.linspace(0, 1, h)[:, None]
+    arr = (np.array(I.NAVY) * (1 - g * 0.35) + np.array((14, 40, 92)) * (g * 0.35)).astype(np.uint8)
+    im = Image.fromarray(np.repeat(arr[:, None, :], w, axis=1).reshape(h, w, 3)).convert("RGBA")
+    # franjas diagonales en los colores de RD y Turquía, muy tenues
+    capa = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(capa)
+    for i, col in enumerate([AZUL_RD, (255, 255, 255), ROJO_RD]):
+        x = -200 + i * 70
+        d.polygon([(x, h), (x + 60, h), (x + 60 + h * 0.55, 0), (x + h * 0.55, 0)], fill=col + (38,))
+    for i, col in enumerate([ROJO_TR, (255, 255, 255)]):
+        x = w + 60 - i * 70
+        d.polygon([(x, h), (x - 60, h), (x - 60 - h * 0.55, 0), (x - h * 0.55, 0)], fill=col + (34,))
+    im.alpha_composite(capa)
+    _brillo(im, w // 2, int(base * 0.55), int(w * 0.42), I.NARANJA, 110)
+    centros = centros or [0.15, 0.32, 0.5, 0.68, 0.85]
+    tams = tams or [0.50, 0.55, 0.62, 0.55, 0.50]
+    orden = [0, 4, 1, 3, 2]  # de atrás hacia delante
+    for k in orden:
+        clave = ALINEACION[k][0]
+        r = recorte(clave)
+        lado = int(w * tams[k])
+        r = r.resize((lado, lado), Image.LANCZOS)
+        if k != 2:  # los de atrás, un poco más oscuros para dar profundidad
+            oscuro = Image.new("RGBA", r.size, (7, 22, 52, 0))
+            a = r.split()[3].point(lambda v: int(v * 0.28))
+            oscuro.putalpha(a)
+            r = Image.alpha_composite(r, oscuro)
+        x = int(w * centros[k] - lado / 2)
+        im.alpha_composite(r, (x, base - lado))
+    # fundido inferior para que los cuerpos entren al titular sin corte
+    fund = Image.new("RGBA", (w, 160), (0, 0, 0, 0))
+    fa = np.linspace(0, 255, 160).astype(np.uint8)
+    fund.putalpha(Image.fromarray(np.repeat(fa[:, None], w, axis=1)))
+    fund = Image.composite(Image.new("RGBA", (w, 160), I.NAVY + (255,)), fund, fund.split()[3])
+    im.alpha_composite(fund, (0, base - 150))
+    if base < h:
+        ImageDraw.Draw(im).rectangle([0, base + 10, w, h], fill=I.NAVY)
+    return im.convert("RGB")
+
+
+def nombres(im, base, w=W, centros=None, y=None, tam=28):
+    d = ImageDraw.Draw(im)
+    centros = centros or [0.15, 0.32, 0.5, 0.68, 0.85]
+    y = y or base - 40
+    for k, (_, nick, rol) in enumerate(ALINEACION):
+        cx = int(w * centros[k])
+        d.text((cx, y), nick, font=I.fuente(I.TITULAR, tam if k != 2 else tam + 6), fill=I.NARANJA if k == 2 else "white", anchor="mm")
+        d.text((cx, y + tam * 0.95), rol, font=I.fuente(I.INTER["m"], int(tam * 0.68)), fill=(225, 231, 242), anchor="mm")
+
+
+def feed_alineacion(naranja, blanco, pie, etiqueta="ESPORTS"):
+    BASE = 790
+    fondo = escena(base=BASE)
+    im = I.pieza_impacto(fondo, naranja, blanco, etiqueta)
+    im.paste(escena(base=BASE).crop((0, 0, W, BASE + 8)), (0, 0))  # la escena por encima de los degradados
+    I._logo_en(im, 56, 48, 132)
+    I._pildora(im, etiqueta, W - 56, 64)
+    nombres(im, BASE, y=BASE - 62)
+    pie_derecho(im, pie)
+    return im
+
+
+def destacada_alineacion():
+    w, h = 1200, 675
+    BASE = 640
+    im = escena(w, h, base=BASE, tams=[0.36, 0.40, 0.46, 0.40, 0.36])
+    nombres(im, BASE, w=w, y=BASE - 36, tam=26)
+    return im
