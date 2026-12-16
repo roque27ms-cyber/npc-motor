@@ -1,1 +1,1 @@
-corregir_sonix_3ds.py
+wec26_actualizar.py
