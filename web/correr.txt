@@ -1,1 +1,1 @@
-wec26_credito_foto.py
+actualizar_smash64_blueprince.py
