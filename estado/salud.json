@@ -1,6 +1,124 @@
 {
- "corrida": "2026-12-17 00:46",
+ "corrida": "2026-12-17 01:01",
  "errores": [],
+ "fuentes_ok": 43,
+ "fuentes_caidas": [
+  {
+   "fuente": "Riot Games Press Releases",
+   "tipo": "primaria",
+   "ok": false,
+   "error": "HTTP 403",
+   "noticias": 0
+  },
+  {
+   "fuente": "Ubisoft (YouTube)",
+   "tipo": "primaria",
+   "ok": false,
+   "error": "HTTP 503",
+   "noticias": 0
+  },
+  {
+   "fuente": "Gameloft (YouTube)",
+   "tipo": "primaria",
+   "ok": false,
+   "error": "HTTP 503",
+   "noticias": 0
+  },
+  {
+   "fuente": "Capcom Fighters (YouTube)",
+   "tipo": "primaria",
+   "ok": false,
+   "error": "HTTP 503",
+   "noticias": 0
+  },
+  {
+   "fuente": "LevelUp",
+   "tipo": "primaria",
+   "ok": false,
+   "error": "HTTP 404",
+   "noticias": 0
+  },
+  {
+   "fuente": "Epic Games (YouTube)",
+   "tipo": "primaria",
+   "ok": false,
+   "error": "HTTP 503",
+   "noticias": 0
+  },
+  {
+   "fuente": "Call of Duty (YouTube)",
+   "tipo": "primaria",
+   "ok": false,
+   "error": "HTTP 503",
+   "noticias": 0
+  },
+  {
+   "fuente": "Famitsu",
+   "tipo": "japon",
+   "ok": false,
+   "error": "HTTP 404",
+   "noticias": 0
+  },
+  {
+   "fuente": "Atomix",
+   "tipo": "medio",
+   "ok": false,
+   "error": "HTTP 403",
+   "noticias": 0
+  },
+  {
+   "fuente": "Dot Esports",
+   "tipo": "medio",
+   "ok": false,
+   "error": "HTTP 403",
+   "noticias": 0
+  },
+  {
+   "fuente": "Google News: videojuegos \"República Dominicana\"",
+   "tipo": "google",
+   "ok": false,
+   "error": "HTTP 429",
+   "noticias": 0
+  },
+  {
+   "fuente": "Google News: \"Smash Bros\" torneo",
+   "tipo": "google",
+   "ok": false,
+   "error": "HTTP 429",
+   "noticias": 0
+  },
+  {
+   "fuente": "Google News: \"Tekken 8\" torneo",
+   "tipo": "google",
+   "ok": false,
+   "error": "HTTP 429",
+   "noticias": 0
+  },
+  {
+   "fuente": "Google News: Evo fighting games",
+   "tipo": "google",
+   "ok": false,
+   "error": "HTTP 429",
+   "noticias": 0
+  },
+  {
+   "fuente": "Google News: \"Capcom Cup\"",
+   "tipo": "google",
+   "ok": false,
+   "error": "HTTP 429",
+   "noticias": 0
+  },
+  {
+   "fuente": "Google News: gamer dominicano",
+   "tipo": "google",
+   "ok": false,
+   "error": "HTTP 429",
+   "noticias": 0
+  }
+ ],
+ "noticias": 510,
+ "temas": 403,
+ "nuevas": 0,
  "instagram": "@npclatino (2877 posts, 9/50 hoy)",
  "publicadas_web": 0,
  "publicadas_ig": 0,
