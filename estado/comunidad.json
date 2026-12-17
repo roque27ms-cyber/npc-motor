@@ -1718,7 +1718,10 @@
    "texto": "Vamos por todo 🇩🇴",
    "fecha": "2026-12-16T23:40:29+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Gracias por apoyar a la selección en el Mundial 🇩🇴",
+   "respuesta_id": "18658294570055572",
+   "hecho": "2026-12-17T12:50:48.617175+00:00"
   },
   "18444267382144359": {
    "post": "17885359482546808",
@@ -1728,7 +1731,10 @@
    "texto": "PORFIIIIIN🥹🥹🥹",
    "fecha": "2026-12-17T01:02:37+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "¡Por fin! Siete semanas sin online se sintieron largas. ¿Con qué personaje vuelves a entrar?",
+   "respuesta_id": "18099260906166827",
+   "hecho": "2026-12-17T12:50:52.660566+00:00"
   },
   "18118837706578152": {
    "post": "18119595713169454",
@@ -1748,7 +1754,10 @@
    "texto": "Instnc mí pasión ❤️‍🔥",
    "fecha": "2026-12-17T03:18:21+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "INSTNCT tiene buena barra 🙌 Fue su segundo Mundial con RD, después de Kuala Lumpur 2025.",
+   "respuesta_id": "18152170978566296",
+   "hecho": "2026-12-17T12:50:50.554967+00:00"
   },
   "18446860165178682": {
    "post": "17885359482546808",
@@ -1758,7 +1767,10 @@
    "texto": "Quien entiende al ser humano?, tanta mierda que le llovió a ese juego en su tiempo, jajajaja, Dios mio!!!",
    "fecha": "2026-12-17T03:16:16+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Es curioso cómo cambian las opiniones con los años 😄 ¿Tú eras de los que lo criticaban o de los que lo defendían?",
+   "respuesta_id": "18113611535630755",
+   "hecho": "2026-12-17T12:50:54.590297+00:00"
   },
   "18355663318267958": {
    "post": "18000306543058776",
@@ -1768,13 +1780,16 @@
    "texto": "No lo instale",
    "fecha": "2026-12-17T12:26:34+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Por si te preocupa algún cambio: según Sony, solo trae correcciones de seguridad y no toca menús ni funciones.",
+   "respuesta_id": "18022825736745120",
+   "hecho": "2026-12-17T12:50:56.214408+00:00"
   }
  },
  "resumen": {
-  "respondidas": 0,
-  "pendientes": 6,
-  "t": "2026-12-17T12:46:01.863398+00:00"
+  "respondidas": 5,
+  "pendientes": 1,
+  "t": "2026-12-17T12:50:38.960651+00:00"
  },
  "ultima_captura": "2026-12-17T12:31:11.962250+00:00"
 }
