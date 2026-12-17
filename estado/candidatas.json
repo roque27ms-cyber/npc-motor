@@ -23547,5 +23547,51 @@
    "https://www.gamesradar.com/games/grand-theft-auto/ai-matching-gta-6-is-a-question-of-when-not-if-tim-sweeney-says-as-fellow-epic-games-exec-sparks-controversy-a-few-weeks-or-a-few-months/",
    "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai"
   ]
+ },
+ "6fd25a43ab": {
+  "puntaje": 10.3,
+  "titular": "Veterano creativo de Bungie regresa a Halo como director narrativo en el nuevo estudio de Activision",
+  "motivo": "3 fuentes · 3 en las últimas 6 h",
+  "fuentes": [
+   {
+    "fuente": "IGN Latinoamérica",
+    "titulo": "Veterano creativo de Bungie regresa a Halo como director narrativo en el nuevo estudio de Activision",
+    "link": "https://latam.ign.com/halo-campaign-evolved/115789/halo-methodical-studios-bungie",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-16T21:00+00:00",
+    "resumen": "El exdirector de cinemáticas y líder narrativo de Bungie, CJ Cowan, anunció su incorporación a Methodical Games —el nuevo estudio de Activision— para dirigir la narrativa de la próxima entrega de Halo. Tras confirmarse a principios de este año que Microsoft cedió el futuro de Halo a Activision mediante la creación del estudio Methodical Games , el proyecto suma a una figura clave de la época clásica de la saga. CJ Cowan , quien participó en todas las entregas desarrolladas por Bungie a excepción …",
+    "imagen": "https://sm.ign.com/ign_latam/screenshot/default/halo-methodical-studios-bungie_24yg.jpg"
+   },
+   {
+    "fuente": "Polygon",
+    "titulo": "Bungie Veteran Officially Joins New Halo Studio",
+    "link": "https://www.polygon.com/new-halo-game-studio-methodical-games/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-16T23:06+00:00",
+    "resumen": "The next Halo game just got some help from a Bungie veteran who has worked on Halo 2, Halo 3, and Destiny. CJ Cowan joins Methodical Games.",
+    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/assets_2026_06_1780857686_3b-hce_energy_sword_no_logo_3840x2180.png"
+   },
+   {
+    "fuente": "GameSpot",
+    "titulo": "Halo 2 And 3 Veteran Returns To Franchise For Next Game As Halo Studios Boss Leaves",
+    "link": "https://www.gamespot.com/articles/halo-2-and-3-veteran-returns-to-franchise-for-next-game-as-halo-studios-boss-leaves/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-16T19:37+00:00",
+    "resumen": "Following the announcement that Activision had brought on Methodical Games to make the next Halo game , it's now been confirmed that CJ Cowan, a Bungie veteran, has joined the team as its narrative design director. Cowan worked at Bungie for 13 years, joining the team in 2003. He worked on popular Halo games like Halo 2, Halo 3, Halo 3: ODST, and Halo: Reach. Later in his career, Cowan led the story team on Destiny and Destiny: The Taken King. After Bungie, Cowan spent a decade at ProbablyMonsters, where he was the creative director on Ire: A Prologue. In a post on LinkedIn , Cowan wrote, \"Goi",
+    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/12/HaloGame.png?w=300"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.9,
+  "id": "6fd25a43ab",
+  "creada": "2026-12-17T00:01+00:00",
+  "links": [
+   "https://latam.ign.com/halo-campaign-evolved/115789/halo-methodical-studios-bungie",
+   "https://www.polygon.com/new-halo-game-studio-methodical-games/",
+   "https://www.gamespot.com/articles/halo-2-and-3-veteran-returns-to-franchise-for-next-game-as-halo-studios-boss-leaves/"
+  ]
  }
 }
