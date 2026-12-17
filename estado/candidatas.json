@@ -23674,5 +23674,99 @@
   "links": [
    "https://www.eventhubs.com/news/2026/dec/16/street-fighter-6-patch-notes/"
   ]
+ },
+ "b6d4b29c02": {
+  "puntaje": 13.9,
+  "titular": "Falcom anuncia The Legend of Heroes: Trails beyond the Horizon II y confirma los remakes de Trails in the Sky the 3rd y Trails from Zero",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "AUTOMATON WEST",
+    "titulo": "The Legend of Heroes: Trails Beyond the Horizon II: Welcome to NO WORLD announced for 2027. The Calvard Arc’s finale",
+    "link": "https://automaton-media.com/en/news/the-legend-of-heroes-trails-beyond-the-horizon-ii-welcome-to-no-world-announced-for-2027-the-calvard-arcs-finale/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-17T05:00+00:00",
+    "resumen": "On December 17, Nihon Falcom officially announced the sequel to Trails Beyond the Horizon.",
+    "imagen": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261217-76822-001.jpg"
+   },
+   {
+    "fuente": "Nintenderos",
+    "titulo": "Falcom anuncia The Legend of Heroes: Trails beyond the Horizon II y confirma los remakes de Trails in the Sky the 3rd y Trails from Zero",
+    "link": "https://www.nintenderos.com/2026/12/falcom-anuncia-the-legend-of-heroes-trails-beyond-the-horizon-ii-y-confirma-los-remakes-de-trails-in-the-sky-the-3rd-y-trails-from-zero/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-17T06:34+00:00",
+    "resumen": "¡Interesantes noticias tras Trails in the Sky 2nd Chapter! Parece que tenemos más contenidos para los fans de la franquicia, concretamente anuncios de nuevos juegos muy interesantes, Son los siguientes: The Legend of Heroes: Trails beyond the Horizon II Plataformas: PlayStation 5, Nintendo Switch 2 y PC (Steam). Fecha de lanzamiento: 2027 en Japón. Desarrolladora: […]",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.5,
+  "id": "b6d4b29c02",
+  "creada": "2026-12-17T07:01+00:00",
+  "links": [
+   "https://automaton-media.com/en/news/the-legend-of-heroes-trails-beyond-the-horizon-ii-welcome-to-no-world-announced-for-2027-the-calvard-arcs-finale/",
+   "https://www.nintenderos.com/2026/12/falcom-anuncia-the-legend-of-heroes-trails-beyond-the-horizon-ii-y-confirma-los-remakes-de-trails-in-the-sky-the-3rd-y-trails-from-zero/"
+  ]
+ },
+ "0112dc5656": {
+  "puntaje": 11.3,
+  "titular": "Anime multiplayer first-person shooter WTF – Waifu Tactical Force gets Steam demo",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial · Japón se adelantó",
+  "fuentes": [
+   {
+    "fuente": "AUTOMATON WEST",
+    "titulo": "Anime multiplayer first-person shooter WTF – Waifu Tactical Force gets Steam demo",
+    "link": "https://automaton-media.com/en/news/anime-multiplayer-first-person-shooter-wtf-waifu-tactical-force-gets-steam-demo/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-17T06:14+00:00",
+    "resumen": "WTF – Waifu Tactical Force is set to release on January 28, 2028 for PC.",
+    "imagen": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261217-76867header.jpg"
+   },
+   {
+    "fuente": "4Gamer",
+    "titulo": "アニメ風のかわいらしいキャラで戦う対戦FPS「WTF - Waifu Tactical Force」，デモ版をSteamで配信開始",
+    "link": "https://www.4gamer.net/games/919/G091902/20261216056/",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-16T12:24+00:00",
+    "resumen": "ExtremelyNormalは本日（2026年12月16日），開発中の新作タイトル「WTF-WaifuTacticalForce」のデモ版をリリースした。本作は，アリーナを縦横無尽に移動しながら激しい銃撃戦を楽しめる，アニメ風グラフィックスが特徴の対戦FPSだ。",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.8,
+  "id": "0112dc5656",
+  "creada": "2026-12-17T07:01+00:00",
+  "links": [
+   "https://automaton-media.com/en/news/anime-multiplayer-first-person-shooter-wtf-waifu-tactical-force-gets-steam-demo/",
+   "https://www.4gamer.net/games/919/G091902/20261216056/"
+  ]
+ },
+ "b982218ab9": {
+  "puntaje": 10.2,
+  "titular": "Toby Fox and Touhou Project creator ZUN talk about their relationship in new Nintendo interview",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "AUTOMATON WEST",
+    "titulo": "Toby Fox and Touhou Project creator ZUN talk about their relationship in new Nintendo interview",
+    "link": "https://automaton-media.com/en/news/toby-fox-and-touhou-project-creator-zun-talk-about-their-relationship-in-new-nintendo-interview/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-17T05:33+00:00",
+    "resumen": "Toby Fox was apparently so nervous about meeting ZUN for the first time that he barely remembers the encounter.",
+    "imagen": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261217-76855-header.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.5,
+  "id": "b982218ab9",
+  "creada": "2026-12-17T07:01+00:00",
+  "links": [
+   "https://automaton-media.com/en/news/toby-fox-and-touhou-project-creator-zun-talk-about-their-relationship-in-new-nintendo-interview/"
+  ]
  }
 }
