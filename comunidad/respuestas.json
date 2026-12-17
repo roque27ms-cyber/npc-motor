@@ -133,54 +133,6 @@
    "aprobada": true
   },
   {
-   "id": "18112981016287619",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true
-  },
-  {
-   "id": "18032227952700508",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true
-  },
-  {
-   "id": "17990949651092250",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true
-  },
-  {
-   "id": "18109460816640749",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true
-  },
-  {
-   "id": "18135261565754899",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true
-  },
-  {
-   "id": "18065004581802169",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true
-  },
-  {
-   "id": "18007133127032593",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true
-  },
-  {
-   "id": "18118513342855186",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true
-  },
-  {
    "id": "18125308139284211",
    "accion": "ignorar",
    "texto": "",
@@ -290,27 +242,6 @@
    "texto": "Ghost Trick es de esas joyas que merecen más gente. ¡Buena recomendación!",
    "aprobada": true,
    "tipo": "Debate"
-  },
-  {
-   "id": "18157933618531277",
-   "accion": "responder",
-   "texto": "¡Ese dato vale oro! ¿Estuviste en ese torneo? Nos encantaría saber más de esa época.",
-   "aprobada": true,
-   "tipo": "Pregunta"
-  },
-  {
-   "id": "18119565716592437",
-   "accion": "responder",
-   "texto": "¡Sonix se lo ganó! 💙",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "18143444980726138",
-   "accion": "responder",
-   "texto": "¡Una leyenda de verdad! Esos clubes de barrio formaron a muchos.",
-   "aprobada": true,
-   "tipo": "Elogio"
   },
   {
    "id": "18105352439426596",
@@ -751,6 +682,41 @@
    "id": "18158858527541280",
    "accion": "responder",
    "texto": "Y no es su primer Batman: ya le había dado voz en Batman: Arkham Origins. Llega al papel con experiencia 🦇",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18125255497974595",
+   "accion": "responder",
+   "texto": "Gracias por apoyar a la selección en el Mundial 🇩🇴",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "17876593389645329",
+   "accion": "responder",
+   "texto": "INSTNCT tiene buena barra 🙌 Fue su segundo Mundial con RD, después de Kuala Lumpur 2025.",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "18444267382144359",
+   "accion": "responder",
+   "texto": "¡Por fin! Siete semanas sin online se sintieron largas. ¿Con qué personaje vuelves a entrar?",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "18446860165178682",
+   "accion": "responder",
+   "texto": "Es curioso cómo cambian las opiniones con los años 😄 ¿Tú eras de los que lo criticaban o de los que lo defendían?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18355663318267958",
+   "accion": "responder",
+   "texto": "Por si te preocupa algún cambio: según Sony, solo trae correcciones de seguridad y no toca menús ni funciones.",
    "aprobada": true,
    "tipo": "Debate"
   }
