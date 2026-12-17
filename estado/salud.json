@@ -1,68 +1,10 @@
 {
- "corrida": "2026-12-17 16:46",
- "errores": [
-  "wec26: HTTPSConnectionPool(host='iesf.gg', port=443): Max retries exceeded with url: /api/public/event/sub/match/event/optimized/288 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EO"
- ],
- "fuentes_ok": 52,
- "fuentes_caidas": [
-  {
-   "fuente": "Riot Games Press Releases",
-   "tipo": "primaria",
-   "ok": false,
-   "error": "HTTP 403",
-   "noticias": 0
-  },
-  {
-   "fuente": "LevelUp",
-   "tipo": "primaria",
-   "ok": false,
-   "error": "HTTP 404",
-   "noticias": 0
-  },
-  {
-   "fuente": "Famitsu",
-   "tipo": "japon",
-   "ok": false,
-   "error": "HTTP 404",
-   "noticias": 0
-  },
-  {
-   "fuente": "Atomix",
-   "tipo": "medio",
-   "ok": false,
-   "error": "HTTP 403",
-   "noticias": 0
-  },
-  {
-   "fuente": "Dot Esports",
-   "tipo": "medio",
-   "ok": false,
-   "error": "HTTP 403",
-   "noticias": 0
-  },
-  {
-   "fuente": "Google News: \"Smash Bros\" torneo",
-   "tipo": "google",
-   "ok": false,
-   "error": "HTTP 429",
-   "noticias": 0
-  },
-  {
-   "fuente": "Google News: gamer dominicano",
-   "tipo": "google",
-   "ok": false,
-   "error": "HTTP 429",
-   "noticias": 0
-  }
- ],
- "noticias": 563,
- "temas": 443,
- "nuevas": 2,
- "agregadas": 2,
+ "corrida": "2026-12-17 17:01",
+ "errores": [],
  "instagram": "@npclatino (2882 posts, 13/50 hoy)",
  "publicadas_web": 0,
  "publicadas_ig": 0,
- "producidas": 0,
+ "producidas": 6,
  "comunidad": {
   "respondidas": 0,
   "pendientes": 1
