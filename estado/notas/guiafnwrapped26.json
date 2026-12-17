@@ -36,6 +36,7 @@
   "guias"
  ],
  "plantilla": "impacto",
+ "foco_x": 0.8,
  "alt_imagen": "Fortnite Wrapped 2026: Fortnite Wrapped 2026: cómo ver tu resumen del año y qué estadísticas muestra",
  "extracto": "Fortnite Wrapped 2026 ya está disponible en Fortnite.GG: cómo ver tu resumen del año, qué estadísticas muestra y en qué se diferencia del Recap.",
  "es_esports": false,
@@ -43,10 +44,6 @@
   {
    "fuente": "Fortnite.GG Wrapped",
    "link": "https://fortnite.gg/wrapped"
-  },
-  {
-   "fuente": "Fortnite Recap (Epic Games)",
-   "link": "https://www.fortnite.com/recap"
   }
  ],
  "videos": [],
@@ -54,6 +51,5 @@
   "usa palabras de transición en al menos 3 de cada 10 frases"
  ],
  "modelo": "claude (texto del editor)",
- "foto": "https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/resize=fit:clip,width:1920/quality=value:80/cmx9b4p521rxi07o1uvultfl0",
- "foco_x": 0.8
+ "foto": "https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/resize=fit:clip,width:1920/quality=value:80/cmx9b4p521rxi07o1uvultfl0"
 }
