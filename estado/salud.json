@@ -1,10 +1,80 @@
 {
- "corrida": "2026-12-17 11:46",
+ "corrida": "2026-12-17 12:01",
  "errores": [],
+ "fuentes_ok": 50,
+ "fuentes_caidas": [
+  {
+   "fuente": "Riot Games Press Releases",
+   "tipo": "primaria",
+   "ok": false,
+   "error": "HTTP 403",
+   "noticias": 0
+  },
+  {
+   "fuente": "LevelUp",
+   "tipo": "primaria",
+   "ok": false,
+   "error": "HTTP 404",
+   "noticias": 0
+  },
+  {
+   "fuente": "Famitsu",
+   "tipo": "japon",
+   "ok": false,
+   "error": "HTTP 404",
+   "noticias": 0
+  },
+  {
+   "fuente": "Atomix",
+   "tipo": "medio",
+   "ok": false,
+   "error": "HTTP 403",
+   "noticias": 0
+  },
+  {
+   "fuente": "Dot Esports",
+   "tipo": "medio",
+   "ok": false,
+   "error": "HTTP 403",
+   "noticias": 0
+  },
+  {
+   "fuente": "Google News: MenaRD",
+   "tipo": "google",
+   "ok": false,
+   "error": "HTTP 429",
+   "noticias": 0
+  },
+  {
+   "fuente": "Google News: videojuegos \"República Dominicana\"",
+   "tipo": "google",
+   "ok": false,
+   "error": "HTTP 429",
+   "noticias": 0
+  },
+  {
+   "fuente": "Google News: \"Street Fighter 6\" torneo",
+   "tipo": "google",
+   "ok": false,
+   "error": "HTTP 429",
+   "noticias": 0
+  },
+  {
+   "fuente": "Google News: \"Smash Bros\" torneo",
+   "tipo": "google",
+   "ok": false,
+   "error": "HTTP 429",
+   "noticias": 0
+  }
+ ],
+ "noticias": 529,
+ "temas": 413,
+ "nuevas": 5,
+ "agregadas": 5,
  "instagram": "@npclatino (2880 posts, 13/50 hoy)",
  "publicadas_web": 0,
  "publicadas_ig": 0,
- "producidas": 0,
+ "producidas": 5,
  "comunidad": {
   "respondidas": 0,
   "pendientes": 1
