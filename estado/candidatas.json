@@ -23768,5 +23768,40 @@
   "links": [
    "https://automaton-media.com/en/news/toby-fox-and-touhou-project-creator-zun-talk-about-their-relationship-in-new-nintendo-interview/"
   ]
+ },
+ "d5c310d7e6": {
+  "puntaje": 12.4,
+  "titular": "Pocketpair enseña gameplay de Palworld: Palfarm, su relajante simulador de vida",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "AUTOMATON WEST",
+    "titulo": "Palworld developers confirm romance and marriage in new cozy farming life sim spin-off Palfarm",
+    "link": "https://automaton-media.com/en/news/palworld-developers-confirm-romance-and-marriage-in-new-cozy-farming-life-sim-spin-off-palfarm/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-17T07:33+00:00",
+    "resumen": "A behind the scenes look at the peaceful side of Palworld",
+    "imagen": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261217-76874-header.jpg"
+   },
+   {
+    "fuente": "Vandal",
+    "titulo": "Pocketpair enseña gameplay de Palworld: Palfarm, su relajante simulador de vida",
+    "link": "https://vandal.elespanol.com/noticia/2026350017/pocketpair-ensena-gameplay-de-palworld-palfarm-su-relajante-simulador-de-vida/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-16T15:42+00:00",
+    "resumen": "Los creadores de Palworld enseñan jugabilidad en desarrollo de Palfarm, un simulador de vida en el que los jugadores convivirán de manera apacible con los Pals. Pocketpair ha publicado un diario de desarrollo con gameplay inédito y nueva información de Palworld: Palfarm , el simulador de vida anunciado en septiembre . La compañía japonesa presenta los orígenes y algunas de las mecánicas de este spin-off de Palworld que guarda similitudes con Animal Crossing , Stardew Valley y Pokémon Pokopia . La desarrolladora nipona cuenta que Palfarm nació cuando se preguntaron qué ocurriría si, en lugar de",
+    "imagen": "https://media.vandal.net/m/21/218159/palworld-palfarm-2026121616411048_13.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.5,
+  "id": "d5c310d7e6",
+  "creada": "2026-12-17T08:01+00:00",
+  "links": [
+   "https://automaton-media.com/en/news/palworld-developers-confirm-romance-and-marriage-in-new-cozy-farming-life-sim-spin-off-palfarm/",
+   "https://vandal.elespanol.com/noticia/2026350017/pocketpair-ensena-gameplay-de-palworld-palfarm-su-relajante-simulador-de-vida/"
+  ]
  }
 }
