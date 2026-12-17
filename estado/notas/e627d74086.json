@@ -54,5 +54,7 @@
  "slug": "rivals-de-roblox",
  "avisos_yoast": [],
  "modelo": "claude (texto del editor)",
- "foto": "https://d30fi9kdqxg7ko.cloudfront.net/10396_f164b3e446.png"
+ "foto": "https://d30fi9kdqxg7ko.cloudfront.net/10396_f164b3e446.png",
+ "foco_x": 0.85,
+ "plantilla": "abajo"
 }
