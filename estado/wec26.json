@@ -1,5 +1,5 @@
 {
- "hash": "8e0eed14322db0c31588cc46af5deee4279ad1af",
+ "hash": "d9d94ea6fad1fadaa8845e1751d3c9f7db006bc4",
  "posts": {
   "articulo": 26607,
   "junn": 26609,
@@ -11,7 +11,7 @@
  },
  "rd": {
   "ganados": 0,
-  "perdidos": 1,
-  "eliminado": false
+  "perdidos": 2,
+  "eliminado": true
  }
 }

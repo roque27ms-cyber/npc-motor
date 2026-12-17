@@ -1,76 +1,6 @@
 {
- "corrida": "2026-12-17 07:01",
+ "corrida": "2026-12-17 07:16",
  "errores": [],
- "fuentes_ok": 50,
- "fuentes_caidas": [
-  {
-   "fuente": "Riot Games Press Releases",
-   "tipo": "primaria",
-   "ok": false,
-   "error": "HTTP 403",
-   "noticias": 0
-  },
-  {
-   "fuente": "LevelUp",
-   "tipo": "primaria",
-   "ok": false,
-   "error": "HTTP 404",
-   "noticias": 0
-  },
-  {
-   "fuente": "Famitsu",
-   "tipo": "japon",
-   "ok": false,
-   "error": "HTTP 404",
-   "noticias": 0
-  },
-  {
-   "fuente": "Atomix",
-   "tipo": "medio",
-   "ok": false,
-   "error": "HTTP 403",
-   "noticias": 0
-  },
-  {
-   "fuente": "Dot Esports",
-   "tipo": "medio",
-   "ok": false,
-   "error": "HTTP 403",
-   "noticias": 0
-  },
-  {
-   "fuente": "Google News: MenaRD",
-   "tipo": "google",
-   "ok": false,
-   "error": "HTTP 429",
-   "noticias": 0
-  },
-  {
-   "fuente": "Google News: \"Tekken 8\" torneo",
-   "tipo": "google",
-   "ok": false,
-   "error": "HTTP 429",
-   "noticias": 0
-  },
-  {
-   "fuente": "Google News: Evo fighting games",
-   "tipo": "google",
-   "ok": false,
-   "error": "HTTP 429",
-   "noticias": 0
-  },
-  {
-   "fuente": "Google News: esports Latinoamérica",
-   "tipo": "google",
-   "ok": false,
-   "error": "HTTP 429",
-   "noticias": 0
-  }
- ],
- "noticias": 520,
- "temas": 406,
- "nuevas": 2,
- "agregadas": 2,
  "instagram": "@npclatino (2877 posts, 10/50 hoy)",
  "wec26": [
   "articulo",
@@ -83,7 +13,7 @@
  ],
  "publicadas_web": 0,
  "publicadas_ig": 0,
- "producidas": 5,
+ "producidas": 1,
  "comunidad": {
   "respondidas": 0,
   "pendientes": 5
