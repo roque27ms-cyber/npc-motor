@@ -23882,5 +23882,28 @@
    "https://doope.jp/2026/12173961.html",
    "https://www.4gamer.net/games/492/G049207/20261217046/"
   ]
+ },
+ "wec26cronica4459": {
+  "id": "wec26cronica4459",
+  "creada": "2026-12-17T11:31+00:00",
+  "puntaje": 99,
+  "titular": "Turquía elimina a RD del Mundial de Mobile Legends (crónica 2-0)",
+  "motivo": "Encargo del editor: crónica del RD vs Turquía en el WEC26 (cobertura de RD)",
+  "fuentes": [
+   {
+    "fuente": "IESF",
+    "link": "https://iesf.gg/public/event/284/sub/288?tab=overview",
+    "imagen": "https://raw.githubusercontent.com/roque27ms-cyber/npc-motor/main/fotos/wec26/seleccion-escenario-original.jpg"
+   },
+   {
+    "fuente": "Liquipedia",
+    "link": "https://liquipedia.net/mobilelegends/IESF/World_Esports_Championship/2026"
+   }
+  ],
+  "links": [
+   "https://iesf.gg/public/event/284/sub/288?tab=overview",
+   "https://liquipedia.net/mobilelegends/IESF/World_Esports_Championship/2026"
+  ],
+  "solo_japon": false
  }
 }
