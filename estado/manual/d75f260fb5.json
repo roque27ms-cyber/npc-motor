@@ -1,0 +1,52 @@
+{
+ "titulo": "Parche de Street Fighter 6: cambia el Drive Impact y los 32 personajes",
+ "frase_clave": "parche Street Fighter 6",
+ "titulo_seo": "Parche Street Fighter 6: Drive Impact y 32 personajes",
+ "meta_descripcion": "Parche Street Fighter 6 del 17 de diciembre: el Perfect Parry al Drive Impact ya no congela la pantalla y hay ajustes para los 32 personajes del roster.",
+ "cuerpo_html": "<p>Capcom ya aplicó el parche Street Fighter 6 del 17 de diciembre, y no es un ajuste menor. Toca a los 32 personajes del roster y cambia cómo se defiende el Drive Impact. Además, llega con contenido nuevo para tres luchadores.</p>\n<h2>El cambio grande del parche Street Fighter 6: Drive Impact</h2>\n<p>Primero, lo que más se va a sentir en el meta. Hacer Perfect Parry a un Drive Impact ya no congela la pantalla. Así, quien lanza el Drive Impact queda en -3 frames, igual que contra un Drive Parry normal.</p>\n<p>Según Capcom, la idea es bajar el riesgo de usar Drive Impact contra un rival arrinconado. Por otro lado, parar un Drive Impact ahora da menos Drive Gauge. Con parry normal pasa de 20.000 a 10.000 puntos. Con Perfect Parry, de 20.000 a 13.000.</p>\n<p>También hay cambios en el Drive Reversal. Algunos personajes tienen ahora una hitbox que llega más abajo, entre ellos Chun-Li, Rashid y Mai. En cambio, el Drive Reversal de Dhalsim pasa de +24 a +23 frames al conectar.</p>\n<h2>Personajes con cambios que se notan</h2>\n<p>Ryu sale con ajustes mixtos. Su puño fuerte de pie queda en -3 al bloqueo, aunque empuja menos. Sin embargo, High Double Strike pasa de -8 a +3 al bloqueo. Por su parte, Elena queda más expuesta: el segundo golpe de Trunk Slap baja de -11 a -17.</p>\n<p>Guile también gana presión. Su Sonic Blade ligero dura ahora 65 frames, contra 45 de antes. Mientras tanto, Ed suma un puño débil agachado que queda en +4 al golpear. Además, su Psycho Flicker cargado tiene dos niveles de carga.</p>\n<p>E. Honda tiene un puño medio agachado más rápido que deja +5 al golpear. Por último, Lily gana un frame en su puño medio agachado, que sale en 7. A cambio, su Horn Breaker tiene más recuperación y una hurtbox más grande si falla.</p>\n<h2>Lo útil para el jugador</h2>\n<p>El mantenimiento fue de 12:00 a 17:00 hora de Japón. En República Dominicana eso fue de 11:00 de la noche del 16 a 4:00 de la madrugada del 17. Ya puedes revisar la <a href=\"https://www.streetfighter.com/6/buckler/battle_change\">lista oficial de cambios de Capcom</a> antes de entrar a ranked.</p>\n<p>El mismo día llegan los Outfit 4 de Ed, Lily y E. Honda. También empieza una colaboración con Star Detective Precure. Por otro lado, el parche corrige errores, como un back-dash durante la congelación de un Super Art.</p>\n<h2>Lectura de NPC</h2>\n<p>Opinión: el cambio al Perfect Parry era necesario, porque arrinconar al rival con Drive Impact se había vuelto una apuesta demasiado cara. En resumen, este parche Street Fighter 6 premia otra vez la agresión. Los buffs a Guile y Ed pueden mover las tier lists en las próximas semanas. ¿A qué personaje le cambia más la vida este parche?</p>",
+ "titular_naranja": "Street Fighter 6",
+ "titular_blanco": "cambia el Drive Impact",
+ "etiqueta": "NOTICIAS",
+ "claves": [
+  "El parche del 17 de diciembre ajusta a los 32 personajes de Street Fighter 6.",
+  "Perfect Parry al Drive Impact ya no congela la pantalla: quien lo lanza queda en -3, como en un parry normal.",
+  "Parar un Drive Impact da menos Drive Gauge: 10.000 con parry normal y 13.000 con Perfect Parry."
+ ],
+ "pregunta": "¿A qué personaje le cambia más la vida este parche?",
+ "caption": "Street Fighter 6 ya tiene su parche de diciembre, y toca a todo el roster. 🥊\n\nCapcom aplicó el 17 de diciembre una actualización con cambios para los 32 personajes. El más importante: hacer Perfect Parry a un Drive Impact ya no congela la pantalla, y quien lo lanza queda en -3, igual que contra un parry normal.\n\nAdemás, parar un Drive Impact da menos Drive Gauge: 10.000 con parry normal y 13.000 con Perfect Parry (antes, 20.000 en ambos). Algunos Drive Reversal, como los de Chun-Li, Rashid y Mai, ahora alcanzan más abajo.\n\nEntre los personajes, Guile gana un Sonic Blade ligero que dura 65 frames y Ryu tiene un High Double Strike en +3 al bloqueo. En cambio, el Trunk Slap de Elena queda en -17. El mismo día llegan los Outfit 4 de Ed, Lily y E. Honda.\n\n¿A qué personaje le cambia más la vida este parche?\n\nLee la nota completa en npclatino.com (link en la bio)",
+ "hashtags": [
+  "#NPCLatino",
+  "#SoloParaGamers",
+  "#StreetFighter6",
+  "#SF6",
+  "#Capcom"
+ ],
+ "fuentes": [
+  {
+   "fuente": "Capcom (lista oficial de cambios)",
+   "link": "https://www.streetfighter.com/6/buckler/battle_change"
+  }
+ ],
+ "fuentes_material": [
+  {
+   "fuente": "TwistedVoxel",
+   "link": "https://twistedvoxel.com/street-fighter-6-update-drive-impact-balance-patch-notes/"
+  },
+  {
+   "fuente": "SSBCrack",
+   "link": "https://news.ssbcrack.com/street-fighter-6s-december-17-update-buffs-drive-impact-and-changes-all-32-characters/"
+  },
+  {
+   "fuente": "Gaming-ST",
+   "link": "https://gaming-st.com/news/sf6-maintenance-battle-balance-dec17/"
+  }
+ ],
+ "videos": [],
+ "alt_imagen": "parche Street Fighter 6: arte oficial del juego",
+ "fecha_evento": "",
+ "agenda": [],
+ "es_esports": false,
+ "foto": "https://shared.steamstatic.com/store_item_assets/steam/apps/1364780/library_hero.jpg",
+ "extracto": "Parche Street Fighter 6 del 17 de diciembre: cambia el Perfect Parry al Drive Impact y hay ajustes para los 32 personajes.",
+ "foco_x": 0.5
+}
