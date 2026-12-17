@@ -1759,12 +1759,24 @@
    "fecha": "2026-12-17T03:16:16+0000",
    "padre": "",
    "estado": "nuevo"
+  },
+  "18355663318267958": {
+   "post": "18000306543058776",
+   "post_link": "https://www.instagram.com/p/DhDIa6tG19R/",
+   "post_texto": "¡Atención a tu consola! 🎮",
+   "usuario": "juanpons",
+   "texto": "No lo instale",
+   "fecha": "2026-12-17T12:26:34+0000",
+   "padre": "",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 5,
-  "t": "2026-12-17T12:16:59.177634+00:00"
+  "nuevos": 1,
+  "spam_oculto": 0,
+  "pendientes": 6,
+  "t": "2026-12-17T12:31:11.962250+00:00"
  },
- "ultima_captura": "2026-12-17T11:31:38.570629+00:00"
+ "ultima_captura": "2026-12-17T12:31:11.962250+00:00"
 }
