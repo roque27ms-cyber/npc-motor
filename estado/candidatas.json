@@ -1,28 +1,4 @@
 {
- "a085a305ed": {
-  "puntaje": 13.3,
-  "titular": "Masahiro Sakurai thought two barriers prevented this character from joining Super Smash Bros. Melee... but both have since been resolved",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports",
-  "fuentes": [
-   {
-    "fuente": "EventHubs (Street Fighter)",
-    "titulo": "Masahiro Sakurai thought two barriers prevented this character from joining Super Smash Bros. Melee... but both have since been resolved",
-    "link": "https://www.eventhubs.com/news/2026/dec/02/masahiro-sakurai-detective-club-ssbu/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-02T23:47+00:00",
-    "resumen": "Super Smash Bros. Ultimate features a roster made up of 86 characters (counting Echo Fighters separately from the fighters that they're echoing). Of course, this is mostly due to the game's theme of \"Everyone Is Here.\" The rest of the development team was apparently stunned into silence upon hearing from Masahiro Sakurai himself that he wanted to bring back every character that had ever previously been playable throughout Super Smash Bros. history.",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.7,
-  "id": "a085a305ed",
-  "creada": "2026-12-03T00:30+00:00",
-  "links": [
-   "https://www.eventhubs.com/news/2026/dec/02/masahiro-sakurai-detective-club-ssbu/"
-  ]
- },
  "877ffc7220": {
   "puntaje": 9.4,
   "titular": "Free Fire World Series 2026: LATAM hace historia con tres equipos en la final",
@@ -23592,6 +23568,30 @@
    "https://latam.ign.com/halo-campaign-evolved/115789/halo-methodical-studios-bungie",
    "https://www.polygon.com/new-halo-game-studio-methodical-games/",
    "https://www.gamespot.com/articles/halo-2-and-3-veteran-returns-to-franchise-for-next-game-as-halo-studios-boss-leaves/"
+  ]
+ },
+ "e627d74086": {
+  "puntaje": 9.3,
+  "titular": "Roblox debuta en los esports internacionales por naciones con RIVALS en la Esports Nations Cup 2027",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "IGN Latinoamérica",
+    "titulo": "Roblox debuta en los esports internacionales por naciones con RIVALS en la Esports Nations Cup 2027",
+    "link": "https://latam.ign.com/roblox/115794/roblox-rivals-esports-nations-cup",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-16T23:58+00:00",
+    "resumen": "La Esports Foundation y Roblox anunciaron una alianza estratégica que llevará al popular juego de disparos RIVALS a la Esports Nations Cup en noviembre de 2027, con 32 competidores disputando 250,000 dólares. La alianza entre la Esports Foundation —organizadora de la Esports World Cup y la Esports Nations Cup (ENC)— y Roblox marca la primera participación oficial de una experiencia de la plataforma dentro de una competencia internacional estructurada por países y territorios. Desarrollado por Nosniy Games desde 2024, RIVALS supera los …",
+    "imagen": "https://sm.ign.com/ign_latam/screenshot/default/roblox-rivals-esports-nations-cup_m3hv.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.1,
+  "id": "e627d74086",
+  "creada": "2026-12-17T01:01+00:00",
+  "links": [
+   "https://latam.ign.com/roblox/115794/roblox-rivals-esports-nations-cup"
   ]
  }
 }
