@@ -1,0 +1,17 @@
+{
+ "smash64": {
+  "link": "https://npclatino.com/noticias/2026/smash-bros-64-descompilado-vienen-ports-para-android/",
+  "http": 200,
+  "frases_corregidas": [],
+  "titulo_ok": true,
+  "bloque_ok": true,
+  "seo_title": "Super Smash Bros 64 en Android: port BattleShip disponible",
+  "metadesc": "Super Smash Bros. 64 ya tiene port nativo para Android: BattleShip v1.6. Qué necesitas, qué trae y por qué funciona solo con tu propia copia del juego.",
+  "quedan_notas_internas": true
+ },
+ "blue_prince": {
+  "link": "https://npclatino.com/noticias/2025/blue-prince-guia-completa-de-todos-los-rompecabezas-de-pinturas/",
+  "http": 200,
+  "metadesc": "Blue Prince: guía de los rompecabezas de pinturas, con las soluciones de cada par de cuadros, la letra que cambia y el mensaje final que forman."
+ }
+}
