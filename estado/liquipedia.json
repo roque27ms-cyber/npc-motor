@@ -98,5 +98,13 @@
  "valorant|FNATIC": {
   "t": 1797350654.521972,
   "p": null
+ },
+ "valorant|Team_Liquid": {
+  "t": 1797504390.0731244,
+  "p": {
+   "wiki": "valorant",
+   "titulo": "Team Liquid",
+   "link": "https://liquipedia.net/valorant/Team_Liquid"
+  }
  }
 }
