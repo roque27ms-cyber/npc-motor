@@ -1,12 +1,14 @@
 {
- "corrida": "2026-12-17 19:16",
+ "corrida": "2026-12-17 19:31",
  "errores": [],
  "instagram": "@npclatino (2882 posts, 10/50 hoy)",
  "publicadas_web": 0,
- "publicadas_ig": 0,
+ "publicadas_ig": 1,
  "producidas": 0,
  "comunidad": {
   "respondidas": 0,
-  "pendientes": 4
+  "nuevos": 1,
+  "spam_oculto": 0,
+  "pendientes": 5
  }
 }
