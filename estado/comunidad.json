@@ -1793,7 +1793,10 @@
    "texto": "A los personajes que no tienen wake up Dp. Y los que no tengan suficiente vital para hacer el counter con Di",
    "fecha": "2026-12-17T21:09:21+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Buen punto: si el Drive Impact ya no se castiga igual con Perfect Parry, a quien no tiene DP de levantada le toca buscar otra salida. ¿Cuál crees que lo va a sufrir más?",
+   "respuesta_id": "18506253160105014",
+   "hecho": "2026-12-17T23:50:46.614550+00:00"
   },
   "17998444920116589": {
    "post": "17885359482546808",
@@ -1803,7 +1806,10 @@
    "texto": "@npclatino Yo lo defendía porque siempre me lo encontré un buen juego y además es el juego al que le debemos nuestras dos copas Capcom, pero la mierda que le cayó a ese juego no fue poca y mira, hay gente que lo quiere jugar ahora 😂",
    "fecha": "2026-12-17T20:38:20+0000",
    "padre": "18446860165178682",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "@richrg201328 Defenderlo cuando le llovían críticas tiene su mérito 😄 Y para la escena dominicana ese juego siempre va a tener un lugar especial.",
+   "respuesta_id": "18352951834248873",
+   "hecho": "2026-12-17T23:50:49.179784+00:00"
   },
   "18239672362326365": {
    "post": "18110914658198236",
@@ -1813,7 +1819,7 @@
    "texto": "@y.a.n__adl el profe",
    "fecha": "2026-12-17T22:01:16+0000",
    "padre": "18139350568706432",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "17947405419388129": {
    "post": "17885359482546808",
@@ -1827,9 +1833,9 @@
   }
  },
  "resumen": {
-  "respondidas": 0,
-  "pendientes": 5,
-  "t": "2026-12-17T23:46:10.849428+00:00"
+  "respondidas": 2,
+  "pendientes": 2,
+  "t": "2026-12-17T23:50:37.386156+00:00"
  },
  "ultima_captura": "2026-12-17T23:32:56.596824+00:00"
 }
