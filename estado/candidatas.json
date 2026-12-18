@@ -1,52 +1,4 @@
 {
- "03cae66281": {
-  "puntaje": 12.4,
-  "titular": "Nuevos detalles del Campeonato Internacional de Europa Pokémon 2027",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Nintenderos",
-    "titulo": "Nuevos detalles del Campeonato Internacional de Europa Pokémon 2027",
-    "link": "https://www.nintenderos.com/2026/12/nuevos-detalles-del-campeonato-internacional-de-europa-pokemon-2027/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-04T16:15+00:00",
-    "resumen": "Esta franquicia no deja de darnos actualidad. Tras conocer un estudio actualizado de los Pokémon más populares en cada país, ahora tenemos noticias de su competitivo. Hablamos del Campeonato Internacional de Europa Pokémon 2027, que ha confirmado estos detalles: Fechas: del 19 al 21 de febrero de 2027 – Lugar: ExCeL de Londres (Reino Unido). […]",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.3,
-  "id": "03cae66281",
-  "creada": "2026-12-04T16:30+00:00",
-  "links": [
-   "https://www.nintenderos.com/2026/12/nuevos-detalles-del-campeonato-internacional-de-europa-pokemon-2027/"
-  ]
- },
- "660ba0fa50": {
-  "puntaje": 10.2,
-  "titular": "Next Week on XBOX: New Games for December 7 to 11",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Xbox Wire",
-    "titulo": "Next Week on XBOX: New Games for December 7 to 11",
-    "link": "https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-04T15:00+00:00",
-    "resumen": "Welcome to Next Week on XBOX! In this weekly feature we cover all the games coming soon to XBOX Series X|S, XBOX One, XBOX on PC, and Game Pass! Get more details on these upcoming games below and click their profiles for further info (release dates subject to change). Let’s jump in! Attack on Titan […] The post Next Week on XBOX: New Games for December 7 to 11 appeared first on XBOX Wire .",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 1.5,
-  "id": "660ba0fa50",
-  "creada": "2026-12-04T16:30+00:00",
-  "links": [
-   "https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/"
-  ]
- },
  "1c499b00ad": {
   "puntaje": 11.6,
   "titular": "La actualización de diciembre de Marvel: Lobezno llega hoy con opciones de combate ampliadas, modo Muerte permanente y mucho más",
@@ -23371,6 +23323,76 @@
   "links": [
    "https://vandal.elespanol.com/noticia/2026352031/alundra-uno-de-los-rpg-mas-queridos-de-ps1-aparece-por-sorpresa-en-steam-y-los-fans-sospechan-de-un-fraude/",
    "https://www.hobbyconsolas.com/videojuegos/sin-anuncio-previo-mitico-alundra-prepara-su-llegada-steam-pero-las-primeras-capturas-no-entusiasman-los-fans-recordada-aventura-ps1_7075117_0.html"
+  ]
+ },
+ "dfdea226c3": {
+  "puntaje": 9.5,
+  "titular": "Epic Games cancela la colaboración de Fortnite con Palworld y elimina el juego de Pocketpair de su tienda",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "Epic Games cancela la colaboración de Fortnite con Palworld y elimina el juego de Pocketpair de su tienda",
+    "link": "https://vandal.elespanol.com/noticia/2026352029/epic-games-cancela-la-colaboracion-de-fortnite-con-palworld-y-elimina-el-juego-de-pocketpair-de-su-tienda/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-18T15:02+00:00",
+    "resumen": "Epic Games anunció una colaboración de Fortnite con varios juegos independientes, entre ellos Palworld, que también llegaría a Epic Games Store. Ahora los planes han cambiado. Palworld llegó a Epic Games Store , tal y como anunciaron Epic Games y Pocketpair en The Game Awards . También estaba planeado el estreno en Fortnite de la skin de Depresso , uno de los Pal más populares, gratuita para quienes compraran el videojuego de supervivencia. El aspecto nunca se publicó y el juego ya no se puede comprar en EGS. Epic Games anunció que varios juegos independientes llegarían a Epic Games Store y co",
+    "imagen": "https://media.vandal.net/m/12-2026/18/202612181615364_1.jpg"
+   },
+   {
+    "fuente": "Kotaku",
+    "titulo": "Fortnite Abruptly Cancels Planned Palworld Collaboration: ‘We Messed Something Up’",
+    "link": "https://kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-18T11:30+00:00",
+    "resumen": "The partnership was announced just last week via a trailer at The Game Awards",
+    "imagen": "https://kotaku.com/app/uploads/2026/12/Palworld-Fortnite-e1797583972911-1280x721.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 2.2,
+  "id": "dfdea226c3",
+  "creada": "2026-12-18T17:16+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026352029/epic-games-cancela-la-colaboracion-de-fortnite-con-palworld-y-elimina-el-juego-de-pocketpair-de-su-tienda/",
+   "https://kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459"
+  ]
+ },
+ "204df795d9": {
+  "puntaje": 8.3,
+  "titular": "Dispatch tendrá edición sin censura en Switch un año después de su lanzamiento",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "Dispatch tendrá edición sin censura en Switch un año después de su lanzamiento",
+    "link": "https://vandal.elespanol.com/noticia/2026352017/dispatch-tendra-edicion-sin-censura-en-switch-un-ano-despues-de-su-lanzamiento/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-18T11:07+00:00",
+    "resumen": "Nintendo ha contactado con AdHoc Studio, los creadores de la aventura narrativa de superhéroes: les permitirá lanzar la versión sin censura de Dispatch en España y otros países. AdHock Studio ha recibido el permiso de Nintendo para eliminar totalmente la censura de Dispatch en Switch 2 y Switch , pero solo en Europa, América, Australia y Nueva Zelanda . En Japón y otros países de Asia seguirá censurado. Dispatch , la aventura narrativa con elecciones protagonizada por un superhéroe retirado que debe gestionar un equipo de villanos supuestamente reformados , fue una de las sorpresas de 2025 cua",
+    "imagen": "https://media.vandal.net/m/12-2026/18/202612181271540_1.jpg"
+   },
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Tras meses de censura, los creadores de Dispatch confirman que las versiones de Switch y Switch 2 serán idénticas al resto a principios de 2027",
+    "link": "https://www.hobbyconsolas.com/videojuegos/tras-meses-censura-los-creadores-dispatch-confirman-que-las-versiones-switch-switch-2-seran-identicas-resto-principios-2027_7075471_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-18T16:19+00:00",
+    "resumen": "Al cabo de más de un año, la versión de Dispatch para Nintendo Switch y Switch 2 prescindirá por completo de la censura en todos sus contenidos.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/18/6b255ccb4a1f05-38027369.jpeg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.0,
+  "id": "204df795d9",
+  "creada": "2026-12-18T17:16+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026352017/dispatch-tendra-edicion-sin-censura-en-switch-un-ano-despues-de-su-lanzamiento/",
+   "https://www.hobbyconsolas.com/videojuegos/tras-meses-censura-los-creadores-dispatch-confirman-que-las-versiones-switch-switch-2-seran-identicas-resto-principios-2027_7075471_0.html"
   ]
  }
 }
