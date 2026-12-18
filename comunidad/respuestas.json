@@ -1,83 +1,6 @@
 {
  "respuestas": [
   {
-   "id": "18459709246133205",
-   "accion": "responder",
-   "texto": "Hay clásicos a los que cada generación quiere volver. ¿Qué le cambiarías tú a Ocarina en un remake?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18127458409921734",
-   "accion": "responder",
-   "texto": "Esa pasión por la pelea competitiva viene de lejos, y Mena la representa como pocos. ¿Desde cuándo sigues la escena?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18117656867131249",
-   "accion": "responder",
-   "texto": "¡Gracias por el fuego! ¿Qué juego con bugs te ganó igual? 🔥",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "17892230778691027",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Debate — dudosa"
-  },
-  {
-   "id": "18478870966190525",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Elogio — dudoso"
-  },
-  {
-   "id": "17998178730112604",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Entre usuarios"
-  },
-  {
-   "id": "18121121858041326",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Entre usuarios"
-  },
-  {
-   "id": "18017928197969181",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Entre usuarios"
-  },
-  {
-   "id": "18110298323647335",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Entre usuarios"
-  },
-  {
-   "id": "18113534072190848",
-   "accion": "responder",
-   "texto": "Se armó buena conversación en este post. ¿Con cuál argumento te quedas tú?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18652149895031033",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Debate — dudosa"
-  },
-  {
    "id": "18116655548271225",
    "accion": "responder",
    "texto": "Que te siga enamorando aunque te lo sepas de memoria dice mucho del juego. ¿Qué tema de la banda sonora es tu favorito?",
@@ -526,6 +449,34 @@
    "id": "18136001215768349",
    "accion": "responder",
    "texto": "Lo dieron todo en el Mundial de Mobile Legends 🇩🇴",
+   "aprobada": false,
+   "tipo": "Dudoso — para Roque"
+  },
+  {
+   "id": "17923101936544740",
+   "accion": "responder",
+   "texto": "Lo de los agarres normales viene desde el lanzamiento, así que no sorprende que siga en la lista de pendientes. ¿Crees que lo toquen en la próxima temporada?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18086332784340799",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Duplicado de 17923101936544740"
+  },
+  {
+   "id": "18092522288287752",
+   "accion": "responder",
+   "texto": "Con entrenamiento constante y respaldo, el talento que ya demostraron puede llegar mucho más lejos. Ojalá ese apoyo llegue para el próximo ciclo 🇩🇴",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18137758628495144",
+   "accion": "responder",
+   "texto": "¡Recibido! Lo vemos por el DM.",
    "aprobada": false,
    "tipo": "Dudoso — para Roque"
   }
