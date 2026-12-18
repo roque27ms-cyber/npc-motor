@@ -1,28 +1,4 @@
 {
- "b8e396ef4d": {
-  "puntaje": 9.4,
-  "titular": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports",
-  "fuentes": [
-   {
-    "fuente": "Eurogamer",
-    "titulo": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
-    "link": "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-04T13:07+00:00",
-    "resumen": "Arc System Works has announced 'Nexus Controls' for Guilty Gear Strive , the brilliant fighting game that launched in 2021 and has been consistently and thoughtfully updated ever since. These new controls are similar to Street Fighter 6's controversial 'Modern Controls' : the new method sits alongside a 'Classic' input layout, but everything is simplified and much easier to pull off in the new-fangled setup. Read more",
-    "imagen": "https://assetsio.gnwcdn.com/GGS-header.jpg?width=690&quality=85&format=jpg&auto=webp"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.4,
-  "id": "b8e396ef4d",
-  "creada": "2026-12-04T13:30+00:00",
-  "links": [
-   "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified"
-  ]
- },
  "ab49039a39": {
   "puntaje": 13.4,
   "titular": "Third place CEO 2026 finalist releases new tier list for Invincible Vs",
@@ -22937,6 +22913,203 @@
   "links": [
    "https://automaton-media.com/en/news/konami-reports-security-breach-at-japan-online-store-with-2-24-million-accounts-potentially-affected-alongside-digital-game-codes/",
    "https://www.gamesradar.com/games/konami-shuts-online-store-down-as-the-metal-gear-and-silent-hill-maker-investigates-security-breach-potentially-leaking-pc-games-and-over-2-million-accounts-in-japan/"
+  ]
+ },
+ "c4df44fc3b": {
+  "puntaje": 19.5,
+  "titular": "Nintendo emitirá la próxima semana un Direct de la película The Legend of Zelda",
+  "motivo": "5 fuentes · 5 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Eurogamer.es",
+    "titulo": "Nintendo emitirá la próxima semana un Direct de la película The Legend of Zelda",
+    "link": "https://www.eurogamer.es/nintendo-emitira-la-proxima-semana-un-direct-de-la-pelicula-the-legend-of-zelda",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-18T14:14+00:00",
+    "resumen": "Nintendo ha anunciado la fecha de un nuevo Nintendo Direct. Leer más",
+    "imagen": "https://assetsio.gnwcdn.com/Link-and-Zelda-in-promo-image-for-Legend-of-Zelda-film.jpg?width=690&quality=85&format=jpg&auto=webp"
+   },
+   {
+    "fuente": "Nintenderos",
+    "titulo": "Anunciado nuevo Nintendo Direct de The Legend of Zelda con novedades de la película",
+    "link": "https://www.nintenderos.com/2026/12/anunciado-nuevo-nintendo-direct-de-the-legend-of-zelda-con-novedades-de-la-pelicula/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-18T14:05+00:00",
+    "resumen": "Traemos novedades para los fans de The Legend of Zelda: se trata de información relacionada con la película de la franquicia que tenemos en camino. Hace poco conocimos algunas respuestas a los fans sobre la cinta y ahora os traemos más detalles. Tras conocer que no tiene subtítulo, ahora hemos sabido que Shigeru Miyamoto ha anunciado un Nintendo Direct dedicado a […]",
+    "imagen": null
+   },
+   {
+    "fuente": "doope!",
+    "titulo": "任天堂が「映画『ゼルダの伝説』Direct 2026.12.22」をアナウンス、放送開始は12月22日23時",
+    "link": "https://doope.jp/2026/12174015.html",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-18T14:10+00:00",
+    "resumen": "今年4月に撮影の終了が報じられ、5月には新たな劇場公開日が（僅かに前倒しとなる）2027年4月30日に決定した実写映画版「ゼルダの伝説」ですが、その後の続報とポスプロの進捗に注目が集まるなか、新たに任天堂が「映画『ゼルダ […]",
+    "imagen": null
+   },
+   {
+    "fuente": "Polygon",
+    "titulo": "The Legend of Zelda Movie's Official Reveal Coming in New Nintendo Direct",
+    "link": "https://www.polygon.com/the-legend-of-zelda-movie-nintendo-direct-date-time-2027-release/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-18T14:11+00:00",
+    "resumen": "Nintendo announced a new Nintendo Direct for Dec. 22 dedicated to 2027's The Legend of Zelda movie.",
+    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/zelda_movie_link-1.jpg"
+   },
+   {
+    "fuente": "GameSpot",
+    "titulo": "The Legend Of Zelda Movie Is Getting Its Own Nintendo Direct Next Week",
+    "link": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-is-getting-its-own-nintendo-direct-next-week/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-18T14:10+00:00",
+    "resumen": "Nintendo has one more Direct broadcast for 2026, and this time, the spotlight will be on its upcoming Legend of Zelda live-action movie. The stream will kick off on December 22, at 6AM PT / 9AM ET . This story is developing.",
+    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/07/Zelda-Link-movie.jpg?w=300"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.0,
+  "id": "c4df44fc3b",
+  "creada": "2026-12-18T14:16+00:00",
+  "links": [
+   "https://www.eurogamer.es/nintendo-emitira-la-proxima-semana-un-direct-de-la-pelicula-the-legend-of-zelda",
+   "https://www.nintenderos.com/2026/12/anunciado-nuevo-nintendo-direct-de-the-legend-of-zelda-con-novedades-de-la-pelicula/",
+   "https://doope.jp/2026/12174015.html",
+   "https://www.polygon.com/the-legend-of-zelda-movie-nintendo-direct-date-time-2027-release/",
+   "https://www.gamespot.com/articles/the-legend-of-zelda-movie-is-getting-its-own-nintendo-direct-next-week/"
+  ]
+ },
+ "84465ce273": {
+  "puntaje": 13.9,
+  "titular": "Grand Theft Auto VI Livestreams Banned on Major Chinese Platforms",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "This Week in Videogames",
+    "titulo": "Grand Theft Auto VI Livestreams Banned on Major Chinese Platforms",
+    "link": "https://thisweekinvideogames.com/news/grand-theft-auto-vi-livestreams-banned-on-major-chinese-platforms/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-18T12:05+00:00",
+    "resumen": "Niko Partners suggested the ban may be because a flag for the disputed Taiwan region appears in-game, but not China's national flag The post Grand Theft Auto VI Livestreams Banned on Major Chinese Platforms appeared first on This Week in Videogames - TWIV .",
+    "imagen": null
+   },
+   {
+    "fuente": "Kotaku",
+    "titulo": "China’s Sudden GTA 6 Ban On Livestreaming Platforms Linked To In-Game Taiwanese Flag",
+    "link": "https://kotaku.com/gta6-grand-theft-auto-vi-china-taiwan-flag-streaming-video-ban-2001010698",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-18T14:00+00:00",
+    "resumen": "Streams have been wiped from Chinese streaming websites, roughly a week after social media kicked off about the flag's appearance",
+    "imagen": "https://kotaku.com/app/uploads/2026/12/GTA-6-Taiwan-flag-from-Threads-post-1280x720.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "84465ce273",
+  "creada": "2026-12-18T14:16+00:00",
+  "links": [
+   "https://thisweekinvideogames.com/news/grand-theft-auto-vi-livestreams-banned-on-major-chinese-platforms/",
+   "https://kotaku.com/gta6-grand-theft-auto-vi-china-taiwan-flag-streaming-video-ban-2001010698"
+  ]
+ },
+ "58ecec63c5": {
+  "puntaje": 10.5,
+  "titular": "Juego del año 2026 según PS Blog: los ganadores",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "PlayStation.Blog LATAM",
+    "titulo": "Juego del año 2026 según PS Blog: los ganadores",
+    "link": "https://blog.latam.playstation.com/2026/12/18/juego-del-ano-2026-segun-ps-blog-los-ganadores/",
+    "tipo": "primaria",
+    "idioma": "es",
+    "fecha": "2026-12-18T14:07+00:00",
+    "resumen": "Los premios Juego del Año según PlayStation Blog celebran los títulos y a los creadores de PlayStation que ayudaron a definir nuestro año colectivo de juegos.",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.2,
+  "id": "58ecec63c5",
+  "creada": "2026-12-18T14:16+00:00",
+  "links": [
+   "https://blog.latam.playstation.com/2026/12/18/juego-del-ano-2026-segun-ps-blog-los-ganadores/"
+  ]
+ },
+ "0df90757d2": {
+  "puntaje": 8.3,
+  "titular": "¿Qué podemos esperar de GTA 6 en 2027?",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "3DJuegos",
+    "titulo": "Aún no hay versión de PC de GTA 6, pero ya estamos en ese punto en el que hay que pedir a los jugadores que no se la jueguen descargándolo",
+    "link": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-todavia-no-tiene-version-pc-estamos-ese-punto-que-hay-que-pedir-a-jugadores-que-no-se-jueguen-descargandolo",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-18T13:15+00:00",
+    "resumen": "Parece mentira, pero mañana hará un mes que GTA 6 llegó al mercado y, si bien Rockstar Games sigue sin soltar prenda sobre su esperadísima versión para PC , hay quienes no están dispuestos a esperar al estudio escocés. Si habéis seguido mínimamente la actualidad en torno al juego, habréis visto que muchos están tratando de crear sus propias versiones con ayuda de la IA , algo que ha generado cierta polémica tanto por los riesgos que supone para la seguridad de los equipos de los jugadores más impacientes como por sus implicaciones legales. Cada vez son más los vídeos de GTA 6 funcionando con m",
+    "imagen": "https://i.blogs.es/0f07f0/gta-6-screen-105/1024_2000.jpeg"
+   },
+   {
+    "fuente": "IGN España",
+    "titulo": "¿Qué podemos esperar de GTA 6 en 2027?",
+    "link": "https://es.ign.com/grand-theft-auto-vi/236658/que-podemos-esperar-de-gta-6-en-2027",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-17T16:00+00:00",
+    "resumen": "¿DLC de la historia? ¿Lanzamiento para PC? ¿Modo online? No sé si te has dado cuenta, pero hace poco salió a la venta Grand Theft Auto 6. Se trata de un éxito sin precedentes, tanto desde el punto de vista de la crítica como del comercial, y muchos de nosotros seguimos sumergidos en su vasto y denso mundo abierto …",
+    "imagen": "https://sm.ign.com/ign_es/feature/w/what-to-ex/what-to-expect-from-gta-6-in-2027_8rdz.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.0,
+  "id": "0df90757d2",
+  "creada": "2026-12-18T14:16+00:00",
+  "links": [
+   "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-todavia-no-tiene-version-pc-estamos-ese-punto-que-hay-que-pedir-a-jugadores-que-no-se-jueguen-descargandolo",
+   "https://es.ign.com/grand-theft-auto-vi/236658/que-podemos-esperar-de-gta-6-en-2027"
+  ]
+ },
+ "92388c2c02": {
+  "puntaje": 8.0,
+  "titular": "Breve: Persona 3 Reload alcanza los cuatro millones de unidades",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "ElOtroLado",
+    "titulo": "Breve: Persona 3 Reload alcanza los cuatro millones de unidades",
+    "link": "https://www.elotrolado.net/hilo_persona-3-reload-alcanza-los-cuatro-millones-de-unidades_2539805",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-18T11:32+00:00",
+    "resumen": "Atlus ha actualizado los números de Persona 3 Reload, que desde su lanzamiento en 2024 ha conseguido alcanzar los cuatro millones de unidades entre la distribución física y la venta digital. La última vez que la compañía compartió esta cifra fue el pasado junio, cuando el título llevaba tres millones de copias despachadas. Persona 3 Reload es un remake del título lanzado en 2006 que se encuentra disponible en PlayStation 4, PlayStation 5, Xbox One, Xbox Series, Nintendo Switch 2 y PC a través de Steam. Los remakes suelen incluir todo el contenido disponible, pero este no es el caso de… Leer no",
+    "imagen": "https://images.elotrolado.net/headers/breves_news.jpg"
+   },
+   {
+    "fuente": "Vandal",
+    "titulo": "Persona 3 Reload supera los 4 millones de copias y suma su último millón en menos de seis meses",
+    "link": "https://vandal.elespanol.com/noticia/2026352004/persona-3-reload-supera-los-4-millones-de-copias-y-suma-su-ultimo-millon-en-menos-de-seis-meses/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-18T07:49+00:00",
+    "resumen": "Atlus confirma que Persona 3 Reload ha superado los cuatro millones de copias en todo el mundo entre las unidades físicas distribuidas y las ventas digitales en consolas y PC. Atlus ha anunciado que Persona 3 Reload , el remake de su aclamado JRPG publicado originalmente en 2006 para PS2, ha superado los cuatro millones de copias vendidas en todo el mundo, una cifra que incluye tanto las unidades físicas distribuidas como las ventas digitales en todas las plataformas. El juego se lanzó el 2 de febrero de 2024 en PS4 , PS5 , XBOX One , XBOX Series y PC , llegando también a Nintendo Switch 2 el ",
+    "imagen": "https://media.vandal.net/m/12-2026/18/202612188504329_1.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 2.7,
+  "id": "92388c2c02",
+  "creada": "2026-12-18T14:16+00:00",
+  "links": [
+   "https://www.elotrolado.net/hilo_persona-3-reload-alcanza-los-cuatro-millones-de-unidades_2539805",
+   "https://vandal.elespanol.com/noticia/2026352004/persona-3-reload-supera-los-4-millones-de-copias-y-suma-su-ultimo-millon-en-menos-de-seis-meses/"
   ]
  }
 }
