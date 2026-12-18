@@ -22682,5 +22682,110 @@
   "links": [
    "https://www.eventhubs.com/news/2026/dec/17/acqua-buffs-nerfs-tier-list/"
   ]
+ },
+ "1be78fe989": {
+  "puntaje": 12.1,
+  "titular": "Sony Isn’t “Aggressively” Pursuing the PlayStation 6, Says CEO",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "This Week in Videogames",
+    "titulo": "Sony Isn’t “Aggressively” Pursuing the PlayStation 6, Says CEO",
+    "link": "https://thisweekinvideogames.com/news/sony-isnt-aggressively-pursuing-the-playstation-6-says-ceo/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-18T09:58+00:00",
+    "resumen": "Sony CEO Hiroko Totoki said the company needs to \"think about how to drive further growth in unit sales\" for the PS5 The post Sony Isn’t “Aggressively” Pursuing the PlayStation 6, Says CEO appeared first on This Week in Videogames - TWIV .",
+    "imagen": null
+   },
+   {
+    "fuente": "Destructoid",
+    "titulo": "Sony thinks it doesn’t have to ‘push a generational transition aggressively’ and move to the PS6 just yet",
+    "link": "https://www.destructoid.com/sony-does-not-want-to-rush-ps6/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-17T20:21+00:00",
+    "resumen": "No rush. The post Sony thinks it doesn’t have to ‘push a generational transition aggressively’ and move to the PS6 just yet appeared first on Destructoid .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.4,
+  "id": "1be78fe989",
+  "creada": "2026-12-18T11:24+00:00",
+  "links": [
+   "https://thisweekinvideogames.com/news/sony-isnt-aggressively-pursuing-the-playstation-6-says-ceo/",
+   "https://www.destructoid.com/sony-does-not-want-to-rush-ps6/"
+  ]
+ },
+ "c358ce1a53": {
+  "puntaje": 10.0,
+  "titular": "Palworld Has Been Indefinitely Removed from the Epic Games Store Ahead of Fortnite Collab",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Polygon",
+    "titulo": "Palworld Has Been Indefinitely Removed from the Epic Games Store Ahead of Fortnite Collab",
+    "link": "https://www.polygon.com/palworld-epic-games-store-removed-fortnite-skin-delayed/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-18T10:44+00:00",
+    "resumen": "Just a few hours before the Palworld x Fortnite collab was supposed to drop, the game was removed from the Epic Games Store, seemingly out of nowhere.",
+    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/palworld.jpg"
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "Epic admits \"we messed something up\" as Palworld is pulled from store, canceling Fortnite crossover",
+    "link": "https://www.gamesradar.com/games/fortnite/epic-admits-we-messed-something-up-as-palworld-is-pulled-from-store-3-days-after-launch-canceling-fortnite-crossover-last-minute-in-the-process/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-18T11:20+00:00",
+    "resumen": "\"Palworld will return to the Epic Games Store soon,\" however",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/7maZGTkbtbJXnmxUx2qUo8-1920-80.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.1,
+  "id": "c358ce1a53",
+  "creada": "2026-12-18T11:24+00:00",
+  "links": [
+   "https://www.polygon.com/palworld-epic-games-store-removed-fortnite-skin-delayed/",
+   "https://www.gamesradar.com/games/fortnite/epic-admits-we-messed-something-up-as-palworld-is-pulled-from-store-3-days-after-launch-canceling-fortnite-crossover-last-minute-in-the-process/"
+  ]
+ },
+ "724a3e05ab": {
+  "puntaje": 8.4,
+  "titular": "Sony quiere reemplazar trabajadores y mitigar gastos con la inteligencia artificial",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "Sony quiere reemplazar trabajadores y mitigar gastos con la inteligencia artificial",
+    "link": "https://vandal.elespanol.com/noticia/2026352014/sony-quiere-reemplazar-trabajadores-y-mitigar-gastos-con-la-inteligencia-artificial/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-18T10:40+00:00",
+    "resumen": "Hiroki Totoki, presidente y director ejecutivo de Sony, anticipa el uso de IA generativa en el negocio de PlayStation, aunque reconoce que deben crear 'algo especial' para destacar. Sony ve una oportunidad en la inteligencia artificial generativa para reemplazar trabajadores y reducir costes en el negocio de PlayStation. Con todo, la empresa fabricante de PS5 señala que actualmente hay muchos contenidos , también videojuegos, por lo que reconocen que deben crear algo \"especial\" para destacar entre tanta oferta. La observación procede de Hiroki Totoki, presidente y director ejecutivo de Sony. L",
+    "imagen": "https://media.vandal.net/m/12-2026/18/2026121811402618_1.jpg"
+   },
+   {
+    "fuente": "Kotaku",
+    "titulo": "Sony CEO Says AI May ‘Reduce Costs,’ But The Company Won’t Rely On The Tech As It’s Not ‘Distinctive’ And ‘There’s Already More Than Enough Content’",
+    "link": "https://kotaku.com/sony-ceo-says-ai-may-reduce-costs-but-the-company-wont-rely-on-the-tech-as-its-not-distinctive-and-theres-already-more-than-enough-content-2001010376",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-17T20:45+00:00",
+    "resumen": "Hiroki Totoki doesn't seem concerned that AI will 'disrupt' creative industries in the future, as there's already 'an enormous amount of music, games, films, and shows out there'",
+    "imagen": "https://kotaku.com/app/uploads/2026/12/Hiroki-Totoki-via-Getty-Image.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.7,
+  "id": "724a3e05ab",
+  "creada": "2026-12-18T11:24+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026352014/sony-quiere-reemplazar-trabajadores-y-mitigar-gastos-con-la-inteligencia-artificial/",
+   "https://kotaku.com/sony-ceo-says-ai-may-reduce-costs-but-the-company-wont-rely-on-the-tech-as-its-not-distinctive-and-theres-already-more-than-enough-content-2001010376"
+  ]
  }
 }

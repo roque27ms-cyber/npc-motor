@@ -1,7 +1,56 @@
 {
- "corrida": "2026-12-18 07:01",
+ "corrida": "2026-12-18 07:24",
  "errores": [],
- "instagram": "@npclatino (2884 posts, 8/50 hoy)",
+ "fuentes_ok": 53,
+ "fuentes_caidas": [
+  {
+   "fuente": "Riot Games Press Releases",
+   "tipo": "primaria",
+   "ok": false,
+   "error": "HTTP 403",
+   "noticias": 0
+  },
+  {
+   "fuente": "LevelUp",
+   "tipo": "primaria",
+   "ok": false,
+   "error": "HTTP 404",
+   "noticias": 0
+  },
+  {
+   "fuente": "Famitsu",
+   "tipo": "japon",
+   "ok": false,
+   "error": "HTTP 404",
+   "noticias": 0
+  },
+  {
+   "fuente": "Atomix",
+   "tipo": "medio",
+   "ok": false,
+   "error": "HTTP 403",
+   "noticias": 0
+  },
+  {
+   "fuente": "Dot Esports",
+   "tipo": "medio",
+   "ok": false,
+   "error": "HTTP 403",
+   "noticias": 0
+  },
+  {
+   "fuente": "Google News: \"Tekken 8\" torneo",
+   "tipo": "google",
+   "ok": false,
+   "error": "HTTP 429",
+   "noticias": 0
+  }
+ ],
+ "noticias": 502,
+ "temas": 409,
+ "nuevas": 2,
+ "agregadas": 2,
+ "instagram": "@npclatino (2884 posts, 6/50 hoy)",
  "publicadas_web": 0,
  "publicadas_ig": 0,
  "producidas": 4,
