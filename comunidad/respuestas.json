@@ -479,6 +479,55 @@
    "texto": "Esperemos que no 😂 Por ahora lo bueno es que el juego volvió al online y a las tiendas digitales.",
    "aprobada": false,
    "tipo": "Dudoso — para Roque"
+  },
+  {
+   "id": "17881907868651148",
+   "accion": "responder",
+   "texto": "Así mismo, dejaron la bandera en alto en el Mundial de Mobile Legends 🇩🇴",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "17933906151429222",
+   "accion": "responder",
+   "texto": "Ese es justo el punto: competir contra selecciones con coach, analistas y práctica a tiempo completo es otra liga. ¿Por dónde empezarías tú a invertir: entrenamiento, torneos locales o staff?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18139248119506167",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Debate — sin respuesta (mismo usuario, se respondió en su otro comentario)"
+  },
+  {
+   "id": "17979418578187128",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Debate — sin respuesta (mismo usuario, se respondió en su otro comentario)"
+  },
+  {
+   "id": "18123806758768199",
+   "accion": "responder",
+   "texto": "¡Dale, déjala por aquí y te contamos lo que sepamos! 🎮",
+   "aprobada": true,
+   "tipo": "Pregunta"
+  },
+  {
+   "id": "18132097720906638",
+   "accion": "responder",
+   "texto": "Los loops siempre terminan siendo tema en cada parche. ¿Cuál es el que más te gustaría ver corregido?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18136001215768349",
+   "accion": "responder",
+   "texto": "Lo dieron todo en el Mundial de Mobile Legends 🇩🇴",
+   "aprobada": false,
+   "tipo": "Dudoso — para Roque"
   }
  ]
 }
