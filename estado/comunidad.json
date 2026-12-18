@@ -1840,12 +1840,24 @@
    "fecha": "2026-12-18T00:45:52+0000",
    "padre": "",
    "estado": "nuevo"
+  },
+  "18136001215768349": {
+   "post": "18657406645022611",
+   "post_link": "https://www.instagram.com/p/DhDDkXXF6Xg/",
+   "post_texto": "RD se despide del Mundial con la frente en alto 🇩🇴",
+   "usuario": "lilpaulino11",
+   "texto": "Un lio de mierda llevaron ellos",
+   "fecha": "2026-12-18T08:24:55+0000",
+   "padre": "",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 3,
-  "t": "2026-12-18T08:16:14.486396+00:00"
+  "nuevos": 1,
+  "spam_oculto": 0,
+  "pendientes": 4,
+  "t": "2026-12-18T08:31:36.188553+00:00"
  },
- "ultima_captura": "2026-12-18T07:31:34.272791+00:00"
+ "ultima_captura": "2026-12-18T08:31:36.188553+00:00"
 }
