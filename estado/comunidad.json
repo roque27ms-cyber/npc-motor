@@ -1931,7 +1931,10 @@
    "texto": "@npclatino los agarres comunes, literal tienen ese problema desde que salió el juego xd los command grab los banco aun a pesar de bajar mucha vida",
    "fecha": "2026-12-18T12:56:53+0000",
    "padre": "18132097720906638",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "@pelu6451 Lo de los agarres normales viene desde el lanzamiento, así que no sorprende que siga en la lista de pendientes. ¿Crees que lo toquen en la próxima temporada?",
+   "respuesta_id": "18118525607593616",
+   "hecho": "2026-12-18T17:50:28.823126+00:00"
   },
   "18086332784340799": {
    "post": "18110914658198236",
@@ -1941,7 +1944,7 @@
    "texto": "@npclatino los agarres comunes, literal tienen ese problema desde que salió el juego xd los command grab los banco aun a pesar de bajar mucha vida",
    "fecha": "2026-12-18T13:17:42+0000",
    "padre": "18132097720906638",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "18092522288287752": {
    "post": "18657406645022611",
@@ -1951,13 +1954,16 @@
    "texto": "@npclatino entrenamiento, para poder crear atletas bien preparados y que se note el apoyo. No es la primera vez que ellos ganan la oportunidad y todavía se sigue en lo mismo y ellos están esforzándose bastante más no pueden dejar sus trabajos y dedicarse explícitamente a jugar como es el caso de esos jugadores",
    "fecha": "2026-12-18T13:55:01+0000",
    "padre": "17933906151429222",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "@impetrix00 Con entrenamiento constante y respaldo, el talento que ya demostraron puede llegar mucho más lejos. Ojalá ese apoyo llegue para el próximo ciclo 🇩🇴",
+   "respuesta_id": "18027632867931977",
+   "hecho": "2026-12-18T17:50:30.529109+00:00"
   }
  },
  "resumen": {
-  "respondidas": 0,
-  "pendientes": 7,
-  "t": "2026-12-18T17:46:13.374922+00:00"
+  "respondidas": 2,
+  "pendientes": 4,
+  "t": "2026-12-18T17:50:23.131655+00:00"
  },
  "ultima_captura": "2026-12-18T17:31:23.931549+00:00"
 }
