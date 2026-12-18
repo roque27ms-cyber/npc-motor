@@ -479,6 +479,34 @@
    "texto": "¡Recibido! Lo vemos por el DM.",
    "aprobada": false,
    "tipo": "Dudoso — para Roque"
+  },
+  {
+   "id": "18113654090211102",
+   "accion": "responder",
+   "texto": "Con tanto tiempo arrastrando lo mismo, la desconfianza se entiende. Ojalá algún parche por fin se ocupe de eso.",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18186269548432530",
+   "accion": "responder",
+   "texto": "Buen punto: el agarre es parte del piedra, papel o tijera, y lo que más suma es ajustar lo abusivo y darle herramientas a los low tier. ¿Qué personaje low tier te gustaría ver mejorado?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "17888455095527799",
+   "accion": "responder",
+   "texto": "Representaron con orgullo hasta el final ❤️",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "18052049510825897",
+   "accion": "responder",
+   "texto": "Akira y Vega, buena dupla para echarle horas. Ahora que volvió el online, ¿te animas a desempolvarlo?",
+   "aprobada": true,
+   "tipo": "Debate"
   }
  ]
 }
