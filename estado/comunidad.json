@@ -1839,7 +1839,10 @@
    "texto": "Grandes, representando la Bandera 🇩🇴",
    "fecha": "2026-12-18T00:45:52+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Así mismo, dejaron la bandera en alto en el Mundial de Mobile Legends 🇩🇴",
+   "respuesta_id": "18585547744074911",
+   "hecho": "2026-12-18T12:51:29.995598+00:00"
   },
   "18136001215768349": {
    "post": "18657406645022611",
@@ -1859,7 +1862,10 @@
    "texto": "Si en un futuro se invierte lo que se tiene que invertir y apoyar como se debe, se podría hacer mucho más",
    "fecha": "2026-12-18T10:17:35+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Ese es justo el punto: competir contra selecciones con coach, analistas y práctica a tiempo completo es otra liga. ¿Por dónde empezarías tú a invertir: entrenamiento, torneos locales o staff?",
+   "respuesta_id": "17933124144439418",
+   "hecho": "2026-12-18T12:51:31.332145+00:00"
   },
   "18139248119506167": {
    "post": "18657406645022611",
@@ -1869,7 +1875,7 @@
    "texto": "Esos países llevan, coach, analistas, gente de redes, hasta psicólogos para que ayuden a los equipos, son personas que viven en habitaciones gamers practicando todo el día cosa que en Dominicana a los jugadores no se les da.",
    "fecha": "2026-12-18T10:16:45+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "17979418578187128": {
    "post": "18657406645022611",
@@ -1879,7 +1885,7 @@
    "texto": "Realmente es un orgullo. Pero se puede notar la diferencia en apoyo y preparación. Este es juego es más que dedicarle unos minutos, aquí hay que invertir y nuestro país no apoya como se debe",
    "fecha": "2026-12-18T10:15:24+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "18123806758768199": {
    "post": "17904515631397681",
@@ -1889,7 +1895,10 @@
    "texto": "Una pregunta ❓",
    "fecha": "2026-12-18T11:23:08+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "¡Dale, déjala por aquí y te contamos lo que sepamos! 🎮",
+   "respuesta_id": "18162794605512514",
+   "hecho": "2026-12-18T12:51:32.751019+00:00"
   },
   "18132097720906638": {
    "post": "18110914658198236",
@@ -1899,13 +1908,16 @@
    "texto": "Nunca el arreglar los Loops y combos rotos. Muy mal capcom",
    "fecha": "2026-12-18T11:29:56+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Los loops siempre terminan siendo tema en cada parche. ¿Cuál es el que más te gustaría ver corregido?",
+   "respuesta_id": "18114666044223948",
+   "hecho": "2026-12-18T12:51:35.399139+00:00"
   }
  },
  "resumen": {
-  "respondidas": 0,
-  "pendientes": 9,
-  "t": "2026-12-18T12:46:15.742003+00:00"
+  "respondidas": 4,
+  "pendientes": 3,
+  "t": "2026-12-18T12:51:24.742328+00:00"
  },
  "ultima_captura": "2026-12-18T12:31:07.535976+00:00"
 }
