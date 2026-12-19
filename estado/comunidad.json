@@ -2088,7 +2088,10 @@
    "texto": "@npclatino asii jaja capaz primero con Ryu o Ken para calentar, ya despues voy con mis mains, son muy difíciles si no estoy con la memoria fresca jaja",
    "fecha": "2026-12-19T13:03:39+0000",
    "padre": "18052049510825897",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "@pelu6451 Tiene sentido: Akira y Vega piden la ejecución fresca. Primero Ryu o Ken para soltar las manos y después a lo serio 🎮",
+   "respuesta_id": "18156457363579695",
+   "hecho": "2026-12-19T17:50:03.466416+00:00"
   },
   "17920530621592744": {
    "post": "18110914658198236",
@@ -2098,7 +2101,10 @@
    "texto": "@npclatino SF6 pero por lejos, en Tekken 8 la mayoria de robos suceden cuando tenes heat y en algunas cosas que tienen los pjs, mientras que en SF6 estas adivinando TODO EL RATO, sumale que encima en la mayoria de fundamentos del juego se fueron nerfeados (igual que tekken) y que los pjs te matan de 2 opensnpues te podes imaginar",
    "fecha": "2026-12-19T13:55:09+0000",
    "padre": "18120661889018197",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "@deetravel69 Buen argumento: en Tekken 8 el riesgo se concentra en el heat, y en SF6 la lectura no da respiro en ningún momento. ¿Qué personaje te parece que más se aprovecha de eso hoy?",
+   "respuesta_id": "18293612545294939",
+   "hecho": "2026-12-19T17:50:05.129595+00:00"
   },
   "17989775766132100": {
    "post": "18110914658198236",
@@ -2108,7 +2114,7 @@
    "texto": "@br._fl discovery kids 6 xD me hiciste el dia con eso",
    "fecha": "2026-12-19T15:12:14+0000",
    "padre": "18114105851247582",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "18010420326007865": {
    "post": "18110914658198236",
@@ -2118,13 +2124,16 @@
    "texto": "Y arjun sigue estando rotísimo akuma deberían subirle la vida",
    "fecha": "2026-12-19T15:54:14+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Arjun llegó con el Año 4 y ya está dando de qué hablar. Si te tocara ajustarlo, ¿qué le bajarías primero?",
+   "respuesta_id": "17918929773488479",
+   "hecho": "2026-12-19T17:50:07.148404+00:00"
   }
  },
  "resumen": {
-  "respondidas": 0,
-  "pendientes": 10,
-  "t": "2026-12-19T17:46:18.356358+00:00"
+  "respondidas": 3,
+  "pendientes": 6,
+  "t": "2026-12-19T17:49:57.630730+00:00"
  },
  "ultima_captura": "2026-12-19T17:31:28.484482+00:00"
 }
