@@ -1,52 +1,4 @@
 {
- "28ad7d8746": {
-  "puntaje": 15.3,
-  "titular": "Gran Turismo World Series 2026: horarios y cómo ver las finales desde México",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Latino · bono Pelea/esports",
-  "fuentes": [
-   {
-    "fuente": "TierraGamer",
-    "titulo": "Gran Turismo World Series 2026: horarios y cómo ver las finales desde México",
-    "link": "https://tierragamer.com/noticias/esports/gran-turismo-world-series-2026-finales/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-05T00:00+00:00",
-    "resumen": "Gran Turismo World Series 2026 define a sus campeones en Tokio. Te decimos horarios y cómo ver las finales desde México. La entrada Gran Turismo World Series 2026: horarios y cómo ver las finales desde México la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.5,
-  "id": "28ad7d8746",
-  "creada": "2026-12-05T00:30+00:00",
-  "links": [
-   "https://tierragamer.com/noticias/esports/gran-turismo-world-series-2026-finales/"
-  ]
- },
- "3e85a8ef6e": {
-  "puntaje": 10.2,
-  "titular": "Survival Machine Arrives on XBOX: How We Built a Base on Wheels",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Xbox Wire",
-    "titulo": "Survival Machine Arrives on XBOX: How We Built a Base on Wheels",
-    "link": "https://news.xbox.com/en-us/2026/12/04/survival-machine-arrives-on-xbox/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-04T23:00+00:00",
-    "resumen": "I’m Jakub Zieliński, CEO of Grape Pickers, an indie studio based in Poland. In Survival Machine, you play solo or with up to three friends in online co-op. You explore a semi-procedural world, gather resources, craft gear, and build defenses. Your base is the Machine: a giant wheeled vehicle that acts as your shelter, workshop, […] The post Survival Machine Arrives on XBOX: How We Built a Base on Wheels appeared first on XBOX Wire .",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 1.5,
-  "id": "3e85a8ef6e",
-  "creada": "2026-12-05T00:30+00:00",
-  "links": [
-   "https://news.xbox.com/en-us/2026/12/04/survival-machine-arrives-on-xbox/"
-  ]
- },
  "3829f3d5fd": {
   "puntaje": 8.5,
   "titular": "Petit Planet ya está disponible gratis en PC, iOS y Android",
@@ -22804,6 +22756,52 @@
   "creada": "2026-12-19T00:01+00:00",
   "links": [
    "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/"
+  ]
+ },
+ "9fa14615dd": {
+  "puntaje": 11.9,
+  "titular": "Live action de The Legend of Zelda tendrá su Direct y te decimos cuándo es",
+  "motivo": "3 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "IGN Latinoamérica",
+    "titulo": "El CEO de IO Interactive no descarta un crossover entre James Bond y Lara Croft",
+    "link": "https://latam.ign.com/007-first-light/115828/el-ceo-de-io-interactive-no-descarta-un-crossover-entre-james-bond-y-lara-croft",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-18T19:50+00:00",
+    "resumen": "Tras confirmar que la secuela de 007: First Light está en desarrollo, Hakan Abrak habló en exclusiva con IGN sobre un posible cruce impulsado por el vínculo de Amazon con ambas franquicias. Durante una entrevista exclusiva con IGN realizada tras confirmarse que una secuela de 007: First Light ya está en desarrollo, el director ejecutivo de IO Interactive, Hakan Abrak, dejó abierta la puerta a un eventual crossover entre James Bond y Lara Croft. Aunque no ofreció planes concretos, el ejecutivo reconoció …",
+    "imagen": "https://sm.ign.com/ign_latam/screenshot/default/io-interactive-ceo-interview-lara-croft-james-bond-179756564_11k8.jpg"
+   },
+   {
+    "fuente": "TierraGamer",
+    "titulo": "Lara Croft y James Bond podrían salir en el mismo juego según IO Interactive",
+    "link": "https://tierragamer.com/noticias/videojuegos/lara-croft-y-james-bond-podrian-salir-en-el-mismo-juego-segun-io-interactive/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-19T00:40+00:00",
+    "resumen": "Lara Croft y James Bond podrían aparecer juntos en un videojuego, ya que IO Interactive no descarta una colaboración entre Tomb Raider y 007 La entrada Lara Croft y James Bond podrían salir en el mismo juego según IO Interactive la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
+    "imagen": null
+   },
+   {
+    "fuente": "GameSpot",
+    "titulo": "James Bond And Lara Croft In The Same Game? Never Say Never, IO Says",
+    "link": "https://www.gamespot.com/articles/james-bond-and-lara-croft-in-the-same-game-never-say-never-io-says/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-18T15:33+00:00",
+    "resumen": "Amazon plays a major role in developing the Tomb Raider and James Bond IPs, and if the stars ever aligned, those pop-culture icons could cross paths. In a new interview, IO Interactive CEO Hakan Abrak ( 007 First Light ) said Amazon could pave the way for Bond to meet Croft. \"Maybe,\" Abrak said to IGN . \"It could be cool. Well, there are no concrete talks about that, but we know the Crystal Dynamics guys. We've been independent now for 10 years, but we were with Square Enix before, and they were a sister company. So I know those guys, I know how good they are, and I wish them all the best of l",
+    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/12/Croft-Bond.jpg?w=300"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "9fa14615dd",
+  "creada": "2026-12-19T01:00+00:00",
+  "links": [
+   "https://latam.ign.com/007-first-light/115828/el-ceo-de-io-interactive-no-descarta-un-crossover-entre-james-bond-y-lara-croft",
+   "https://tierragamer.com/noticias/videojuegos/lara-croft-y-james-bond-podrian-salir-en-el-mismo-juego-segun-io-interactive/",
+   "https://www.gamespot.com/articles/james-bond-and-lara-croft-in-the-same-game-never-say-never-io-says/"
   ]
  }
 }
