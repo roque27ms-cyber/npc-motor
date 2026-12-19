@@ -2079,12 +2079,24 @@
    "fecha": "2026-12-19T12:02:33+0000",
    "padre": "",
    "estado": "nuevo"
+  },
+  "18159186661549622": {
+   "post": "17885359482546808",
+   "post_link": "https://www.instagram.com/p/DhAxZLDjPn1/",
+   "post_texto": "Street Fighter V vuelve online y regresa a las tiendas digitales. 🥊",
+   "usuario": "pelu6451",
+   "texto": "@npclatino asii jaja capaz primero con Ryu o Ken para calentar, ya despues voy con mis mains, son muy difíciles si no estoy con la memoria fresca jaja",
+   "fecha": "2026-12-19T13:03:39+0000",
+   "padre": "18052049510825897",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 6,
-  "t": "2026-12-19T13:15:44.525194+00:00"
+  "nuevos": 1,
+  "spam_oculto": 0,
+  "pendientes": 7,
+  "t": "2026-12-19T13:31:52.943945+00:00"
  },
- "ultima_captura": "2026-12-19T12:31:22.412732+00:00"
+ "ultima_captura": "2026-12-19T13:31:52.943945+00:00"
 }
