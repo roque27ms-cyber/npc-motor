@@ -3,7 +3,7 @@ import os
 from comun import req, guardar
 res = {}
 for f in sorted(os.listdir("../videos")):
-    if not f.startswith("npc-patria-al-mando-j2-"):
+    if not f.startswith("npc-patria-al-mando-j2b-"):
         continue
     ya = req("GET", "/wp/v2/media", params={"search": f[:-4], "per_page": 5})
     hit = [m for m in (ya.json() if ya.status_code == 200 else []) if m.get("source_url", "").endswith(f)]
@@ -11,5 +11,5 @@ for f in sorted(os.listdir("../videos")):
         res[f] = hit[0]["source_url"]; continue
     r = req("POST", "/wp/v2/media", files={"file": (f, open("../videos/" + f, "rb").read(), "video/mp4")})
     res[f] = r.json().get("source_url") if r.status_code in (200, 201) else f"error {r.status_code} {r.text[:200]}"
-guardar("reels_j2.json", res)
+guardar("reels_j2b.json", res)
 print(res)
