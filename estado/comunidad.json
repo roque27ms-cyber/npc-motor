@@ -2168,12 +2168,24 @@
    "fecha": "2026-12-19T19:53:23+0000",
    "padre": "18120661889018197",
    "estado": "nuevo"
+  },
+  "18139985605657776": {
+   "post": "17885359482546808",
+   "post_link": "https://www.instagram.com/p/DhAxZLDjPn1/",
+   "post_texto": "Street Fighter V vuelve online y regresa a las tiendas digitales. 🥊",
+   "usuario": "fgcredentorx",
+   "texto": "No hay poder humano que me haga regresar a ese juego",
+   "fecha": "2026-12-19T22:05:46+0000",
+   "padre": "",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 10,
-  "t": "2026-12-19T22:15:53.813923+00:00"
+  "nuevos": 1,
+  "spam_oculto": 0,
+  "pendientes": 11,
+  "t": "2026-12-19T22:30:44.141186+00:00"
  },
- "ultima_captura": "2026-12-19T21:30:41.528188+00:00"
+ "ultima_captura": "2026-12-19T22:30:44.141186+00:00"
 }
