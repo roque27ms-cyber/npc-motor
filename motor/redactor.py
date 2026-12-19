@@ -463,6 +463,13 @@ MODO FICHA (manda sobre todo lo anterior):
   lanzamiento, ni personajes que no estén en la ficha. Si un dato útil falta, no lo pongas.
 - Lo propio es la redacción, el orden, el ángulo para el jugador latino y la «Lectura de NPC» (opinión marcada).
 - Entre 300 y 500 palabras. No pongas la ficha rápida en el cuerpo: el sistema la agrega solo.
+- PROHIBIDO el relleno que afirma algo sin estar en la ficha (el editor descarta la nota): «hito histórico», «cifra
+  histórica», «récord», «sin precedentes», «cita obligatoria», «de los más esperados», «muy popular», «todo un éxito»,
+  «cambiar las reglas del juego», «para alegría de la comunidad», «los fans están ansiosos/emocionados», «la comunidad
+  respondió», «cientos de horas», «excelente opción», «experiencia envolvente», «base sólida». Si la ficha no lo dice,
+  no lo digas. La opinión va SOLO en la «Lectura de NPC» y marcada como opinión, sin datos nuevos.
+- Siempre incluye "claves" (exactamente 3 frases cortas con hechos de la ficha) y "pregunta" (una pregunta a la comunidad).
+- "fecha_evento" solo si esa fecha exacta está en la ficha; si no, cadena vacía.
 - SEO (Yoast) en la misma respuesta, agrega al JSON: "frase_clave" (2 a 4 palabras que un latino buscaría en Google),
   "titulo_seo" (máx. 60 caracteres, EMPIEZA con la frase clave) y "meta_descripcion" (120 a 155 caracteres, con la
   frase clave). La frase clave va en el primer párrafo, en al menos un <h2> y de 3 a 6 veces en el cuerpo."""
@@ -506,6 +513,20 @@ def _fuente_principal(candidata):
     return None, None, None
 
 
+# 19 dic 2026: de 10 notas del motor descartadas por el editor, 8 fueron por relleno que afirma sin fuente.
+RELLENO = re.compile(r"hito hist[óo]ric|cifra hist[óo]ric|\br[ée]cords?\b|sin precedentes|cita obligatoria|"
+                     r"(de )?los m[áa]s esperad|muy popular|todo un [ée]xito|[ée]xito rotundo|reglas del juego|"
+                     r"para alegr[íi]a de|ansios[oa]s|emocionad[oa]s|la comunidad (respondi[óo]|celebr|recibi[óo]|espera)|"
+                     r"cientos de horas|excelente opci[óo]n|envolvente|base s[óo]lida|imperdible|un antes y un despu[ée]s|"
+                     r"pulir cada detalle|narrativa rica|paso importante|m[áa]s llamativ", re.I)
+
+
+def relleno_sin_fuente(texto, base):
+    """Frases de relleno que no están respaldadas por la ficha (si la fuente dice «récord», sí vale)."""
+    base_p = _plano(base)
+    return sorted({m.group(0).lower() for m in RELLENO.finditer(texto) if _plano(m.group(0)) not in base_p})
+
+
 def redactar_con_ficha(candidata):
     """Igual que redactar(), pero escribe desde la ficha de hechos verificada. Devuelve (nota, imagen, modelo|error)."""
     if ia.gemini_agotado():  # los modelos de respaldo escriben corto o sin JSON: mejor esperar a que vuelva la cuota
@@ -526,6 +547,12 @@ def redactar_con_ficha(candidata):
     ficha, modelo = ficha_de_hechos(a["texto"])
     if not ficha:
         return None, imagen, f"no se pudo armar la ficha de hechos ({modelo})"
+    if len(ficha.get("hechos") or []) < 4:  # 19 dic: con 1-3 hechos la IA rellena (Pokémon Champions, Palworld)
+        return None, imagen, f"la fuente trae pocos hechos ({len(ficha.get('hechos') or [])}): mejor que la escriba el editor"
+    nombres_tema = [w for w in re.findall(r"\b[A-ZÁÉÍÓÚÑ][\wÁÉÍÓÚÑáéíóúñ':-]{3,}", candidata["titular"])
+                    if _plano(w) not in COMUNES]
+    if nombres_tema and not any(_plano(w) in _plano(a["texto"]) for w in nombres_tema):
+        return None, imagen, f"el texto de la fuente no habla del tema ({', '.join(nombres_tema[:3])}): otra página"
     hechos_txt = "\n".join(f"- {h['dato']}  [fuente: «{h['cita']}»]" for h in ficha["hechos"])
     base = hechos_txt + "\n" + candidata["titular"] + "\n" + " ".join(r["valor"] for r in ficha["rapida"])
     permitidos = _numeros(base) | {str(datetime.now().year), str(datetime.now().year + 1)}
@@ -551,6 +578,17 @@ def redactar_con_ficha(candidata):
                    if _plano(w) not in ("npc", "latino", "npclatino")]
         if sueltos:
             return f"nombres que no están en la ficha: {sueltos[:6]}; quítalos o usa solo los de la ficha"
+        claves = [c for c in (j.get("claves") or []) if isinstance(c, str) and c.strip()]
+        if len(claves) < 3:
+            return "faltan \"claves\": exactamente 3 frases cortas con hechos de la ficha"
+        if not str(j.get("pregunta") or "").strip():
+            return "falta \"pregunta\": una pregunta corta a la comunidad"
+        rell = relleno_sin_fuente(todo + " " + " ".join(claves), base)
+        if rell:
+            return f"quita el relleno que afirma sin fuente: {rell[:6]}"
+        fe = str(j.get("fecha_evento") or "")
+        if re.match(r"^\d{4}-\d{2}-\d{2}$", fe) and fe[:4] not in base:
+            j["fecha_evento"] = ""  # fecha que no sale de la ficha (Witcher 4: 2028-01-01 inventada)
         c = copia(j["cuerpo_html"], a["texto"])
         if c > 0.05:
             return f"el {c:.0%} del texto repite frases de la fuente: reescribe con tus palabras"
