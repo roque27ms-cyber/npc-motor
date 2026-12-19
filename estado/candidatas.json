@@ -1,39 +1,4 @@
 {
- "d78b52d409": {
-  "puntaje": 8.4,
-  "titular": "Vice City Dreamin’ llegará en marzo de 2027 con música de GTA VI",
-  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Vandal",
-    "titulo": "GTA 6 tendrá un álbum recopilatorio con la música de una de sus emisoras de radio en marzo de 2027",
-    "link": "https://vandal.elespanol.com/noticia/2026338034/gta-6-tendra-un-album-recopilatorio-con-la-musica-de-una-de-sus-emisoras-de-radio-en-marzo-de-2027/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-04T15:42+00:00",
-    "resumen": "Rockstar anuncia 'Vice City Dreamin'', un álbum que reunirá todas las canciones de CircoLoco Records Radio, una de las emisoras de GTA 6, centrada en la música electrónica. Rockstar Games ha anunciado el lanzamiento de Vice City Dreamin' , un nuevo álbum recopilatorio que reunirá todas las canciones que suenan en CircoLoco Records Radio , una de las emisoras de radio de Grand Theft Auto VI . El disco estará disponible en marzo de 2027 a través de CircoLoco Records, el sello discográfico de la propia compañía. Como adelanto, ya está disponible 'Addicted' , de Larry Latenight, en las principales",
-    "imagen": "https://media.vandal.net/m/12-2026/4/20261241629099_1.jpg"
-   },
-   {
-    "fuente": "TierraGamer",
-    "titulo": "Vice City Dreamin’ llegará en marzo de 2027 con música de GTA VI",
-    "link": "https://tierragamer.com/noticias/videojuegos/vice-city-dreamin-album-circoloco-records-marzo-2027/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-05T02:00+00:00",
-    "resumen": "Vice City Dreamin’ llegará en marzo de 2027 con los temas de CircoLoco Records Radio de GTA VI y artistas como Skream y PAWSA. La entrada Vice City Dreamin’ llegará en marzo de 2027 con música de GTA VI la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.5,
-  "id": "d78b52d409",
-  "creada": "2026-12-05T02:30+00:00",
-  "links": [
-   "https://vandal.elespanol.com/noticia/2026338034/gta-6-tendra-un-album-recopilatorio-con-la-musica-de-una-de-sus-emisoras-de-radio-en-marzo-de-2027/",
-   "https://tierragamer.com/noticias/videojuegos/vice-city-dreamin-album-circoloco-records-marzo-2027/"
-  ]
- },
  "f984dae0b3": {
   "puntaje": 10.3,
   "titular": "Monster Hunter Wilds publica nueva ilustración y tráiler para celebrar su estreno en Nintendo Switch 2",
@@ -22791,6 +22756,30 @@
   "creada": "2026-12-19T02:01+00:00",
   "links": [
    "https://www.eventhubs.com/news/2026/dec/18/ffcotw-reina-rock-clash-cinematic/"
+  ]
+ },
+ "51d6e36fcc": {
+  "puntaje": 10.2,
+  "titular": "Expanding the Worlds of Halo and Warcraft with Skydance",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Xbox Wire",
+    "titulo": "Expanding the Worlds of Halo and Warcraft with Skydance",
+    "link": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-19T01:42+00:00",
+    "resumen": "Today, we’re excited to share that we’re expanding our partnership with Skydance to bring two of our most iconic worlds to new screens. Halo will be developed into the first-ever Halo feature film and Warcraft into a television series. The Warcraft series will be executive produced by Kilter Films’ Jonathan Nolan, Lisa Joy, and Athena […] The post Expanding the Worlds of Halo and Warcraft with Skydance appeared first on XBOX Wire .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.3,
+  "id": "51d6e36fcc",
+  "creada": "2026-12-19T03:00+00:00",
+  "links": [
+   "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/"
   ]
  }
 }
