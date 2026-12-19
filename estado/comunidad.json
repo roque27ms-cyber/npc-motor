@@ -2137,7 +2137,10 @@
    "texto": "Con tanto termino, no entiendo nada. No pueden simplemente jugar y divertirse; nunca vas a ganar siempre, y dejen de querer ganar con un solo personaje haciendo lo mismo. No hay parches ni balance para la estrategia y el sentido comun.",
    "fecha": "2026-12-19T17:57:54+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Cada quien lo disfruta a su manera: unos juegan para pasarla bien y otros para competir, y en la comunidad caben los dos. ¿Con qué personaje te diviertes tú?",
+   "respuesta_id": "18103303703428812",
+   "hecho": "2026-12-19T23:50:13.847127+00:00"
   },
   "18388480972301174": {
    "post": "18110914658198236",
@@ -2147,7 +2150,10 @@
    "texto": "@npclatino si quita daño cuando nos cubrimos almenos debería quitar menos .. rompe el juego",
    "fecha": "2026-12-19T18:09:13+0000",
    "padre": "18010420326007865",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "@frankgomezr Tiene lógica: si cubrirse cuesta casi lo mismo que comerse el golpe, la defensa pierde sentido. Bajarle el daño en guardia sería un buen punto de partida.",
+   "respuesta_id": "18365461609220139",
+   "hecho": "2026-12-19T23:50:16.062216+00:00"
   },
   "18144884989714181": {
    "post": "18110914658198236",
@@ -2157,7 +2163,10 @@
    "texto": "La gente que se queja es porque no sabe jugarlo o porque siempre pierde, ya los viera si ganaran un millón de dolares a ver si piensan que el juego es malo, el juego es bonito y muy técnico",
    "fecha": "2026-12-19T19:30:19+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Que es un juego muy técnico nadie lo discute, y criticar el balance también es parte de quererlo. ¿Qué es lo que más te gusta de cómo está ahora?",
+   "respuesta_id": "17960827137480765",
+   "hecho": "2026-12-19T23:50:18.232719+00:00"
   },
   "17996117013074438": {
    "post": "18110914658198236",
@@ -2167,7 +2176,10 @@
    "texto": "@npclatino De SF6 todo el roster, y de Tekken 8 todo el roster tambien xD, despues de todo son mecanicas universales",
    "fecha": "2026-12-19T19:53:23+0000",
    "padre": "18120661889018197",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "@deetravel69 Si son mecánicas universales, el debate pasa del roster al sistema. ¿Qué cambiarías primero en cada juego?",
+   "respuesta_id": "18423432652081471",
+   "hecho": "2026-12-19T23:50:19.758871+00:00"
   },
   "18139985605657776": {
    "post": "17885359482546808",
@@ -2177,13 +2189,16 @@
    "texto": "No hay poder humano que me haga regresar a ese juego",
    "fecha": "2026-12-19T22:05:46+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "SFV dejó opiniones muy divididas 😄 ¿Qué fue lo que te alejó de él?",
+   "respuesta_id": "18461700082134788",
+   "hecho": "2026-12-19T23:50:21.986470+00:00"
   }
  },
  "resumen": {
-  "respondidas": 0,
-  "pendientes": 11,
-  "t": "2026-12-19T23:46:07.482316+00:00"
+  "respondidas": 5,
+  "pendientes": 6,
+  "t": "2026-12-19T23:50:06.070860+00:00"
  },
  "ultima_captura": "2026-12-19T23:30:57.702322+00:00"
 }
