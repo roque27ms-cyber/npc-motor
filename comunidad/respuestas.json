@@ -500,6 +500,34 @@
    "texto": "Epic no explicó por qué lo retiró; lo que sí confirmó es el reembolso completo para quienes lo compraron en su tienda.",
    "aprobada": false,
    "tipo": "Dudoso — para Roque"
+  },
+  {
+   "id": "18159186661549622",
+   "accion": "responder",
+   "texto": "Tiene sentido: Akira y Vega piden la ejecución fresca. Primero Ryu o Ken para soltar las manos y después a lo serio 🎮",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "17920530621592744",
+   "accion": "responder",
+   "texto": "Buen argumento: en Tekken 8 el riesgo se concentra en el heat, y en SF6 la lectura no da respiro en ningún momento. ¿Qué personaje te parece que más se aprovecha de eso hoy?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18010420326007865",
+   "accion": "responder",
+   "texto": "Arjun llegó con el Año 4 y ya está dando de qué hablar. Si te tocara ajustarlo, ¿qué le bajarías primero?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "17989775766132100",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Entre usuarios"
   }
  ]
 }
