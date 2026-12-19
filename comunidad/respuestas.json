@@ -528,6 +528,41 @@
    "texto": "",
    "aprobada": true,
    "tipo": "Entre usuarios"
+  },
+  {
+   "id": "18138242065769889",
+   "accion": "responder",
+   "texto": "Cada quien lo disfruta a su manera: unos juegan para pasarla bien y otros para competir, y en la comunidad caben los dos. ¿Con qué personaje te diviertes tú?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18388480972301174",
+   "accion": "responder",
+   "texto": "@frankgomezr Tiene lógica: si cubrirse cuesta casi lo mismo que comerse el golpe, la defensa pierde sentido. Bajarle el daño en guardia sería un buen punto de partida.",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18144884989714181",
+   "accion": "responder",
+   "texto": "Que es un juego muy técnico nadie lo discute, y criticar el balance también es parte de quererlo. ¿Qué es lo que más te gusta de cómo está ahora?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "17996117013074438",
+   "accion": "responder",
+   "texto": "@deetravel69 Si son mecánicas universales, el debate pasa del roster al sistema. ¿Qué cambiarías primero en cada juego?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18139985605657776",
+   "accion": "responder",
+   "texto": "SFV dejó opiniones muy divididas 😄 ¿Qué fue lo que te alejó de él?",
+   "aprobada": true,
+   "tipo": "Debate"
   }
  ]
 }
