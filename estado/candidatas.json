@@ -1,28 +1,4 @@
 {
- "74d563812a": {
-  "puntaje": 12.5,
-  "titular": "Kiwoom DRX replaces all five starters, signs world champion Viper alongside Scout and Duro",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Esports.net",
-    "titulo": "Kiwoom DRX replaces all five starters, signs world champion Viper alongside Scout and Duro",
-    "link": "https://www.esports.net/news/gaming/kiwoom-drx-replaces-all-five-starters-signs-world-champion-viper-alongside-scout-and-duro/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-05T07:23+00:00",
-    "resumen": "Kiwoom DRX has built its 2027 League of Legends team around Viper, the reigning world champion. The AD carry returns to Korea and lines up again with mid laner Scout ahead of the LCK Cup and First Stand.",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.1,
-  "id": "74d563812a",
-  "creada": "2026-12-05T07:30+00:00",
-  "links": [
-   "https://www.esports.net/news/gaming/kiwoom-drx-replaces-all-five-starters-signs-world-champion-viper-alongside-scout-and-duro/"
-  ]
- },
  "3ad1dc5e88": {
   "puntaje": 20.3,
   "titular": "Dominicana y Puerto Rico, otro capítulo de una histórica rivalidad en el Juego de Estrellas",
@@ -22446,6 +22422,30 @@
    "https://www.nintenderos.com/2026/12/call-of-duty-modern-warfare-4-ya-se-puede-probar-gratis-en-nintendo-switch-2-fechas-requisitos-y-todo-lo-que-incluye/",
    "https://www.hobbyconsolas.com/videojuegos/call-of-duty-modern-warfare-4-busca-un-nuevo-impulso-con-una-prueba-gratuita-varios-dias-ps5-xbox-series-x-s-pc-junto-con-un-gran-descuento_7075565_0.html",
    "https://doope.jp/2026/12174047.html"
+  ]
+ },
+ "9efd0ca74a": {
+  "puntaje": 9.4,
+  "titular": "Top Esports rebuilds around ZUIAN with HongQ, Junhao and a returning JiaQi for 2027",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "Esports.net",
+    "titulo": "Top Esports rebuilds around ZUIAN with HongQ, Junhao and a returning JiaQi for 2027",
+    "link": "https://www.esports.net/news/gaming/top-esports-rebuilds-around-zuian-with-hongq-junhao-and-a-returning-jiaqi-for-2027/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-19T07:23+00:00",
+    "resumen": "Top Esports has replaced four of its five starters and its head coach after a Worlds 2026 quarterfinal exit. Top laner ZUIAN is the only starter left as the club heads into the new LPL 2027 League Cup.",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.4,
+  "id": "9efd0ca74a",
+  "creada": "2026-12-19T07:46+00:00",
+  "links": [
+   "https://www.esports.net/news/gaming/top-esports-rebuilds-around-zuian-with-hongq-junhao-and-a-returning-jiaqi-for-2027/"
   ]
  }
 }
