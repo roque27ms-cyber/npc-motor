@@ -9,8 +9,7 @@ for f in sorted(os.listdir("../videos")):
     hit = [m for m in (ya.json() if ya.status_code == 200 else []) if m.get("source_url", "").endswith(f)]
     if hit:
         res[f] = hit[0]["source_url"]; continue
-    r = req("POST", "/wp/v2/media", data=open("../videos/" + f, "rb").read(),
-            headers={"Content-Disposition": f'attachment; filename="{f}"', "Content-Type": "video/mp4"})
+    r = req("POST", "/wp/v2/media", files={"file": (f, open("../videos/" + f, "rb").read(), "video/mp4")})
     res[f] = r.json().get("source_url") if r.status_code in (200, 201) else f"error {r.status_code} {r.text[:200]}"
 guardar("reels_j2.json", res)
 print(res)
