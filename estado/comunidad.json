@@ -2128,12 +2128,34 @@
    "respuesta": "Arjun llegó con el Año 4 y ya está dando de qué hablar. Si te tocara ajustarlo, ¿qué le bajarías primero?",
    "respuesta_id": "17918929773488479",
    "hecho": "2026-12-19T17:50:07.148404+00:00"
+  },
+  "18138242065769889": {
+   "post": "18110914658198236",
+   "post_link": "https://www.instagram.com/p/DhECykqGQnx/",
+   "post_texto": "Street Fighter 6 ya tiene su parche de diciembre, y toca a todo el roster. 🥊",
+   "usuario": "dan_of_metal",
+   "texto": "Con tanto termino, no entiendo nada. No pueden simplemente jugar y divertirse; nunca vas a ganar siempre, y dejen de querer ganar con un solo personaje haciendo lo mismo. No hay parches ni balance para la estrategia y el sentido comun.",
+   "fecha": "2026-12-19T17:57:54+0000",
+   "padre": "",
+   "estado": "nuevo"
+  },
+  "18388480972301174": {
+   "post": "18110914658198236",
+   "post_link": "https://www.instagram.com/p/DhECykqGQnx/",
+   "post_texto": "Street Fighter 6 ya tiene su parche de diciembre, y toca a todo el roster. 🥊",
+   "usuario": "frankgomezr",
+   "texto": "@npclatino si quita daño cuando nos cubrimos almenos debería quitar menos .. rompe el juego",
+   "fecha": "2026-12-19T18:09:13+0000",
+   "padre": "18010420326007865",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 6,
-  "t": "2026-12-19T18:16:27.541612+00:00"
+  "nuevos": 2,
+  "spam_oculto": 0,
+  "pendientes": 8,
+  "t": "2026-12-19T18:31:25.722921+00:00"
  },
- "ultima_captura": "2026-12-19T17:31:28.484482+00:00"
+ "ultima_captura": "2026-12-19T18:31:25.722921+00:00"
 }
