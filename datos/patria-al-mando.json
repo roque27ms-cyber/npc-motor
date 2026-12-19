@@ -229,23 +229,148 @@
     "equipo": "cross-academy",
     "motivo": "El único jugador con dos victorias: 2-0 ante HorakyRD con C. Viper y 2-1 ante Klauis2915 con Akuma. 30 puntos para Cross Academy."
    }
+  },
+  {
+   "n": 2,
+   "fecha": "2026-12-19",
+   "video": "https://www.youtube.com/watch?v=krSVQeGHflg",
+   "mvp": {
+    "nick": "Luiman20",
+    "equipo": "mentality-og",
+    "motivo": "Ganó sus dos encuentros: ante Abodox y el duelo de 30 puntos ante Klauis2915 con Dhalsim. 45 puntos para Mentality OG, que termina la jornada como líder."
+   },
+   "series": [
+    {
+     "a": "mentality-og",
+     "b": "perfect-dark",
+     "encuentros": [
+      {
+       "pts": 15,
+       "a": "HorakyRD",
+       "pa": "Sagat",
+       "b": "Oscuridad",
+       "pb": "Kimberly",
+       "gana": "a",
+       "marcador": "2-0",
+       "remontada": false
+      },
+      {
+       "pts": 15,
+       "a": "Luiman20",
+       "pa": "Dhalsim",
+       "b": "Abodox",
+       "pb": "Marisa",
+       "gana": "a",
+       "remontada": false
+      },
+      {
+       "pts": 30,
+       "a": "Lilo",
+       "pa": "Alex",
+       "b": "Neshhero",
+       "pb": "Jamie",
+       "gana": "b",
+       "remontada": false
+      },
+      {
+       "pts": 15,
+       "a": "NamelessXTT",
+       "pa": "Marisa",
+       "b": "Droker",
+       "pb": "Sagat",
+       "gana": "b",
+       "marcador": "1-2",
+       "remontada": true,
+       "desempate": true
+      }
+     ]
+    },
+    {
+     "a": "cross-academy",
+     "b": "perfect-dark",
+     "encuentros": [
+      {
+       "pts": 15,
+       "a": "La Grasa",
+       "pa": "Dee Jay",
+       "b": "Oscuridad",
+       "pb": "Kimberly",
+       "gana": "a",
+       "marcador": "2-0",
+       "remontada": false
+      },
+      {
+       "pts": 15,
+       "a": "SaneFox",
+       "pa": "C. Viper",
+       "b": "Droker",
+       "pb": "Sagat",
+       "gana": "b",
+       "remontada": false
+      },
+      {
+       "pts": 30,
+       "a": "Crossover RD",
+       "pa": "C. Viper",
+       "b": "Neshhero",
+       "pb": "Jamie",
+       "gana": "a",
+       "remontada": false
+      }
+     ]
+    },
+    {
+     "a": "mentality-og",
+     "b": "salary-man",
+     "encuentros": [
+      {
+       "pts": 15,
+       "a": "Lilo",
+       "pa": "Alex",
+       "b": "Sovy",
+       "pb": "Lily",
+       "gana": "a",
+       "marcador": "2-1",
+       "remontada": true
+      },
+      {
+       "pts": 15,
+       "a": "HorakyRD",
+       "pa": "Sagat",
+       "b": "Lord Dimos",
+       "pb": "Ingrid",
+       "gana": "a",
+       "remontada": false
+      },
+      {
+       "pts": 30,
+       "a": "Luiman20",
+       "pa": "Dhalsim",
+       "b": "Klauis2915",
+       "pb": "JP",
+       "gana": "a",
+       "remontada": false
+      }
+     ]
+    }
+   ]
   }
  ],
  "proxima": {
-  "n": 2,
-  "fecha": "2026-12-19",
+  "n": 3,
+  "fecha": "2026-12-26",
   "series": [
    [
     "mentality-og",
-    "perfect-dark"
+    "cross-academy"
    ],
    [
-    "cross-academy",
-    "perfect-dark"
-   ],
-   [
-    "mentality-og",
+    "perfect-dark",
     "salary-man"
+   ],
+   [
+    "salary-man",
+    "cross-academy"
    ]
   ]
  },
