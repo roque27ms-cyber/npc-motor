@@ -2029,7 +2029,10 @@
    "texto": "@npclatino si hay gente en ps4 si la verdad jaja aparte no es tan pesado",
    "fecha": "2026-12-18T23:50:45+0000",
    "padre": "18052049510825897",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "@pelu6451 Si todavía hay gente en línea y no pesa tanto, no hay excusa. ¿Vuelves con Akira o con Vega?",
+   "respuesta_id": "18005898410813893",
+   "hecho": "2026-12-19T12:51:33.984232+00:00"
   },
   "18513467758141585": {
    "post": "18657406645022611",
@@ -2039,7 +2042,7 @@
    "texto": "@jeron.arroyo para eso están los clasificatorios, está atento a las redes sociales e inscríbete para poder participar el año que viene y enfrentarte a todos los países para poder representar en la final 🦋",
    "fecha": "2026-12-19T01:26:55+0000",
    "padre": "18139551589679839",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "18114105851247582": {
    "post": "18110914658198236",
@@ -2049,7 +2052,10 @@
    "texto": "Que estupidez. Como si el drive impact fuera el GRAN problema que tiene este juego. Discovery Kids 6.",
    "fecha": "2026-12-19T02:43:57+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Cada parche deja su lista de pendientes y la tuya va por otro lado. Para ti, ¿qué era lo primero que había que tocar?",
+   "respuesta_id": "18051034457829468",
+   "hecho": "2026-12-19T12:51:36.067953+00:00"
   },
   "18120661889018197": {
    "post": "18110914658198236",
@@ -2059,7 +2065,10 @@
    "texto": "Me da gracia como hay gente que se queja de Tekken 8 porque tiene 50/50 forzados pero NADIE le dice nada a SF6",
    "fecha": "2026-12-19T07:58:33+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Esa comparación da para rato: los dos juegos te obligan a adivinar, cada uno a su manera. ¿Cuál te parece más justo hoy?",
+   "respuesta_id": "18007730900807029",
+   "hecho": "2026-12-19T12:51:37.601808+00:00"
   },
   "18132748798870897": {
    "post": "17918448126595738",
@@ -2073,9 +2082,9 @@
   }
  },
  "resumen": {
-  "respondidas": 0,
-  "pendientes": 10,
-  "t": "2026-12-19T12:46:11.644413+00:00"
+  "respondidas": 3,
+  "pendientes": 6,
+  "t": "2026-12-19T12:50:35.942712+00:00"
  },
  "ultima_captura": "2026-12-19T12:31:22.412732+00:00"
 }
