@@ -1,50 +1,4 @@
 {
- "929e3a9af6": {
-  "puntaje": 10.4,
-  "titular": "Crusader Kings 3 Game Director Used AI To Write Silk And Silver DLC Content And It Turned Out Badly",
-  "motivo": "3 fuentes · 3 en las últimas 6 h",
-  "fuentes": [
-   {
-    "fuente": "Destructoid",
-    "titulo": "Crusader Kings 3 writer confirms he used AI for events, says he unintentionally approved too much ‘AI-suggested’ text",
-    "link": "https://www.destructoid.com/crusader-kings-3-events-were-written-using-ai/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-04T18:30+00:00",
-    "resumen": "He said the content in question will be removed. The post Crusader Kings 3 writer confirms he used AI for events, says he unintentionally approved too much ‘AI-suggested’ text appeared first on Destructoid .",
-    "imagen": null
-   },
-   {
-    "fuente": "Kotaku",
-    "titulo": "Crusader Kings 3 Game Director Used AI To Write Silk And Silver DLC Content And It Turned Out Badly",
-    "link": "https://kotaku.com/crusader-kings-3-game-director-used-ai-to-write-silk-and-silver-dlc-content-and-it-turned-out-badly-2001004250",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-04T23:00+00:00",
-    "resumen": "'A portion of the events have writing that is significantly below our quality standards'",
-    "imagen": "https://kotaku.com/app/uploads/2021/08/2ffa4c8330047f4325d1c492631ba02d.jpg"
-   },
-   {
-    "fuente": "Eurogamer",
-    "titulo": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
-    "link": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-04T20:08+00:00",
-    "resumen": "Crusader Kings 3 's Silk and Silver update recently went live with some events that were written using AI, which sparked backlash from the acclaimed strategy game's playerbase. Game director Alexander Oltner has now said the scenes in question were handled by him, they're being removed, and the studio is making sure future updates are reviewed by several developers. Read more",
-    "imagen": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=690&quality=85&format=jpg&auto=webp"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.5,
-  "id": "929e3a9af6",
-  "creada": "2026-12-04T23:30+00:00",
-  "links": [
-   "https://www.destructoid.com/crusader-kings-3-events-were-written-using-ai/",
-   "https://kotaku.com/crusader-kings-3-game-director-used-ai-to-write-silk-and-silver-dlc-content-and-it-turned-out-badly-2001004250",
-   "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes"
-  ]
- },
  "28ad7d8746": {
   "puntaje": 15.3,
   "titular": "Gran Turismo World Series 2026: horarios y cómo ver las finales desde México",
@@ -22826,6 +22780,30 @@
   "creada": "2026-12-18T21:00+00:00",
   "links": [
    "https://news.xbox.com/en-us/2026/12/18/take-on-the-horde-in-arcade-slay-em-up-outbreak-vengeance/"
+  ]
+ },
+ "dc13164560": {
+  "puntaje": 10.3,
+  "titular": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Xbox Wire",
+    "titulo": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
+    "link": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-18T23:00+00:00",
+    "resumen": "Video games have allowed us to fulfil all kinds of exciting fantasies over the years. To explore strange new worlds. To venture deep into outer space. To foster a loving relationship with our bank robber girlfriend while fixing the roof of a leaky shack in the Florida Keys. (Truly, the greatest medium.) But how many […] The post Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game appeared first on XBOX Wire .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.0,
+  "id": "dc13164560",
+  "creada": "2026-12-19T00:01+00:00",
+  "links": [
+   "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/"
   ]
  }
 }
