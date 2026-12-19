@@ -776,7 +776,9 @@ def producir(c):
             print(f"{c['id']}: agenda gamer ← {', '.join(agenda)}")
         campos["Estado"] = "Borrador listo: revisar y publicar" if wordpress.ESTADO == "draft" else "Publicada"
         if "dudas" in nota or "nombres_sin_fuente" in nota:  # notas de la IA: resultado del chequeo de hechos
-            campos["Verificación"] = redactor.resumen_verificacion(nota)
+            # 18 dic 2026: va en Estado, no en Verificación. El editor (Claude) solo toma las filas con Verificación
+            # vacía; con este texto ahí, los borradores se quedaban parados en la Mesa (15 y 18 dic).
+            campos["Estado"] += " · " + redactor.resumen_verificacion(nota)
         if nota.get("avisos_yoast"):
             campos["Estado"] += " · Yoast (legibilidad): " + "; ".join(nota["avisos_yoast"])
     except Exception as e:
