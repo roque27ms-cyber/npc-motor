@@ -2158,12 +2158,24 @@
    "fecha": "2026-12-19T19:30:19+0000",
    "padre": "",
    "estado": "nuevo"
+  },
+  "17996117013074438": {
+   "post": "18110914658198236",
+   "post_link": "https://www.instagram.com/p/DhECykqGQnx/",
+   "post_texto": "Street Fighter 6 ya tiene su parche de diciembre, y toca a todo el roster. 🥊",
+   "usuario": "deetravel69",
+   "texto": "@npclatino De SF6 todo el roster, y de Tekken 8 todo el roster tambien xD, despues de todo son mecanicas universales",
+   "fecha": "2026-12-19T19:53:23+0000",
+   "padre": "18120661889018197",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 9,
-  "t": "2026-12-19T20:16:02.195721+00:00"
+  "nuevos": 1,
+  "spam_oculto": 0,
+  "pendientes": 10,
+  "t": "2026-12-19T20:30:41.309030+00:00"
  },
- "ultima_captura": "2026-12-19T19:30:59.177550+00:00"
+ "ultima_captura": "2026-12-19T20:30:41.309030+00:00"
 }
