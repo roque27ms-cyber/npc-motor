@@ -1,55 +1,6 @@
 {
  "respuestas": [
   {
-   "id": "18116655548271225",
-   "accion": "responder",
-   "texto": "Que te siga enamorando aunque te lo sepas de memoria dice mucho del juego. ¿Qué tema de la banda sonora es tu favorito?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18221299174359626",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Elogio — sin respuesta (el post ya tiene más de 2 elogios respondidos)"
-  },
-  {
-   "id": "18487467223115503",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Entre usuarios"
-  },
-  {
-   "id": "17921145903517640",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Entre usuarios"
-  },
-  {
-   "id": "18024053138978242",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Sin texto (GIF/sticker) — sin respuesta"
-  },
-  {
-   "id": "18135590455696261",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Elogio — dudoso"
-  },
-  {
-   "id": "18083306042725230",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Queja — dudosa"
-  },
-  {
    "id": "18111103208215530",
    "accion": "responder",
    "texto": "Ese sería un roster de lujo. Si tuvieras que quedarte con uno solo, ¿cuál sería tu main?",
@@ -507,6 +458,48 @@
    "texto": "Akira y Vega, buena dupla para echarle horas. Ahora que volvió el online, ¿te animas a desempolvarlo?",
    "aprobada": true,
    "tipo": "Debate"
+  },
+  {
+   "id": "18223885042359218",
+   "accion": "responder",
+   "texto": "Si todavía hay gente en línea y no pesa tanto, no hay excusa. ¿Vuelves con Akira o con Vega?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18114105851247582",
+   "accion": "responder",
+   "texto": "Cada parche deja su lista de pendientes y la tuya va por otro lado. Para ti, ¿qué era lo primero que había que tocar?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18120661889018197",
+   "accion": "responder",
+   "texto": "Esa comparación da para rato: los dos juegos te obligan a adivinar, cada uno a su manera. ¿Cuál te parece más justo hoy?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18513467758141585",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Entre usuarios"
+  },
+  {
+   "id": "18139551589679839",
+   "accion": "responder",
+   "texto": "Talento en RD sobra; ojalá cada vez más jugadores se animen a competir por un cupo 🇩🇴",
+   "aprobada": false,
+   "tipo": "Dudoso — para Roque"
+  },
+  {
+   "id": "18132748798870897",
+   "accion": "responder",
+   "texto": "Epic no explicó por qué lo retiró; lo que sí confirmó es el reembolso completo para quienes lo compraron en su tienda.",
+   "aprobada": false,
+   "tipo": "Dudoso — para Roque"
   }
  ]
 }
