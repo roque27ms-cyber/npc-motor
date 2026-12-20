@@ -118,3 +118,19 @@ def boletin(n, hora, bloques, salida, titular=('THE DOOMS DAY', 'ASÍ VA EL TORN
     primus(im, y + 40, 560)
     im.save(salida, quality=92)
     return y
+
+
+def foto_historia(foto, chip, linea1, linea2, salida, pie='Míralo en vivo · YouTube @BlizzStars'):
+    im = textura().convert('RGB'); d = ImageDraw.Draw(im)
+    logos(im, 250)
+    fe = F(B, 30); tw = d.textlength(chip, font=fe) + 64
+    d.rounded_rectangle([(W - tw) / 2, 392, (W + tw) / 2, 450], 29, fill=NARANJA)
+    d.text((W / 2, 421), chip, font=fe, fill=TXT_ACENTO, anchor='mm')
+    ft, tam = ajusta(d, linea1, 92, W - 120); d.text((W / 2, 530), linea1, font=ft, fill=NARANJA, anchor='mm')
+    ft, t2 = ajusta(d, linea2, 64, W - 120); d.text((W / 2, 515 + tam * 0.55 + t2 * 0.6 + 14), linea2, font=ft, fill=BL, anchor='mm')
+    f = Image.open(foto).convert('RGB'); fw = W - 80; fh = round(f.height * fw / f.width); f = f.resize((fw, fh), Image.LANCZOS)
+    y = 700; m = Image.new('L', (fw, fh)); ImageDraw.Draw(m).rounded_rectangle((0, 0, fw - 1, fh - 1), 24, fill=255)
+    im.paste(f, (40, y), m); d.rounded_rectangle((40, y, 40 + fw - 1, y + fh - 1), 24, outline=NARANJA, width=4)
+    d.text((W / 2, y + fh + 50), pie, font=F(B, 34), fill=BL, anchor='mm')
+    primus(im, y + fh + 110, 560)
+    im.save(salida, quality=92)
