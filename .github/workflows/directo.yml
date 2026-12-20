@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       url: {description: "Canal (…/@canal/live) o video", required: true}
-      modo: {description: "estado | foto | ultimos | tramo", required: true, default: "estado"}
+      modo: {description: "estado | foto | ultimos | tramo | ig", required: true, default: "estado"}
       inicio: {description: "tramo: segundo de inicio desde el comienzo del directo", required: false, default: "0"}
       duracion: {description: "ultimos/tramo: segundos", required: false, default: "60"}
       nombre: {description: "nombre del archivo (sin extensión)", required: false, default: "clip"}
@@ -20,7 +20,32 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q -U yt-dlp && sudo apt-get -qq install -y ffmpeg >/dev/null
+      - name: Buscar cuentas de Instagram (nombre = usuarios separados por coma)
+        if: inputs.modo == 'ig'
+        env:
+          NPC_IG_TOKEN: ${{ secrets.NPC_IG_TOKEN }}
+        run: |
+          mkdir -p "${{ inputs.carpeta }}"
+          python3 - <<'PY' | tee "${{ inputs.carpeta }}/ig.txt"
+          import os, json, urllib.request, urllib.parse
+          T = os.environ['NPC_IG_TOKEN']; IG = '17841462140805075'
+          def get(path, **q):
+              q['access_token'] = T
+              try:
+                  return json.load(urllib.request.urlopen('https://graph.facebook.com/v21.0/' + path + '?' + urllib.parse.urlencode(q), timeout=30))
+              except urllib.error.HTTPError as e:
+                  return {'error': e.read().decode()[:200]}
+          for u in "${{ inputs.nombre }}".split(','):
+              u = u.strip()
+              r = get(IG, fields=f'business_discovery.username({u}){{username,name,followers_count,biography}}')
+              print(u, '->', json.dumps(r.get('business_discovery', r.get('error')), ensure_ascii=False))
+          m = get(f'{IG}/media', fields='caption,permalink,timestamp', limit=100)
+          for x in m.get('data', []):
+              c = (x.get('caption') or '').lower()
+              if 'blizz' in c: print('POST', x['timestamp'], x['permalink'], c[:300].replace('\n', ' '))
+          PY
       - name: Estado
+        if: inputs.modo != 'ig'
         run: |
           mkdir -p "${{ inputs.carpeta }}"
           yt-dlp --no-warnings -J "${{ inputs.url }}" > info.json 2> err.txt || true
