@@ -2249,12 +2249,34 @@
    "fecha": "2026-12-20T01:21:14+0000",
    "padre": "",
    "estado": "nuevo"
+  },
+  "18108003293419195": {
+   "post": "18132007867902284",
+   "post_link": "https://www.instagram.com/p/DhK9qGPGhsg/",
+   "post_texto": "Así se vivió la segunda noche de Patria al Mando 📸",
+   "usuario": "egarcofresi",
+   "texto": "🔥🔥🔥",
+   "fecha": "2026-12-20T14:11:05+0000",
+   "padre": "",
+   "estado": "nuevo"
+  },
+  "17981788683149683": {
+   "post": "17885359482546808",
+   "post_link": "https://www.instagram.com/p/DhAxZLDjPn1/",
+   "post_texto": "Street Fighter V vuelve online y regresa a las tiendas digitales. 🥊",
+   "usuario": "deetravel69",
+   "texto": "SFV esta nice, lastima que nadie lo juega ya 😭",
+   "fecha": "2026-12-20T08:16:52+0000",
+   "padre": "",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 7,
-  "t": "2026-12-20T14:16:05.714814+00:00"
+  "nuevos": 2,
+  "spam_oculto": 0,
+  "pendientes": 9,
+  "t": "2026-12-20T14:31:03.078021+00:00"
  },
- "ultima_captura": "2026-12-20T13:31:17.047293+00:00"
+ "ultima_captura": "2026-12-20T14:31:03.078021+00:00"
 }

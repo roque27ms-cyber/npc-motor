@@ -1,39 +1,4 @@
 {
- "5ff969f528": {
-  "puntaje": 12.2,
-  "titular": "Mortal Kombat confirma que su próximo juego continuará la historia de la última entrega y no será un reinicio",
-  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "EventHubs (Street Fighter)",
-    "titulo": "Ed Boon states next Mortal Kombat won't be a reboot despite mixed reviews on MK1",
-    "link": "https://www.eventhubs.com/news/2026/dec/05/ed-boon-mk-reboot/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-06T03:10+00:00",
-    "resumen": "Mortal Kombat Co-Creator Ed Boon has given a very blunt statement about the next game in the series. The FGC has been speculating that the next Mortal Kombat game will be a reboot. Specifically, it was rumored that devs were working on a reboot of the original Mortal Kombat after Mortal Kombat 1 was met with mixed reviews.",
-    "imagen": null
-   },
-   {
-    "fuente": "Nintenderos",
-    "titulo": "Mortal Kombat confirma que su próximo juego continuará la historia de la última entrega y no será un reinicio",
-    "link": "https://www.nintenderos.com/nintendo-switch-2/mortal-kombat-confirma-que-su-proximo-juego-continuara-la-historia-de-la-ultima-entrega-y-no-sera-un-reinicio/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-06T13:15+00:00",
-    "resumen": "Parece que tenemos novedades de la siguiente entrega que nos llegará tras Mortal Kombat 1. Traemos más noticias relacionadas con el futuro de la franquicia. Mortal Kombat: Legacy Kollection ya ha llegado a Nintendo Switch 2 y Nintendo Switch y ahora hay más detalles. Ed Boon, cocreador de NetherRealm Studios, ha confirmado que la próxima […]",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 1.0,
-  "id": "5ff969f528",
-  "creada": "2026-12-06T14:13+00:00",
-  "links": [
-   "https://www.eventhubs.com/news/2026/dec/05/ed-boon-mk-reboot/",
-   "https://www.nintenderos.com/nintendo-switch-2/mortal-kombat-confirma-que-su-proximo-juego-continuara-la-historia-de-la-ultima-entrega-y-no-sera-un-reinicio/"
-  ]
- },
  "beda7ff5c8": {
   "puntaje": 13.4,
   "titular": "'It feels overwhelming': Arslan Ash argues that Fatal Fury releases DLC fighters way too frequently",
@@ -22039,6 +22004,30 @@
   "links": [
    "https://vandal.elespanol.com/noticia/2026354011/un-directivo-de-playstation-cree-que-la-ia-puede-ser-la-cura-para-los-presupuestos-desorbitados-en-videojuegos/",
    "https://www.3djuegos.com/ps5/noticias/hay-contenido-que-suficiente-jefe-sony-tiene-claro-quiere-ia-no-para-hacer-juegos-especiales"
+  ]
+ },
+ "9e7601289c": {
+  "puntaje": 12.4,
+  "titular": "Juegos rebajados a menos de 20€ actualmente que arrasan en las eShop de Nintendo Switch 2 y Nintendo Switch: Spyro Reignited Trilogy, Street Fighter 6, Stray y más",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Nintenderos",
+    "titulo": "Juegos rebajados a menos de 20€ actualmente que arrasan en las eShop de Nintendo Switch 2 y Nintendo Switch: Spyro Reignited Trilogy, Street Fighter 6, Stray y más",
+    "link": "https://www.nintenderos.com/nintendo-switch-2/juegos-rebajados-a-menos-de-20e-actualmente-que-arrasan-en-las-eshop-de-nintendo-switch-2-y-nintendo-switch-spyro-reignited-trilogy-street-fighter-6-stray-y-mas/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-20T14:10+00:00",
+    "resumen": "Traemos ofertas realmente tentadoras en la eShop de Nintendo Switch. Recordad que Nintendo actualizó recientemente la forma en la que se elaboraba este top, dando más importancia a los juegos que generaban más ingresos en los últimos días. Ofertas a precios casi regalados en la eShop de Nintendo Switch 2 y Nintendo Switch Esta vez os traemos algunos juegos […]",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.4,
+  "id": "9e7601289c",
+  "creada": "2026-12-20T14:31+00:00",
+  "links": [
+   "https://www.nintenderos.com/nintendo-switch-2/juegos-rebajados-a-menos-de-20e-actualmente-que-arrasan-en-las-eshop-de-nintendo-switch-2-y-nintendo-switch-spyro-reignited-trilogy-street-fighter-6-stray-y-mas/"
   ]
  }
 }
