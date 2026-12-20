@@ -1,11 +1,35 @@
 """Piezas de la cobertura del torneo de Cinema Oasis (Bonao, 20 dic 2026). Logos eFight + NPC + banner Primus."""
 import sys
-sys.path.insert(0, '/home/claude/rec')
-from fondo_reel import textura, NARANJA
+import random
+from PIL import ImageFilter
+# Línea del evento (Doomsday / Doctor Doom): verdes en vez del azul de Patria al Mando.
+VERDE = (16, 58, 34); VERDE_CLARO = (46, 120, 66); VERDE_OSCURO = (6, 30, 16); FONDO = (4, 18, 10)
+NARANJA = (124, 255, 79)   # acento del evento (verde Doom); se llama igual para no tocar el resto
+TXT_ACENTO = (4, 18, 10)   # texto sobre el acento
+
+
+def textura():
+    rnd = random.Random(11)
+    im = Image.new('RGB', (1080, 1920), VERDE)
+    capa = Image.new('RGBA', (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(capa)
+    for _ in range(1300):
+        x, y = rnd.randint(-100, 1080), rnd.randint(-100, 1920)
+        largo, ancho = rnd.randint(40, 220), rnd.randint(2, 7)
+        dx = largo * rnd.uniform(0.6, 1.0); dy = largo * rnd.uniform(-0.5, 0.5)
+        color = VERDE_CLARO + (rnd.randint(40, 110),) if rnd.random() < 0.6 else VERDE_OSCURO + (rnd.randint(60, 140),)
+        d.line([(x, y), (x + dx, y + dy)], fill=color, width=ancho)
+    capa = capa.filter(ImageFilter.GaussianBlur(0.8)); im.paste(capa, (0, 0), capa)
+    im = Image.blend(im, Image.new('RGB', (1080, 1920), FONDO), 0.4)
+    d = ImageDraw.Draw(im)
+    for i in range(0, 300, 24):
+        d.line([(1080 - 300 + i, 1690), (1080 - 300 + i, 1920)], fill=(60, 140, 80), width=1)
+        d.line([(780, 1690 + i), (1080, 1690 + i)], fill=(60, 140, 80), width=1)
+    d.polygon([(0, 1800), (360, 1825), (760, 1880), (1080, 1930), (0, 1930)], fill=NARANJA)
+    return im
 from PIL import Image, ImageDraw, ImageFont
 P = '/home/claude/npc-motor/plantilla/'
 W, H = 1080, 1920
-BL = (255, 255, 255); NAVY = (7, 22, 52)
+BL = (255, 255, 255); NAVY = (6, 24, 14)
 F = lambda n, s: ImageFont.truetype(P + n, s)
 BIG, B, M = 'BasementGrotesque-Black.otf', 'Inter-Bold.otf', 'Inter-Medium.otf'
 
@@ -42,7 +66,7 @@ def envivo(salida):
     logos(im, 290)
     fe = F(B, 30); t = 'CINEMA OASIS  ·  BONAO'; tw = d.textlength(t, font=fe) + 64
     d.rounded_rectangle([(W - tw) / 2, 470, (W + tw) / 2, 528], 29, fill=NARANJA)
-    d.text((W / 2, 499), t, font=fe, fill=BL, anchor='mm')
+    d.text((W / 2, 499), t, font=fe, fill=TXT_ACENTO, anchor='mm')
     # punto rojo + EN VIVO
     ft, tam = ajusta(d, 'EN VIVO', 170, W - 260)
     tw = d.textlength('EN VIVO', font=ft); x = (W - tw) / 2 + 50
