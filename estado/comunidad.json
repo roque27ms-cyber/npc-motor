@@ -2258,7 +2258,10 @@
    "texto": "🔥🔥🔥",
    "fecha": "2026-12-20T14:11:05+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "¡Gracias por el fuego! La segunda noche de Patria al Mando dejó muy buenas postales 🔥",
+   "respuesta_id": "17903060205405969",
+   "hecho": "2026-12-20T17:51:51.984433+00:00"
   },
   "17981788683149683": {
    "post": "17885359482546808",
@@ -2268,7 +2271,10 @@
    "texto": "SFV esta nice, lastima que nadie lo juega ya 😭",
    "fecha": "2026-12-20T08:16:52+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Ahora que volvió el online y está otra vez en PlayStation Store y Steam, puede que más de uno lo desempolve. ¿Te animas a volver?",
+   "respuesta_id": "18120157886147349",
+   "hecho": "2026-12-20T17:51:53.680263+00:00"
   },
   "18145742503714945": {
    "post": "18110914658198236",
@@ -2278,7 +2284,10 @@
    "texto": "La generación de cristal quejándose de todo. A disfrutar.",
    "fecha": "2026-12-20T15:32:40+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Al final la idea es disfrutarlo: cada parche trae quejas y también cosas buenas. ¿Qué es lo que más te gusta del juego ahora mismo?",
+   "respuesta_id": "18128979884289796",
+   "hecho": "2026-12-20T17:51:55.438908+00:00"
   },
   "18354939865248140": {
    "post": "18100271411158396",
@@ -2288,13 +2297,16 @@
    "texto": "🔥",
    "fecha": "2026-12-20T17:20:47+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Larry Hatsu cerró ese 2-1 con Captain America en el decisivo 🛡️",
+   "respuesta_id": "18118332326138131",
+   "hecho": "2026-12-20T17:51:56.728910+00:00"
   }
  },
  "resumen": {
-  "respondidas": 0,
-  "pendientes": 11,
-  "t": "2026-12-20T17:49:55.462106+00:00"
+  "respondidas": 4,
+  "pendientes": 7,
+  "t": "2026-12-20T17:51:35.245103+00:00"
  },
  "ultima_captura": "2026-12-20T17:46:19.973310+00:00"
 }
