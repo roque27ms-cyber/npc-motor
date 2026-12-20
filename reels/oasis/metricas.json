@@ -1,7 +1,7 @@
 {
  "cuenta": {
   "id": "17841462140805075",
-  "followers_count": 11368,
+  "followers_count": 11367,
   "media_count": 2906,
   "username": "npclatino"
  },
@@ -14,6 +14,14 @@
    "media_id": "17892671331486106",
    "insights": {
     "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AIosyLv2yGv0YP2CWriVvkq\"}}",
+     "views": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1xwfijD0SPBnrDqVcxcxnc\"}}",
+     "replies": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_vjRg7xuNJgyyo41SNXU0t\"}}",
+     "shares": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A9-bWaurUipdiC9MNarP-Ee\"}}",
+     "total_interactions": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AW0xa41lKTTCok7G7QbORHa\"}}",
+     "navigation": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ArXyE3dcBFkgHxYqF3gkeQO\"}}"
+    },
     "views": null,
     "replies": null,
     "shares": null,
@@ -29,6 +37,14 @@
    "media_id": "17991292742891978",
    "insights": {
     "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AI1AZ30BBHYOGYQfDcz0B5k\"}}",
+     "views": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Am5rU-iQTUI2Hm2O7km5IL4\"}}",
+     "replies": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AZ1uum-dh-1-O0KGiSR3cyZ\"}}",
+     "shares": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AsRGP3cEEFfajSrE34vOvUt\"}}",
+     "total_interactions": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AM2FloP0NR274gM_LIHWXov\"}}",
+     "navigation": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AsQpurdLY9u2I0I9UYH0Fvu\"}}"
+    },
     "views": null,
     "replies": null,
     "shares": null,
@@ -44,6 +60,14 @@
    "media_id": "17997595332077145",
    "insights": {
     "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APSXNQ5NsIoWa9z_p7YZtOw\"}}",
+     "views": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A3Bx2-mWP4-W0KS0lLTPp4f\"}}",
+     "replies": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AZ9UG5vsR0NsxbXp-61hjHs\"}}",
+     "shares": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ABT3w6I0tQqDCVvU3gUQAvd\"}}",
+     "total_interactions": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AOqiYg0oaCJrdesFh4y7XIO\"}}",
+     "navigation": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ABUZZxMSL3jw6q0BkWOjB9f\"}}"
+    },
     "views": null,
     "replies": null,
     "shares": null,
@@ -59,6 +83,14 @@
    "media_id": "18134232253866963",
    "insights": {
     "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AzvxEeDKlaxxJyW7_7rslSW\"}}",
+     "views": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJOIsOqI39rAfvVeGzFWzLE\"}}",
+     "replies": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1Utt_NUmI5z-PiZa6KxyXb\"}}",
+     "shares": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AVTOWmetor0c7VIpmND1WaC\"}}",
+     "total_interactions": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AKx5fVphNoFS-_IrOr7m-Xb\"}}",
+     "navigation": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AkBeJgxt4ouzG9g8IZihNDF\"}}"
+    },
     "views": null,
     "replies": null,
     "shares": null,
@@ -71,7 +103,43 @@
    "tipo": "reel",
    "hora": "2026-12-20 12:28",
    "publicado": "https://www.instagram.com/reel/DhLXgwdHAsJ/",
-   "nota": "no está en el perfil (archivado o borrado)"
+   "media_id": "18130756735908061",
+   "likes": 7,
+   "comentarios": 1,
+   "timestamp": "2026-12-20T16:30:27+0000",
+   "insights": {
+    "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A2uvS1FU9_e6_OB17_3fO_U\"}}",
+     "views": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AyA6u1b8esKHX9w40Qf_LQ8\"}}",
+     "shares": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AC4Wmln_zZ0b8a9ePMDf5T8\"}}",
+     "saved": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AEMalJdC8BWjbdbHTwtapDM\"}}",
+     "total_interactions": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A5hIbntly_zErE4rdfDjP34\"}}",
+     "ig_reels_avg_watch_time": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AezvGECZJV-9GbWJ5J9lo5A\"}}"
+    },
+    "views": null,
+    "shares": null,
+    "saved": null,
+    "total_interactions": null,
+    "ig_reels_avg_watch_time": null
+   },
+   "colaboradores": [
+    {
+     "id": "17841413839521082",
+     "username": "efight.clubrd",
+     "invite_status": "Accepted"
+    },
+    {
+     "id": "17841404263308605",
+     "username": "blizzstars",
+     "invite_status": "Accepted"
+    },
+    {
+     "id": "17841408547624880",
+     "username": "primusgamingpi",
+     "invite_status": "Accepted"
+    }
+   ]
   },
   {
    "id_cola": "oasis05-historia-primus",
@@ -81,6 +149,14 @@
    "media_id": "18142832311645342",
    "insights": {
     "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18142832311645342' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE",
+     "views": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18142832311645342' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE",
+     "replies": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18142832311645342' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE",
+     "shares": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18142832311645342' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE",
+     "total_interactions": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18142832311645342' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE",
+     "navigation": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18142832311645342' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+    },
     "views": null,
     "replies": null,
     "shares": null,
@@ -96,6 +172,14 @@
    "media_id": "18225792727344814",
    "insights": {
     "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aq5GZcW84FpPATpxtpXb-ij\"}}",
+     "views": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AMW4PB_wyU9EPOHZcLcuCNp\"}}",
+     "replies": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AWut2OkPOXqB6CgOuDW53Cx\"}}",
+     "shares": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AhQzynB29rcwanjgEsGZPe-\"}}",
+     "total_interactions": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A8YFa0x1VuvF5Gc4DYcRaXu\"}}",
+     "navigation": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_XaOFchGZ8Jj-tMYCTNStR\"}}"
+    },
     "views": null,
     "replies": null,
     "shares": null,
@@ -114,6 +198,14 @@
    "timestamp": "2026-12-20T17:18:58+0000",
    "insights": {
     "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ai2YTI5evKvsEhV_lrTc7oQ\"}}",
+     "views": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A-YuOCyMZH_E4m1kmD5U2pd\"}}",
+     "shares": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFigF9bAACbV5okB37-2AlE\"}}",
+     "saved": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AHdRQog1oWm2Un0BFQuyU6z\"}}",
+     "total_interactions": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AHtG484fSBCq7qxqAEBEfSN\"}}",
+     "ig_reels_avg_watch_time": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALCASQeJEsXvMEioxi7GUPV\"}}"
+    },
     "views": null,
     "shares": null,
     "saved": null,
@@ -146,6 +238,14 @@
    "media_id": "17878856793639537",
    "insights": {
     "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A7TIcLxHAheQIY3f5UlWR0Q\"}}",
+     "views": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AEJjExvfTI3lD4jlSuF6KTo\"}}",
+     "replies": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ABcHEgMpQKXL63vPDpSEtoW\"}}",
+     "shares": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AxVD-FT5ICeUvh93tf3WcEH\"}}",
+     "total_interactions": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ajn5tQdDfzZToVidK4W58md\"}}",
+     "navigation": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A9AZMoXDcLygVIEhktR2TM9\"}}"
+    },
     "views": null,
     "replies": null,
     "shares": null,
@@ -161,6 +261,14 @@
    "media_id": "18658137898062141",
    "insights": {
     "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AkSQRGBwxKznsJJGHjs5pnw\"}}",
+     "views": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A9QQh0N3iLcBT0cTnY80Cxg\"}}",
+     "replies": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_We6aV3A6dmvLuVrQr70g-\"}}",
+     "shares": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A4lKW4PLB8KXzuxpLdNEtXB\"}}",
+     "total_interactions": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Apde2ciIpg_bXxo5bM_uEdq\"}}",
+     "navigation": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A8bPaEkFqXCikavi-7i8w4k\"}}"
+    },
     "views": null,
     "replies": null,
     "shares": null,
@@ -176,6 +284,14 @@
    "media_id": "17988642233902272",
    "insights": {
     "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Agof4AQHq6JxpoAGGn7VRp3\"}}",
+     "views": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AWDe8olySNDXstr_4w9LWxr\"}}",
+     "replies": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AqeGmT9OXPrnlHBxw9M7g6M\"}}",
+     "shares": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AkOn4qCwL-Vhvxc7TlXVF9n\"}}",
+     "total_interactions": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_-21dEVI5vahyEDd7sNpty\"}}",
+     "navigation": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Azb6vSY-pnQIQNKDnSDUipd\"}}"
+    },
     "views": null,
     "replies": null,
     "shares": null,
@@ -194,6 +310,14 @@
    "timestamp": "2026-12-20T18:03:02+0000",
    "insights": {
     "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APPhBvLvHaD75wSSa6LqjaR\"}}",
+     "views": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AfJRYaYfiwW53hGTJ7RWDXL\"}}",
+     "shares": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AIKRs3W5oq97cogrUSB3t9S\"}}",
+     "saved": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aw1jcvtKS1EOug59-liQu0P\"}}",
+     "total_interactions": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AbErHrxTurGAzzMh4NP0UDu\"}}",
+     "ig_reels_avg_watch_time": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AOPs65TnlEsAsTqfQzHoK5G\"}}"
+    },
     "views": null,
     "shares": null,
     "saved": null,
@@ -226,6 +350,14 @@
    "media_id": "18084193718726145",
    "insights": {
     "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18084193718726145' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE",
+     "views": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18084193718726145' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE",
+     "replies": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18084193718726145' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE",
+     "shares": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18084193718726145' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE",
+     "total_interactions": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18084193718726145' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE",
+     "navigation": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18084193718726145' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+    },
     "views": null,
     "replies": null,
     "shares": null,
@@ -241,6 +373,14 @@
    "media_id": "18100963757672346",
    "insights": {
     "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AfaZr9mIW74VfCme7g5B14B\"}}",
+     "views": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ASRLqy-LGg0m8Oezq9OV_3V\"}}",
+     "replies": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APAzNHXZDYIxW816UbkVjSa\"}}",
+     "shares": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AfJtp2W4eTdXK7vOcZLxR2_\"}}",
+     "total_interactions": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APtdrcuVz5r7gODH10GDPw_\"}}",
+     "navigation": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AO8jMxdjYhS8f_qjsUrIA37\"}}"
+    },
     "views": null,
     "replies": null,
     "shares": null,
@@ -256,6 +396,14 @@
    "media_id": "17969015136250365",
    "insights": {
     "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ahm_QAPPXCwyNe7iBHqMdPB\"}}",
+     "views": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Abjt1fJwXYtj21yO9ZFGPKf\"}}",
+     "replies": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APt7E3q8SyKHJUYUCux6bow\"}}",
+     "shares": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AlcqvTQNNnbooDEESv2HZ_V\"}}",
+     "total_interactions": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A4slHo4ugU6OMwgvBxbff7k\"}}",
+     "navigation": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A-c4KFPUhWuHkTWfrIWfmSH\"}}"
+    },
     "views": null,
     "replies": null,
     "shares": null,
@@ -281,6 +429,14 @@
    "timestamp": "2026-12-20T18:58:50+0000",
    "insights": {
     "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"As4Oy62bAsq5ZdIxXpCTccM\"}}",
+     "views": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ASssdi1BV5iZ9D-SKlcin8L\"}}",
+     "shares": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFSyJFZCHNpDDaa3kwGhsW5\"}}",
+     "saved": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AEERJP7RVH8OZXgj9JfdnTg\"}}",
+     "total_interactions": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A6dhDJfTQTDIuTNqbF9pgZq\"}}",
+     "ig_reels_avg_watch_time": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AnGohA7f2JJ_U6b3y8MxxD_\"}}"
+    },
     "views": null,
     "shares": null,
     "saved": null,
@@ -313,6 +469,14 @@
    "media_id": "18126354313957716",
    "insights": {
     "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AHlTWn221l1hAjrBICPdXQ0\"}}",
+     "views": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A2GwwQmf-dGDHVB13p4N1NQ\"}}",
+     "replies": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A5NKfilbbScX3arw51kf4nV\"}}",
+     "shares": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AZxXUoS3_0GUTfY5Tu_C9W4\"}}",
+     "total_interactions": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AqRvLGnLxXuTJo2rmgaml1T\"}}",
+     "navigation": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AII2f-KaJWQ_3QFpMjEw4uG\"}}"
+    },
     "views": null,
     "replies": null,
     "shares": null,
@@ -328,6 +492,14 @@
    "media_id": "17981753730169894",
    "insights": {
     "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A6ITg6gRQhHsg8g663gaaMC\"}}",
+     "views": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AvPXeo4IAm-DgJ6yKyjJSkF\"}}",
+     "replies": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A-VgdaN8LoQziDn1osuivrj\"}}",
+     "shares": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AIRSGuwilOANEKtdOAGHcl8\"}}",
+     "total_interactions": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AxOkiWLAcLbda7hFFBAsnSW\"}}",
+     "navigation": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJNTE6S5hfZ98FM7L0GlaCG\"}}"
+    },
     "views": null,
     "replies": null,
     "shares": null,
@@ -346,6 +518,13 @@
    "timestamp": "2026-12-20T18:59:19+0000",
    "insights": {
     "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AybttqEPMYnsCqCRsNJ35Sv\"}}",
+     "views": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A23-azq-ZYmkyvLAjfOwSrJ\"}}",
+     "shares": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A4lDIF_IUKnoCqCMrYBTNcC\"}}",
+     "saved": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AMaWKC2xE4UnSarRadIJOQe\"}}",
+     "total_interactions": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AtssB8nZ4w2Qh-8s5Faz7Nl\"}}"
+    },
     "views": null,
     "shares": null,
     "saved": null,
@@ -387,6 +566,14 @@
    "media_id": "18657669373038078",
    "insights": {
     "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AHjqLV_5t6BWv5JtE2ge9VF\"}}",
+     "views": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AW3JeYKA6RZxTtNTJ-BOMBR\"}}",
+     "replies": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A95qo2cWLzxzxg24m_vm_VE\"}}",
+     "shares": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AO2XWR6d6SkaGdZVSSPKHAW\"}}",
+     "total_interactions": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AROC6gb5iw3lurC84HSV5Ji\"}}",
+     "navigation": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AUWd2HU1cx55l2G2Ale9f-F\"}}"
+    },
     "views": null,
     "replies": null,
     "shares": null,
@@ -402,6 +589,14 @@
    "media_id": "17931420576198769",
    "insights": {
     "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFvLA4jmULmbiDB_cG6RAVL\"}}",
+     "views": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AArSuDmlE18Frwcu97vS51J\"}}",
+     "replies": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AXwKrWm-b0XPpEe74SrgHwm\"}}",
+     "shares": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AXlChiwJ-QVk4XIKGTmRY4t\"}}",
+     "total_interactions": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ARVThVd-rhNMxDK9ciTcEyW\"}}",
+     "navigation": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ArQsW4VrZU48eIeucQ8cvGY\"}}"
+    },
     "views": null,
     "replies": null,
     "shares": null,
@@ -420,6 +615,13 @@
    "timestamp": "2026-12-20T19:18:24+0000",
    "insights": {
     "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AOL5cxaZzlIuj5ZmZuA03cW\"}}",
+     "views": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ADS65qX530o0BSQnrLZwGCd\"}}",
+     "shares": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AWe4XTjf9YZhv7eZ21OGc2b\"}}",
+     "saved": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALV4cY7RXXV6T3trpwvjBhw\"}}",
+     "total_interactions": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ANgtECb9h3eOcB4EAWdLztN\"}}"
+    },
     "views": null,
     "shares": null,
     "saved": null,
@@ -456,6 +658,14 @@
    "media_id": "18031986122869215",
    "insights": {
     "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18031986122869215' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE",
+     "views": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18031986122869215' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE",
+     "replies": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18031986122869215' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE",
+     "shares": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18031986122869215' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE",
+     "total_interactions": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18031986122869215' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE",
+     "navigation": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18031986122869215' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+    },
     "views": null,
     "replies": null,
     "shares": null,
@@ -476,11 +686,19 @@
    "hora": "2026-12-20 18:52",
    "publicado": "https://www.instagram.com/reel/DhMCWrfhM7b/",
    "media_id": "17913517611669808",
-   "likes": 1,
+   "likes": 2,
    "comentarios": 0,
    "timestamp": "2026-12-20T23:02:57+0000",
    "insights": {
     "reach": null,
+    "_err": {
+     "reach": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AsN4m71xEutmTa8gNIXrADO\"}}",
+     "views": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A__9GgxXL05RYIkzid_PNS4\"}}",
+     "shares": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AtZFKfc3baGul_c0YddbIKA\"}}",
+     "saved": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ah9eF-l9Lzl1zuLdO2zz4KL\"}}",
+     "total_interactions": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AbDa9cEOIVbzhUcFmGTuTZO\"}}",
+     "ig_reels_avg_watch_time": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Auo26kdD_4zua3i2NbbGBjb\"}}"
+    },
     "views": null,
     "shares": null,
     "saved": null,
