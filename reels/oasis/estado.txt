@@ -1,1 +1,1 @@
-2026-12-20T15:56 | sin directo | ERROR: [youtube] v4vVwUwYJE0: This live event will begin in 3 minutes.
+2026-12-20T16:03 | sin directo | ERROR: [youtube] v4vVwUwYJE0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d
