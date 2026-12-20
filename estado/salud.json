@@ -1,7 +1,7 @@
 {
- "corrida": "2026-12-19 22:31",
+ "corrida": "2026-12-19 22:32",
  "errores": [],
- "fuentes_ok": 52,
+ "fuentes_ok": 54,
  "fuentes_caidas": [
   {
    "fuente": "Riot Games Press Releases",
@@ -37,26 +37,12 @@
    "ok": false,
    "error": "HTTP 403",
    "noticias": 0
-  },
-  {
-   "fuente": "Google News: Evo fighting games",
-   "tipo": "google",
-   "ok": false,
-   "error": "HTTP 429",
-   "noticias": 0
-  },
-  {
-   "fuente": "Google News: gamer dominicano",
-   "tipo": "google",
-   "ok": false,
-   "error": "HTTP 429",
-   "noticias": 0
   }
  ],
- "noticias": 364,
- "temas": 302,
+ "noticias": 363,
+ "temas": 301,
  "nuevas": 0,
- "instagram": "@npclatino (2899 posts, 18/50 hoy)",
+ "instagram": "@npclatino (2900 posts, 19/50 hoy)",
  "publicadas_web": 0,
  "publicadas_ig": 0,
  "producidas": 0,
