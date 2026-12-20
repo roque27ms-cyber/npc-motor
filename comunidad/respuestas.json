@@ -563,6 +563,48 @@
    "texto": "SFV dejó opiniones muy divididas 😄 ¿Qué fue lo que te alejó de él?",
    "aprobada": true,
    "tipo": "Debate"
+  },
+  {
+   "id": "17986807611070093",
+   "accion": "responder",
+   "texto": "Con Dhalsim, 60-0 y Mentality OG arriba en la tabla: qué manera de cerrar la noche 🔥",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "18068101064526276",
+   "accion": "responder",
+   "texto": "Lo del V-System pesaba muchísimo en los matchups; ganar con Vega o F.A.N.G contra los top tier era cosa de pocos. ¿Con quién lo jugabas tú?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "17877503490640595",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Entre usuarios"
+  },
+  {
+   "id": "18205368973337631",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "18111720275219015",
+   "accion": "responder",
+   "texto": "Las transmisiones completas de Patria al Mando quedan en el canal de YouTube de TRA Podcast Studios (@trapodcastrd), donde ya está la J1.",
+   "aprobada": false,
+   "tipo": "Dudoso"
+  },
+  {
+   "id": "18118837706578152",
+   "accion": "responder",
+   "texto": "Saludos para tu amigo 😂 Aquí no se escapa ni un dato.",
+   "aprobada": false,
+   "tipo": "Dudoso"
   }
  ]
 }
