@@ -34,8 +34,8 @@ def cuenta():
 
 
 def _colab(colaboradores):
-    """Parámetro de colaboradores de Meta (máx. 3 usuarios, sin @)."""
-    c = [x.strip().lstrip("@") for x in (colaboradores or []) if x and x.strip()][:3]
+    """Parámetro de colaboradores de Meta (máx. 5 usuarios, sin @; Meta subió el límite de 3 a 5)."""
+    c = [x.strip().lstrip("@") for x in (colaboradores or []) if x and x.strip()][:5]
     return {"collaborators": json.dumps(c)} if c else {}
 
 
