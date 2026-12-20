@@ -1,93 +1,78 @@
 [
  {
-  "puntaje": 20.6,
+  "puntaje": 18.9,
   "titular": "Xbox y Skydance anuncian una película de Halo y una serie de televisión de Warcraft",
-  "motivo": "8 fuentes · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande"
+  "motivo": "8 fuentes · fuente oficial · bono Franquicia grande"
  },
  {
-  "puntaje": 18.8,
+  "puntaje": 18.4,
   "titular": "poncle regala su nuevo party game Vampire Party durante las primeras 48 horas",
   "motivo": "8 fuentes · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 12.4,
-  "titular": "Nintendo emitirá la próxima semana un Direct de la película The Legend of Zelda",
-  "motivo": "9 fuentes · fuente oficial · bono Latino · bono Franquicia grande"
- },
- {
-  "puntaje": 12.1,
+  "puntaje": 11.9,
   "titular": "Brian_F discusses the biggest winners and losers of the recent balance patch for Street Fighter 6",
   "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports"
  },
  {
-  "puntaje": 11.2,
-  "titular": "IO Interactive anuncia la secuela de 007 First Light",
-  "motivo": "12 fuentes · fuente oficial"
+  "puntaje": 11.8,
+  "titular": "Breve: 1000xResist gratis en la Epic Games Store",
+  "motivo": "3 fuentes · 2 en las últimas 6 h · fuente oficial"
  },
  {
-  "puntaje": 9.7,
+  "puntaje": 9.5,
   "titular": "Melty Blood: Type Lumina crosses 700,000 copies sold only a few months ahead of sequel's release",
   "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
  },
  {
-  "puntaje": 9.5,
+  "puntaje": 9.2,
   "titular": "Call of Duty: Modern Warfare 4 | Free Trial Trailer",
   "motivo": "3 fuentes · fuente oficial · bono Franquicia grande"
  },
  {
-  "puntaje": 8.9,
-  "titular": "Breve: 1000xResist gratis en la Epic Games Store",
-  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial"
+  "puntaje": 8.0,
+  "titular": "IO Interactive anuncia la secuela de 007 First Light",
+  "motivo": "8 fuentes · fuente oficial"
  },
  {
-  "puntaje": 7.5,
-  "titular": "CD Projekt RED explica cómo Red Dead Redemption 2 y GTA 6 influyen en el desarrollo de The Witcher 4",
-  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande"
+  "puntaje": 7.6,
+  "titular": "Nintendo anuncia un Direct de The Legend of Zelda para mostrar el primer vistazo a la película live-action",
+  "motivo": "5 fuentes · bono Latino · bono Franquicia grande"
  },
  {
-  "puntaje": 7.0,
+  "puntaje": 7.4,
+  "titular": "NetherRealm Studios shows off the motion capture work that went into the production of the Injustice 3 reveal trailer",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
+ },
+ {
+  "puntaje": 6.8,
   "titular": "Avengers: Doomsday rompe un récord que ni Endgame consiguió",
   "motivo": "3 fuentes · 1 en las últimas 6 h"
  },
  {
-  "puntaje": 7.0,
+  "puntaje": 6.8,
   "titular": "Valve canceló su gran festival de demos de Steam y no permitirá que otras compañías organicen el suyo. Hay un principal sospechoso detrás de todo esto",
   "motivo": "3 fuentes · 1 en las últimas 6 h"
  },
  {
-  "puntaje": 6.9,
+  "puntaje": 6.7,
   "titular": "Naruto: Shadow Rising: De qué trata el nuevo manga de Masashi Kishimoto y cuándo sale",
   "motivo": "4 fuentes"
  },
  {
-  "puntaje": 6.6,
-  "titular": "My Hero Academia tendrá una nueva película: Todo lo que sabemos",
-  "motivo": "3 fuentes · 1 en las últimas 6 h"
- },
- {
-  "puntaje": 6.3,
-  "titular": "Alucina con este genial cosplay de Pragmata",
+  "puntaje": 6.5,
+  "titular": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 6.3,
+  "puntaje": 6.2,
   "titular": "8 juegos de PlayStation que vale la pena redescubrir durante estas vacaciones",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 6.2,
-  "titular": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 6.2,
-  "titular": "Stranger Than Heaven ya tiene una demo gratuita: cómo descargarla y qué incluye",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
   "puntaje": 6.1,
-  "titular": "“There’s No Realism Without Love” – What Couples Are Taking Away From GTA VI",
-  "motivo": "1 fuente · fuente oficial · bono Franquicia grande"
+  "titular": "Alucina con este genial cosplay de Pragmata",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
   "puntaje": 6.0,
@@ -96,38 +81,48 @@
  },
  {
   "puntaje": 6.0,
-  "titular": "Reina Mishima and Rock Howard clash in animated cinematic in celebration of the crossover within Fatal Fury: City of the Wolves",
-  "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
- },
- {
-  "puntaje": 6.0,
-  "titular": "Pokemon’s Promise Of Lifelong Companions Faces A New Test",
+  "titular": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
   "puntaje": 6.0,
-  "titular": "Esta rebaja en BioShock: Legacy Collection y Zelda: Ocarina of Time lideran los tops ventas del momento en las eShop de Nintendo Switch y Nintendo Switch 2",
+  "titular": "CD Projekt RED explica cómo Red Dead Redemption 2 y GTA 6 influyen en el desarrollo de The Witcher 4",
+  "motivo": "2 fuentes · bono Franquicia grande"
+ },
+ {
+  "puntaje": 6.0,
+  "titular": "Stranger Than Heaven ya tiene una demo gratuita: cómo descargarla y qué incluye",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
   "puntaje": 5.9,
+  "titular": "“There’s No Realism Without Love” – What Couples Are Taking Away From GTA VI",
+  "motivo": "1 fuente · fuente oficial · bono Franquicia grande"
+ },
+ {
+  "puntaje": 5.9,
+  "titular": "Pokemon’s Promise Of Lifelong Companions Faces A New Test",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
+ },
+ {
+  "puntaje": 5.9,
+  "titular": "Esta rebaja en BioShock: Legacy Collection y Zelda: Ocarina of Time lideran los tops ventas del momento en las eShop de Nintendo Switch y Nintendo Switch 2",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
+ },
+ {
+  "puntaje": 5.8,
+  "titular": "Reina Mishima and Rock Howard clash in animated cinematic in celebration of the crossover within Fatal Fury: City of the Wolves",
+  "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
+ },
+ {
+  "puntaje": 5.8,
   "titular": "Uniqlo anuncia nuevas camisetas del 40º aniversario de Final Fantasy",
   "motivo": "2 fuentes · bono Franquicia grande"
  },
  {
-  "puntaje": 5.8,
+  "puntaje": 5.7,
   "titular": "Ya disponible gratis el nuevo juego misterioso de Epic Games Store: un roguelite con cooperativo de cocina",
   "motivo": "2 fuentes · bono Franquicia grande"
- },
- {
-  "puntaje": 5.8,
-  "titular": "GTA 6: Rockstar ha incluido una pantalla de muerte exclusiva para una sola misión, que no verás en ningún otro lugar",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 5.8,
-  "titular": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
   "puntaje": 5.4,
@@ -135,29 +130,39 @@
   "motivo": "1 fuente · bono RD"
  },
  {
-  "puntaje": 5.1,
+  "puntaje": 5.2,
+  "titular": "My Hero Academia tendrá una nueva película: Todo lo que sabemos",
+  "motivo": "3 fuentes"
+ },
+ {
+  "puntaje": 4.9,
   "titular": "「Pokémon Champions」いわなだれ＆ヘイラッシャの調整意図，星野氏が掲げる「ずるいはダメ」，今回のバランス調整はまだ“氷山の一角”［インタビュー］",
   "motivo": "1 fuente · bono Pelea/esports · bono Franquicia grande"
  },
  {
-  "puntaje": 5.0,
-  "titular": "Top Esports rebuilds around ZUIAN with HongQ, Junhao and a returning JiaQi for 2027",
-  "motivo": "1 fuente · bono Pelea/esports"
- },
- {
-  "puntaje": 4.9,
+  "puntaje": 4.8,
   "titular": "Skull and Bones: How to Beat the Abyssal Defilers ft. Captain GTi | Y3S3 Guide",
   "motivo": "1 fuente · fuente oficial"
  },
  {
-  "puntaje": 4.9,
-  "titular": "YFP Gaming beat Leones 3-1 with saadhak to take final VCT Americas Kickoff 2027 place",
+  "puntaje": 4.8,
+  "titular": "Top Esports rebuilds around ZUIAN with HongQ, Junhao and a returning JiaQi for 2027",
   "motivo": "1 fuente · bono Pelea/esports"
  },
  {
   "puntaje": 4.8,
+  "titular": "YFP Gaming beat Leones 3-1 with saadhak to take final VCT Americas Kickoff 2027 place",
+  "motivo": "1 fuente · bono Pelea/esports"
+ },
+ {
+  "puntaje": 4.7,
   "titular": "Jujutsu Kaisen anuncia su regreso a Crunchyroll con el estreno del primer tráiler de su temporada 4",
   "motivo": "3 fuentes"
+ },
+ {
+  "puntaje": 4.4,
+  "titular": "GTA 6: Rockstar ha incluido una pantalla de muerte exclusiva para una sola misión, que no verás en ningún otro lugar",
+  "motivo": "1 fuente · bono Franquicia grande"
  },
  {
   "puntaje": 4.4,
@@ -165,38 +170,33 @@
   "motivo": "1 fuente · bono Pelea/esports · bono Franquicia grande"
  },
  {
-  "puntaje": 4.3,
+  "puntaje": 4.4,
+  "titular": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
+  "motivo": "1 fuente · bono Franquicia grande"
+ },
+ {
+  "puntaje": 4.2,
   "titular": "Como la rampa más famosa de todo GTA V ha dejado secuelas a los soldados de la base militar de GTA 6: \"Hay más combates allí que en el extranjero\"",
   "motivo": "1 fuente · bono Franquicia grande"
  },
  {
-  "puntaje": 4.3,
+  "puntaje": 4.2,
   "titular": "Kirby estrenará una nueva colección de ropa junto a BREEZE, pero solo estará disponible en tallas infantiles en Japón",
   "motivo": "1 fuente · bono Franquicia grande"
  },
  {
-  "puntaje": 4.3,
+  "puntaje": 4.1,
   "titular": "RuneScape: Dragonwilds ofrece más detalles de su actualización de enero de 2027",
   "motivo": "1 fuente · bono Franquicia grande"
  },
  {
-  "puntaje": 4.2,
+  "puntaje": 4.1,
   "titular": "6 juegos de sagas legendarias para PS4 y PS5 que puedes conseguir por 7 euros e incluso menos",
   "motivo": "1 fuente · bono Franquicia grande"
  },
  {
-  "puntaje": 4.2,
+  "puntaje": 4.1,
   "titular": "Ahora que ya te conoces bien GTA 6, es hora de ponerse a prueba. Con todos ustedes... el Geoguessr de Leónida",
   "motivo": "1 fuente · bono Franquicia grande"
- },
- {
-  "puntaje": 4.1,
-  "titular": "Resident Evil's Shinji Mikami loved GTA 3 so much he \"begged\" Capcom to localize it for Japan",
-  "motivo": "1 fuente · bono Franquicia grande"
- },
- {
-  "puntaje": 4.0,
-  "titular": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
-  "motivo": "1 fuente · fuente oficial · bono Franquicia grande"
  }
 ]
