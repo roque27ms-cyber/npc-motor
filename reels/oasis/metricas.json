@@ -1,0 +1,509 @@
+{
+ "cuenta": {
+  "id": "17841462140805075",
+  "followers_count": 11368,
+  "media_count": 2906,
+  "username": "npclatino"
+ },
+ "items": [
+  {
+   "id_cola": "oasis00-historia-envivo",
+   "tipo": "historia",
+   "hora": "2026-12-20 12:03",
+   "publicado": "17892671331486106",
+   "media_id": "17892671331486106",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "replies": null,
+    "shares": null,
+    "total_interactions": null,
+    "navigation": null
+   }
+  },
+  {
+   "id_cola": "oasis01-boletin1-historia",
+   "tipo": "historia",
+   "hora": "2026-12-20 12:01",
+   "publicado": "17991292742891978",
+   "media_id": "17991292742891978",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "replies": null,
+    "shares": null,
+    "total_interactions": null,
+    "navigation": null
+   }
+  },
+  {
+   "id_cola": "oasis02-historia-mtk-semis",
+   "tipo": "historia",
+   "hora": "2026-12-20 12:16",
+   "publicado": "17997595332077145",
+   "media_id": "17997595332077145",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "replies": null,
+    "shares": null,
+    "total_interactions": null,
+    "navigation": null
+   }
+  },
+  {
+   "id_cola": "oasis03-boletin2-historia",
+   "tipo": "historia",
+   "hora": "2026-12-20 12:22",
+   "publicado": "18134232253866963",
+   "media_id": "18134232253866963",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "replies": null,
+    "shares": null,
+    "total_interactions": null,
+    "navigation": null
+   }
+  },
+  {
+   "id_cola": "oasis04-reel-mtk-shenlong",
+   "tipo": "reel",
+   "hora": "2026-12-20 12:28",
+   "publicado": "https://www.instagram.com/reel/DhLXgwdHAsJ/",
+   "nota": "no está en el perfil (archivado o borrado)"
+  },
+  {
+   "id_cola": "oasis05-historia-primus",
+   "tipo": "historia",
+   "hora": "2026-12-20 12:30",
+   "publicado": "18142832311645342",
+   "media_id": "18142832311645342",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "replies": null,
+    "shares": null,
+    "total_interactions": null,
+    "navigation": null
+   }
+  },
+  {
+   "id_cola": "oasis06-boletin3-historia",
+   "tipo": "historia",
+   "hora": "2026-12-20 12:43",
+   "publicado": "18225792727344814",
+   "media_id": "18225792727344814",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "replies": null,
+    "shares": null,
+    "total_interactions": null,
+    "navigation": null
+   }
+  },
+  {
+   "id_cola": "oasis07-reel-mtk-larry",
+   "tipo": "reel",
+   "hora": "2026-12-20 13:15",
+   "publicado": "https://www.instagram.com/reel/DhLa2EWxb2C/",
+   "media_id": "18100271411158396",
+   "likes": 13,
+   "comentarios": 2,
+   "timestamp": "2026-12-20T17:18:58+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "shares": null,
+    "saved": null,
+    "total_interactions": null,
+    "ig_reels_avg_watch_time": null
+   },
+   "colaboradores": [
+    {
+     "id": "17841404263308605",
+     "username": "blizzstars",
+     "invite_status": "Pending"
+    },
+    {
+     "id": "17841413839521082",
+     "username": "efight.clubrd",
+     "invite_status": "Accepted"
+    },
+    {
+     "id": "17841408547624880",
+     "username": "primusgamingpi",
+     "invite_status": "Accepted"
+    }
+   ]
+  },
+  {
+   "id_cola": "oasis08-historia-mtk-happy",
+   "tipo": "historia",
+   "hora": "2026-12-20 12:53",
+   "publicado": "17878856793639537",
+   "media_id": "17878856793639537",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "replies": null,
+    "shares": null,
+    "total_interactions": null,
+    "navigation": null
+   }
+  },
+  {
+   "id_cola": "oasis09-boletin4-historia",
+   "tipo": "historia",
+   "hora": "2026-12-20 13:09",
+   "publicado": "18658137898062141",
+   "media_id": "18658137898062141",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "replies": null,
+    "shares": null,
+    "total_interactions": null,
+    "navigation": null
+   }
+  },
+  {
+   "id_cola": "oasis10-historia-sf6-wf",
+   "tipo": "historia",
+   "hora": "2026-12-20 13:10",
+   "publicado": "17988642233902272",
+   "media_id": "17988642233902272",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "replies": null,
+    "shares": null,
+    "total_interactions": null,
+    "navigation": null
+   }
+  },
+  {
+   "id_cola": "oasis11-reel-sf6-starplatinum",
+   "tipo": "reel",
+   "hora": "2026-12-20 14:00",
+   "publicado": "https://www.instagram.com/reel/DhLf8bphqvq/",
+   "media_id": "17962633362294489",
+   "likes": 24,
+   "comentarios": 0,
+   "timestamp": "2026-12-20T18:03:02+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "shares": null,
+    "saved": null,
+    "total_interactions": null,
+    "ig_reels_avg_watch_time": null
+   },
+   "colaboradores": [
+    {
+     "id": "17841413839521082",
+     "username": "efight.clubrd",
+     "invite_status": "Accepted"
+    },
+    {
+     "id": "17841408547624880",
+     "username": "primusgamingpi",
+     "invite_status": "Accepted"
+    },
+    {
+     "id": "17841404263308605",
+     "username": "blizzstars",
+     "invite_status": "Accepted"
+    }
+   ]
+  },
+  {
+   "id_cola": "oasis12-boletin5-historia",
+   "tipo": "historia",
+   "hora": "2026-12-20 13:48",
+   "publicado": "18084193718726145",
+   "media_id": "18084193718726145",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "replies": null,
+    "shares": null,
+    "total_interactions": null,
+    "navigation": null
+   }
+  },
+  {
+   "id_cola": "oasis13-boletin6-historia",
+   "tipo": "historia",
+   "hora": "2026-12-20 14:07",
+   "publicado": "18100963757672346",
+   "media_id": "18100963757672346",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "replies": null,
+    "shares": null,
+    "total_interactions": null,
+    "navigation": null
+   }
+  },
+  {
+   "id_cola": "oasis14-campeon-sf6-historia",
+   "tipo": "historia",
+   "hora": "2026-12-20 14:24",
+   "publicado": "17969015136250365",
+   "media_id": "17969015136250365",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "replies": null,
+    "shares": null,
+    "total_interactions": null,
+    "navigation": null
+   }
+  },
+  {
+   "id_cola": "oasis15-campeon-sf6-feed",
+   "tipo": "feed",
+   "hora": "2026-12-31 23:59",
+   "publicado": "https://www.instagram.com/p/DhLiyDdoQLp/",
+   "nota": "no está en el perfil (archivado o borrado)"
+  },
+  {
+   "id_cola": "oasis16-reel-sf6-gf",
+   "tipo": "reel",
+   "hora": "2026-12-20 14:50",
+   "publicado": "https://www.instagram.com/reel/DhLmXZ0P9aa/",
+   "media_id": "18123903779051589",
+   "likes": 25,
+   "comentarios": 1,
+   "timestamp": "2026-12-20T18:58:50+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "shares": null,
+    "saved": null,
+    "total_interactions": null,
+    "ig_reels_avg_watch_time": null
+   },
+   "colaboradores": [
+    {
+     "id": "17841413839521082",
+     "username": "efight.clubrd",
+     "invite_status": "Accepted"
+    },
+    {
+     "id": "17841408547624880",
+     "username": "primusgamingpi",
+     "invite_status": "Accepted"
+    },
+    {
+     "id": "17841404263308605",
+     "username": "blizzstars",
+     "invite_status": "Accepted"
+    }
+   ]
+  },
+  {
+   "id_cola": "oasis17-boletin7-historia",
+   "tipo": "historia",
+   "hora": "2026-12-20 14:40",
+   "publicado": "18126354313957716",
+   "media_id": "18126354313957716",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "replies": null,
+    "shares": null,
+    "total_interactions": null,
+    "navigation": null
+   }
+  },
+  {
+   "id_cola": "oasis18-campeon-sf6-historia-v2",
+   "tipo": "historia",
+   "hora": "2026-12-20 14:56",
+   "publicado": "17981753730169894",
+   "media_id": "17981753730169894",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "replies": null,
+    "shares": null,
+    "total_interactions": null,
+    "navigation": null
+   }
+  },
+  {
+   "id_cola": "oasis19-campeon-sf6-feed-v2",
+   "tipo": "feed",
+   "hora": "2026-12-20 14:56",
+   "publicado": "https://www.instagram.com/p/DhLmjFrmrWG/",
+   "media_id": "18588986437073659",
+   "likes": 26,
+   "comentarios": 1,
+   "timestamp": "2026-12-20T18:59:19+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "shares": null,
+    "saved": null,
+    "total_interactions": null
+   },
+   "colaboradores": [
+    {
+     "id": "17841446957543938",
+     "username": "teamkyubilavega",
+     "invite_status": "Pending"
+    },
+    {
+     "id": "17841400822290529",
+     "username": "cinemaoasis",
+     "invite_status": "Pending"
+    },
+    {
+     "id": "17841404263308605",
+     "username": "blizzstars",
+     "invite_status": "Pending"
+    },
+    {
+     "id": "17841413839521082",
+     "username": "efight.clubrd",
+     "invite_status": "Accepted"
+    },
+    {
+     "id": "17841408547624880",
+     "username": "primusgamingpi",
+     "invite_status": "Accepted"
+    }
+   ]
+  },
+  {
+   "id_cola": "oasis20-historia-smash-gf",
+   "tipo": "historia",
+   "hora": "2026-12-20 15:00",
+   "publicado": "18657669373038078",
+   "media_id": "18657669373038078",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "replies": null,
+    "shares": null,
+    "total_interactions": null,
+    "navigation": null
+   }
+  },
+  {
+   "id_cola": "oasis21-campeon-smash-historia",
+   "tipo": "historia",
+   "hora": "2026-12-20 15:16",
+   "publicado": "17931420576198769",
+   "media_id": "17931420576198769",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "replies": null,
+    "shares": null,
+    "total_interactions": null,
+    "navigation": null
+   }
+  },
+  {
+   "id_cola": "oasis22-campeon-smash-feed",
+   "tipo": "feed",
+   "hora": "2026-12-20 15:16",
+   "publicado": "https://www.instagram.com/p/DhLovMfIDeb/",
+   "media_id": "18115003010525075",
+   "likes": 43,
+   "comentarios": 1,
+   "timestamp": "2026-12-20T19:18:24+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "shares": null,
+    "saved": null,
+    "total_interactions": null
+   },
+   "colaboradores": [
+    {
+     "id": "17841452415860116",
+     "username": "happy_wario",
+     "invite_status": "Pending"
+    },
+    {
+     "id": "17841408547624880",
+     "username": "primusgamingpi",
+     "invite_status": "Pending"
+    },
+    {
+     "id": "17841404263308605",
+     "username": "blizzstars",
+     "invite_status": "Pending"
+    },
+    {
+     "id": "17841413839521082",
+     "username": "efight.clubrd",
+     "invite_status": "Accepted"
+    }
+   ]
+  },
+  {
+   "id_cola": "oasis23-campeon-mtk-historia",
+   "tipo": "historia",
+   "hora": "2026-12-20 16:08",
+   "publicado": "18031986122869215",
+   "media_id": "18031986122869215",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "replies": null,
+    "shares": null,
+    "total_interactions": null,
+    "navigation": null
+   }
+  },
+  {
+   "id_cola": "oasis24-campeon-mtk-feed",
+   "tipo": "feed",
+   "hora": "2026-12-20 16:08",
+   "publicado": "https://www.instagram.com/p/DhLuyRVnEQ9/",
+   "nota": "no está en el perfil (archivado o borrado)"
+  },
+  {
+   "id_cola": "oasis25-reel-smash-gf",
+   "tipo": "reel",
+   "hora": "2026-12-20 18:52",
+   "publicado": "https://www.instagram.com/reel/DhMCWrfhM7b/",
+   "media_id": "17913517611669808",
+   "likes": 1,
+   "comentarios": 0,
+   "timestamp": "2026-12-20T23:02:57+0000",
+   "insights": {
+    "reach": null,
+    "views": null,
+    "shares": null,
+    "saved": null,
+    "total_interactions": null,
+    "ig_reels_avg_watch_time": null
+   },
+   "colaboradores": [
+    {
+     "id": "17841413839521082",
+     "username": "efight.clubrd",
+     "invite_status": "Pending"
+    },
+    {
+     "id": "17841408547624880",
+     "username": "primusgamingpi",
+     "invite_status": "Pending"
+    },
+    {
+     "id": "17841404263308605",
+     "username": "blizzstars",
+     "invite_status": "Accepted"
+    }
+   ]
+  }
+ ]
+}
