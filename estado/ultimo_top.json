@@ -1,177 +1,132 @@
 [
  {
-  "puntaje": 11.7,
-  "titular": "Juegos rebajados a menos de 20€ actualmente que arrasan en las eShop de Nintendo Switch 2 y Nintendo Switch: Spyro Reignited Trilogy, Street Fighter 6, Stray y más",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports · bono Franquicia grande"
- },
- {
-  "puntaje": 11.0,
-  "titular": "Avatar Legends: The Fighting Game confirma novedades de su actualización 5.0 con Tagah y más",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports · bono Franquicia grande"
- },
- {
-  "puntaje": 9.8,
+  "puntaje": 9.5,
   "titular": "Tigers prospect Thayron Liranzo has two five-RBI games in six days in the Dominican Republic",
   "motivo": "1 fuente · bono RD"
  },
  {
-  "puntaje": 9.2,
+  "puntaje": 7.6,
   "titular": "Un directivo de PlayStation cree que la IA puede ser la cura para los presupuestos desorbitados en videojuegos",
-  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 7.3,
+  "puntaje": 7.2,
   "titular": "💀 Befriend the dead 🔥 Burn witches at the stake 🤑 Get money 🔁 Repeat",
   "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
  },
  {
-  "puntaje": 7.3,
+  "puntaje": 7.2,
+  "titular": "Google presenta Gemini Helium, más rápido y económico que Hydrogen para tareas a gran escala",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
+ },
+ {
+  "puntaje": 7.1,
   "titular": "IO Interactive anuncia la secuela de 007 First Light tras superar los 5 millones de copias",
   "motivo": "1 fuente · fuente oficial · bono Franquicia grande"
  },
  {
-  "puntaje": 6.9,
+  "puntaje": 6.7,
   "titular": "Dan Da Dan tendrá una película en 2028 que adaptará el arco de Zuma del manga",
   "motivo": "2 fuentes · 2 en las últimas 6 h"
  },
  {
-  "puntaje": 6.8,
+  "puntaje": 6.6,
   "titular": "Brian_F discusses the biggest winners and losers of the recent balance patch for Street Fighter 6",
   "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
  },
  {
-  "puntaje": 6.7,
+  "puntaje": 6.5,
   "titular": "One Piece Film God Valley revela su primer avance y confirma su estreno en 2027",
   "motivo": "2 fuentes · 2 en las últimas 6 h"
  },
  {
   "puntaje": 6.5,
-  "titular": "Ace Combat 8: Wings of Theve ya tiene una demo con sus primeras cuatro misiones",
+  "titular": "Los mejores videojuegos de 2026. Estos son los 25 juegos que no deberías dejar pasar",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 6.4,
-  "titular": "Team Yandex and Aurevia Team book M8 Main Stage; Saigon Phantom and FUT fight for last spot",
-  "motivo": "1 fuente · bono Pelea/esports"
+  "puntaje": 6.5,
+  "titular": "6 joyas independientes para Nintendo Switch y Switch 2 que han bajado a su precio mínimo histórico y puedes conseguir por menos de 4 euros",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 6.4,
+  "puntaje": 6.3,
   "titular": "Former Nintendo devs think Ocarina of Time remake \"is a perfect example of what has been lost\"",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
   "puntaje": 6.3,
-  "titular": "OG’s Counter-Strike company declared bankrupt months after €704,379 loss",
-  "motivo": "1 fuente · bono Pelea/esports"
- },
- {
-  "puntaje": 6.3,
-  "titular": "Super Mario Galaxy 2 contiene esta peculiar zona en la que Mario solo hace que dar volteretas",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 6.3,
-  "titular": "Epic Games cambia los términos de servicio, aplicables a Fortnite y más juegos, y hace responsables a los padres de lo que hagan sus hijos, incluido gastar dinero de su tarjeta",
+  "titular": "Ace Combat 8: Wings of Theve ya tiene una demo con sus primeras cuatro misiones",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
   "puntaje": 6.2,
+  "titular": "Team Yandex and Aurevia Team book M8 Main Stage; Saigon Phantom and FUT fight for last spot",
+  "motivo": "1 fuente · bono Pelea/esports"
+ },
+ {
+  "puntaje": 6.2,
+  "titular": "OG’s Counter-Strike company declared bankrupt months after €704,379 loss",
+  "motivo": "1 fuente · bono Pelea/esports"
+ },
+ {
+  "puntaje": 6.1,
   "titular": "Se hacen remakes y remasters de cualquier medianía, pero seguimos novedades del RPG que todos esperamos: Golden Sun",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
   "puntaje": 6.1,
-  "titular": "Breve: 1000xResist gratis en la Epic Games Store",
-  "motivo": "3 fuentes · fuente oficial"
+  "titular": "Epic Games cambia los términos de servicio, aplicables a Fortnite y más juegos, y hace responsables a los padres de lo que hagan sus hijos, incluido gastar dinero de su tarjeta",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 6.1,
+  "puntaje": 6.0,
   "titular": "How to Watch The Legend of Zelda Movie Direct and What to Expect",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 6.1,
+  "puntaje": 5.9,
+  "titular": "Breve: 1000xResist gratis en la Epic Games Store",
+  "motivo": "3 fuentes · fuente oficial"
+ },
+ {
+  "puntaje": 5.9,
   "titular": "Un speedrunner consigue superar GTA 6 en menos de 24 horas, un nuevo récord en la modalidad que consiste en superar el modo historia del juego",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 6.1,
+  "puntaje": 5.9,
   "titular": "El 2027 va a empezar con fuerza: este juego es de lo más turbio que he visto nunca y llega en enero",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 5.9,
+  "puntaje": 5.8,
   "titular": "Review: 8BitDo's Official Xbox Edition Halo Peripherals Are Simply Lovely",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 5.8,
-  "titular": "Melty Blood: Type Lumina crosses 700,000 copies sold only a few months ahead of sequel's release",
-  "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
- },
- {
-  "puntaje": 5.8,
+  "puntaje": 5.7,
   "titular": "Clutch tiene misiones a lo GTA o Hitman con 'múltiples rutas' que motivarán la rejugabilidad",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 5.8,
-  "titular": "Nintendo tiene previstas estas tareas de mantenimiento para los próximos días en Nintendo Switch, Nintendo Switch 2 y móviles",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
+  "puntaje": 5.6,
+  "titular": "Melty Blood: Type Lumina crosses 700,000 copies sold only a few months ahead of sequel's release",
+  "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
  },
  {
-  "puntaje": 5.8,
-  "titular": "GTA 6 no se lleva el premio a Juego del Año en los Grand Game Awards 2026: Resident Evil Requiem se corona y lista completa del resto de ganadores",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 5.8,
-  "titular": "Cómo conseguir las 5 mejores armas silenciadas en GTA 6, ideales para atracos y oportunidades de robo donde es mejor pasar desapercibido",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 5.7,
-  "titular": "JCC Pokémon Pocket recibe su Evento Emblema C2",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 5.7,
-  "titular": "Los juegos de Blasphemous y muchos más caen de precio con esta nueva promo de Team17 en la eShop de Nintendo Switch 2 y Nintendo Switch",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 5.7,
-  "titular": "Datamine parece haber filtrado detalles del DLC de Resident Evil Requiem",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 5.7,
-  "titular": "PlayStation Alemania la lía con los fans del formato físico al preguntar qué juegos encontraron bajo el árbol de Navidad cuando eran niños y se ve obligada a borrar el tuit",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 5.3,
+  "puntaje": 5.2,
   "titular": "Chainsaw Man regresará en verano de 2027 con el arco de los asesinos y un nuevo tráiler",
   "motivo": "2 fuentes · 1 en las últimas 6 h"
  },
  {
-  "puntaje": 4.9,
-  "titular": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
-  "motivo": "2 fuentes · 1 en las últimas 6 h"
- },
- {
-  "puntaje": 4.5,
+  "puntaje": 4.4,
   "titular": "Xbox y Skydance amplían su asociación con una película de Halo y una serie de Warcraft",
   "motivo": "4 fuentes · bono Franquicia grande"
  },
  {
-  "puntaje": 4.3,
-  "titular": "El primer multijugador FPS no fue un videojuego, sino un libro PvP de hace más de 40 años",
-  "motivo": "1 fuente · bono Franquicia grande"
- },
- {
-  "puntaje": 4.3,
-  "titular": "El jefe de Rockstar defiende la historia de amor de GTA 6: 'Es un acto rebelde en un mundo tan polarizado'",
+  "puntaje": 4.4,
+  "titular": "Cómo conseguir las 5 mejores armas silenciadas en GTA 6, ideales para atracos y oportunidades de robo donde es mejor pasar desapercibido",
   "motivo": "1 fuente · bono Franquicia grande"
  },
  {
@@ -185,18 +140,63 @@
   "motivo": "1 fuente · bono Franquicia grande"
  },
  {
-  "puntaje": 4.2,
-  "titular": "Los 26 del 26: Orbitals, la oda al anime clásico que conquistó el cooperativo en Switch 2",
+  "puntaje": 4.3,
+  "titular": "PlayStation Alemania la lía con los fans del formato físico al preguntar qué juegos encontraron bajo el árbol de Navidad cuando eran niños y se ve obligada a borrar el tuit",
   "motivo": "1 fuente · bono Franquicia grande"
  },
  {
   "puntaje": 4.2,
-  "titular": "Más allá de la épica: los mejores spin-offs de The Legend of Zelda",
+  "titular": "El primer multijugador FPS no fue un videojuego, sino un libro PvP de hace más de 40 años",
+  "motivo": "1 fuente · bono Franquicia grande"
+ },
+ {
+  "puntaje": 4.2,
+  "titular": "El jefe de Rockstar defiende la historia de amor de GTA 6: 'Es un acto rebelde en un mundo tan polarizado'",
   "motivo": "1 fuente · bono Franquicia grande"
  },
  {
   "puntaje": 4.2,
   "titular": "Una de las mejores misiones secundarias de GTA 6 no podría llevarse a cabo sin Lucía al volante",
+  "motivo": "1 fuente · bono Franquicia grande"
+ },
+ {
+  "puntaje": 4.1,
+  "titular": "Los 26 del 26: Orbitals, la oda al anime clásico que conquistó el cooperativo en Switch 2",
+  "motivo": "1 fuente · bono Franquicia grande"
+ },
+ {
+  "puntaje": 4.1,
+  "titular": "Más allá de la épica: los mejores spin-offs de The Legend of Zelda",
+  "motivo": "1 fuente · bono Franquicia grande"
+ },
+ {
+  "puntaje": 4.0,
+  "titular": "NetherRealm Studios shows off the motion capture work that went into the production of the Injustice 3 reveal trailer",
+  "motivo": "1 fuente · fuente oficial"
+ },
+ {
+  "puntaje": 4.0,
+  "titular": "Los encuentros aleatorios de Red Dead Redemption 2 marcaron el altísimo listón de calidad de GTA 6",
+  "motivo": "1 fuente · bono Franquicia grande"
+ },
+ {
+  "puntaje": 4.0,
+  "titular": "Así cambia la voz de Geralt en The Witcher 4 en inglés, español de España y español de Hispanoamérica",
+  "motivo": "1 fuente · bono Franquicia grande"
+ },
+ {
+  "puntaje": 4.0,
+  "titular": "8 juegos que llegarán a Nintendo Switch 2 en exclusiva en 2027",
+  "motivo": "1 fuente · bono Franquicia grande"
+ },
+ {
+  "puntaje": 3.9,
+  "titular": "Puede que no te acuerdes, pero ya has visto a la protagonista de GTA 6 en Marvel",
+  "motivo": "1 fuente · bono Franquicia grande"
+ },
+ {
+  "puntaje": 3.8,
+  "titular": "Mario ya saltaba dentro de los cuadros cuando aún faltaban años para que existiese Super Mario 64, pero lo hizo para vender muebles a lo Ikea",
   "motivo": "1 fuente · bono Franquicia grande"
  }
 ]
