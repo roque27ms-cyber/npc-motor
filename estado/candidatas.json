@@ -1,28 +1,4 @@
 {
- "3b36e89a62": {
-  "puntaje": 8.7,
-  "titular": "Aurora end Falcons’ Major defence as mezii’s Vitality reach Singapore playoffs",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports",
-  "fuentes": [
-   {
-    "fuente": "Esports Insider",
-    "titulo": "Aurora end Falcons’ Major defence as mezii’s Vitality reach Singapore playoffs",
-    "link": "https://esportsinsider.com/2026/12/aurora-end-falcons-major-defence-as-meziis-vitality-reach-singapore-playoffs",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-06T07:18+00:00",
-    "resumen": "Aurora knocked reigning Major champions Falcons out of PGL Major Singapore with a 2-1 win in Stage 3, guaranteeing a new Major champion. On the same day, Britain's William 'mezii' Merriman helped Vitality sweep NIP and book a playoff place. The post Aurora end Falcons’ Major defence as mezii’s Vitality reach Singapore playoffs appeared first on Esports Insider .",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 4.0,
-  "id": "3b36e89a62",
-  "creada": "2026-12-06T11:15+00:00",
-  "links": [
-   "https://esportsinsider.com/2026/12/aurora-end-falcons-major-defence-as-meziis-vitality-reach-singapore-playoffs"
-  ]
- },
  "5ff969f528": {
   "puntaje": 12.2,
   "titular": "Mortal Kombat confirma que su próximo juego continuará la historia de la última entrega y no será un reinicio",
@@ -21980,6 +21956,30 @@
   "creada": "2026-12-20T09:31+00:00",
   "links": [
    "https://www.dekazeta.net/io-interactive-anuncia-la-secuela-de-007-first-light-tras-superar-los-5-millones-de-copias/"
+  ]
+ },
+ "ecd80dccf4": {
+  "puntaje": 8.7,
+  "titular": "OG’s Counter-Strike company declared bankrupt months after €704,379 loss",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "Esports Insider",
+    "titulo": "OG’s Counter-Strike company declared bankrupt months after €704,379 loss",
+    "link": "https://esportsinsider.com/2026/12/ogs-counter-strike-company-declared-bankrupt-months-after-e704379-loss",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-20T07:18+00:00",
+    "resumen": "OG CS ApS, the company behind OG's Counter-Strike team, has been declared bankrupt with players and staff owed money. Its accounts showed cash nearly gone months earlier, and the case lands in the same month as Fnatic's administration. The post OG’s Counter-Strike company declared bankrupt months after €704,379 loss appeared first on Esports Insider .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 4.2,
+  "id": "ecd80dccf4",
+  "creada": "2026-12-20T11:31+00:00",
+  "links": [
+   "https://esportsinsider.com/2026/12/ogs-counter-strike-company-declared-bankrupt-months-after-e704379-loss"
   ]
  }
 }
