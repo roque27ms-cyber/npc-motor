@@ -22005,5 +22005,40 @@
   "links": [
    "https://www.nintenderos.com/nintendo-switch-2/avatar-legends-the-fighting-game-confirma-novedades-de-su-actualizacion-5-0-con-tagah-y-mas/"
   ]
+ },
+ "05b56fa07c": {
+  "puntaje": 9.9,
+  "titular": "Un directivo de PlayStation cree que la IA puede ser la cura para los presupuestos desorbitados en videojuegos",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "Un directivo de PlayStation cree que la IA puede ser la cura para los presupuestos desorbitados en videojuegos",
+    "link": "https://vandal.elespanol.com/noticia/2026354011/un-directivo-de-playstation-cree-que-la-ia-puede-ser-la-cura-para-los-presupuestos-desorbitados-en-videojuegos/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-20T11:45+00:00",
+    "resumen": "En Sony exploran varias opciones para no disparar el presupuesto de los juegos, y las nuevas herramientas de inteligencia artificial podrían ayudar a gestionar mejor los proyectos. La industria lleva mucho tiempo alertando sobre la escalada en los presupuestos, y los defensores de las herramientas de IA creen que esta tecnología ayudará a reducir costes . Esto es lo que ha comentado Luis Villegas, director de tecnología en PlayStation. No hace falta aspirar a crear un GTA 6 , algo que sólo están al alcance de Take-Two : la mayoría de superproducciones ronda varios cientos de millones de dólare",
+    "imagen": "https://media.vandal.net/m/12-2026/15/2026121517522897_1.jpg"
+   },
+   {
+    "fuente": "3DJuegos",
+    "titulo": "\"Ya hay contenido más que suficiente\". El jefe de Sony tiene claro para qué quiere la IA, y no es para hacer juegos más especiales",
+    "link": "https://www.3djuegos.com/ps5/noticias/hay-contenido-que-suficiente-jefe-sony-tiene-claro-quiere-ia-no-para-hacer-juegos-especiales",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-20T13:15+00:00",
+    "resumen": "La irrupción de la inteligencia artificial generativa en la industria de los videojuegos ha llevado a numerosas compañías a replantearse sus procesos de desarrollo, especialmente porque podía ser capaz de reducir los elevados presupuestos de AAA . Desde PlayStation han hablado acerca de estas tecnologías y son conscientes de que la IA no tiene la capacidad de crear obras únicas . El CEO de Sony, Hiroki Totoki , cree que el valor diferencial de sus contenidos sigue estando en el talento de las personas. PlayStation planea reducir costes con la IA En una reciente entrevista publicada por Sony , ",
+    "imagen": "https://i.blogs.es/edb233/original/1024_2000.jpeg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "05b56fa07c",
+  "creada": "2026-12-20T13:31+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026354011/un-directivo-de-playstation-cree-que-la-ia-puede-ser-la-cura-para-los-presupuestos-desorbitados-en-videojuegos/",
+   "https://www.3djuegos.com/ps5/noticias/hay-contenido-que-suficiente-jefe-sony-tiene-claro-quiere-ia-no-para-hacer-juegos-especiales"
+  ]
  }
 }
