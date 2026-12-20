@@ -605,6 +605,34 @@
    "texto": "Saludos para tu amigo 😂 Aquí no se escapa ni un dato.",
    "aprobada": false,
    "tipo": "Dudoso"
+  },
+  {
+   "id": "18108003293419195",
+   "accion": "responder",
+   "texto": "¡Gracias por el fuego! La segunda noche de Patria al Mando dejó muy buenas postales 🔥",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "17981788683149683",
+   "accion": "responder",
+   "texto": "Ahora que volvió el online y está otra vez en PlayStation Store y Steam, puede que más de uno lo desempolve. ¿Te animas a volver?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18145742503714945",
+   "accion": "responder",
+   "texto": "Al final la idea es disfrutarlo: cada parche trae quejas y también cosas buenas. ¿Qué es lo que más te gusta del juego ahora mismo?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18354939865248140",
+   "accion": "responder",
+   "texto": "Larry Hatsu cerró ese 2-1 con Captain America en el decisivo 🛡️",
+   "aprobada": true,
+   "tipo": "Elogio"
   }
  ]
 }
