@@ -1,39 +1,4 @@
 {
- "7f12251aba": {
-  "puntaje": 8.4,
-  "titular": "Fortnite se reinventa con Infinito, salta de una partida ganada a otra y prueba su modo en primera persona dentro de Bahía Barrera",
-  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "3DJuegos",
-    "titulo": "Fortnite se reinventa tras 9 años de historia. Epic Games abre una nueva era en el Battle Royale con Fortnite Infinito y dice adiós a los capítulos",
-    "link": "https://www.3djuegos.com/juegos/fortnite/noticias/fortnite-se-reinventa-9-anos-historia-epic-games-abre-nueva-era-battle-royale-fortnite-infinito-dice-adios-a-capitulos",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-05T23:25+00:00",
-    "resumen": "Fortnite es uno de los videojuegos que más se ha reinventado en la última década, y ahora Epic Games ha vuelto a hacerlo una vez más. Fortnite se ha despedido hace unas horas del Capítulo 7 con un evento que quedará en el recuerdo de decenas de miles de personas. Aparte de cerrar algunas tramas que llevaban años abiertas, se ha dado comienzo una nueva etapa llamada Fortnite Infinito . Esto no solo significa un mapa nuevo, sino que Epic Games ha cambiado el significado de ganar una partida. Hace unas horas se ha celebrado el evento final del Capítulo 7 , en el que se ha descubierto quién se esc",
-    "imagen": "https://i.blogs.es/969743/proyecto-nuevo-17-1-/1024_2000.jpeg"
-   },
-   {
-    "fuente": "Hobby Consolas",
-    "titulo": "Fortnite se reinventa con Infinito, salta de una partida ganada a otra y prueba su modo en primera persona dentro de Bahía Barrera",
-    "link": "https://www.hobbyconsolas.com/videojuegos/fortnite-se-reinventa-con-infinito-salta-una-partida-ganada-otra-prueba-su-modo-primera-persona-dentro-bahia-barrera_7070283_0.html",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-06T08:31+00:00",
-    "resumen": "Epic Games presenta Fortnite: Infinito con un tráiler, demostrando que la victoria es solo el comienzo y que puedes saltar de una partida a otra hasta que te paren los pies.",
-    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/06/6b15178704eed5-53152621.jpeg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.7,
-  "id": "7f12251aba",
-  "creada": "2026-12-06T09:15+00:00",
-  "links": [
-   "https://www.3djuegos.com/juegos/fortnite/noticias/fortnite-se-reinventa-9-anos-historia-epic-games-abre-nueva-era-battle-royale-fortnite-infinito-dice-adios-a-capitulos",
-   "https://www.hobbyconsolas.com/videojuegos/fortnite-se-reinventa-con-infinito-salta-una-partida-ganada-otra-prueba-su-modo-primera-persona-dentro-bahia-barrera_7070283_0.html"
-  ]
- },
  "3b36e89a62": {
   "puntaje": 8.7,
   "titular": "Aurora end Falcons’ Major defence as mezii’s Vitality reach Singapore playoffs",
@@ -21991,6 +21956,30 @@
   "creada": "2026-12-20T08:31+00:00",
   "links": [
    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWEgxd3lqMlNiTlI0NWlBOXhxeUc1RjBxU0tZSW9UQnhfRXlLVlM0bGdrZWloNG5ySTRxend6bjlrNDlGZkluNGhwaTRPVGh6QTFaVmNzcF9uSGpkcG9uZ2UySF9tSkpJZDVXRGMwTlBKcDVpUUJpTWZ0aGJiV1RBVVdxZERJNkdzdUdNam9NLVpIaWlPc3ZwcWtXX3A0TUV6TDN4Z1BqdlpYUnRyM0REcGEtQklSY0RiS3prR2lwRWhLaXVYdE5GS19tRTFoSGppeV9fdXA1QQ?oc=5"
+  ]
+ },
+ "ecff0c30c6": {
+  "puntaje": 10.2,
+  "titular": "IO Interactive anuncia la secuela de 007 First Light tras superar los 5 millones de copias",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Dekazeta",
+    "titulo": "IO Interactive anuncia la secuela de 007 First Light tras superar los 5 millones de copias",
+    "link": "https://www.dekazeta.net/io-interactive-anuncia-la-secuela-de-007-first-light-tras-superar-los-5-millones-de-copias/",
+    "tipo": "primaria",
+    "idioma": "es",
+    "fecha": "2026-12-20T08:00+00:00",
+    "resumen": "IO Interactive y Amazon MGM Studios confirman la secuela de 007 First Light, que ya supera los 5 millones de copias y llegará a Switch 2 en marzo.",
+    "imagen": "https://www.dekazeta.net/wp-content/uploads/2026/12/007-IO-Interactive-300x195.webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.5,
+  "id": "ecff0c30c6",
+  "creada": "2026-12-20T09:31+00:00",
+  "links": [
+   "https://www.dekazeta.net/io-interactive-anuncia-la-secuela-de-007-first-light-tras-superar-los-5-millones-de-copias/"
   ]
  }
 }
