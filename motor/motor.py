@@ -400,6 +400,18 @@ def publicar_directo(ahora):
         e = cargar(ruta, {})
         if e.get("publicado") or e.get("error") or e.get("hora", "") > ya:
             continue
+        # Candado anti-duplicados (20 dic 2026: un reel salió dos veces): si ya hay en IG un post con el mismo caption, no se repite.
+        if e.get("caption") and e.get("tipo") != "historia":
+            try:
+                rec = instagram._req("get", f"{instagram.IG_ID}/media", fields="caption,permalink", limit=15).get("data", [])
+                igual = next((m for m in rec if (m.get("caption") or "").strip()[:200] == e["caption"].strip()[:200]), None)
+            except Exception:
+                igual = None
+            if igual:
+                e["publicado"] = igual.get("permalink") or igual.get("id")
+                print(f"{nombre}: ya estaba en Instagram, no se repite ({e['publicado']})")
+                guardar(ruta, e)
+                continue
         try:
             if e.get("tipo") == "historia":
                 e["publicado"] = instagram.publicar_historia(e["imagen"])
