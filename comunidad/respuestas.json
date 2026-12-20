@@ -1,47 +1,6 @@
 {
  "respuestas": [
   {
-   "id": "18111103208215530",
-   "accion": "responder",
-   "texto": "Ese sería un roster de lujo. Si tuvieras que quedarte con uno solo, ¿cuál sería tu main?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "17932081203430391",
-   "accion": "responder",
-   "texto": "Dos nombres con mucha historia en el Smash dominicano ❤️",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "18185420002442188",
-   "accion": "responder",
-   "texto": "0mart tiene su propio capítulo en esta historia: es el episodio 2 del Documental Smash Bros RD 🎮",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "18049077455835496",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Dudoso — para Roque"
-  },
-  {
-   "id": "18653634838003344",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Entre usuarios"
-  },
-  {
-   "id": "18128606461906024",
-   "accion": "responder",
-   "texto": "Patria al Mando se transmite los sábados a las 2:00 p. m. por TeleRadioAmérica y por YouTube. Sigue a @efight.clubrd y @canaltrard para el enlace de cada jornada 🥊",
-   "aprobada": true
-  },
-  {
    "id": "18123969934971571",
    "accion": "responder",
    "texto": "Sí, la liga sale en vivo por YouTube y por TeleRadioAmérica, todos los sábados a las 2:00 p. m. Los enlaces los comparten @efight.clubrd y @canaltrard.",
@@ -54,22 +13,9 @@
    "aprobada": true
   },
   {
-   "id": "17916002880579799",
-   "accion": "responder",
-   "texto": "Esa es la mejor parte de ver una liga local: te llevas tecnología para tu propio main. ¿Qué es lo primero que vas a probar con Lily?",
-   "aprobada": true
-  },
-  {
    "id": "18103346687397577",
    "accion": "responder",
    "texto": "Así es, se puede ver en YouTube y también por TeleRadioAmérica. Hay jornada nueva cada sábado a las 2:00 p. m. 🔥",
-   "aprobada": true
-  },
-  {
-   "id": "18128606461906024",
-   "accion": "responder",
-   "extra": "canal-yt",
-   "texto": "La jornada 1 completa quedó grabada en YouTube, en el canal TRA Podcast Studios (@trapodcastrd). Búscala como «PATRIA AL MANDO | Liga Dominicana de Street Fighter 6».",
    "aprobada": true
   },
   {
@@ -633,6 +579,55 @@
    "texto": "Larry Hatsu cerró ese 2-1 con Captain America en el decisivo 🛡️",
    "aprobada": true,
    "tipo": "Elogio"
+  },
+  {
+   "id": "18173495158481328",
+   "accion": "responder",
+   "texto": "La transmisión completa de The Dooms Day está en el canal de YouTube de BlizzStars (@blizzstars): youtube.com/watch?v=v4vVwUwYJE0",
+   "aprobada": true,
+   "tipo": "Pregunta"
+  },
+  {
+   "id": "17917438449589912",
+   "accion": "responder",
+   "texto": "Y no se quedó ahí: terminó campeón invicto de Marvel Tōkon con un 2-0 a HAPPY en la Gran Final 💥",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "18110037545528712",
+   "accion": "responder",
+   "texto": "¡Gracias por recibir The Dooms Day! Star Platinum se llevó el SF6 sin perder una serie 🏆",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "18106880264680730",
+   "accion": "responder",
+   "texto": "Qué buen ambiente se armó en Bonao para el Smash; HAPPY lo cerró invicto con un 3-1 a Zapata.",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "18143809591552513",
+   "accion": "responder",
+   "texto": "Shen-Long le puso el cierre perfecto a la jornada en Cinema Oasis. ¡Gracias por el apoyo a la escena! 🙌",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "18002919054108854",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Entre usuarios"
+  },
+  {
+   "id": "18026172035731528",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Entre usuarios"
   }
  ]
 }
