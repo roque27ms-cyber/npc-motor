@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       url: {description: "Canal (…/@canal/live) o video", required: true}
-      modo: {description: "estado | foto | ultimos | tramo | ig | startgg (nombre = listar o slug)", required: true, default: "estado"}
+      modo: {description: "estado | foto | ultimos | tramo | ig | startgg | metricas (nombre = listar o slug)", required: true, default: "estado"}
       inicio: {description: "tramo: segundo de inicio desde el comienzo del directo", required: false, default: "0"}
       duracion: {description: "ultimos/tramo: segundos", required: false, default: "60"}
       nombre: {description: "nombre del archivo (sin extensión)", required: false, default: "clip"}
@@ -44,13 +44,18 @@ jobs:
               c = (x.get('caption') or '').lower()
               if 'blizz' in c: print('POST', x['timestamp'], x['permalink'], c[:300].replace('\n', ' '))
           PY
+      - name: Métricas de la cobertura
+        if: inputs.modo == 'metricas'
+        env:
+          NPC_IG_TOKEN: ${{ secrets.NPC_IG_TOKEN }}
+        run: python3 reels/oasis/metricas_oasis.py
       - name: start.gg
         if: inputs.modo == 'startgg'
         env:
           STARTGG_TOKEN: ${{ secrets.STARTGG_TOKEN }}
         run: pip install -q requests && python3 reels/oasis/startgg_oasis.py "${{ inputs.nombre }}"
       - name: Estado
-        if: inputs.modo != 'ig' && inputs.modo != 'startgg'
+        if: inputs.modo != 'ig' && inputs.modo != 'startgg' && inputs.modo != 'metricas'
         run: |
           mkdir -p "${{ inputs.carpeta }}"
           yt-dlp --no-warnings -J "${{ inputs.url }}" > info.json 2> err.txt || true
