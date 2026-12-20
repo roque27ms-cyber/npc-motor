@@ -17,7 +17,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
+      # Bajar SIEMPRE la punta de main al empezar (no el commit que disparó la corrida):
+      # si otra corrida acaba de publicar y guardar el estado, esta lo ve y no repite (20 dic 2026: historias duplicadas).
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
