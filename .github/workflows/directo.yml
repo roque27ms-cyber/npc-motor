@@ -1,0 +1,66 @@
+name: directo
+# Cobertura en vivo: revisa si un canal está en directo, saca fotos del momento o recorta tramos del directo (o del VOD).
+on:
+  workflow_dispatch:
+    inputs:
+      url: {description: "Canal (…/@canal/live) o video", required: true}
+      modo: {description: "estado | foto | ultimos | tramo", required: true, default: "estado"}
+      inicio: {description: "tramo: segundo de inicio desde el comienzo del directo", required: false, default: "0"}
+      duracion: {description: "ultimos/tramo: segundos", required: false, default: "60"}
+      nombre: {description: "nombre del archivo (sin extensión)", required: false, default: "clip"}
+      carpeta: {description: "carpeta de salida en el repo", required: false, default: "reels/oasis"}
+permissions:
+  contents: write
+concurrency:
+  group: directo-${{ inputs.nombre }}
+jobs:
+  directo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q -U yt-dlp && sudo apt-get -qq install -y ffmpeg >/dev/null
+      - name: Estado
+        run: |
+          mkdir -p "${{ inputs.carpeta }}"
+          yt-dlp --no-warnings -J "${{ inputs.url }}" > info.json 2> err.txt || true
+          python3 - <<'PY' | tee "${{ inputs.carpeta }}/estado.txt"
+          import json, datetime
+          try:
+              d = json.load(open('info.json'))
+              print(datetime.datetime.utcnow().isoformat()[:16], '| id:', d.get('id'), '| live:', d.get('is_live'), '| status:', d.get('live_status'),
+                    '| inicio:', d.get('release_timestamp') or d.get('timestamp'), '| dur:', d.get('duration'), '|', d.get('title'))
+          except Exception:
+              print(datetime.datetime.utcnow().isoformat()[:16], '| sin directo |', open('err.txt').read().strip()[:200])
+          PY
+      - name: Foto del momento
+        if: inputs.modo == 'foto'
+        run: |
+          U=$(yt-dlp --no-warnings -g -f "b[height<=1080]/bv*[height<=1080]" "${{ inputs.url }}" | head -1)
+          ffmpeg -y -loglevel error -live_start_index -2 -i "$U" -t 20 -vf "fps=1/4" "${{ inputs.carpeta }}/${{ inputs.nombre }}-%02d.jpg"
+          ls -la "${{ inputs.carpeta }}"
+      - name: Ultimos segundos del directo
+        if: inputs.modo == 'ultimos'
+        run: |
+          U=$(yt-dlp --no-warnings -g -f "b[height<=1080]/bv*[height<=1080]+ba" "${{ inputs.url }}" | head -1)
+          N=$(( (${{ inputs.duracion }} + 4) / 5 ))
+          ffmpeg -y -loglevel error -live_start_index -$N -i "$U" -t ${{ inputs.duracion }} -c:v libx264 -preset veryfast -crf 20 -r 30 -c:a aac -b:a 160k "${{ inputs.carpeta }}/${{ inputs.nombre }}.mp4"
+          ls -la "${{ inputs.carpeta }}"
+      - name: Tramo
+        if: inputs.modo == 'tramo'
+        run: |
+          FIN=$(( ${{ inputs.inicio }} + ${{ inputs.duracion }} ))
+          yt-dlp --no-warnings --live-from-start -f "bv*[height<=1080]+ba/b[height<=1080]" --download-sections "*${{ inputs.inicio }}-$FIN" \
+            --merge-output-format mp4 -o "tmp.%(ext)s" "${{ inputs.url }}" || yt-dlp --no-warnings -f "bv*[height<=1080]+ba/b[height<=1080]" \
+            --download-sections "*${{ inputs.inicio }}-$FIN" --force-keyframes-at-cuts --merge-output-format mp4 -o "tmp.%(ext)s" "${{ inputs.url }}"
+          ffmpeg -y -loglevel error -i tmp.mp4 -c:v libx264 -preset veryfast -crf 20 -r 30 -c:a aac -b:a 160k "${{ inputs.carpeta }}/${{ inputs.nombre }}.mp4"
+          ls -la "${{ inputs.carpeta }}"
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "NPC Latino directo"
+          git config user.email "motor@npclatino.com"
+          git add "${{ inputs.carpeta }}"
+          git diff --cached --quiet && exit 0
+          git commit -q -m "directo: ${{ inputs.modo }} ${{ inputs.nombre }} $(TZ=America/Santo_Domingo date '+%H:%M') (hora RD)"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
