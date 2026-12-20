@@ -161,3 +161,36 @@ def campeon(foto, juego, nombre, linea, podio, salida, alto=1920):
         d.text((300, yy + 29), n, font=F(B, 34), fill=BL, anchor='lm')
     primus(bg, yb + len(podio) * 70 + 20, 560 if alto == 1920 else 440)
     bg.save(salida, quality=93)
+
+
+def campeon_foto(foto, juego, nombre, linea, podio, salida, alto=1920, foco=0.30):
+    """Campeón con foto del jugador arriba y texto abajo (la cara queda libre)."""
+    H2 = alto; im = textura().convert('RGB').resize((W, 1920)).crop((0, 1920 - H2, W, 1920)) if alto != 1920 else textura().convert('RGB')
+    fh = int(H2 * (0.60 if alto == 1920 else 0.50))
+    f = Image.open(foto).convert('RGB'); k = W / f.width; f = f.resize((W, round(f.height * k)), Image.LANCZOS)
+    y0 = max(0, min(f.height - fh, int(f.height * foco) - fh // 3)); f = f.crop((0, y0, W, y0 + fh))
+    # degradado de la foto hacia el fondo
+    oy = 400 if alto == 1920 else 170; hh = fh - oy; f = f.crop((0, 0, W, hh))
+    m = Image.new('L', (1, hh))
+    for y in range(hh): m.putpixel((0, y), int(255 * min(1, y / 110, max(0, (hh - y) / (hh * 0.30)))))
+    im.paste(f, (0, oy), m.resize((W, hh)))
+    d = ImageDraw.Draw(im)
+    logos(im, 230 if alto == 1920 else 40)
+    y = fh - (40 if alto == 1920 else 30)
+    fe = F(B, 28); tw = d.textlength(juego, font=fe) + 60
+    d.rounded_rectangle([(W - tw) / 2, y, (W + tw) / 2, y + 54], 27, fill=NARANJA); d.text((W / 2, y + 27), juego, font=fe, fill=TXT_ACENTO, anchor='mm')
+    ft, t1 = ajusta(d, 'CAMPEÓN', 150 if alto == 1920 else 112, W - 100); y += 54 + t1 * 0.62
+    d.text((W / 2, y), 'CAMPEÓN', font=ft, fill=NARANJA, anchor='mm')
+    ft, t2 = ajusta(d, nombre.upper(), 96 if alto == 1920 else 76, W - 100); y += t1 * 0.55 + t2 * 0.62
+    d.text((W / 2, y), nombre.upper(), font=ft, fill=BL, anchor='mm')
+    y += t2 * 0.55 + 34; d.text((W / 2, y), linea, font=F(B, 32 if alto == 1920 else 28), fill=BL, anchor='mm')
+    y += 44
+    # podio en 2 columnas
+    cw = (W - 160 - 20) // 2
+    for i, (p, n) in enumerate(podio):
+        cx = 80 + (i % 2) * (cw + 20); cy = y + (i // 2) * 64
+        d.rounded_rectangle((cx, cy, cx + cw, cy + 54), 16, fill=(6, 24, 14), outline=(46, 120, 66), width=2)
+        d.text((cx + 22, cy + 27), p, font=F(BIG, 30), fill=NARANJA, anchor='lm'); d.text((cx + 82, cy + 27), n, font=F(B, 30), fill=BL, anchor='lm')
+    y += ((len(podio) + 1) // 2) * 64 + 16
+    primus(im, int(y), 560 if alto == 1920 else 400)
+    im.save(salida, quality=93)
