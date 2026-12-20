@@ -10,7 +10,7 @@ pl = Image.open('/home/claude/logos/primus-blanco.png')
 
 def texto(im, y, H, grande):
     d = ImageDraw.Draw(im)
-    d.text((W / 2, y), 'CAMPEÓN INVICTO', font=F(B, 42 if grande else 36), fill=NARANJA, anchor='mm')
+    d.text((W / 2, y), CFG.get('titulo','CAMPEÓN INVICTO'), font=F(B, 42 if grande else 36), fill=NARANJA, anchor='mm')
     ft, t = ajusta(d, CFG['nombre'], 150 if grande else 124, W - 70); y += 26 + t * 0.55
     d.text((W / 2 + 5, y + 6), CFG['nombre'], font=ft, fill=(20, 90, 40), anchor='mm'); d.text((W / 2, y), CFG['nombre'], font=ft, fill=BL, anchor='mm')
     y += t * 0.55 + (42 if grande else 34); d.text((W / 2, y), CFG['linea'], font=F(B, 38 if grande else 32), fill=BL, anchor='mm')
