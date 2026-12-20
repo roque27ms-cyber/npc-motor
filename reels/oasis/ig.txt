@@ -1,0 +1,5 @@
+blizzstars -> "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AUjoOlzsYJbrLZIAeeVqPTp\"}}"
+blizzstarsrd -> "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ApxIoaCMPlvQCYZdZJyI8wL\"}}"
+blizz.stars -> "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AVyoGhxMa_6YySB0ERUGBFV\"}}"
+blizzstars_rd -> "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AeDaRqwyDPbOOWOsoXYeTeZ\"}}"
+blizzstars.rd -> "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ACAbwl7aIlS21Xq1UFrrbXN\"}}"
