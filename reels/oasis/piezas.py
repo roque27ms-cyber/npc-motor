@@ -35,15 +35,12 @@ BIG, B, M = 'BasementGrotesque-Black.otf', 'Inter-Bold.otf', 'Inter-Medium.otf'
 
 
 def logos(im, y, cx=W // 2):
-    d = ImageDraw.Draw(im)
-    E = Image.open('/home/claude/logos/efc-crop.png').convert('RGB'); E = E.crop((4, 4, E.width - 4, E.height - 4))
-    ew = 200; E = E.resize((ew, int(E.height * ew / E.width)), Image.LANCZOS); eh = E.height
-    m = Image.new('L', (ew, eh)); ImageDraw.Draw(m).rounded_rectangle((0, 0, ew - 1, eh - 1), 18, fill=255)
-    s = 112; tot = ew + 24 + s; x = cx - tot // 2
-    im.paste(E, (x, y + (s - eh) // 2), m); d.rounded_rectangle((x, y + (s - eh) // 2, x + ew - 1, y + (s - eh) // 2 + eh - 1), 18, outline=NARANJA, width=3)
-    lg = Image.open(P + 'logo.png').convert('RGBA'); lg.thumbnail((96, 96)); bx = x + ew + 24
-    d.ellipse((bx, y, bx + s, y + s), fill=NAVY, outline=NARANJA, width=3)
-    im.paste(lg, (bx + s // 2 - lg.width // 2, y + s // 2 - lg.height // 2), lg)
+    """Logos de eFight Club RD y NPC sueltos, sin marco (pedido de Roque, 20 dic 2026)."""
+    E = Image.open('/home/claude/logos/efc-alpha.png').convert('RGBA'); ew = 230; E = E.resize((ew, int(E.height * ew / E.width)), Image.LANCZOS); eh = E.height; m = E
+    lg = Image.open(P + 'logo.png').convert('RGBA'); lg.thumbnail((118, 118))
+    tot = ew + 34 + lg.width; x = cx - tot // 2; s = max(eh, lg.height)
+    im.paste(E, (x, y + (s - eh) // 2), m)
+    im.paste(lg, (x + ew + 34, y + (s - lg.height) // 2), lg)
 
 
 def primus(im, y, bw=860):
