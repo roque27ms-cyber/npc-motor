@@ -24,5 +24,6 @@ mk = Image.new('L', pan.size); ImageDraw.Draw(mk).rounded_rectangle((0, 0, pan.w
 px = (W - pan.width) // 2; py = H - pan.height - 420
 bg.paste(pan, (px, py), mk); d.rounded_rectangle((px, py, px + pan.width - 1, py + pan.height - 1), 26, outline=NARANJA, width=4)
 d.text((W / 2, H - 360), 'Gracias a Primus Gaming por hacer posible este torneo', font=F(B, 32), fill=BL, anchor='mm')
-d.text((W / 2, H - 315), 'NPC LATINO  |  THE DOOMS DAY', font=F(B, 22), fill=(170, 210, 180), anchor='mm')
+d.text((W / 2, H - 300), '@primusgamingpi   @efight.clubrd', font=F(BIG, 40), fill=NARANJA, anchor='mm')
+d.text((W / 2, H - 245), 'NPC LATINO  |  THE DOOMS DAY', font=F(B, 22), fill=(170, 210, 180), anchor='mm')
 bg.save('/home/claude/oasis/oasis-primus-patrocinador-historia.jpg', quality=93)
