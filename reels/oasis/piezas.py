@@ -131,3 +131,33 @@ def foto_historia(foto, chip, linea1, linea2, salida, pie='Míralo en vivo · Yo
     d.text((W / 2, y + fh + 50), pie, font=F(B, 34), fill=BL, anchor='mm')
     primus(im, y + fh + 110, 560)
     im.save(salida, quality=92)
+
+
+def campeon(foto, juego, nombre, linea, podio, salida, alto=1920):
+    """Pieza de campeón. podio: [(puesto, nombre), ...]."""
+    H2 = alto
+    f = Image.open(foto).convert('RGB'); f = f.crop((0, int(f.height * 0.12), f.width, f.height)).filter(ImageFilter.GaussianBlur(5)); k = max(W / f.width, H2 / f.height)
+    f = f.resize((round(f.width * k), round(f.height * k)), Image.LANCZOS); x0 = (f.width - W) // 2; y0 = (f.height - H2) // 2
+    bg = f.crop((x0, y0, x0 + W, y0 + H2))
+    tinte = Image.new('RGB', (W, H2), FONDO); bg = Image.blend(bg, tinte, 0.55)
+    g = Image.new('L', (1, H2))
+    for y in range(H2):
+        t = y / H2; g.putpixel((0, y), int(230 if t < 0.30 else 230 * max(0, (0.48 - t) / 0.18) if t < 0.48 else 240 * min(1, max(0, (t - 0.55) / 0.15))))
+    bg = Image.composite(Image.new('RGB', (W, H2), FONDO), bg, g.resize((W, H2)))
+    d = ImageDraw.Draw(bg)
+    top = 250 if alto == 1920 else 60
+    logos(bg, top)
+    fe = F(B, 30); tw = d.textlength(juego, font=fe) + 64; yc = top + 150
+    d.rounded_rectangle([(W - tw) / 2, yc, (W + tw) / 2, yc + 58], 29, fill=NARANJA); d.text((W / 2, yc + 29), juego, font=fe, fill=TXT_ACENTO, anchor='mm')
+    ft, t1 = ajusta(d, 'CAMPEÓN', 170, W - 100); d.text((W / 2, yc + 160), 'CAMPEÓN', font=ft, fill=NARANJA, anchor='mm')
+    ft, t2 = ajusta(d, nombre.upper(), 110, W - 100); d.text((W / 2, yc + 160 + t1 * 0.55 + t2 * 0.62), nombre.upper(), font=ft, fill=BL, anchor='mm')
+    d.text((W / 2, yc + 160 + t1 * 0.55 + t2 * 1.2 + 30), linea, font=F(B, 36), fill=BL, anchor='mm')
+    # podio abajo
+    yb = H2 - (760 if alto == 1920 else 470)
+    for i, (p, n) in enumerate(podio):
+        yy = yb + i * 70
+        d.rounded_rectangle((180, yy, W - 180, yy + 58), 18, fill=(6, 24, 14), outline=(46, 120, 66), width=2)
+        d.text((215, yy + 29), p, font=F(BIG, 34), fill=NARANJA, anchor='lm')
+        d.text((300, yy + 29), n, font=F(B, 34), fill=BL, anchor='lm')
+    primus(bg, yb + len(podio) * 70 + 20, 560 if alto == 1920 else 440)
+    bg.save(salida, quality=93)
