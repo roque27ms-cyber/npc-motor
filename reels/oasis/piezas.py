@@ -76,7 +76,7 @@ def envivo(salida):
     for linea, col in (('TORNEO DE', NARANJA), ('CIERRE DE AÑO', NARANJA)):
         ft, tam = ajusta(d, linea, 104, W - 140); d.text((W / 2, y), linea, font=ft, fill=col, anchor='mm'); y += int(tam * 1.02)
     y += 30
-    d.text((W / 2, y), 'Smash Ultimate  ·  Marvel Tōkon', font=F(B, 44), fill=BL, anchor='mm'); y += 110
+    d.text((W / 2, y), 'Smash Ultimate  ·  SF6  ·  Marvel Tōkon', font=F(B, 40), fill=BL, anchor='mm'); y += 110
     # caja YouTube
     t1 = 'Míralo en YouTube'; t2 = '@BlizzStars'
     d.rounded_rectangle((140, y, W - 140, y + 200), 30, fill=NAVY, outline=NARANJA, width=4)
@@ -88,3 +88,33 @@ def envivo(salida):
 
 if __name__ == '__main__':
     envivo(sys.argv[1] if len(sys.argv) > 1 else '/home/claude/oasis/oasis-envivo-historia.jpg')
+
+
+def boletin(n, hora, bloques, salida, titular=('THE DOOMS DAY', 'ASÍ VA EL TORNEO'), pie='Bracket en vivo: start.gg  ·  The Oasis Fight Club x Primus Gaming'):
+    """bloques: [(juego, sub, [(ganador, marcador, perdedor, ronda), ...]), ...]"""
+    im = textura().convert('RGB'); d = ImageDraw.Draw(im)
+    logos(im, 250)
+    fe = F(B, 30); t = f'BOLETÍN #{n}  ·  {hora}'; tw = d.textlength(t, font=fe) + 64
+    d.rounded_rectangle([(W - tw) / 2, 392, (W + tw) / 2, 450], 29, fill=NARANJA)
+    d.text((W / 2, 421), t, font=fe, fill=TXT_ACENTO, anchor='mm')
+    ft, tam = ajusta(d, titular[0], 104, W - 140); d.text((W / 2, 520), titular[0], font=ft, fill=NARANJA, anchor='mm')
+    ft, tam2 = ajusta(d, titular[1], 64, W - 140); d.text((W / 2, 520 + tam * 0.9), titular[1], font=ft, fill=BL, anchor='mm')
+    y = 660
+    for juego, sub, filas in bloques:
+        h = 70 + 52 * len(filas)
+        d.rounded_rectangle((60, y, W - 60, y + h), 26, fill=NAVY, outline=(46, 120, 66), width=2)
+        d.text((92, y + 38), juego, font=F(BIG, 36), fill=NARANJA, anchor='lm')
+        d.text((W - 92, y + 38), sub, font=F(B, 24), fill=(170, 210, 180), anchor='rm')
+        yy = y + 92
+        for g, m, p, r in filas:
+            d.text((92, yy), g, font=F(B, 30), fill=BL, anchor='lm')
+            x = 92 + d.textlength(g, font=F(B, 30)) + 16
+            d.text((x, yy), m, font=F(BIG, 30), fill=NARANJA, anchor='lm'); x += d.textlength(m, font=F(BIG, 30)) + 16
+            d.text((x, yy), p, font=F(M, 30), fill=(200, 215, 205), anchor='lm')
+            d.text((W - 92, yy), r, font=F(M, 22), fill=(150, 190, 160), anchor='rm')
+            yy += 52
+        y += h + 22
+    d.text((W / 2, y + 8), pie, font=F(M, 24), fill=(200, 225, 205), anchor='mm')
+    primus(im, y + 40, 560)
+    im.save(salida, quality=92)
+    return y
