@@ -1,2 +1,2 @@
-subir_reels_oasis.py
-# 2026-12-20T22:50:49Z
+cronica_oasis.py
+# 2026-12-20T23:57:50Z
