@@ -53,46 +53,58 @@ def texto(x, y, s, f='R', t=10.5, col=GRIS, ancho=None, lead=None):
 
 # ---------- 1. Portada
 fondo(); pag[0] += 1
-i = ImageReader('/home/claude/rep/portada.jpg'); c.saveState(); c.setFillAlpha(0.45); c.drawImage(i, 0, H - W * 625 / 1080, W, W * 625 / 1080); c.restoreState()
-c.setFillColor(FONDO); c.setFillAlpha(1); c.rect(0, 0, W, H - W * 625 / 1080 + 2, 0, 1); c.setFillAlpha(1)
+i = ImageReader('/home/claude/rep/portada.jpg'); c.saveState(); c.setFillAlpha(1); c.drawImage(i, 0, H - W * 1000 / 1240, W, W * 1000 / 1240); c.restoreState()
+c.setFillColor(FONDO); c.setFillAlpha(1); c.rect(0, 0, W, H - W * 1000 / 1240 + 2, 0, 1); c.setFillAlpha(1)
 img(EFC, M, H - 90, h=52); img(NPC, M + 122, H - 84, h=40)
 c.setFillColor(ACENTO); c.roundRect(M, 330, 205, 24, 12, 0, 1); c.setFillColor(FONDO); c.setFont('B', 10); c.drawString(M + 14, 338, 'REPORTE DE COBERTURA')
-c.setFillColor(white); c.setFont('Big', 46); c.drawString(M, 270, 'THE DOOMS DAY'); c.setFont('Big', 22); c.setFillColor(ACENTO); c.drawString(M, 240, 'THE OASIS FIGHT CLUB x PRIMUS GAMING')
+c.setFillColor(white); c.setFont('Big', 46); c.drawString(M, 270, 'THE DOOMS DAY'); c.setFont('Big', 22); c.setFillColor(ACENTO); c.drawString(M, 240, 'EFIGHT CLUB RD x PRIMUS GAMING')
 texto(M, 205, 'Cinema Oasis, Bonao · Domingo 20 de diciembre de 2026', 'M', 12, white)
 texto(M, 186, 'Street Fighter 6 · Super Smash Bros. Ultimate · Marvel Tōkon', 'R', 11)
+texto(M, 166, 'Reporte elaborado el mismo día del evento', 'M', 10, ACENTO)
 c.setFillColor(TENUE); c.setFont('B', 9); c.drawString(M, 120, 'PREPARADO PARA')
 img(PRI, M, 86, w=190)
 texto(M, 56, 'Por NPC Latino, medio de esports y videojuegos · @npclatino · npclatino.com', 'R', 9, TENUE)
 c.showPage()
 
 # ---------- 2. Resumen
-cabecera('RESUMEN DE LA COBERTURA', 'Lo que NPC Latino publicó en Instagram (@npclatino) durante el torneo')
+import csv
+DAT = list(csv.reader(open('/home/claude/rep/mbs.txt')))
+HIS = [r for r in DAT if r[1] == 'Historia']; FEED = [r for r in DAT if r[1] != 'Historia']
+sm = lambda L, i: sum(int(r[i] or 0) for r in L)
+mil = lambda n: f'{n/1000:.1f}K'.replace('.0K', 'K') if n >= 1000 else str(n)
+cabecera('RESUMEN DE LA COBERTURA', 'Instagram de @npclatino el 20 de diciembre · cifras de Meta Business Suite')
 y = H - 205
-kpis = [('25', 'piezas publicadas', '8 en el feed y 17 historias'), ('100%', 'con la marca Primus', 'logo o banner en cada pieza'),
-        ('8', 'colaboraciones', 'con @primusgamingpi como coautor'), ('3', 'campeones', 'cubiertos en vivo, juego por juego'),
-        ('50', 'jugadores', 'inscritos en start.gg'), ('11.4K', 'seguidores', 'de @npclatino')]
+kpis = [(mil(sm(DAT, 6)), 'visualizaciones', 'entre feed, reels e historias'), (mil(sm(DAT, 3)), 'alcance acumulado', 'suma del alcance de cada pieza'),
+        (str(sm(DAT, 7)), 'interacciones', f'{sm(DAT, 5)} me gusta · {sm(DAT, 4)} veces compartido'), (str(len(DAT)), 'publicaciones', f'{len(FEED)} en el feed y {len(HIS)} historias'),
+        (str(len(FEED)), 'colaboraciones', 'con @primusgamingpi como coautor'), ('3', 'campeones', 'cubiertos en vivo, juego por juego')]
 cw, ch = (W - 2 * M - 2 * 14) / 3, 92
-for k, (n, l, s) in enumerate(kpis):
+for k, (n, l, s_) in enumerate(kpis):
     x = M + (k % 3) * (cw + 14); yy = y - (k // 3) * (ch + 14) - ch
     c.setFillColor(VERDE); c.roundRect(x, yy, cw, ch, 10, 0, 1)
     c.setFillColor(ACENTO); c.setFont('Big', 30); c.drawString(x + 14, yy + 48, n)
     c.setFillColor(white); c.setFont('B', 10.5); c.drawString(x + 14, yy + 30, l)
-    c.setFillColor(GRIS); c.setFont('R', 8.5); c.drawString(x + 14, yy + 15, s)
-y -= 2 * ch + 14 + 40
+    c.setFillColor(GRIS); c.setFont('R', 8.5); c.drawString(x + 14, yy + 15, s_)
+y -= 2 * ch + 14 + 22
+c.setFillColor(ACENTO); c.roundRect(M, y - 50, W - 2 * M, 58, 10, 0, 1)
+texto(M + 14, y - 12, 'REPORTE DEL MISMO DÍA DEL EVENTO', 'B', 10, FONDO)
+texto(M + 14, y - 27, 'Estas cifras se tomaron la noche del 20 de diciembre, horas después de publicar. Van a seguir subiendo durante', 'M', 9, FONDO)
+texto(M + 14, y - 40, 'la semana: todo el contenido del feed queda publicado en @npclatino de forma permanente y no se archivará.', 'M', 9, FONDO)
+y -= 82
 y = texto(M, y, 'CÓMO ESTUVO PRESENTE PRIMUS', 'B', 12, ACENTO) - 4
 puntos = [
-    'Historia dedicada «Patrocinador oficial» con la imagen de la marca, publicada al inicio de la jornada.',
-    'Logo o banner de Primus en las 25 piezas: boletines, historias del directo, reels y posts de campeón.',
-    '@primusgamingpi como coautor de los 8 posts del feed y reels, que aparecen también en el perfil de Primus.',
-    'Logo de Primus con la etiqueta «PATROCINADOR OFICIAL» en las piezas de los tres campeones (feed e historia).',
-    'Marca en el nombre oficial del torneo en start.gg, «The Oasis Fight Club x Primus Gaming: The Dooms Day», y en la transmisión de @BlizzStars en YouTube (más de 3 horas en vivo).',
+    'Historia dedicada «Patrocinador oficial» con la imagen de la marca, y una historia que lleva a los productos «disponibles en @primusgamingpi».',
+    'Logo o banner de Primus en todas las piezas diseñadas por NPC: boletines, historias del directo, reels y posts de campeón.',
+    f'@primusgamingpi como coautor de los {len(FEED)} posts y reels del feed, que aparecen también en el perfil de Primus. Solo ellos suman {mil(sm(FEED, 6))} visualizaciones.',
+    'Logo de Primus con la etiqueta «PATROCINADOR OFICIAL» en las piezas de los campeones (feed e historia).',
+    'Crónica del torneo publicada en npclatino.com, con Primus Gaming como patrocinador oficial y enlace a su perfil.',
+    'Marca en el nombre oficial del torneo de eFight Club RD y Primus Gaming, y en la transmisión de @BlizzStars en YouTube (más de 3 horas en vivo).',
 ]
-for p in puntos:
+for p_ in puntos:
     c.setFillColor(ACENTO); c.circle(M + 4, y + 3.5, 2.6, 0, 1)
-    y = texto(M + 16, y, p, 'R', 10.5, GRIS, W - 2 * M - 16) - 6
+    y = texto(M + 16, y, p_, 'R', 10, GRIS, W - 2 * M - 16) - 3
 y -= 10
 y = texto(M, y, 'ENTREGA EN TIEMPO REAL', 'B', 12, ACENTO) - 4
-y = texto(M, y, 'La cobertura se hizo durante el evento, sin esperar al cierre: 7 boletines con resultados de start.gg, historias de las llaves más importantes, 5 reels con los momentos decisivos del directo y los posts de campeón de cada juego minutos después de cada Gran Final.', 'R', 10.5, GRIS, W - 2 * M)
+y = texto(M, y, f'Desde las 10:12 a. m. en Cinema Oasis hasta el cierre: {len(HIS)} historias (boletines de start.gg, momentos del directo y clips del lugar), {sum(1 for r in FEED if r[1]=="Reel")} reels y los posts de campeón minutos después de cada Gran Final.', 'R', 10, GRIS, W - 2 * M)
 c.showPage()
 
 # ---------- 3. Resultados
@@ -131,32 +143,55 @@ for k, (r, t) in enumerate(rs):
     c.setFillColor(TENUE); c.setFont('R', 8); c.drawString(M + k * (hw + 10), y - hh - 12, t)
 c.showPage()
 
-# ---------- 5. Detalle
-cabecera('DETALLE DE PUBLICACIONES', 'Feed y reels de @npclatino, en colaboración con @primusgamingpi, @efight.clubrd y @blizzstars')
-rows = [('12:28', 'Reel', 'Shen-Long a la Winners Final · Marvel Tōkon', 'instagram.com/reel/DhLXgwdHAsJ', '7', '1'),
-        ('13:15', 'Reel', 'Larry Hatsu gana el decisivo · Marvel Tōkon', 'instagram.com/reel/DhLa2EWxb2C', '13', '2'),
-        ('14:00', 'Reel', 'Star Platinum 3-0 a Bryan-D · SF6', 'instagram.com/reel/DhLf8bphqvq', '24', '0'),
-        ('14:50', 'Reel', 'Cierre de la Gran Final · SF6', 'instagram.com/reel/DhLmXZ0P9aa', '25', '1'),
-        ('14:56', 'Post', 'Campeón SF6: Star Platinum', 'instagram.com/p/DhLmjFrmrWG', '26', '1'),
-        ('15:16', 'Post', 'Campeón Smash: HAPPY', 'instagram.com/p/DhLovMfIDeb', '43', '1'),
-        ('16:08', 'Post', 'Campeón Marvel Tōkon: Shen-Long', 'instagram.com/p/DhLuyRVnEQ9', '–', '–'),
-        ('18:52', 'Reel', 'Cierre de la Gran Final · Smash', 'instagram.com/reel/DhMCWrfhM7b', '2', '0')]
-cols = [M, M + 40, M + 76, M + 268, W - M - 98, W - M - 38]
-y = H - 205
-c.setFillColor(VERDE); c.rect(M, y - 8, W - 2 * M, 24, 0, 1)
-c.setFillColor(ACENTO); c.setFont('B', 8.5)
-for x, t in zip(cols, ['HORA', 'TIPO', 'CONTENIDO', 'ENLACE', 'ME GUSTA', 'COMENT.']):
-    c.drawRightString({'ME GUSTA': W - M - 62, 'COMENT.': W - M - 8}[t], y, t) if t in ('ME GUSTA', 'COMENT.') else c.drawString(x + 6, y, t)
-y -= 26
-for r in rows:
-    c.setFont('R', 8.8); c.setFillColor(GRIS)
-    c.drawString(cols[0] + 6, y, r[0]); c.drawString(cols[1] + 6, y, r[1]); c.setFillColor(white); c.drawString(cols[2] + 6, y, r[2])
-    c.setFillColor(ACENTO); c.setFont('R', 8); c.drawString(cols[3] + 6, y, r[3]); c.setFont('R', 8.8); c.linkURL('https://www.' + r[3], (cols[3], y - 3, cols[4] - 20, y + 10))
-    c.setFillColor(white); c.drawRightString(W - M - 62, y, r[4]); c.drawRightString(W - M - 8, y, r[5])
-    c.setStrokeColor(VERDE); c.setLineWidth(0.6); c.line(M, y - 8, W - M, y - 8); y -= 24
-c.setFillColor(white); c.setFont('B', 9); c.drawString(cols[2] + 6, y, 'Total'); c.drawRightString(W - M - 62, y, '140'); c.drawRightString(W - M - 8, y, '6')
-y -= 34
-y = texto(M, y, 'Historias (17): en vivo, 7 boletines, patrocinador oficial, 4 historias del directo y las piezas de campeón de los tres juegos. Todas llevan el logo o el banner de Primus.', 'R', 10, GRIS, W - 2 * M) - 8
-y = texto(M, y, 'Sobre las cifras', 'B', 10, ACENTO)
-y = texto(M, y, 'Me gusta y comentarios tomados de la API de Instagram la noche del 20 de diciembre, a pocas horas de publicado. Las publicaciones en colaboración suman también la interacción que reciben desde los perfiles de los coautores. El alcance y las reproducciones se completan cuando las herramientas de analítica terminan de procesar el día.', 'R', 9.5, GRIS, W - 2 * M)
+# ---------- 5. Feed
+cabecera('FEED Y REELS', 'En colaboración con @primusgamingpi, @efight.clubrd y @blizzstars')
+LINK = {'Reel cierre Gran Final Smash': 'instagram.com/reel/DhMCWrfhM7b', 'Campeón Smash: HAPPY': 'instagram.com/p/DhLovMfIDeb', 'Campeón SF6: Star Platinum': 'instagram.com/p/DhLmjFrmrWG',
+        'Reel cierre Gran Final SF6': 'instagram.com/reel/DhLmXZ0P9aa', 'Reel Star Platinum 3-0 a Bryan-D': 'instagram.com/reel/DhLf8bphqvq', 'Reel Larry Hatsu': 'instagram.com/reel/DhLa2EWxb2C', 'Reel Shen-Long': 'instagram.com/reel/DhLXgwdHAsJ'}
+
+
+def tabla(y, encab, filas, xs, der, tam=8.8, alto=22):
+    c.setFillColor(VERDE); c.rect(M, y - 8, W - 2 * M, 24, 0, 1); c.setFillColor(ACENTO); c.setFont('B', 8)
+    for x, t, d in zip(xs, encab, der): c.drawRightString(x, y, t) if d else c.drawString(x, y, t)
+    y -= 24
+    for f in filas:
+        for k, (x, t, d) in enumerate(zip(xs, f, der)):
+            neg = f[0] == 'Total'
+            c.setFont('B' if neg else ('R' if k else 'M'), tam); c.setFillColor(white if (neg or d) else GRIS)
+            c.drawRightString(x, y, t) if d else c.drawString(x, y, t)
+        if f[0] != 'Total': c.setStrokeColor(VERDE); c.setLineWidth(0.6); c.line(M, y - 7, W - M, y - 7)
+        y -= alto
+    return y
+
+
+n = lambda v: f'{int(v):,}'.replace(',', '.') if v else '–'
+xs = [M + 6, M + 46, W - M - 250, W - M - 190, W - M - 130, W - M - 70, W - M - 6]
+der = [0, 0, 1, 1, 1, 1, 1]
+filas = [[r[0], r[8], n(r[6]), n(r[3]), n(r[5]), n(r[4]), n(r[7])] for r in sorted(FEED, key=lambda r: [int(x) for x in r[0].split(':')])]
+filas.append(['Total', '', n(sm(FEED, 6)), n(sm(FEED, 3)), n(sm(FEED, 5)), n(sm(FEED, 4)), n(sm(FEED, 7))])
+y = tabla(H - 205, ['HORA', 'PUBLICACIÓN', 'VISUALIZ.', 'ALCANCE', 'ME GUSTA', 'COMPART.', 'INTERACC.'], filas, xs, der, alto=24)
+y -= 16
+y = texto(M, y, 'Enlaces', 'B', 10, ACENTO)
+for r in sorted(FEED, key=lambda r: [int(x) for x in r[0].split(':')]):
+    c.setFillColor(GRIS); c.setFont('R', 8.5); c.drawString(M, y, r[8]); c.setFillColor(ACENTO); c.drawString(M + 190, y, LINK[r[8]]); c.linkURL('https://www.' + LINK[r[8]], (M + 190, y - 3, M + 400, y + 9)); y -= 14
+y -= 22
+c.setFillColor(VERDE); c.roundRect(M, y - 128, W - 2 * M, 140, 10, 0, 1)
+img('/home/claude/npc-motor/fotos/oasis-campeon-smash-feed.jpg', M + 10, y - 118, h=120)
+x = M + 10 + 96 + 16
+texto(x, y - 8, 'EN LA WEB · NPCLATINO.COM', 'B', 9, ACENTO)
+yy = texto(x, y - 26, 'The Dooms Day en Cinema Oasis: Star Platinum, HAPPY y Shen-Long, campeones invictos', 'B', 12, white, W - M - x - 12, 15)
+yy = texto(x, yy - 2, 'Crónica con los resultados de los tres juegos, el camino de cada campeón, los reels del torneo y a Primus Gaming como patrocinador oficial, con enlace a @primusgamingpi. Publicada el 20 de diciembre.', 'R', 9, GRIS, W - M - x - 12)
+u = 'npclatino.com/uncategorized/2026/the-dooms-day-cinema-oasis-resultados'
+c.setFillColor(ACENTO); c.setFont('R', 8.5); c.drawString(x, yy - 4, u); c.linkURL('https://' + u + '/', (x, yy - 8, W - M, yy + 6))
+c.showPage()
+
+# ---------- 6. Historias
+cabecera('HISTORIAS', f'Las {len(HIS)} historias del día: las diseñadas por NPC y los clips grabados en Cinema Oasis')
+xs = [M + 6, M + 46, W - M - 250, W - M - 175, W - M - 100, W - M - 6]; der = [0, 0, 1, 1, 1, 1]
+orden = sorted(HIS, key=lambda r: [int(x) for x in r[0].split(':')])
+lab = lambda r: (('Clip / foto en el lugar' if r[2] else 'Pieza de NPC') + (' · ' + r[8] if r[8] else ''))[:42]
+filas = [[r[0], lab(r), n(r[6]), n(r[3]), n(r[4]), n(r[7])] for r in orden]
+filas.append(['Total', '', n(sm(HIS, 6)), n(sm(HIS, 3)), n(sm(HIS, 4)), n(sm(HIS, 7))])
+y = tabla(H - 200, ['HORA', 'HISTORIA', 'VISUALIZ.', 'ALCANCE', 'COMPART.', 'INTERACC.'], filas, xs, der, tam=8, alto=15.2)
+y -= 10
+texto(M, y, 'Cifras de Meta Business Suite la noche del 20 de diciembre, el mismo día del evento; las historias siguen sumando vistas hasta 24 horas después de publicadas. El alcance acumulado suma el de cada pieza, así que una misma cuenta puede contar más de una vez. Una historia sin alcance (–) es una que Instagram aún no había procesado.', 'R', 8.5, TENUE, W - 2 * M)
 c.showPage(); c.save(); print('ok')
