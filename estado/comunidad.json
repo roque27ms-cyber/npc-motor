@@ -2403,7 +2403,10 @@
    "texto": "Duroooo🔥🔥🔥",
    "fecha": "2026-12-21T01:29:50+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Remontar en pleno desempate y con Sagat: así se gana una serie 🔥",
+   "respuesta_id": "18036129617920109",
+   "hecho": "2026-12-21T12:52:11.323934+00:00"
   },
   "18040224488931213": {
    "post": "18123903779051589",
@@ -2453,7 +2456,10 @@
    "texto": "El mejor 🙌 @droker_fighter",
    "fecha": "2026-12-21T06:02:27+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Esa remontada dice mucho de Droker: no soltó la serie ni en el desempate 🙌",
+   "respuesta_id": "18357033331249336",
+   "hecho": "2026-12-21T12:52:13.362014+00:00"
   },
   "18133946473807000": {
    "post": "18110914658198236",
@@ -2463,7 +2469,7 @@
    "texto": "@dan_of_metal Cuando juegas de manera competitiva, cada numerito cuenta, son cosas que uno tiene que estar al pendiente todo el tiempo",
    "fecha": "2026-12-21T07:58:06+0000",
    "padre": "18138242065769889",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "18057866408814913": {
    "post": "18110914658198236",
@@ -2473,7 +2479,7 @@
    "texto": "@rafael_epelde el problema con los Trow lopps es que lo convierte en un juego de adivinar en lugar de un juego técnico, y digan lo que digan, adivinar no es habilidad, solo estás tirando una moneda al aire",
    "fecha": "2026-12-21T07:59:59+0000",
    "padre": "18186269548432530",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "18142688602726900": {
    "post": "18110914658198236",
@@ -2487,9 +2493,9 @@
   }
  },
  "resumen": {
-  "respondidas": 0,
-  "pendientes": 18,
-  "t": "2026-12-21T12:46:29.181768+00:00"
+  "respondidas": 2,
+  "pendientes": 14,
+  "t": "2026-12-21T12:52:03.759682+00:00"
  },
  "ultima_captura": "2026-12-21T12:16:56.805923+00:00"
 }
