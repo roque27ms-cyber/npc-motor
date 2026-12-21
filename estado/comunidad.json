@@ -2525,7 +2525,7 @@
    "texto": "@npclatino jajaja si",
    "fecha": "2026-12-21T17:52:03+0000",
    "padre": "17901576537654423",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "18108053942408562": {
    "post": "18110914658198236",
@@ -2535,7 +2535,10 @@
    "texto": "Sanguief, riu y Ken",
    "fecha": "2026-12-21T17:51:50+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Zangief, Ryu y Ken, la terna de siempre 😄 Si tuvieras que quedarte con uno, ¿a cuál crees que le cambia más la vida este parche?",
+   "respuesta_id": "18050525036842470",
+   "hecho": "2026-12-21T23:53:49.424919+00:00"
   },
   "17918390340477131": {
    "post": "18115003010525075",
@@ -2555,7 +2558,7 @@
    "texto": "Sanguief, riu y Ken",
    "fecha": "2026-12-21T19:31:38+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "18206824477375900": {
    "post": "17962633362294489",
@@ -2565,13 +2568,16 @@
    "texto": "Fue eso después del parche con los nerfs de blanca?",
    "fecha": "2026-12-21T23:05:52+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Sí, fue después: el parche salió el 17 de diciembre y The Dooms Day se jugó el domingo 20. Star Platinum terminó campeón invicto jugando con Blanka.",
+   "respuesta_id": "18131433919676333",
+   "hecho": "2026-12-21T23:53:50.939854+00:00"
   }
  },
  "resumen": {
-  "respondidas": 0,
-  "pendientes": 19,
-  "t": "2026-12-21T23:46:34.723295+00:00"
+  "respondidas": 2,
+  "pendientes": 15,
+  "t": "2026-12-21T23:53:42.151031+00:00"
  },
  "ultima_captura": "2026-12-21T23:16:26.296514+00:00"
 }
