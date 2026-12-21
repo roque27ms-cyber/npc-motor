@@ -1,28 +1,4 @@
 {
- "44457a4cd0": {
-  "puntaje": 10.3,
-  "titular": "Grand Theft Auto VI Review",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "This Week in Videogames",
-    "titulo": "Grand Theft Auto VI Review",
-    "link": "https://thisweekinvideogames.com/review/grand-theft-auto-vi/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-07T03:32+00:00",
-    "resumen": "GTA VI stands as a monumental technical and artistic achievement, unlikely to be met or surpassed until the next time Rockstar steps up. The post Grand Theft Auto VI Review appeared first on This Week in Videogames - TWIV .",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.7,
-  "id": "44457a4cd0",
-  "creada": "2026-12-07T04:15+00:00",
-  "links": [
-   "https://thisweekinvideogames.com/review/grand-theft-auto-vi/"
-  ]
- },
  "4caaba0e2a": {
   "puntaje": 12.5,
   "titular": "G2 rebuilds VALORANT roster around Masters London champion kiNgg as in-game leader",
@@ -22039,6 +22015,30 @@
   "creada": "2026-12-20T22:16+00:00",
   "links": [
    "https://tierragamer.com/noticias/videojuegos/the-legend-of-zelda-movie-direct-horario-en-mexico-y-donde-verlo/"
+  ]
+ },
+ "122af036cb": {
+  "puntaje": 13.4,
+  "titular": "Masahiro Sakurai shares thoughts on Avengers: Doomsday, which has eerily similar plot points to Brawl's Subspace Emissary",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "EventHubs (Street Fighter)",
+    "titulo": "Masahiro Sakurai shares thoughts on Avengers: Doomsday, which has eerily similar plot points to Brawl's Subspace Emissary",
+    "link": "https://www.eventhubs.com/news/2026/dec/20/sakurai-avengers-doomsday-reaction/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-21T04:01+00:00",
+    "resumen": "Unless you've been labbing under a rock, you have probably seen the discourse surrounding Avengers: Doomsday. The latest Marvel movie has drawn extremely mixed reviews, with a shocking number of fans turning on the Russo brothers' \"everybody's here\" approach to the comic book-inspired film. But it seems Mashiro Sakurai, the man behind Super Smash Bros., was a fan.",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "122af036cb",
+  "creada": "2026-12-21T04:16+00:00",
+  "links": [
+   "https://www.eventhubs.com/news/2026/dec/20/sakurai-avengers-doomsday-reaction/"
   ]
  }
 }
