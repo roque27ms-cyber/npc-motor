@@ -1,12 +1,6 @@
 {
  "respuestas": [
   {
-   "id": "18119460908133708",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true
-  },
-  {
    "id": "17903100462614593",
    "accion": "responder",
    "texto": "Su Ingrid tiene a más de uno sufriendo: en la primera jornada le sacó un 2-0 al capitán de Perfect Dark 😮",
@@ -22,18 +16,6 @@
    "id": "18145996180613010",
    "accion": "responder",
    "texto": "Saludos a Los Alcarrizos 😂 Lord Dimos dejó su marca en la primera jornada de Patria al Mando.",
-   "aprobada": true
-  },
-  {
-   "id": "18106218923649571",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true
-  },
-  {
-   "id": "18118919114114153",
-   "accion": "ignorar",
-   "texto": "",
    "aprobada": true
   },
   {
@@ -510,6 +492,20 @@
    "texto": "Ese detalle pesa mucho para quien juega Viper. ¿Ya lo probaste en partida?",
    "aprobada": false,
    "tipo": "Dudoso — para Roque"
+  },
+  {
+   "id": "18103245845103616",
+   "accion": "responder",
+   "texto": "Invicto en Smash y, de paso, segundo en Marvel Tōkon: qué día se echó HAPPY en Bonao 🐐",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "17901576537654423",
+   "accion": "responder",
+   "texto": "Ese 3-1 a Zapata en la Gran Final no dejó dudas 🔥",
+   "aprobada": true,
+   "tipo": "Elogio"
   }
  ]
 }
