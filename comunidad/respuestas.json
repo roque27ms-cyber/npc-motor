@@ -1,188 +1,6 @@
 {
  "respuestas": [
   {
-   "id": "18123969934971571",
-   "accion": "responder",
-   "texto": "Sí, la liga sale en vivo por YouTube y por TeleRadioAmérica, todos los sábados a las 2:00 p. m. Los enlaces los comparten @efight.clubrd y @canaltrard.",
-   "aprobada": true
-  },
-  {
-   "id": "18175908961466757",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true
-  },
-  {
-   "id": "18103346687397577",
-   "accion": "responder",
-   "texto": "Así es, se puede ver en YouTube y también por TeleRadioAmérica. Hay jornada nueva cada sábado a las 2:00 p. m. 🔥",
-   "aprobada": true
-  },
-  {
-   "id": "18123969934971571",
-   "accion": "responder",
-   "extra": "canal-yt",
-   "texto": "Te completo el dato: la transmisión está en el canal de YouTube TRA Podcast Studios Canal 79 (@trapodcastrd), y ahí puedes verla completa.",
-   "aprobada": true
-  },
-  {
-   "id": "18103346687397577",
-   "accion": "responder",
-   "extra": "canal-yt",
-   "texto": "Y si te la perdiste, la jornada completa está en el canal de YouTube @trapodcastrd (TRA Podcast Studios) 🎮",
-   "aprobada": true
-  },
-  {
-   "id": "18584837161077691",
-   "accion": "responder",
-   "texto": "Se transmite los sábados a las 2:00 p. m. por TeleRadioAmérica y por YouTube, en el canal TRA Podcast Studios (@trapodcastrd). Ahí también está la primera jornada completa 🥊",
-   "aprobada": true
-  },
-  {
-   "id": "18085482911719886",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true
-  },
-  {
-   "id": "18216782344366677",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true
-  },
-  {
-   "id": "17870508339675602",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true
-  },
-  {
-   "id": "18155763946554654",
-   "accion": "responder",
-   "texto": "Sí: la transmisión completa de cada jornada queda en YouTube, en el canal TRA Podcast Studios Canal 79 / UHF 42.2 (@trapodcastrd). Ahí puedes ver la jornada 1 completa 🥊",
-   "aprobada": true,
-   "tipo": "Pregunta"
-  },
-  {
-   "id": "18121979852008320",
-   "accion": "responder",
-   "texto": "Lo que contó Stark es que un amigo le dio el consejo exacto para el matchup contra el Little Mac de MenaRD, y en la revancha le ganó. La anécdota completa está en el episodio 11 del Documental Smash Bros RD, en nuestro canal de YouTube 🎮",
-   "aprobada": true,
-   "tipo": "Pregunta"
-  },
-  {
-   "id": "18135368887837794",
-   "accion": "responder",
-   "texto": "Se las ganó: fue el único jugador con dos victorias en la primera noche y sumó 30 puntos para Cross Academy 🔥",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "18192145792420677",
-   "accion": "responder",
-   "texto": "Ya no tan oculta: 4-1 en partidas con C. Viper y Akuma en la primera noche 🦊",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "18157152937542131",
-   "accion": "responder",
-   "texto": "¡Con gusto! Que disfrutes la liga 🥊",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "18150173977585151",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Sin texto (GIF/sticker) — sin respuesta"
-  },
-  {
-   "id": "18119741246130411",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Elogio — sin respuesta (el post ya tiene 2 elogios respondidos)"
-  },
-  {
-   "id": "17959468362336863",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Entre usuarios"
-  },
-  {
-   "id": "17875667760648030",
-   "accion": "responder",
-   "texto": "Ganar su primer torneo en Villa Mella, en su casa y ante más de 60 jugadores, es de anime de verdad 🔥",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "17918804298473238",
-   "accion": "responder",
-   "texto": "¡Felicidades a Droker! Darle vuelta en los últimos segundos no es para cualquiera 💚",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "17942292279126545",
-   "accion": "responder",
-   "texto": "¡Qué orgullo para la familia! Que Droker siga dando de qué hablar en la liga 🥊",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "17937854730224359",
-   "accion": "responder",
-   "texto": "Ese Little Mac de MenaRD le dolió a Stark, hasta que un consejo le dio la revancha. ¿Llegaste a verlo jugar Smash 4? 😂",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "17949718926388059",
-   "accion": "responder",
-   "texto": "¡Gracias por pasarte! Es una historia que vale la pena conocer 🎮",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "17945520393390443",
-   "accion": "responder",
-   "texto": "Esa remontada habla sola. ¡Que siga así en las próximas jornadas! ❤️",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "18193121515410660",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Entre usuarios"
-  },
-  {
-   "id": "17959394496036361",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Entre usuarios"
-  },
-  {
-   "id": "18123096788086870",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Entre usuarios"
-  },
-  {
-   "id": "18137646901752460",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Sin texto (GIF/sticker) — sin respuesta"
-  },
-  {
    "id": "18119460908133708",
    "accion": "ignorar",
    "texto": "",
@@ -204,12 +22,6 @@
    "id": "18145996180613010",
    "accion": "responder",
    "texto": "Saludos a Los Alcarrizos 😂 Lord Dimos dejó su marca en la primera jornada de Patria al Mando.",
-   "aprobada": true
-  },
-  {
-   "id": "17997768798027641",
-   "accion": "ignorar",
-   "texto": "",
    "aprobada": true
   },
   {
@@ -628,6 +440,76 @@
    "texto": "",
    "aprobada": true,
    "tipo": "Entre usuarios"
+  },
+  {
+   "id": "18354071071262182",
+   "accion": "responder",
+   "texto": "Remontar en pleno desempate y con Sagat: así se gana una serie 🔥",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "18086321441358901",
+   "accion": "responder",
+   "texto": "Esa remontada dice mucho de Droker: no soltó la serie ni en el desempate 🙌",
+   "aprobada": true,
+   "tipo": "Elogio"
+  },
+  {
+   "id": "18133946473807000",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Entre usuarios"
+  },
+  {
+   "id": "18057866408814913",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Entre usuarios"
+  },
+  {
+   "id": "17898917583617922",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": false,
+   "tipo": "Dudoso — para Roque"
+  },
+  {
+   "id": "18511475581100908",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": false,
+   "tipo": "Dudoso — para Roque"
+  },
+  {
+   "id": "18143222476789825",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": false,
+   "tipo": "Dudoso — para Roque"
+  },
+  {
+   "id": "18040224488931213",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": false,
+   "tipo": "Dudoso — para Roque"
+  },
+  {
+   "id": "18115314626227665",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": false,
+   "tipo": "Dudoso — para Roque"
+  },
+  {
+   "id": "18142688602726900",
+   "accion": "responder",
+   "texto": "Ese detalle pesa mucho para quien juega Viper. ¿Ya lo probaste en partida?",
+   "aprobada": false,
+   "tipo": "Dudoso — para Roque"
   }
  ]
 }
