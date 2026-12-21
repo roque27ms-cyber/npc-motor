@@ -1,155 +1,4 @@
 {
- "8d3f01626b": {
-  "puntaje": 13.4,
-  "titular": "Persona 1 y 2 podrían recibir remasterizaciones, según el productor de la saga, y el 30º aniversario de Persona se celebrará en los Game Awards 2026",
-  "motivo": "3 fuentes · 3 en las últimas 6 h · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Nintenderos",
-    "titulo": "Persona 1 y 2 podrían recibir remasterizaciones, según el productor de la saga, y el 30º aniversario de Persona se celebrará en los Game Awards 2026",
-    "link": "https://www.nintenderos.com/2026/12/persona-1-y-2-podrian-recibir-remasterizaciones-segun-el-productor-de-la-saga-y-el-30o-aniversario-de-persona-se-celebrara-en-los-game-awards-2026/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-07T15:51+00:00",
-    "resumen": "Interesantes palabras de cara a Persona 6. La nueva entrega se ha anunciado por parte de Atlus para PlayStation 5, Xbox Series y PC, sin fecha de lanzamiento confirmada, luego se ha anunciado para Nintendo Switch 2, al igual que Persona 4 Revival. Tras los rumores de serie en Netflix, ahora Kazuhisa Wada, productor de la serie […]",
-    "imagen": null
-   },
-   {
-    "fuente": "Polygon",
-    "titulo": "Persona 1 and 2 Remakes Are Officially on the Table, Atlus Says",
-    "link": "https://www.polygon.com/persona-1-2-remakes-being-discussed-atlus-rpg/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-07T15:13+00:00",
-    "resumen": "Persona producer Kazuhisa Wada reveals Atlus is considering Persona 1 and 2 remakes",
-    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/screenshot-2026-09-16-at-4-00-48-pm.jpg"
-   },
-   {
-    "fuente": "GamesRadar+",
-    "titulo": "Persona 1 and 2 remakes would be difficult but still possible, Atlus lead says",
-    "link": "https://www.gamesradar.com/games/persona/persona-1-and-2-remakes-would-be-difficult-but-still-possible-atlus-lead-says/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-07T12:44+00:00",
-    "resumen": "Only a handful of devs who worked on those original three games are still at Atlus",
-    "imagen": "https://cdn.mos.cms.futurecdn.net/rLCBbeHCqe38QvWukoWwca-1920-80.jpg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.4,
-  "id": "8d3f01626b",
-  "creada": "2026-12-07T16:15+00:00",
-  "links": [
-   "https://www.nintenderos.com/2026/12/persona-1-y-2-podrian-recibir-remasterizaciones-segun-el-productor-de-la-saga-y-el-30o-aniversario-de-persona-se-celebrara-en-los-game-awards-2026/",
-   "https://www.polygon.com/persona-1-2-remakes-being-discussed-atlus-rpg/",
-   "https://www.gamesradar.com/games/persona/persona-1-and-2-remakes-would-be-difficult-but-still-possible-atlus-lead-says/"
-  ]
- },
- "069108f03c": {
-  "puntaje": 10.9,
-  "titular": "La historia de los últimos DOOM es tan compleja que ni siquiera muchos de sus desarrolladores la conocían",
-  "motivo": "2 fuentes · 2 en las últimas 6 h · fuente oficial",
-  "fuentes": [
-   {
-    "fuente": "VGC News",
-    "titulo": "The modern Doom trilogy’s lore is so complex that many of its developers didn’t even know it, former producer says",
-    "link": "https://www.videogameschronicle.com/news/the-modern-doom-trilogys-lore-is-so-complex-that-many-of-its-developers-didt-even-know-it-former-producer-says/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-07T12:11+00:00",
-    "resumen": "It wasn't a requirement for every department to know the story inside out",
-    "imagen": "https://www.videogameschronicle.com/files/2024/12/doom-the-dark-ages-pic1.jpg"
-   },
-   {
-    "fuente": "Vandal",
-    "titulo": "La historia de los últimos DOOM es tan compleja que ni siquiera muchos de sus desarrolladores la conocían",
-    "link": "https://vandal.elespanol.com/noticia/2026341021/la-historia-de-los-ultimos-doom-es-tan-compleja-que-ni-siquiera-muchos-de-sus-desarrolladores-la-conocian/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-07T16:00+00:00",
-    "resumen": "Un antiguo productor de id Software confiesa que pasó un día entero estudiando la mitología de DOOM antes de incorporarse al estudio, donde descubrió que muchos de sus compañeros la desconocían. Una de las grandes diferencias entre los DOOM clásicos y la trilogía moderna de id Software es la importancia que han adquirido la historia y la mitología de la saga. Desde el lanzamiento de DOOM en 2016, el estudio ha construido un complejo universo narrativo que ha ido ampliando con DOOM Eternal (2020) y DOOM: The Dark Ages (2025), hasta el punto de que muchos de sus propios desarrolladores desconocí",
-    "imagen": "https://media.vandal.net/m/12-2026/7/2026127162212_1.jpg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.3,
-  "id": "069108f03c",
-  "creada": "2026-12-07T16:15+00:00",
-  "links": [
-   "https://www.videogameschronicle.com/news/the-modern-doom-trilogys-lore-is-so-complex-that-many-of-its-developers-didt-even-know-it-former-producer-says/",
-   "https://vandal.elespanol.com/noticia/2026341021/la-historia-de-los-ultimos-doom-es-tan-compleja-que-ni-siquiera-muchos-de-sus-desarrolladores-la-conocian/"
-  ]
- },
- "6741369b91": {
-  "puntaje": 9.9,
-  "titular": "Nintendo Reveals Its Holiday Deals On Switch 2 Games And Hardware",
-  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "GameSpot",
-    "titulo": "Nintendo Takes $30 Off Switch 2 Bundle For The Holidays And $20 Off A Bunch Of Games",
-    "link": "https://www.gamespot.com/articles/nintendo-takes-30-off-switch-2-bundle-for-the-holidays-and-20-off-a-bunch-of-games/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-07T15:01+00:00",
-    "resumen": "Nintendo's Black Friday Switch 2 bundle may be gone, but the company has now announced another holiday bundle for the console, and it's coming very soon. From December 13-19, Nintendo will offer a bundle that includes a Switch 2 and Nintendo Switch Sports Resort for $500, which is $30 off its normal price. Nintendo is offering a range of discounts this holiday. The bundle includes a digital copy of the game and a three-month Nintendo Switch Online individual membership. You can buy it directly from Nintendo or from your preferred retailer. Walmart Best Buy Target GameStop Nintendo is holding a",
-    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/12/Switch-2-special.jpg?w=300"
-   },
-   {
-    "fuente": "Kotaku",
-    "titulo": "Nintendo Reveals Its Holiday Deals On Switch 2 Games And Hardware",
-    "link": "https://kotaku.com/nintendo-reveals-its-holiday-deals-on-switch-games-and-hardware-2001005541",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-07T16:00+00:00",
-    "resumen": "Spend enough money at some Nintendo store locations and you'll even get a free gift, too",
-    "imagen": "https://kotaku.com/app/uploads/2026/12/mariooooo-1280x720.jpg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.3,
-  "id": "6741369b91",
-  "creada": "2026-12-07T16:15+00:00",
-  "links": [
-   "https://www.gamespot.com/articles/nintendo-takes-30-off-switch-2-bundle-for-the-holidays-and-20-off-a-bunch-of-games/",
-   "https://kotaku.com/nintendo-reveals-its-holiday-deals-on-switch-games-and-hardware-2001005541"
-  ]
- },
- "8b6215174c": {
-  "puntaje": 9.8,
-  "titular": "El regreso de Spyro está más cerca de lo esperado: se filtra cuándo llegaría su nueva aventura",
-  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Vandal",
-    "titulo": "El regreso de Spyro está más cerca de lo esperado: se filtra cuándo llegaría su nueva aventura",
-    "link": "https://vandal.elespanol.com/noticia/2026341020/el-regreso-de-spyro-esta-mas-cerca-de-lo-esperado-se-filtra-cuando-llegaria-su-nueva-aventura/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-07T15:30+00:00",
-    "resumen": "Spyro: A Realm Beyond podría reaparecer en The Game Awards 2026 con un nuevo tráiler y la apertura de sus reservas, según las últimas filtraciones. Anunciado el pasado mes de junio durante el XBOX Games Showcase, Spyro: A Realm Beyond es la primera aventura completamente nueva del popular dragón morado en casi dos décadas. Aunque desde su presentación apenas hemos conocido nuevos detalles, todo apunta a que el juego de Toys for Bob será uno de los protagonistas de The Game Awards 2026 , cuya gala se celebrará en la madrugada del jueves 10 al viernes 11 de diciembre en España. Según ha adelanta",
-    "imagen": "https://media.vandal.net/m/12-2026/7/202612715533175_1.jpg"
-   },
-   {
-    "fuente": "Hobby Consolas",
-    "titulo": "Spyro A Realm Beyond estará en The Game Awards con la apertura de reservas y podría desvelar su fecha de lanzamiento, según un fiable insider",
-    "link": "https://www.hobbyconsolas.com/videojuegos/spyro-realm-beyond-estara-the-game-awards-con-apertura-reservas-podria-desvelar-su-fecha-lanzamiento-segun-un-fiable-insider_7070543_0.html",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-07T14:00+00:00",
-    "resumen": "Spyro the Dragon reaparecerá en los Game Awards de esta semana con la apertura de reservas y la fecha de su nuevo juego, asegura un famoso insider de la industria.",
-    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/09/10/6aa28a1d791e61-64054572.jpeg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.8,
-  "id": "8b6215174c",
-  "creada": "2026-12-07T16:15+00:00",
-  "links": [
-   "https://vandal.elespanol.com/noticia/2026341020/el-regreso-de-spyro-esta-mas-cerca-de-lo-esperado-se-filtra-cuando-llegaria-su-nueva-aventura/",
-   "https://www.hobbyconsolas.com/videojuegos/spyro-realm-beyond-estara-the-game-awards-con-apertura-reservas-podria-desvelar-su-fecha-lanzamiento-segun-un-fiable-insider_7070543_0.html"
-  ]
- },
  "b2917f14b1": {
   "puntaje": 13.5,
   "titular": "Masahiro Sakurai expresses astonishment that today is Super Smash Bros. Ultimate's 8th anniversary",
@@ -21940,6 +21789,168 @@
   "creada": "2026-12-21T15:16+00:00",
   "links": [
    "https://news.xbox.com/en-us/2026/12/21/designed-for-xbox-holiday-gift-guide-2026/"
+  ]
+ },
+ "8aee02c3d7": {
+  "puntaje": 15.4,
+  "titular": "Avengers: Doomsday pese a críticas roza los mil millones de dólares en taquilla",
+  "motivo": "4 fuentes · 3 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "TierraGamer",
+    "titulo": "Avengers: Doomsday pese a críticas roza los mil millones de dólares en taquilla",
+    "link": "https://tierragamer.com/noticias/cine/avengers-doomsday-pese-a-criticas-roza-los-mil-millones-de-dolares-en-taquilla/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-21T16:00+00:00",
+    "resumen": "Avengers: Doomsday ya es todo un éxito con 975 millones de dólares en recaudación a pesar de su mala recepción crítica. La entrada Avengers: Doomsday pese a críticas roza los mil millones de dólares en taquilla la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
+    "imagen": null
+   },
+   {
+    "fuente": "IGN España",
+    "titulo": "Vengadores: Doomsday pulveriza el récord de Spider-Man: Brand New Day pese a las críticas negativas",
+    "link": "https://es.ign.com/avengers-the-kang-dynasty/236731/vengadores-doomsday-pulveriza-el-record-de-spider-man-brand-new-day-pese-a-las-criticas-negativas",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-21T08:30+00:00",
+    "resumen": "No parará hasta conquistar a las masas Vengadores: Doomsday ha hecho oídos sordos a las críticas negativas y ha conseguido el mayor estreno de la historia de la taquilla norteamericana, con una recaudación estimada de 365 millones de dólares durante su primer fin de semana. Con 4.020 salas de cine en Norteamérica y una ventaja de 5 …",
+    "imagen": "https://sm.ign.com/ign_es/news/a/avengers-d/avengers-doomsday-defies-negative-reviews-with-biggest-openi_4ra3.jpg"
+   },
+   {
+    "fuente": "GameSpot",
+    "titulo": "Fortnite Characters Are Dominating The Box Office Thanks To Avengers: Doomsday And Dune",
+    "link": "https://www.gamespot.com/articles/fortnite-characters-are-dominating-the-box-office-thanks-to-avengers-doomsday-and-dune/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-21T13:33+00:00",
+    "resumen": "Dunesday hit the box office this weekend, as the combined pull of Avengers: Doomsday and Dune: Part Three broke new records. In the US, Doomsday opened to an eye-watering $365 million, and when combined with its worldwide take, that figure rose to $975 million. Meanwhile, Dune: Part 3 got off to a $78 million start at the US box office. Overall, it has been a very good weekend for the entertainment industry. But first, Avengers: Doomsday. The first proper Avengers movie in eight years (sorry, Thunderbolts* I'm not counting you), beat the domestic gross of Spider-Man: Brand New Day by $5 millio",
+    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/12/Doomsday.jpg?w=300"
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "Avengers: Doomsday opens to the biggest domestic box office opening weekend of all time",
+    "link": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-box-office-opening-weekend/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-21T10:52+00:00",
+    "resumen": "Avengers: Doomsday has done very well at the box office",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/RAG9Aow93KxbHhcbgxGkem-1920-80.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "8aee02c3d7",
+  "creada": "2026-12-21T16:16+00:00",
+  "links": [
+   "https://tierragamer.com/noticias/cine/avengers-doomsday-pese-a-criticas-roza-los-mil-millones-de-dolares-en-taquilla/",
+   "https://es.ign.com/avengers-the-kang-dynasty/236731/vengadores-doomsday-pulveriza-el-record-de-spider-man-brand-new-day-pese-a-las-criticas-negativas",
+   "https://www.gamespot.com/articles/fortnite-characters-are-dominating-the-box-office-thanks-to-avengers-doomsday-and-dune/",
+   "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-box-office-opening-weekend/"
+  ]
+ },
+ "a984954b80": {
+  "puntaje": 13.3,
+  "titular": "Tagah gameplay trailer for Avatar Legends: The Fighting Game, arrives for free starting today",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "EventHubs (Street Fighter)",
+    "titulo": "Tagah gameplay trailer for Avatar Legends: The Fighting Game, arrives for free starting today",
+    "link": "https://www.eventhubs.com/news/2026/dec/21/tagah-gameplay-trailer-avatar-legends/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-21T15:27+00:00",
+    "resumen": "Tagah is set to join Avatar Legends: The Fighting Game on December 21, 2026 — today. He'll be free to acquire up until December 27. Earlier today, the Avatar Legends development team released Tagah's new gameplay trailer. Since air benders tend to be particularly rare in the lore itself, Tagah is able to showcase an especially unique gameplay style that combines fluidity and brute force.",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.8,
+  "id": "a984954b80",
+  "creada": "2026-12-21T16:16+00:00",
+  "links": [
+   "https://www.eventhubs.com/news/2026/dec/21/tagah-gameplay-trailer-avatar-legends/"
+  ]
+ },
+ "faf355e850": {
+  "puntaje": 11.9,
+  "titular": "PlayStation podría estar equivocada con su razonamiento sobre el adiós a los discos físicos, según un estudio",
+  "motivo": "3 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vida Extra",
+    "titulo": "PlayStation podría estar equivocada con su razonamiento sobre el adiós a los discos físicos, según un estudio",
+    "link": "https://www.vidaextra.com/industria/playstation-podria-estar-equivocada-su-razonamiento-adios-a-discos-fisicos-estudio",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-21T11:03+00:00",
+    "resumen": "Los últimos datos del mercado del entretenimiento sugieren que los consumidores no tienen ninguna prisa por enterrar el formato físico, y eso pone en entredicho los argumentos y planes de PlayStation. Más allá de que en la música los vinilos en Estados Unidos superaran los 1.000 millones de dólares en 2025 por primera vez desde 1983 y los CD subieran un 16% hasta los 16,3 millones de unidades en la primera mitad de 2026 —voy más allá: un artículo de Los Angeles Times recoge que incluso cadenas como Best Buy están volviendo a colocar Blu-rays en sus tiendas por el resurgir de lo analógico—, las",
+    "imagen": "https://i.blogs.es/1c3f50/marathon/1024_2000.jpeg"
+   },
+   {
+    "fuente": "IGN España",
+    "titulo": "PlayStation rema contracorriente con el formato físico: Sony ignora una tendencia que está volviendo a coger fuerza",
+    "link": "https://es.ign.com/playstation-5-2/236719/playstation-rema-contracorriente-con-el-formato-fisico-sony-ignora-una-tendencia-que-esta-volviendo",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-21T16:01+00:00",
+    "resumen": "\"La gente realmente quiere ser propietaria del entretenimiento que consume\" Las ventas de discos de vinilo, CD y DVD están aumentando , una tendencia que está haciendo que los jugadores miren con recelo a Sony ante la firme decisión de la compañía de acabar con los discos físicos de videojuegos . Estos datos proceden de un artículo publicado por …",
+    "imagen": "https://sm.ign.com/ign_es/news/p/physical-m/physical-media-sales-are-the-highest-theyve-been-in-years-am_d3h5.jpg"
+   },
+   {
+    "fuente": "Kotaku",
+    "titulo": "Physical Disc Sales Are Surging All Over… Except For Gaming",
+    "link": "https://kotaku.com/physical-disc-sales-are-surging-all-over-except-for-gaming-2001011422",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-20T21:39+00:00",
+    "resumen": "Vinyl is selling like it’s the ‘80s again and Best Buy is retreating to DVDs, but when players get burnt out on digital game stores what options will they have?",
+    "imagen": "https://kotaku.com/app/uploads/2026/08/sonycdsecrets.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "faf355e850",
+  "creada": "2026-12-21T16:16+00:00",
+  "links": [
+   "https://www.vidaextra.com/industria/playstation-podria-estar-equivocada-su-razonamiento-adios-a-discos-fisicos-estudio",
+   "https://es.ign.com/playstation-5-2/236719/playstation-rema-contracorriente-con-el-formato-fisico-sony-ignora-una-tendencia-que-esta-volviendo",
+   "https://kotaku.com/physical-disc-sales-are-surging-all-over-except-for-gaming-2001011422"
+  ]
+ },
+ "22f7b0d807": {
+  "puntaje": 9.9,
+  "titular": "Ken Levine, creador de BioShock, aplaude GTA 6 y su inmersión: 'Algo verdaderamente de próxima generación'",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "Ken Levine, creador de BioShock, aplaude GTA 6 y su inmersión: 'Algo verdaderamente de próxima generación'",
+    "link": "https://vandal.elespanol.com/noticia/2026355029/ken-levine-creador-de-bioshock-aplaude-gta-6-y-su-inmersion-algo-verdaderamente-de-proxima-generacion/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-21T15:40+00:00",
+    "resumen": "Para Ken Levine, creador de BioShock y el próximo Judas, Grand Theft Auto VI es un juego que por fin transmite la sensación de 'nueva generación'. Ken Levine, conocido creador de BioShock , System Shock 2 o el próximo Judas , ha celebrado el éxito de Grand Theft Auto VI y su diseño inmersivo, describiéndolo como un auténtico salto generacional . Merece la pena recordar que Levine trabaja para Take-Two Interactive , dueña de Rockstar Games. El diseñador y director se suma a los halagos hacia GTA 6 y se fija en los logros conseguidos en el aspecto de la inmersión , que es precisamente uno de los",
+    "imagen": "https://media.vandal.net/m/12-2026/21/202612211638449_1.jpg"
+   },
+   {
+    "fuente": "GameSpot",
+    "titulo": "GTA 6 Has Given A “Spark To The Whole Industry” Of What’s Possible, BioShock Creator Says",
+    "link": "https://www.gamespot.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-of-whats-possible-bioshock-creator-says/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-21T14:37+00:00",
+    "resumen": "One of the most veteran and esteemed game developers working today, BioShock creator Ken Levine, has reacted to the immense critical and commercial success of Rockstar's GTA 6 . He said in an interview that the games released during this console generation have \"struggled to feel next-gen,\" but not GTA 6. \"I love that they're pushing on the immersion,\" he told IGN . \"This is the game that really to me landed as something truly next-gen. And I think it's given a spark to the whole industry of what's possible because I think that, look, it's very tricky when you're in AAA to be innovative becaus",
+    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_14.jpg?w=300"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.6,
+  "id": "22f7b0d807",
+  "creada": "2026-12-21T16:16+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026355029/ken-levine-creador-de-bioshock-aplaude-gta-6-y-su-inmersion-algo-verdaderamente-de-proxima-generacion/",
+   "https://www.gamespot.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-of-whats-possible-bioshock-creator-says/"
   ]
  }
 }
