@@ -1,0 +1,38 @@
+19:02,Reel,,245,0,16,445,18,Reel cierre Gran Final Smash
+15:18,Foto,,721,2,47,1303,58,Campeón Smash: HAPPY
+15:18,Historia,,198,1,0,253,1,
+15:06,Historia,X,,0,0,28,0,
+15:03,Historia,X,264,3,0,348,3,Póster de Cinema Oasis a Star Platinum
+15:01,Historia,,,2,0,116,2,
+14:59,Foto,,837,1,31,1469,42,Campeón SF6: Star Platinum
+14:59,Historia,,299,5,0,446,5,
+14:58,Reel,,757,0,26,1189,32,Reel cierre Gran Final SF6
+14:46,Historia,,114,2,0,139,2,
+14:46,Historia,X,116,2,0,145,2,
+14:32,Historia,X,115,2,0,144,2,
+14:27,Historia,X,298,3,0,360,3,
+14:26,Historia,,299,3,0,369,3,
+14:10,Historia,,420,3,0,529,3,
+14:03,Reel,,585,0,25,916,26,Reel Star Platinum 3-0 a Bryan-D
+14:02,Historia,X,309,3,0,368,3,
+14:01,Historia,X,312,3,2,370,5,
+13:37,Historia,X,439,3,0,537,3,
+13:21,Historia,X,,1,0,88,1,Disponible en @primusgamingpi
+13:19,Historia,,441,3,0,542,3,
+13:18,Reel,,737,1,13,1072,17,Reel Larry Hatsu
+13:10,Historia,,317,2,0,377,2,
+12:56,Historia,X,456,3,0,553,3,
+12:54,Historia,,134,2,0,162,2,
+12:46,Historia,,134,2,0,164,2,
+12:34,Historia,,142,2,0,174,2,
+12:33,Historia,,,0,0,3,0,
+12:30,Reel,,681,0,8,957,12,Reel Shen-Long
+12:24,Historia,,362,3,0,436,3,
+12:19,Historia,X,479,3,0,552,3,
+12:19,Historia,X,488,4,0,607,4,
+12:17,Historia,,498,3,1,593,4,
+12:09,Historia,,546,4,1,665,5,
+11:29,Historia,X,529,3,0,636,3,El T.O. preparando el torneo
+10:28,Historia,X,171,2,1,205,3,
+10:24,Historia,X,224,2,0,281,2,
+10:12,Historia,X,430,3,0,555,3,Hoy estamos en modo cobertura
