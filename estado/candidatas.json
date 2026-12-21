@@ -21801,5 +21801,51 @@
    "https://www.destructoid.com/ken-levine-says-gta-6-is-innovative-but-says-most-studios-lack-money-to-innovate/",
    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-the-first-truly-next-gen-game-says-bioshock-creator-as-ps5-and-xbox-series-x-struggled-to-find-that-feeling/"
   ]
+ },
+ "a11f133494": {
+  "puntaje": 13.4,
+  "titular": "Tim Sweeney defiende prohibir entrenar IA con Fortnite y responde a quienes lo llaman \"hipócrita\"",
+  "motivo": "3 fuentes · 3 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "IGN Latinoamérica",
+    "titulo": "Tim Sweeney defiende prohibir entrenar IA con Fortnite y responde a quienes lo llaman \"hipócrita\"",
+    "link": "https://latam.ign.com/fortnite/115842/tim-sweeney-defiende-prohibir-entrenar-ia-con-fortnite-y-responde-a-quienes-lo-llaman-hipocrita",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-21T18:51+00:00",
+    "resumen": "El CEO de Epic Games argumenta que el juego mezcla licencias externas y trabajo de creadores, mientras respalda la estrategia de IA de la compañía y la polémica por GTA 6. Tim Sweeney, CEO de Epic Games, salió al paso de las críticas que lo calificaron de \"hipócrita\" luego de que la empresa actualizara sus Términos de Servicio para prohibir que terceros utilicen contenido de Fortnite para entrenar modelos de inteligencia artificial. La reacción de parte de la comunidad llega tras …",
+    "imagen": "https://sm.ign.com/ign_latam/screenshot/default/timswee_mmea.jpg"
+   },
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Mientras se pelea en redes sociales defendiendo el uso de la IA, Tim Sweeney prohíbe que se use Fortnite para entrenar modelos generativos: \"eres un hipócrita\"",
+    "link": "https://www.hobbyconsolas.com/videojuegos/mientras-se-pelea-redes-sociales-defendiendo-uso-ia-tim-sweeney-prohibe-que-se-use-fortnite-para-entrenar-modelos-generativos-eres-un-hipocrita_7076390_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-21T18:11+00:00",
+    "resumen": "El CEO de Epic Games, Tim Sweeney, trata de justificar la prohibición de utilizar Fortnite para entrenar IA mientras, por otro lado, promueve su uso.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/21/6b296bc6da1886-46144894.jpeg"
+   },
+   {
+    "fuente": "Kotaku",
+    "titulo": "Tim Sweeney Digs Himself A Deeper Hole, Attempting To Explain A Hypocritical Stance On AI",
+    "link": "https://kotaku.com/tim-sweeney-digs-himself-a-deeper-hole-attempting-to-explain-a-hypocritical-stance-on-ai-2001011653",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-21T15:30+00:00",
+    "resumen": "You can't train your AI on Fortnite , but Epic can sure make Fortnite using trained AIs",
+    "imagen": "https://kotaku.com/app/uploads/2026/10/marvel-fortnite.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.4,
+  "id": "a11f133494",
+  "creada": "2026-12-21T19:17+00:00",
+  "links": [
+   "https://latam.ign.com/fortnite/115842/tim-sweeney-defiende-prohibir-entrenar-ia-con-fortnite-y-responde-a-quienes-lo-llaman-hipocrita",
+   "https://www.hobbyconsolas.com/videojuegos/mientras-se-pelea-redes-sociales-defendiendo-uso-ia-tim-sweeney-prohibe-que-se-use-fortnite-para-entrenar-modelos-generativos-eres-un-hipocrita_7076390_0.html",
+   "https://kotaku.com/tim-sweeney-digs-himself-a-deeper-hole-attempting-to-explain-a-hypocritical-stance-on-ai-2001011653"
+  ]
  }
 }
