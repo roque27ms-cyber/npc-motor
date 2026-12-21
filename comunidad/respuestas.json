@@ -1,24 +1,6 @@
 {
  "respuestas": [
   {
-   "id": "17903100462614593",
-   "accion": "responder",
-   "texto": "Su Ingrid tiene a más de uno sufriendo: en la primera jornada le sacó un 2-0 al capitán de Perfect Dark 😮",
-   "aprobada": true
-  },
-  {
-   "id": "18144317218712517",
-   "accion": "responder",
-   "texto": "Gracias por el fuego. La revancha de Stark contra el Little Mac de MenaRD es de las mejores anécdotas del documental 🔥",
-   "aprobada": true
-  },
-  {
-   "id": "18145996180613010",
-   "accion": "responder",
-   "texto": "Saludos a Los Alcarrizos 😂 Lord Dimos dejó su marca en la primera jornada de Patria al Mando.",
-   "aprobada": true
-  },
-  {
    "id": "18123829106102442",
    "accion": "responder",
    "texto": "Batman no es para todos 😄 Si no es él, ¿con quién te gustaría jugar en Injustice 3?",
@@ -506,6 +488,41 @@
    "texto": "Ese 3-1 a Zapata en la Gran Final no dejó dudas 🔥",
    "aprobada": true,
    "tipo": "Elogio"
+  },
+  {
+   "id": "18108053942408562",
+   "accion": "responder",
+   "texto": "Zangief, Ryu y Ken, la terna de siempre 😄 Si tuvieras que quedarte con uno, ¿a cuál crees que le cambia más la vida este parche?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18206675548379348",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Duplicado de 18108053942408562"
+  },
+  {
+   "id": "18206824477375900",
+   "accion": "responder",
+   "texto": "Sí, fue después: el parche salió el 17 de diciembre y The Dooms Day se jugó el domingo 20. Star Platinum terminó campeón invicto jugando con Blanka.",
+   "aprobada": true,
+   "tipo": "Pregunta"
+  },
+  {
+   "id": "18111523025379047",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Elogio — sin respuesta (acuerdo con nuestra respuesta, no aporta)"
+  },
+  {
+   "id": "17918390340477131",
+   "accion": "responder",
+   "texto": "😂 Así anda HAPPY: campeón invicto de Smash en The Dooms Day. ¿Quién crees que puede frenarlo?",
+   "aprobada": false,
+   "tipo": "Dudoso — para Roque"
   }
  ]
 }
