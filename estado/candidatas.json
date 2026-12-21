@@ -1,39 +1,4 @@
 {
- "a2a3b8769e": {
-  "puntaje": 9.4,
-  "titular": "The ‘Ugly Sonic’ cameo in the Chip ‘n Dale movie was added without permission from Sega or Paramount, director says",
-  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial",
-  "fuentes": [
-   {
-    "fuente": "VGC News",
-    "titulo": "The ‘Ugly Sonic’ cameo in the Chip ‘n Dale movie was added without permission from Sega or Paramount, director says",
-    "link": "https://www.videogameschronicle.com/news/the-ugly-sonic-cameo-in-the-chip-n-dale-movie-was-added-without-permission-from-sega-or-paramount-director-says/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-07T12:58+00:00",
-    "resumen": "Disney's lawyers \"worked overtime\" to make sure parody laws protected the joke",
-    "imagen": "https://www.videogameschronicle.com/files/2026/12/ugly-sonic.jpg"
-   },
-   {
-    "fuente": "Kotaku",
-    "titulo": "Nobody Got Permission From Sega To Put Ugly Sonic In The Chip ‘N Dale Movie: ‘Every Single Sentence He Says Has To Be Something The Real Sonic Would Never Say’",
-    "link": "https://kotaku.com/nobody-got-permission-from-sega-to-put-ugly-sonic-in-the-chip-n-dale-movie-every-single-sentence-he-says-has-to-be-something-the-real-sonic-would-never-say-2001005587",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-07T20:00+00:00",
-    "resumen": "Disney's lawyers helped one of the movie's best jokes happen",
-    "imagen": "https://kotaku.com/app/uploads/2026/12/ugly-sonic-1280x800.jpg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.5,
-  "id": "a2a3b8769e",
-  "creada": "2026-12-07T20:30+00:00",
-  "links": [
-   "https://www.videogameschronicle.com/news/the-ugly-sonic-cameo-in-the-chip-n-dale-movie-was-added-without-permission-from-sega-or-paramount-director-says/",
-   "https://kotaku.com/nobody-got-permission-from-sega-to-put-ugly-sonic-in-the-chip-n-dale-movie-every-single-sentence-he-says-has-to-be-something-the-real-sonic-would-never-say-2001005587"
-  ]
- },
  "7c62f38f0d": {
   "puntaje": 13.9,
   "titular": "The Simpsons vs El Futuro - Tráiler oficial",
@@ -21833,6 +21798,41 @@
   "links": [
    "https://www.nintenderos.com/nintendo-switch-2/nintendo-rebaja-juegos-de-gran-exito-con-esta-nueva-promo-en-la-eshop-de-nintendo-switch-2-y-nintendo-switch-de-america/",
    "https://www.polygon.com/nintendo-switch-eshop-holiday-sale-2026/"
+  ]
+ },
+ "1ea5572e3e": {
+  "puntaje": 8.5,
+  "titular": "Metroid Ravenous muestra escenas inéditas en este nuevo clip",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Nintenderos",
+    "titulo": "Metroid Ravenous muestra escenas inéditas en este nuevo clip",
+    "link": "https://www.nintenderos.com/nintendo-switch-2/metroid-ravenous-muestra-escenas-ineditas-en-este-nuevo-clip/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-21T21:15+00:00",
+    "resumen": "Tras el anuncio de su Nintendo Direct, parece que tenemos más novedades de Metroid Ravenous, que ya se ha confirmado en Nintendo Switch 2 para el 28 de enero de 2027. Después de su anuncio, también conocimos su precio, tamaño y boxart, así como un modo de 120 Hz. Tras saber su desarrolladora, MercurySteam, ahora tenemos un nuevo clip […]",
+    "imagen": null
+   },
+   {
+    "fuente": "IGN España",
+    "titulo": "El 2027 va a empezar con fuerza: este juego es de lo más turbio que he visto nunca y llega en enero",
+    "link": "https://es.ign.com/juegos-indie/236629/el-2027-va-a-empezar-con-fuerza-este-juego-es-de-lo-mas-turbio-que-he-visto-nunca-y-llega-en-enero",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-20T14:00+00:00",
+    "resumen": "Menuda forma de empezar... Los jugadores ya tienen unas cuantas citas previstas para enero de 2027 . Nintendo anunció esta semana que celebrará un evento dedicado a Metroid Ravenous, que también llegará ese mes , al igual que Until Dawn 2, Witchbrook y Warhammer 40.000: Dark Heresy, por mencionar algunos. Skinface, de Adam Pype y …",
+    "imagen": "https://sm.ign.com/ign_es/screenshot/default/sin-titulo-1_9tcd.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.0,
+  "id": "1ea5572e3e",
+  "creada": "2026-12-21T21:16+00:00",
+  "links": [
+   "https://www.nintenderos.com/nintendo-switch-2/metroid-ravenous-muestra-escenas-ineditas-en-este-nuevo-clip/",
+   "https://es.ign.com/juegos-indie/236629/el-2027-va-a-empezar-con-fuerza-este-juego-es-de-lo-mas-turbio-que-he-visto-nunca-y-llega-en-enero"
   ]
  }
 }
