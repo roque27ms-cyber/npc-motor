@@ -2499,7 +2499,10 @@
    "texto": "El diablo que kabra invicto",
    "fecha": "2026-12-21T13:07:58+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Invicto en Smash y, de paso, segundo en Marvel Tōkon: qué día se echó HAPPY en Bonao 🐐",
+   "respuesta_id": "18134510371831249",
+   "hecho": "2026-12-21T17:50:56.836359+00:00"
   },
   "17901576537654423": {
    "post": "17913517611669808",
@@ -2509,13 +2512,16 @@
    "texto": "La Cabra 🐐",
    "fecha": "2026-12-21T16:57:03+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Ese 3-1 a Zapata en la Gran Final no dejó dudas 🔥",
+   "respuesta_id": "18136710694686258",
+   "hecho": "2026-12-21T17:50:58.459653+00:00"
   }
  },
  "resumen": {
-  "respondidas": 0,
-  "pendientes": 16,
-  "t": "2026-12-21T17:46:58.439577+00:00"
+  "respondidas": 2,
+  "pendientes": 14,
+  "t": "2026-12-21T17:50:49.631966+00:00"
  },
  "ultima_captura": "2026-12-21T17:16:26.757500+00:00"
 }
