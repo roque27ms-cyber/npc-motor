@@ -1,52 +1,4 @@
 {
- "345be81931": {
-  "puntaje": 12.3,
-  "titular": "Pokémon Go 'Champions Celebration' event guide",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Polygon",
-    "titulo": "Pokémon Go 'Champions Celebration' event guide",
-    "link": "https://www.polygon.com/pokemon-go-champions-celebration-event-pass-research/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-08T15:27+00:00",
-    "resumen": "Pokémon Go's Pokémon Champions event features a Go Pass, higher Kecleon rates, and more. We list all the bonuses here.",
-    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/unnamed-2.jpg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.8,
-  "id": "345be81931",
-  "creada": "2026-12-08T16:15+00:00",
-  "links": [
-   "https://www.polygon.com/pokemon-go-champions-celebration-event-pass-research/"
-  ]
- },
- "d0cd75a439": {
-  "puntaje": 10.1,
-  "titular": "Epic CEO and COO Address Fortnite Infinite AI Complaints",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "This Week in Videogames",
-    "titulo": "Epic CEO and COO Address Fortnite Infinite AI Complaints",
-    "link": "https://thisweekinvideogames.com/news/epic-ceo-and-coo-address-fortnite-infinite-ai-complaints/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-08T14:30+00:00",
-    "resumen": "COO Daniel Vogel said Epic's art directors \"own the outcome\" of Fortnite's art direction, not AI tools, following criticism of new \"high-fiedlity\" skins The post Epic CEO and COO Address Fortnite Infinite AI Complaints appeared first on This Week in Videogames - TWIV .",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 1.8,
-  "id": "d0cd75a439",
-  "creada": "2026-12-08T16:15+00:00",
-  "links": [
-   "https://thisweekinvideogames.com/news/epic-ceo-and-coo-address-fortnite-infinite-ai-complaints/"
-  ]
- },
  "86312b2fb9": {
   "puntaje": 13.3,
   "titular": "Is Kirby next to get the Illumination treatment? I really hope not",
@@ -21470,6 +21422,194 @@
   "links": [
    "https://www.polygon.com/the-legend-of-zelda-2027-movie-sam-neill-casting-confirmed/",
    "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill"
+  ]
+ },
+ "1d19e068b7": {
+  "puntaje": 10.4,
+  "titular": "Diez clásicos de PlayStation Plus incorporados en 2026 que merece la pena volver a jugar",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "PlayStation.Blog en español",
+    "titulo": "Diez clásicos de PlayStation Plus incorporados en 2026 que merece la pena volver a jugar",
+    "link": "https://blog.es.playstation.com/2026/12/22/diez-clasicos-de-playstation-plus-incorporados-en-2026-que-merece-la-pena-volver-a-jugar/",
+    "tipo": "primaria",
+    "idioma": "es",
+    "fecha": "2026-12-22T16:02+00:00",
+    "resumen": "El catálogo de juegos de PlayStation Plus rebosa de grandes títulos, joyas ocultas y clásicos atemporales, y las incorporaciones de 2026 no han hecho más que engrosar esa lista. Ahora que nos acercamos al final del año, tenemos la excusa perfecta para destacar algunos de los juegos disponibles para los suscriptores de PlayStation Plus Premium […]",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.5,
+  "id": "1d19e068b7",
+  "creada": "2026-12-22T16:32+00:00",
+  "links": [
+   "https://blog.es.playstation.com/2026/12/22/diez-clasicos-de-playstation-plus-incorporados-en-2026-que-merece-la-pena-volver-a-jugar/"
+  ]
+ },
+ "3ce4ae59c5": {
+  "puntaje": 10.0,
+  "titular": "Nintendo reveals the first trailer from The Legend of Zelda movie",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "VGC News",
+    "titulo": "Nintendo reveals the first trailer from The Legend of Zelda movie",
+    "link": "https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-22T14:11+00:00",
+    "resumen": "The film is set to release in April",
+    "imagen": "https://www.videogameschronicle.com/files/2026/12/zelda-movie-1.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 2.4,
+  "id": "3ce4ae59c5",
+  "creada": "2026-12-22T16:32+00:00",
+  "links": [
+   "https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/"
+  ]
+ },
+ "9608067df0": {
+  "puntaje": 10.0,
+  "titular": "Mass Effect 5 footage appears online, showing planned features",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · fuente oficial",
+  "fuentes": [
+   {
+    "fuente": "VGC News",
+    "titulo": "Mass Effect 5 footage appears online, showing planned features",
+    "link": "https://www.videogameschronicle.com/news/mass-effect-5-footage-appears-online-showing-planned-features/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-22T12:07+00:00",
+    "resumen": "Former BioWare animator showcases new combat features planned for cancelled Mass Effect Universe",
+    "imagen": "https://www.videogameschronicle.com/files/2022/11/mass-effect-4-teaser.jpg"
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "Ex-Mass Effect 5 dev reveals early footage of BioWare's canceled sci-fi RPG",
+    "link": "https://www.gamesradar.com/games/mass-effect/ex-mass-effect-5-dev-reveals-early-footage-of-biowares-canceled-sci-fi-rpg-showing-combat-that-feels-like-gears-of-war-meets-spider-man/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-22T11:32+00:00",
+    "resumen": "Two short prototype clips were posted and then taken down",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/QcEcFVVmnHbQcgtUmWqnSS-1920-80.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 4.4,
+  "id": "9608067df0",
+  "creada": "2026-12-22T16:32+00:00",
+  "links": [
+   "https://www.videogameschronicle.com/news/mass-effect-5-footage-appears-online-showing-planned-features/",
+   "https://www.gamesradar.com/games/mass-effect/ex-mass-effect-5-dev-reveals-early-footage-of-biowares-canceled-sci-fi-rpg-showing-combat-that-feels-like-gears-of-war-meets-spider-man/"
+  ]
+ },
+ "25ae1b5505": {
+  "puntaje": 9.2,
+  "titular": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and more",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "VGC Features",
+    "titulo": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and more",
+    "link": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-22T10:48+00:00",
+    "resumen": "Our hour-long chat with the Rockstar boss brings the curtain down on GTA 6",
+    "imagen": "https://www.videogameschronicle.com/files/2026/12/rob-nelson-interview.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 5.7,
+  "id": "25ae1b5505",
+  "creada": "2026-12-22T16:32+00:00",
+  "links": [
+   "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/"
+  ]
+ },
+ "990ee3a47f": {
+  "puntaje": 8.8,
+  "titular": "2K se reunió con Ken Levine para preguntarle qué mejoraría en el remake de BioShock, aunque el creativo reconoce no estar involucrado en el proyecto: ''Solo fue media hora''",
+  "motivo": "3 fuentes · 2 en las últimas 6 h",
+  "fuentes": [
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "2K se reunió con Ken Levine para preguntarle qué mejoraría en el remake de BioShock, aunque el creativo reconoce no estar involucrado en el proyecto: ''Solo fue media hora''",
+    "link": "https://www.hobbyconsolas.com/videojuegos/2k-se-reunio-con-ken-levine-para-preguntarle-que-mejoraria-remake-bioshock-aunque-creativo-reconoce-no-estar-involucrado-proyecto-solo-fue-media-hora_7076796_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-22T15:41+00:00",
+    "resumen": "Ken Levine no está involucrado directamente en BioShock Remake, aunque el creador de la saga sí que aceptó reunirse con 2K para desvelar qué aspectos del original mejoraría.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/22/6b2a93121bf584-74724451.jpeg"
+   },
+   {
+    "fuente": "GameSpot",
+    "titulo": "BioShock Creator Was Asked About Things He’d Fix In Remake, But He’s Not Very Involved",
+    "link": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-21T19:52+00:00",
+    "resumen": "A BioShock remake was announced at The Game Awards , and one of the questions people had was if the franchise's creator, Ken Levine, is involved. He told IGN that he's not, though he was asked for his input. Levine said he had a 30-minute discussion with people at BioShock publisher 2K, during which he was asked what things he would fix. That was the extent of his involvement so far, and he won't work on it going ahead, it seems. \"You can't really be involved at [a] half-an-hour level. I appreciate that they asked me, but I'm not really involved with it,\" he said. \"But those guys know what the",
+    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/12/bioshockremake.png?w=300"
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "BioShock creator Ken Levine briefly consulted on the new remake, but says, \"There's always the risk of 'is it going to work?'\"",
+    "link": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-22T12:25+00:00",
+    "resumen": "BioShock lead creator Ken Levine was apparently very briefly consulted about the BioShock Remake, he's revealed, despite no longer working on the franchise and making a spiritual successor to it, called Judas. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/bioshock-big-daddy.jpeg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.9,
+  "id": "990ee3a47f",
+  "creada": "2026-12-22T16:32+00:00",
+  "links": [
+   "https://www.hobbyconsolas.com/videojuegos/2k-se-reunio-con-ken-levine-para-preguntarle-que-mejoraria-remake-bioshock-aunque-creativo-reconoce-no-estar-involucrado-proyecto-solo-fue-media-hora_7076796_0.html",
+   "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/",
+   "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k"
+  ]
+ },
+ "1aca07d513": {
+  "puntaje": 8.7,
+  "titular": "Way of the Sword devs want more regular Onimusha releases",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial",
+  "fuentes": [
+   {
+    "fuente": "VGC News",
+    "titulo": "Way of the Sword devs want more regular Onimusha releases",
+    "link": "https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-22T12:44+00:00",
+    "resumen": "Capcom leads share vague ideas for what the next Onimusha game could look like",
+    "imagen": "https://www.videogameschronicle.com/files/2026/08/Onimusha-.jpg"
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "Capcom wants more Onimusha, and if it does do a sequel to Way of the Sword, hopes it won't take another six years to make",
+    "link": "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-21T13:59+00:00",
+    "resumen": "There were 20 years between the release of Onimusha: Way of the Sword and its most recent mainline predecessor, Onimusha: Dawn of Dreams. It's a gap so large the series was considered dormant, until Capcom surprised everyone with Way of the Sword's reveal in 2024 . Read more",
+    "imagen": "https://assetsio.gnwcdn.com/onimusha-preview-1.jpg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 3.8,
+  "id": "1aca07d513",
+  "creada": "2026-12-22T16:32+00:00",
+  "links": [
+   "https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/",
+   "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk"
   ]
  }
 }
