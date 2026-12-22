@@ -523,6 +523,20 @@
    "texto": "",
    "aprobada": true,
    "tipo": "Dudoso — para Roque"
+  },
+  {
+   "id": "18118562156265231",
+   "accion": "responder",
+   "texto": "Buen análisis: con menos margen en los agarres, cada error con Zangief se paga el doble. ¿Crees que lo vamos a seguir viendo igual de seguido en los torneos?",
+   "aprobada": true,
+   "tipo": "Debate"
+  },
+  {
+   "id": "18003439479107949",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Entre usuarios"
   }
  ]
 }
