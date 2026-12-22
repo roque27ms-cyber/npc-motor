@@ -537,6 +537,13 @@
    "texto": "",
    "aprobada": true,
    "tipo": "Entre usuarios"
+  },
+  {
+   "id": "18133427320866922",
+   "accion": "responder",
+   "texto": "Bien merecidas para Droker 👏",
+   "aprobada": true,
+   "tipo": "Elogio"
   }
  ]
 }
