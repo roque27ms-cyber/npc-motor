@@ -1,61 +1,66 @@
 [
  {
-  "puntaje": 18.7,
+  "puntaje": 18.3,
   "titular": "GTA 6: a un mes de su salida el 90% de los jugadores todavía no lo termina",
   "motivo": "6 fuentes · 3 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 16.1,
+  "puntaje": 15.8,
   "titular": "Marvel habría cambiado sus planes para la escena poscréditos de Vengadores: Doomsday",
   "motivo": "6 fuentes · 3 en las últimas 6 h"
  },
  {
-  "puntaje": 13.8,
+  "puntaje": 13.6,
   "titular": "PlayStation borra un mensaje en X que celebraba los juegos físicos en los regalos navideños",
   "motivo": "4 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 13.7,
+  "puntaje": 13.5,
+  "titular": "No eres tu, es XBOX: Microsoft confirma una caída en XBOX Live y ya trabaja para restablecer el servicio",
+  "motivo": "3 fuentes · 3 en las últimas 6 h · bono Franquicia grande"
+ },
+ {
+  "puntaje": 13.4,
   "titular": "Destiny Rising cerrará sus servidores en febrero de 2027",
   "motivo": "5 fuentes · fuente oficial · Japón se adelantó"
  },
  {
-  "puntaje": 13.4,
-  "titular": "El director del remake de KOTOR promete fidelidad tras su reaparición en The Game Awards 2026",
-  "motivo": "4 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 12.9,
-  "titular": "100 Thieves sweep Fnatic to win SEN City Classic 2026 as LOUD lose every match",
-  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Pelea/esports · bono Franquicia grande"
- },
- {
-  "puntaje": 12.8,
+  "puntaje": 12.5,
   "titular": "La película de James Bond de Robert Pattinson no tendrá nada que ver con el videojuego recién anunciado",
   "motivo": "6 fuentes · 1 en las últimas 6 h"
  },
  {
-  "puntaje": 12.1,
+  "puntaje": 11.8,
   "titular": "Halo tendrá película y Warcraft serie de televisión de la mano de Xbox y Skydance",
   "motivo": "5 fuentes · fuente oficial · bono Franquicia grande"
  },
  {
-  "puntaje": 11.9,
-  "titular": "Like a Dragon creator Toshihiro Nagoshi to join Devil May Cry, Tekken, The Hundred Line directors in Famitsu’s special year-end stream",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports"
+  "puntaje": 11.7,
+  "titular": "El director del remake de KOTOR promete fidelidad tras su reaparición en The Game Awards 2026",
+  "motivo": "4 fuentes · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 10.9,
+  "puntaje": 11.3,
+  "titular": "100 Thieves sweep Fnatic to win SEN City Classic 2026 as LOUD lose every match",
+  "motivo": "2 fuentes · bono Pelea/esports · bono Franquicia grande"
+ },
+ {
+  "puntaje": 10.7,
   "titular": "El jefe de RGG Studio pide disculpas por sus declaraciones: 'Os considero fans sin importar el género o edad'",
   "motivo": "3 fuentes · 1 en las últimas 6 h · fuente oficial"
  },
  {
-  "puntaje": 10.7,
+  "puntaje": 10.3,
   "titular": "Tagah se une a Avatar Legends: The Fighting Game para PS5",
   "motivo": "2 fuentes · fuente oficial · bono Pelea/esports · bono Franquicia grande"
  },
  {
-  "puntaje": 10.4,
+  "puntaje": 10.3,
+  "titular": "Like a Dragon creator Toshihiro Nagoshi to join Devil May Cry, Tekken, The Hundred Line directors in Famitsu’s special year-end stream",
+  "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
+ },
+ {
+  "puntaje": 10.2,
   "titular": "Tim Sweeney defiende prohibir entrenar IA con Fortnite y responde a quienes lo llaman \"hipócrita\"",
   "motivo": "3 fuentes · 1 en las últimas 6 h · bono Franquicia grande"
  },
@@ -65,138 +70,133 @@
   "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 9.7,
+  "puntaje": 9.8,
+  "titular": "La Nintendo Switch 2 baja de precio con entrega garantizada antes de Navidad",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
+ },
+ {
+  "puntaje": 9.8,
+  "titular": "Zelda Ocarina of Time Remake supera a GTA 6 y es el juego del año para los creadores japoneses, según Famitsu",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
+ },
+ {
+  "puntaje": 9.5,
   "titular": "La historia de Tomb Raider: Legacy of Atlantis conectará con la de Tomb Raider: Catalyst",
   "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 9.6,
+  "puntaje": 9.3,
   "titular": "KRÜ rebuilds around world champion Darker, opens VCT Americas Kickoff against YFP",
   "motivo": "1 fuente · bono Pelea/esports · bono Franquicia grande"
  },
  {
-  "puntaje": 9.5,
-  "titular": "Judge Rules to Dismiss PlayStation Tariff Refund Lawsuit",
-  "motivo": "4 fuentes · fuente oficial · bono Franquicia grande"
- },
- {
-  "puntaje": 9.4,
+  "puntaje": 9.2,
   "titular": "Pragmata recibe nuevos trajes gratis gracias a una promoción, aunque los responsables se disculpan por convertir la cabeza de Diana en \"comida misteriosa\"",
   "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial"
  },
  {
-  "puntaje": 9.4,
-  "titular": "Estos son los peores juegos de 2026 según Metacritic: dos títulos empatan con un claro suspenso",
-  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
+  "puntaje": 9.1,
+  "titular": "Judge Rules to Dismiss PlayStation Tariff Refund Lawsuit",
+  "motivo": "4 fuentes · fuente oficial · bono Franquicia grande"
  },
  {
-  "puntaje": 8.9,
+  "puntaje": 8.7,
   "titular": "Capcom weren't allowed to draw Marvel characters in X-Men: Children of the Atom and had to re-use Marvel comic book art instead",
   "motivo": "1 fuente · fuente oficial · bono Pelea/esports"
  },
  {
-  "puntaje": 8.8,
+  "puntaje": 8.6,
   "titular": "La historia de Vengadores: Doomsday y el modo aventura de Super Smash Bros. Brawl guardan demasiadas similitudes, tal y como señalan los fans",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports"
  },
  {
-  "puntaje": 8.7,
+  "puntaje": 8.5,
   "titular": "Breve: Mortal Shell II supera el millón de unidades vendidas",
   "motivo": "3 fuentes · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 8.2,
+  "puntaje": 8.4,
+  "titular": "Sony gana la batalla legal y no tendrá que devolver dinero a los usuarios",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande"
+ },
+ {
+  "puntaje": 8.1,
   "titular": "Epic Games prohíbe usar Fortnite y sus demás juegos para entrenar modelos de inteligencia artificial",
   "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 7.9,
+  "puntaje": 7.8,
+  "titular": "Estos son los peores juegos de 2026 según Metacritic: dos títulos empatan con un claro suspenso",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande"
+ },
+ {
+  "puntaje": 7.7,
   "titular": "「プラグマタ」ディアナがカップヌードルに！？コラボ衣装を収録した無料DLCが配信",
   "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 7.2,
+  "puntaje": 7.1,
   "titular": "Maverick Games’ Handling of its Amazon Split Allowed it to Find New Clutch Publisher With “Confidence and Swagger”",
   "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
  },
  {
-  "puntaje": 7.0,
+  "puntaje": 6.9,
   "titular": "Psychological horror visual novel There Is No Next Stop set to release in March 2027. Escape an endless subway by confronting unwelcome memories",
   "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
  },
  {
-  "puntaje": 7.0,
+  "puntaje": 6.9,
   "titular": "Nihon Falcom’s research and development investments saw record high in 2026, driven by new titles and game dev technology",
   "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
  },
  {
   "puntaje": 6.9,
+  "titular": "¿Qué ocurre realmente con Spider-Man en Vengadores: Doomsday?",
+  "motivo": "2 fuentes · 2 en las últimas 6 h"
+ },
+ {
+  "puntaje": 6.8,
   "titular": "Chainsaw Man cuts in Assassins Arc’s new teaser are 100% hand-drawn, according to chief animation director",
   "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
  },
  {
-  "puntaje": 6.9,
+  "puntaje": 6.8,
   "titular": "Kodansha’s global Manga Discovery award was launched as part of efforts “to find talent overseas.” Seven winning works to be available online starting December 25",
   "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial"
  },
  {
-  "puntaje": 6.8,
+  "puntaje": 6.6,
   "titular": "'El desarrollo de videojuegos nunca volverá a ser el mismo', dice Epic Games tras probar la nueva IA de OpenAI",
   "motivo": "2 fuentes · 1 en las últimas 6 h · Japón se adelantó"
  },
  {
-  "puntaje": 6.7,
-  "titular": "El creador de Gears of War asegura que casi todos los desarrolladores que conoce usan IA y nadie lo admite",
-  "motivo": "4 fuentes · fuente oficial"
- },
- {
-  "puntaje": 6.6,
-  "titular": "Bancas de lotería de República Dominicana exigen regular los casinos situados frente a escuelas",
-  "motivo": "1 fuente · bono RD"
- },
- {
-  "puntaje": 6.5,
-  "titular": "Zelda: Ocarina of Time is outselling Modern Warfare 4 in the US, analyst says",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 6.5,
-  "titular": "Xbox online services are down in widespread outage but Microsoft is \"working on the issue\"",
+  "puntaje": 6.4,
+  "titular": "\"Dejadme jugar a GTA 6, por favor\". Los servicios de XBOX han caído en medio mundo y hasta los juegos sin online lo están pasando mal",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
   "puntaje": 6.4,
+  "titular": "Tales of Eternia Remastered anuncia su actualización 2.2.0",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
+ },
+ {
+  "puntaje": 6.3,
   "titular": "GTA 6 Redeems the PS5's Most Neglected Hardware Three Years Later",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
-  "puntaje": 6.4,
+  "puntaje": 6.3,
+  "titular": "Zelda: Ocarina of Time is outselling Modern Warfare 4 in the US, analyst says",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
+ },
+ {
+  "puntaje": 6.3,
   "titular": "Cómo registrar un tanque en GTA 6 y ponerlo a tu nombre para usarlo siempre que quieras como un vehículo normal gracias a este glitch",
   "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
  },
  {
   "puntaje": 6.3,
-  "titular": "Muere Lance Henriksen, ícono de Terminator, Alien y Mass Effect, a los 86 años",
-  "motivo": "5 fuentes"
- },
- {
-  "puntaje": 6.3,
-  "titular": "La Nintendo Switch 2 baja de precio con entrega garantizada antes de Navidad",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 6.3,
-  "titular": "La 'remasterización' de Alundra en Steam no es oficial: Matrix Corporation y Sony tomarán acciones legales",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 6.3,
-  "titular": "Algunos usuarios de Nintendo Switch 2 reportan la aparición de manchas circulares en la pantalla LCD de la consola",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
- },
- {
-  "puntaje": 6.3,
-  "titular": "Japanese Industry Figures Choose Ocarina Of Time Over GTA 6 As Game Of The Year",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Franquicia grande"
+  "titular": "Bancas de lotería de República Dominicana exigen regular los casinos situados frente a escuelas",
+  "motivo": "1 fuente · bono RD"
  }
 ]
