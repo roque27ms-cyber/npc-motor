@@ -21725,5 +21725,75 @@
   "links": [
    "https://latam.ign.com/pans-labyrinth/115858/guillermo-del-toro-sobre-blade-2-trabajar-con-kojima-y-mucho-red-bull"
   ]
+ },
+ "7c5a252b3b": {
+  "puntaje": 9.8,
+  "titular": "Rockstar explica por qué trajo de vuelta a ESE personaje en la historia de GTA 6",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "IGN Latinoamérica",
+    "titulo": "Rockstar explica por qué trajo de vuelta a ESE personaje en la historia de GTA 6",
+    "link": "https://latam.ign.com/grand-theft-auto-vi/115869/gta-6-niko-bellic-regreso-historia-rockstar-explicacion",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-22T22:48+00:00",
+    "resumen": "El retorno del rey. Este artículo contiene spoilers importantes sobre GTA 6. Si aún no has terminado el Capítulo 5 y no quieres que te arruinen la sorpresa, vuelve cuando hayas terminado el juego. Rockstar Games ha dado algunos detalles sobre su decisión de traer de vuelta a un personaje emblemático de la …",
+    "imagen": "https://sm.ign.com/ign_latam/news/r/rockstar-e/rockstar-explains-why-it-brought-back-that-character-in-gta_kqee.jpg"
+   },
+   {
+    "fuente": "Vida Extra",
+    "titulo": "Rockstar habla de la inesperada aparición de ESE personaje en GTA 6: \"Surgió de forma natural\"",
+    "link": "https://www.vidaextra.com/accion/rockstar-habla-inesperada-aparicion-ese-personaje-gta-6-surgio-forma-natural",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-22T19:01+00:00",
+    "resumen": "ATENCIÓN SPOILERS : este post contiene detalles acerca del final de GTA 6. Si eres de los que ya ha devorado hasta el final la historia de GTA 6 , seguro que te has sorprendido con la aparición de Niko Bellic . El protagonista de GTA 4 aparece en los últimos compases de la aventura con Jason y Lucia, demostrando que sigue siendo un mafioso en toda regla y que no se anda con chiquitas en los bajos fondos. Sobre este asunto han charlado en VGC con Rob Nelson, máximo responsable de la nueva entrega de Rockstar Games y el creativo ha explicado cómo surgió la idea de incluirlo en el seno del estudi",
+    "imagen": "https://i.blogs.es/c2b051/jason_duval_12.0zcl2old.t6gf/1024_2000.jpeg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.7,
+  "id": "7c5a252b3b",
+  "creada": "2026-12-22T23:31+00:00",
+  "links": [
+   "https://latam.ign.com/grand-theft-auto-vi/115869/gta-6-niko-bellic-regreso-historia-rockstar-explicacion",
+   "https://www.vidaextra.com/accion/rockstar-habla-inesperada-aparicion-ese-personaje-gta-6-surgio-forma-natural"
+  ]
+ },
+ "59d13d2aa1": {
+  "puntaje": 9.5,
+  "titular": "Judge Rules to Dismiss PlayStation Tariff Refund Lawsuit",
+  "motivo": "2 fuentes · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "This Week in Videogames",
+    "titulo": "Judge Rules to Dismiss PlayStation Tariff Refund Lawsuit",
+    "link": "https://thisweekinvideogames.com/news/judge-rules-to-dismiss-playstation-tariff-refund-lawsuit/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-21T12:48+00:00",
+    "resumen": "The judge determined that consumers who bought PS5s after price increases were not owed anything from Sony's US tariff refund The post Judge Rules to Dismiss PlayStation Tariff Refund Lawsuit appeared first on This Week in Videogames - TWIV .",
+    "imagen": null
+   },
+   {
+    "fuente": "Kotaku",
+    "titulo": "Judge Lets Sony Off The Hook In $500 Million PS5 Tariff Refund Lawsuit",
+    "link": "https://kotaku.com/judge-lets-sony-off-the-hook-in-ps5-tariff-refund-lawsuit-2001012253",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-22T17:00+00:00",
+    "resumen": "Sony will get to keep its extra dough",
+    "imagen": "https://kotaku.com/app/uploads/2026/12/playstation-thoughtful.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 6.5,
+  "id": "59d13d2aa1",
+  "creada": "2026-12-22T23:31+00:00",
+  "links": [
+   "https://thisweekinvideogames.com/news/judge-rules-to-dismiss-playstation-tariff-refund-lawsuit/",
+   "https://kotaku.com/judge-lets-sony-off-the-hook-in-ps5-tariff-refund-lawsuit-2001012253"
+  ]
  }
 }

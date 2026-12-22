@@ -2595,12 +2595,24 @@
    "fecha": "2026-12-22T15:13:53+0000",
    "padre": "18138242065769889",
    "estado": "ignorado"
+  },
+  "18133427320866922": {
+   "post": "18151625227598336",
+   "post_link": "https://www.instagram.com/reel/DhJrMjapEvK/",
+   "post_texto": "Desempate de la serie 1 y Droker la remonta con Sagat ⏱️",
+   "usuario": "perez_multiservicios01",
+   "texto": "Muchas felicidades",
+   "fecha": "2026-12-22T22:54:25+0000",
+   "padre": "",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 1,
-  "t": "2026-12-22T23:16:30.302339+00:00"
+  "nuevos": 1,
+  "spam_oculto": 0,
+  "pendientes": 2,
+  "t": "2026-12-22T23:31:27.092539+00:00"
  },
- "ultima_captura": "2026-12-22T22:31:40.837668+00:00"
+ "ultima_captura": "2026-12-22T23:31:27.092539+00:00"
 }
