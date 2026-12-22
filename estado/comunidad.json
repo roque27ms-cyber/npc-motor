@@ -2604,13 +2604,16 @@
    "texto": "Muchas felicidades",
    "fecha": "2026-12-22T22:54:25+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Bien merecidas para Droker 👏",
+   "respuesta_id": "18080717915781939",
+   "hecho": "2026-12-22T23:52:07.736426+00:00"
   }
  },
  "resumen": {
-  "respondidas": 0,
-  "pendientes": 2,
-  "t": "2026-12-22T23:47:32.539468+00:00"
+  "respondidas": 1,
+  "pendientes": 1,
+  "t": "2026-12-22T23:52:02.600046+00:00"
  },
  "ultima_captura": "2026-12-22T23:31:27.092539+00:00"
 }
