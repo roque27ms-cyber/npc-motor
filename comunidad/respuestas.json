@@ -71,9 +71,9 @@
   },
   {
    "id": "17947405419388129",
-   "accion": "responder",
-   "texto": "Esperemos que no 😂 Por ahora lo bueno es que el juego volvió al online y a las tiendas digitales.",
-   "aprobada": false,
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
    "tipo": "Dudoso — para Roque"
   },
   {
@@ -120,9 +120,9 @@
   },
   {
    "id": "18136001215768349",
-   "accion": "responder",
-   "texto": "Lo dieron todo en el Mundial de Mobile Legends 🇩🇴",
-   "aprobada": false,
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
    "tipo": "Dudoso — para Roque"
   },
   {
@@ -148,9 +148,9 @@
   },
   {
    "id": "18137758628495144",
-   "accion": "responder",
-   "texto": "¡Recibido! Lo vemos por el DM.",
-   "aprobada": false,
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
    "tipo": "Dudoso — para Roque"
   },
   {
@@ -211,16 +211,16 @@
   },
   {
    "id": "18139551589679839",
-   "accion": "responder",
-   "texto": "Talento en RD sobra; ojalá cada vez más jugadores se animen a competir por un cupo 🇩🇴",
-   "aprobada": false,
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
    "tipo": "Dudoso — para Roque"
   },
   {
    "id": "18132748798870897",
-   "accion": "responder",
-   "texto": "Epic no explicó por qué lo retiró; lo que sí confirmó es el reembolso completo para quienes lo compraron en su tienda.",
-   "aprobada": false,
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
    "tipo": "Dudoso — para Roque"
   },
   {
@@ -316,16 +316,16 @@
   },
   {
    "id": "18111720275219015",
-   "accion": "responder",
-   "texto": "Las transmisiones completas de Patria al Mando quedan en el canal de YouTube de TRA Podcast Studios (@trapodcastrd), donde ya está la J1.",
-   "aprobada": false,
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
    "tipo": "Dudoso"
   },
   {
    "id": "18118837706578152",
-   "accion": "responder",
-   "texto": "Saludos para tu amigo 😂 Aquí no se escapa ni un dato.",
-   "aprobada": false,
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
    "tipo": "Dudoso"
   },
   {
@@ -437,42 +437,42 @@
    "id": "17898917583617922",
    "accion": "ignorar",
    "texto": "",
-   "aprobada": false,
+   "aprobada": true,
    "tipo": "Dudoso — para Roque"
   },
   {
    "id": "18511475581100908",
    "accion": "ignorar",
    "texto": "",
-   "aprobada": false,
+   "aprobada": true,
    "tipo": "Dudoso — para Roque"
   },
   {
    "id": "18143222476789825",
    "accion": "ignorar",
    "texto": "",
-   "aprobada": false,
+   "aprobada": true,
    "tipo": "Dudoso — para Roque"
   },
   {
    "id": "18040224488931213",
    "accion": "ignorar",
    "texto": "",
-   "aprobada": false,
+   "aprobada": true,
    "tipo": "Dudoso — para Roque"
   },
   {
    "id": "18115314626227665",
    "accion": "ignorar",
    "texto": "",
-   "aprobada": false,
+   "aprobada": true,
    "tipo": "Dudoso — para Roque"
   },
   {
    "id": "18142688602726900",
-   "accion": "responder",
-   "texto": "Ese detalle pesa mucho para quien juega Viper. ¿Ya lo probaste en partida?",
-   "aprobada": false,
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
    "tipo": "Dudoso — para Roque"
   },
   {
@@ -519,9 +519,9 @@
   },
   {
    "id": "17918390340477131",
-   "accion": "responder",
-   "texto": "😂 Así anda HAPPY: campeón invicto de Smash en The Dooms Day. ¿Quién crees que puede frenarlo?",
-   "aprobada": false,
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
    "tipo": "Dudoso — para Roque"
   }
  ]
