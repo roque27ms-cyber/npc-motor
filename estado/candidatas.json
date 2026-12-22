@@ -21753,5 +21753,75 @@
    "https://es.ign.com/halo-combat-evolved/236730/xbox-amplia-su-apuesta-por-el-cine-y-la-television-con-una-pelicula-de-halo-y-una-serie-de-warcraft",
    "https://gameinformer.com/2026/12/21/xbox-announces-a-halo-movie-and-warcraft-tv-show"
   ]
+ },
+ "2fcee243ac": {
+  "puntaje": 12.5,
+  "titular": "KRÜ rebuilds around world champion Darker, opens VCT Americas Kickoff against YFP",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Esports.net",
+    "titulo": "KRÜ rebuilds around world champion Darker, opens VCT Americas Kickoff against YFP",
+    "link": "https://www.esports.net/news/gaming/kru-rebuilds-around-world-champion-darker-opens-vct-americas-kickoff-against-yfp/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-22T06:13+00:00",
+    "resumen": "KRÜ Esports has named a completely new VALORANT lineup led by reigning world champion Sebastián \"Darker\" Castro. The roster begins its two-year VCT Americas partnership against Last Chance Qualifier winners YFP in São Paulo.",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.1,
+  "id": "2fcee243ac",
+  "creada": "2026-12-22T06:16+00:00",
+  "links": [
+   "https://www.esports.net/news/gaming/kru-rebuilds-around-world-champion-darker-opens-vct-americas-kickoff-against-yfp/"
+  ]
+ },
+ "d29767add9": {
+  "puntaje": 10.3,
+  "titular": "Avengers: Doomsday incluirá su escena post créditos en todas sus funciones aunque no sean Infinity Vision",
+  "motivo": "3 fuentes · 3 en las últimas 6 h",
+  "fuentes": [
+   {
+    "fuente": "IGN Latinoamérica",
+    "titulo": "La escena postcréditos de Avengers: Doomsday ahora se incluye, según se informa, en todas las proyecciones no sólo en las de Infinity Vision",
+    "link": "https://latam.ign.com/avengers-the-kang-dynasty/115851/avengers-doomsday-escena-postcreditos-todas-funciones",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-22T01:00+00:00",
+    "resumen": "Retroceso. Tras la confirmación de Disney a IGN de que la escena postcréditos de Avengers: Doomsday se limitaría únicamente a las proyecciones de Infinity Vision, nuevos informes indican que ahora estará disponible para los espectadores en todas las proyecciones. Esta última noticia proviene de Deadline , que afirma que, …",
+    "imagen": "https://sm.ign.com/ign_latam/news/a/avengers-d/avengers-doomsday-post-credits-scene-now-reportedly-included_npd5.jpg"
+   },
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Vengadores: Doomsday da marcha atrás con la polémica limitación de su escena poscréditos, que deja de ser exclusiva",
+    "link": "https://www.hobbyconsolas.com/hobbycine/vengadores-doomsday-da-marcha-atras-con-polemica-limitacion-su-escena-poscreditos-que-deja-ser-exclusiva_7076471_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-22T05:32+00:00",
+    "resumen": "Tras enfurecer a los fans con el intento de capitalizar la certificación Infinity Vision, Disney recula y libera la escena poscréditos que muchos no han podido ver en el estreno.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/11/23/6b04569f788182-17654818.jpeg"
+   },
+   {
+    "fuente": "TierraGamer",
+    "titulo": "Avengers: Doomsday incluirá su escena post créditos en todas sus funciones aunque no sean Infinity Vision",
+    "link": "https://tierragamer.com/noticias/cine/avengers-doomsday-incluira-su-escena-post-creditos-en-todas-sus-funciones-aunque-no-sean-infinity-vision/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-22T01:40+00:00",
+    "resumen": "Avengers: Doomsday podría incluir su escena postcréditos en todas las salas de cine, eliminando la exclusividad de Infinity Vision antes de Navidad La entrada Avengers: Doomsday incluirá su escena post créditos en todas sus funciones aunque no sean Infinity Vision la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.7,
+  "id": "d29767add9",
+  "creada": "2026-12-22T06:16+00:00",
+  "links": [
+   "https://latam.ign.com/avengers-the-kang-dynasty/115851/avengers-doomsday-escena-postcreditos-todas-funciones",
+   "https://www.hobbyconsolas.com/hobbycine/vengadores-doomsday-da-marcha-atras-con-polemica-limitacion-su-escena-poscreditos-que-deja-ser-exclusiva_7076471_0.html",
+   "https://tierragamer.com/noticias/cine/avengers-doomsday-incluira-su-escena-post-creditos-en-todas-sus-funciones-aunque-no-sean-infinity-vision/"
+  ]
  }
 }
