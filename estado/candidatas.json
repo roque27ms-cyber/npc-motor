@@ -1,87 +1,4 @@
 {
- "da10abc9c1": {
-  "puntaje": 9.7,
-  "titular": "“Anime GTA” ANANTA gets new trailer showcasing urban open world, martial arts, and activities like bowling and mahjong",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "AUTOMATON WEST",
-    "titulo": "“Anime GTA” ANANTA gets new trailer showcasing urban open world, martial arts, and activities like bowling and mahjong",
-    "link": "https://automaton-media.com/en/news/anime-gta-ananta-gets-new-trailer-showcasing-urban-open-world-martial-arts-and-activities-like-bowling-and-mahjong/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-08T03:43+00:00",
-    "resumen": "The full game is scheduled to release as a free-to-play title on January 15 for PC, PS5 and mobile platforms.",
-    "imagen": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261208-483273-header.webp"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 3.8,
-  "id": "da10abc9c1",
-  "creada": "2026-12-08T07:30+00:00",
-  "links": [
-   "https://automaton-media.com/en/news/anime-gta-ananta-gets-new-trailer-showcasing-urban-open-world-martial-arts-and-activities-like-bowling-and-mahjong/"
-  ]
- },
- "ff734ba01e": {
-  "puntaje": 9.4,
-  "titular": "Oasis Gaming sweep GODX to stretch winning run to six in SEA Kickoff qualifier",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports",
-  "fuentes": [
-   {
-    "fuente": "Esports Insider",
-    "titulo": "Oasis Gaming sweep GODX to stretch winning run to six in SEA Kickoff qualifier",
-    "link": "https://esportsinsider.com/2026/12/oasis-gaming-extend-winning-run-to-six-by-sweeping-godx-in-sea-kickoff-qualifier",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-08T07:12+00:00",
-    "resumen": "Oasis Gaming beat Thailand Closed Qualifier #2 winners GODX 2-0 in the Southeast Asia Kickoff Qualifier Playoffs, their sixth straight series win. The Philippine side next meet Xipto Esports in the upper bracket on Tuesday 8 December, with Southeast Asia's open place at January's Pacific Kickoff in Bangkok at stake. The post Oasis Gaming sweep GODX to stretch winning run to six in SEA Kickoff qualifier appeared first on Esports Insider .",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.3,
-  "id": "ff734ba01e",
-  "creada": "2026-12-08T07:30+00:00",
-  "links": [
-   "https://esportsinsider.com/2026/12/oasis-gaming-extend-winning-run-to-six-by-sweeping-godx-in-sea-kickoff-qualifier"
-  ]
- },
- "77518b5030": {
-  "puntaje": 8.4,
-  "titular": "Microsoft ahora permite usar cuentas de Apple o Google para crear una cuenta Xbox",
-  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Eurogamer.es",
-    "titulo": "Microsoft ahora permite usar cuentas de Apple o Google para crear una cuenta Xbox",
-    "link": "https://www.eurogamer.es/microsoft-ahora-permite-usar-cuentas-de-apple-o-google-para-crear-una-cuenta-xbox",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-07T23:12+00:00",
-    "resumen": "Microsoft ha anunciado que a partir de esta semana se podrán utilizar cuentas de Apple y Google para crear una cuenta de Xbox, eliminando el requisito de usar una cuenta Microsoft. Leer más",
-    "imagen": "https://assetsio.gnwcdn.com/2f8837f9-009d-45e1-9cdf-32dcc12b.jpg?width=690&quality=85&format=jpg&auto=webp"
-   },
-   {
-    "fuente": "Hobby Consolas",
-    "titulo": "Ya no necesitarás cuenta de Microsoft para acceder a tu Xbox y ahora bastan de Google o Apple",
-    "link": "https://www.hobbyconsolas.com/videojuegos/ya-no-necesitaras-cuenta-microsoft-para-acceder-tu-xbox-ahora-bastan-google-apple_7070692_0.html",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-08T07:12+00:00",
-    "resumen": "Microsoft se lanza a la piscina y confirma que ahora hay nuevas formas más rápidas y simples para acceder a tu Xbox al iniciar sesión, como una cuenta de Google o de Apple.",
-    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/08/6b17a901941f02-89343587.jpeg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.3,
-  "id": "77518b5030",
-  "creada": "2026-12-08T07:30+00:00",
-  "links": [
-   "https://www.eurogamer.es/microsoft-ahora-permite-usar-cuentas-de-apple-o-google-para-crear-una-cuenta-xbox",
-   "https://www.hobbyconsolas.com/videojuegos/ya-no-necesitaras-cuenta-microsoft-para-acceder-tu-xbox-ahora-bastan-google-apple_7070692_0.html"
-  ]
- },
  "58d675b001": {
   "puntaje": 8.4,
   "titular": "GTA 6 también mola a las estrellas: Inde Navarrette ha dado caña al juego para calmarse antes de los Golden Globes",
@@ -21868,6 +21785,65 @@
    "https://www.3djuegos.com/juegos/star-wars-kotor-remake/noticias/fans-star-wars-kotor-llevan-20-anos-imaginando-cosas-que-nunca-existieron-juego-remake-hara-realidad-algunas-ellas",
    "https://www.nintenderos.com/nintendo-switch-2/el-remake-de-star-wars-knights-of-the-old-republic-reescribe-toda-su-historia-pero-promete-respetar-el-original/",
    "https://es.ign.com/star-wars-knights-of-the-old-republic-remake/236745/el-remake-de-star-wars-kotor-recuperara-ideas-de-la-secuela-para-cambiar-la-historia-del-clasico"
+  ]
+ },
+ "5d45ab871c": {
+  "puntaje": 13.1,
+  "titular": "Like a Dragon creator Toshihiro Nagoshi to join Devil May Cry, Tekken, The Hundred Line directors in Famitsu’s special year-end stream",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "AUTOMATON WEST",
+    "titulo": "Like a Dragon creator Toshihiro Nagoshi to join Devil May Cry, Tekken, The Hundred Line directors in Famitsu’s special year-end stream",
+    "link": "https://automaton-media.com/en/news/like-a-dragon-creator-toshihiro-nagoshi-to-join-devil-may-cry-tekken-the-hundred-line-directors-in-famitsus-special-year-end-stream/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-22T06:50+00:00",
+    "resumen": "Alongside Nagoshi, Hideki Kamiya, Katsuhiro Harada, Kazutaka Kodaka and Kotaro Uchikoshi will also be joining the livestream.",
+    "imagen": "https://automaton-media.com/en/wp-content/uploads/2024/11/20241101-39218.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.4,
+  "id": "5d45ab871c",
+  "creada": "2026-12-22T08:16+00:00",
+  "links": [
+   "https://automaton-media.com/en/news/like-a-dragon-creator-toshihiro-nagoshi-to-join-devil-may-cry-tekken-the-hundred-line-directors-in-famitsus-special-year-end-stream/"
+  ]
+ },
+ "37343adfc2": {
+  "puntaje": 9.0,
+  "titular": "'El desarrollo de videojuegos nunca volverá a ser el mismo', dice Epic Games tras probar la nueva IA de OpenAI",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · Japón se adelantó",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "'El desarrollo de videojuegos nunca volverá a ser el mismo', dice Epic Games tras probar la nueva IA de OpenAI",
+    "link": "https://vandal.elespanol.com/noticia/2026356003/el-desarrollo-de-videojuegos-nunca-volvera-a-ser-el-mismo-dice-epic-games-tras-probar-la-nueva-ia-de-openai/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-22T08:02+00:00",
+    "resumen": "Un pequeño equipo de OpenAI ha utilizado GPT-Ada para convertir la película de animación CRITTERZ en un plataformas en 3D que ya se puede descargar gratis en Windows y Mac. OpenAI , la compañía responsable de ChatGPT, ha presentado las capacidades de GPT-Ada , su nuevo modelo de inteligencia artificial capaz de crear mundos en 3D completamente editables , con dos demostraciones que permiten hacernos una idea de cómo podría cambiar el desarrollo de videojuegos en los próximos años. Uno de los que ya han podido experimentar con esta tecnología es Daniel Vogel, director de operaciones de Epic Gam",
+    "imagen": "https://media.vandal.net/m/12-2026/22/202612228443755_1.jpg"
+   },
+   {
+    "fuente": "4Gamer",
+    "titulo": "OpenAI，最新AI「GPT-Ada」で制作したPCゲーム「CRITTERZ」「Bite Size Town」を無料公開。少人数のチームが2週間で開発",
+    "link": "https://www.4gamer.net/games/068/G106899/20261222013/",
+    "tipo": "japon",
+    "idioma": "ja",
+    "fecha": "2026-12-22T04:51+00:00",
+    "resumen": "OpenAIは現地時間12月21日，自社のAIモデル「GPT-Ada」で制作したPCゲーム「CRITTERZ」と「BiteSizeTown」を無料公開した。少人数のチームが2週間で開発したという。「CRITTERZ」は外部のスタジオが制作中の同名アニメーション映画をゲーム化したもので，「BiteSizeTown」はオリジナル作品だ。",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.2,
+  "id": "37343adfc2",
+  "creada": "2026-12-22T08:16+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026356003/el-desarrollo-de-videojuegos-nunca-volvera-a-ser-el-mismo-dice-epic-games-tras-probar-la-nueva-ia-de-openai/",
+   "https://www.4gamer.net/games/068/G106899/20261222013/"
   ]
  }
 }
