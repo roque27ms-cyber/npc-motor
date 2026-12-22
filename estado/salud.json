@@ -1,12 +1,77 @@
 {
- "corrida": "2026-12-22 11:17",
+ "corrida": "2026-12-22 11:31",
  "errores": [],
+ "fuentes_ok": 51,
+ "fuentes_caidas": [
+  {
+   "fuente": "Riot Games Press Releases",
+   "tipo": "primaria",
+   "ok": false,
+   "error": "HTTP 403",
+   "noticias": 0
+  },
+  {
+   "fuente": "LevelUp",
+   "tipo": "primaria",
+   "ok": false,
+   "error": "HTTP 404",
+   "noticias": 0
+  },
+  {
+   "fuente": "Famitsu",
+   "tipo": "japon",
+   "ok": false,
+   "error": "HTTP 404",
+   "noticias": 0
+  },
+  {
+   "fuente": "Atomix",
+   "tipo": "medio",
+   "ok": false,
+   "error": "HTTP 403",
+   "noticias": 0
+  },
+  {
+   "fuente": "Dot Esports",
+   "tipo": "medio",
+   "ok": false,
+   "error": "HTTP 403",
+   "noticias": 0
+  },
+  {
+   "fuente": "Google News: videojuegos \"República Dominicana\"",
+   "tipo": "google",
+   "ok": false,
+   "error": "HTTP 429",
+   "noticias": 0
+  },
+  {
+   "fuente": "Google News: \"Street Fighter 6\" torneo",
+   "tipo": "google",
+   "ok": false,
+   "error": "HTTP 429",
+   "noticias": 0
+  },
+  {
+   "fuente": "Google News: Evo fighting games",
+   "tipo": "google",
+   "ok": false,
+   "error": "HTTP 429",
+   "noticias": 0
+  }
+ ],
+ "noticias": 508,
+ "temas": 394,
+ "nuevas": 1,
+ "agregadas": 1,
  "instagram": "@npclatino (2911 posts, 4/50 hoy)",
  "publicadas_web": 0,
  "publicadas_ig": 0,
  "producidas": 0,
  "comunidad": {
   "respondidas": 0,
-  "pendientes": 1
+  "nuevos": 2,
+  "spam_oculto": 0,
+  "pendientes": 3
  }
 }
