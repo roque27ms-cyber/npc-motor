@@ -2627,7 +2627,10 @@
    "texto": "Dónde puedo ver el torneo completo?",
    "fecha": "2026-12-23T14:22:17+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Se transmitió en vivo por YouTube, en el canal @BlizzStars. Como te dijo @efight.clubrd, búscalo como «primus gaming: doomsday» 🎮",
+   "respuesta_id": "18122269661120813",
+   "hecho": "2026-12-23T17:51:25.444896+00:00"
   },
   "18185329885447030": {
    "post": "17913517611669808",
@@ -2637,13 +2640,13 @@
    "texto": "@fran_21h en youtube aparece como primus gaming: doomsday",
    "fecha": "2026-12-23T15:23:21+0000",
    "padre": "18186499993436947",
-   "estado": "nuevo"
+   "estado": "ignorado"
   }
  },
  "resumen": {
-  "respondidas": 0,
-  "pendientes": 4,
-  "t": "2026-12-23T17:45:56.736280+00:00"
+  "respondidas": 1,
+  "pendientes": 2,
+  "t": "2026-12-23T17:50:21.138290+00:00"
  },
  "ultima_captura": "2026-12-23T17:31:38.579717+00:00"
 }
