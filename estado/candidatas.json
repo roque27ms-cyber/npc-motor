@@ -21896,5 +21896,51 @@
   "links": [
    "https://automaton-media.com/en/news/zelda-series-producer-eiji-aonuma-says-the-tight-constraints-of-majoras-masks-development-had-a-profoundly-positive-influence-on-his-later-work/"
   ]
+ },
+ "9a0c71a526": {
+  "puntaje": 13.2,
+  "titular": "Star Wars KOTOR Remake no se ha lanzado, pero en Saber ya están pensando en el remake de KOTOR 2",
+  "motivo": "3 fuentes · 3 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "Star Wars KOTOR Remake no se ha lanzado, pero en Saber ya están pensando en el remake de KOTOR 2",
+    "link": "https://vandal.elespanol.com/noticia/2026357010/star-wars-kotor-remake-no-se-ha-lanzado-pero-en-saber-ya-estan-pensando-en-el-remake-de-kotor-2/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-23T09:10+00:00",
+    "resumen": "Saber Interactive cree que sería 'muy lógico' hacer Star Wars: Knights of the Old Republic 2 Remake ahora que están terminando el primer remake. Star Wars: Knights of the Old Republic Remake se lanza en 2027 -hace unos días estrenó el primer tráiler desde el teaser de presentación- y en Saber Interactive ya están pensando en el remake de KOTOR 2 . El remake de KOTOR , el juego de BioWare lanzado en 2003, se considera uno de los grandes clásicos de la licencia y hay muchas expectativas por ver cómo se ha modernizado el juego más allá de los gráficos; por ejemplo, se ha renovado su sistema de co",
+    "imagen": "https://media.vandal.net/m/12-2026/23/202612231093084_1.jpg"
+   },
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "El CEO de Saber habla sin filtros de Star Wars KOTOR Remake y detalla su presupuesto, por qué dejaron de hablar del juego, uso de la IA y su posible secuela",
+    "link": "https://www.hobbyconsolas.com/videojuegos/ceo-saber-habla-sin-filtros-star-wars-kotor-remake-detalla-su-presupuesto-por-que-dejaron-hablar-juego-uso-ia-su-posible-secuela_7077005_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-23T08:40+00:00",
+    "resumen": "Saber Interactive comenta en profundidad muchos detalles sobre Star Wars: Knight of the Old Republic Remake: presupuesto, por qué dejaron de hablar sobre él, secuela, IA y más.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/12/6b1d1502c94145-72617286.jpeg"
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has \"no idea\" why the logo appeared on a leaked Xbox trailer",
+    "link": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-23T09:37+00:00",
+    "resumen": "Prior to its official reveal at The Game Awards 2026 , the Star Wars: Knights of the Old Republic Remake suffered a pretty major leak . The game's Microsoft Store page went up early, revealing the story details, the new real-time combat system, the first screenshots and - the big one - the full reveal trailer. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/kotor-remake-gameplay-screen-2.jpg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.9,
+  "id": "9a0c71a526",
+  "creada": "2026-12-23T10:31+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026357010/star-wars-kotor-remake-no-se-ha-lanzado-pero-en-saber-ya-estan-pensando-en-el-remake-de-kotor-2/",
+   "https://www.hobbyconsolas.com/videojuegos/ceo-saber-habla-sin-filtros-star-wars-kotor-remake-detalla-su-presupuesto-por-que-dejaron-hablar-juego-uso-ia-su-posible-secuela_7077005_0.html",
+   "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one"
+  ]
  }
 }
