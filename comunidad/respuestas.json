@@ -544,6 +544,20 @@
    "texto": "Bien merecidas para Droker 👏",
    "aprobada": true,
    "tipo": "Elogio"
+  },
+  {
+   "id": "18186499993436947",
+   "accion": "responder",
+   "texto": "Se transmitió en vivo por YouTube, en el canal @BlizzStars. Como te dijo @efight.clubrd, búscalo como «primus gaming: doomsday» 🎮",
+   "aprobada": true,
+   "tipo": "Pregunta"
+  },
+  {
+   "id": "18185329885447030",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Entre usuarios"
   }
  ]
 }
