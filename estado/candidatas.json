@@ -21831,5 +21831,51 @@
    "https://www.vidaextra.com/fps/sabiamos-que-ibamos-a-necesitar-varios-intentos-marathon-recupera-jugadores-gracias-al-pve-resto-mejoras-bungie-celebra",
    "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update"
   ]
+ },
+ "83fdc0e93f": {
+  "puntaje": 10.3,
+  "titular": "Breve: Sonic Racing: CrossWorlds recibirá el contenido adicional de Evangelion el 13 de enero de 2027",
+  "motivo": "3 fuentes · 3 en las últimas 6 h",
+  "fuentes": [
+   {
+    "fuente": "ElOtroLado",
+    "titulo": "Breve: Sonic Racing: CrossWorlds recibirá el contenido adicional de Evangelion el 13 de enero de 2027",
+    "link": "https://www.elotrolado.net/hilo_sonic-racing-crossworlds-recibira-el-contenido-adicional-de-evangelion-el-13-de-enero-de-2027_2539951",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-23T12:44+00:00",
+    "resumen": "Neon Genesis Evangelion, una de las obras más trascendentes de la historia del anime, dará el salto a Sonic Racing: CrossWorlds a través de un contenido adicional que estará disponible el 13 de enero de 2027, según ha anunciado Sega. El Evangelion Pack forma parte del segundo pase de temporada que tiene un precio de 29,99 euros. Por separado, los paquetes de DLC suelen costar 5,99 euros. El Evangelion Pack incluye el circuito Tokyo-III, los pilotos Rei Ayanami y Asuka Shikinami Langley, así como los vehículos EVA-01 (Test Type), EVA-00 (Proto Type) y EVA-02 (Production Model). También… Leer no",
+    "imagen": "https://images.elotrolado.net/headers/breves_news.jpg"
+   },
+   {
+    "fuente": "Vandal",
+    "titulo": "Sonic Racing CrossWorlds pone fecha a su próxima colaboración: personajes, circuito y vehículos de Evangelion",
+    "link": "https://vandal.elespanol.com/noticia/2026357004/sonic-racing-crossworlds-pone-fecha-a-su-proxima-colaboracion-personajes-circuito-y-vehiculos-de-evangelion/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-23T08:31+00:00",
+    "resumen": "Sega fecha el pack de Evangelion, la nueva colaboración de Sonic Racing: CrossWorlds que forma parte de la segunda temporada de contenido. Sega ha anunciado que el próximo contenido descargable de Sonic Racing: CrossWorlds , el pack de Evangelion , se lanza el 13 de enero . Forma parte del Pase de temporada 2, que tiene un precio de 29,99 €. Esta colaboración, la segunda de la temporada tras Godzilla , añade el circuito de Tokyo-III, a Rei y Asuka como personajes jugables y los vehículos EVA-01 (TEST TYPE), EVA-00 (PROTO TYPE), EVA-02 (PRODUCTION MODEL), además de nuevos temas musicales, gesto",
+    "imagen": "https://media.vandal.net/m/12-2026/23/202612239282429_1.jpg"
+   },
+   {
+    "fuente": "Polygon",
+    "titulo": "Evangelion Is Officially Coming to Sonic Racing: CrossWorlds",
+    "link": "https://www.polygon.com/sonic-racing-crossworlds-evangelion-pack/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-23T13:47+00:00",
+    "resumen": "Sega has announced a new crossover pack for Sonic Racing: CrossWorlds, and this time, Evangelion is entering the racetrack.",
+    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/sonic-evangelion.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.7,
+  "id": "83fdc0e93f",
+  "creada": "2026-12-23T14:30+00:00",
+  "links": [
+   "https://www.elotrolado.net/hilo_sonic-racing-crossworlds-recibira-el-contenido-adicional-de-evangelion-el-13-de-enero-de-2027_2539951",
+   "https://vandal.elespanol.com/noticia/2026357004/sonic-racing-crossworlds-pone-fecha-a-su-proxima-colaboracion-personajes-circuito-y-vehiculos-de-evangelion/",
+   "https://www.polygon.com/sonic-racing-crossworlds-evangelion-pack/"
+  ]
  }
 }
