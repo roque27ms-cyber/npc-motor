@@ -1,28 +1,4 @@
 {
- "3bc0f43556": {
-  "puntaje": 9.5,
-  "titular": "Path of Exile 2: Jonathan Rogers explica por qué el lanzamiento 1.0 es el momento ideal para entrar al juego | Entrevista",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Latino",
-  "fuentes": [
-   {
-    "fuente": "IGN Latinoamérica",
-    "titulo": "Path of Exile 2: Jonathan Rogers explica por qué el lanzamiento 1.0 es el momento ideal para entrar al juego | Entrevista",
-    "link": "https://latam.ign.com/path-of-exile-2/115648/path-of-exile-2-jonathan-rogers-entrevista",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-09T06:27+00:00",
-    "resumen": "Jonathan Rogers, director de Path of Exile 2, habló con IGN Latam sobre la llegada de la versión 1.0 y el modelo free-to-play, los cambios en el endgame, la monetización y los planes para recibir a nuevos jugadores en Latinoamérica. Después de dos años de acceso anticipado, Path of Exile 2 está listo para dar uno de los pasos más importantes de su desarrollo. El próximo 11 de diciembre , el ARPG de acción de Grinding Gear Games llegará a su versión 1.0 y adoptará el modelo free-to-play, una decisión que …",
-    "imagen": "https://sm.ign.com/ign_latam/screenshot/default/path-of-exile-2-version-1_x39e.png"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.1,
-  "id": "3bc0f43556",
-  "creada": "2026-12-09T06:30+00:00",
-  "links": [
-   "https://latam.ign.com/path-of-exile-2/115648/path-of-exile-2-jonathan-rogers-entrevista"
-  ]
- },
  "945eac5a33": {
   "puntaje": 8.9,
   "titular": "Drinking survival game Drunken Goddess Reflux rises to top of Steam global revenue charts, sells over 500,000 copies on launch day",
@@ -21860,6 +21836,65 @@
    "https://latam.ign.com/clint-eastwood/115876/muere-clint-eastwood-a-los-96-anos-adios-a-la-leyenda-de-hollywood-y-ganador-del-oscar",
    "https://www.hobbyconsolas.com/hobbycine/ha-muerto-clint-eastwood-leyenda-western-que-consagro-su-vida-cine-los-96-anos-edad_7076962_0.html",
    "https://tierragamer.com/noticias/cine/muere-clint-eastwood-96-anos-actor-director/"
+  ]
+ },
+ "c9f1d8d9f5": {
+  "puntaje": 13.2,
+  "titular": "Skyshock acusa a Riot Games de desmantelar los esports de LATAM en un vídeo de casi una hora",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Latino · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "Esports Bureau",
+    "titulo": "Skyshock acusa a Riot Games de desmantelar los esports de LATAM en un vídeo de casi una hora",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QRklPUll0QTVfT2x3T2ZYMmdzZXZKd2NZVzNMdjRDSVUzVG9HaXFzYUd2Ml9OSm11eDNpbXR2UVBrNkFMYlJhOEZDbFAxdFZSdC16eFpLY1lxdDI5TUZpYXdCVmk2WVRHeEF1RHN2MUwxWjV2TXJaRHd3Yi0?oc=5",
+    "tipo": "google",
+    "idioma": "es",
+    "fecha": "2026-12-23T00:45+00:00",
+    "resumen": "Skyshock acusa a Riot Games de desmantelar los esports de LATAM en un vídeo de casi una hora Esports Bureau",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 5.8,
+  "id": "c9f1d8d9f5",
+  "creada": "2026-12-23T06:31+00:00",
+  "links": [
+   "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QRklPUll0QTVfT2x3T2ZYMmdzZXZKd2NZVzNMdjRDSVUzVG9HaXFzYUd2Ml9OSm11eDNpbXR2UVBrNkFMYlJhOEZDbFAxdFZSdC16eFpLY1lxdDI5TUZpYXdCVmk2WVRHeEF1RHN2MUwxWjV2TXJaRHd3Yi0?oc=5"
+  ]
+ },
+ "d8a72febd6": {
+  "puntaje": 12.5,
+  "titular": "La 'remasterización' de Alundra en Steam no es oficial: Matrix Corporation y Sony tomarán acciones legales",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "AUTOMATON WEST",
+    "titulo": "Original Alundra devs threaten to take action over illegitimate PC port; Store page publishers say they will cancel the release if Sony requests it",
+    "link": "https://automaton-media.com/en/news/original-alundra-devs-threaten-to-take-action-over-illegitimate-pc-port-store-page-publishers-say-they-will-cancel-the-release-if-sony-requests-it/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-23T06:21+00:00",
+    "resumen": "Original developers of the '97 PlayStation classic Alundra recently addressed concerns over an allegedly illegitimate Steam Store page.",
+    "imagen": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261223-77205-header.jpg"
+   },
+   {
+    "fuente": "Vandal",
+    "titulo": "La 'remasterización' de Alundra en Steam no es oficial: Matrix Corporation y Sony tomarán acciones legales",
+    "link": "https://vandal.elespanol.com/noticia/2026356015/la-remasterizacion-de-alundra-en-steam-no-es-oficial-matrix-corporation-y-sony-tomaran-acciones-legales/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-22T11:24+00:00",
+    "resumen": "Estos días apareció Alundra en Steam, pero la desarrolladora original confirma que no tienen nada que ver con esta versión y tomarán acciones legales. Matrix Corporation, desarrolladora del mítico Alundra , ha confirmado que tomará acciones contra la versión que ha aparecido en Steam y que nada tiene que ver con ellos o con Sony , editora del original publicado en PlayStation. Estos días los fans del rol clásico encontraron la página de Alundra en Steam, con un lanzamiento teóricamente previsto para diciembre. Desde un principio se sospechó que no era un lanzamiento oficial sino una copia reco",
+    "imagen": "https://media.vandal.net/m/12-2026/22/202612221220992_1.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.2,
+  "id": "d8a72febd6",
+  "creada": "2026-12-23T06:31+00:00",
+  "links": [
+   "https://automaton-media.com/en/news/original-alundra-devs-threaten-to-take-action-over-illegitimate-pc-port-store-page-publishers-say-they-will-cancel-the-release-if-sony-requests-it/",
+   "https://vandal.elespanol.com/noticia/2026356015/la-remasterizacion-de-alundra-en-steam-no-es-oficial-matrix-corporation-y-sony-tomaran-acciones-legales/"
   ]
  }
 }
