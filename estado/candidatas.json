@@ -1,63 +1,4 @@
 {
- "e4fc6f16b6": {
-  "puntaje": 9.4,
-  "titular": "Colombia ya custodia en sus museos las primeras piezas del tesoro del galeón San José mientras tensa el litigio de soberanía con España",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Latino",
-  "fuentes": [
-   {
-    "fuente": "3DJuegos",
-    "titulo": "Colombia ya custodia en sus museos las primeras piezas del tesoro del galeón San José mientras tensa el litigio de soberanía con España",
-    "link": "https://www.3djuegos.com/3djuegos-trivia/noticias/colombia-custodia-sus-museos-primeras-piezas-tesoro-galeon-san-jose-tensa-litigio-soberania-espana",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-10T09:39+00:00",
-    "resumen": "Si encontrar un barco hundido repleto de oro y plata ya parece tan difícil como encontrar una aguja en un pajar, lo sorprendente es que el reto ni siquiera acabe ahí. Después toca ponerse de acuerdo con medio mundo para decidir de quién es lo que hay dentro. Colombia se enfrenta a ello desde que en 2015 anunciase el hallazgo del galeón San José, un barco español que se hundió frente a las costas de Cartagena de Indias allá por el 1708 y cuyo tesoro valorado está, moneda arriba moneda abajo, en unos 20.000 millones de dólares . Todos quieren meter mano en el tesoro del galeón San José Estudiánd",
-    "imagen": "https://i.blogs.es/0c301d/colombia-ya-custodia-en-sus-museos-las-primeras-piezas-del-tesoro-del-galeon-san-jose-mientras-tensa-el-litigio-de-soberania-con-espana/1024_2000.jpeg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.4,
-  "id": "e4fc6f16b6",
-  "creada": "2026-12-10T10:00+00:00",
-  "links": [
-   "https://www.3djuegos.com/3djuegos-trivia/noticias/colombia-custodia-sus-museos-primeras-piezas-tesoro-galeon-san-jose-tensa-litigio-soberania-espana"
-  ]
- },
- "1682be17b5": {
-  "puntaje": 8.5,
-  "titular": "GTA 6 Online is reportedly still months away",
-  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Polygon",
-    "titulo": "GTA 6 Online is reportedly still months away",
-    "link": "https://www.polygon.com/gta-6-online-summer-2027/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-10T09:47+00:00",
-    "resumen": "A new report from Kotaku suggests that GTA 6 Online could not be coming before summer 2027.",
-    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_02.jpg"
-   },
-   {
-    "fuente": "GamesRadar+",
-    "titulo": "GTA 6 Online reportedly at least 6 months away",
-    "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-online-reportedly-at-least-6-months-away/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-09T20:16+00:00",
-    "resumen": "It's looking like a long wait for the next-gen online mode",
-    "imagen": "https://cdn.mos.cms.futurecdn.net/NnRLcujy7xjWDUq5xRqoCG-1920-80.jpg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.2,
-  "id": "1682be17b5",
-  "creada": "2026-12-10T10:00+00:00",
-  "links": [
-   "https://www.polygon.com/gta-6-online-summer-2027/",
-   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-online-reportedly-at-least-6-months-away/"
-  ]
- },
  "64d9d60d7b": {
   "puntaje": 10.4,
   "titular": "House House Pulls Untitled Goose Game From Xbox in Support of Microsoft Boycott Movement",
@@ -21007,6 +20948,65 @@
   "links": [
    "https://vandal.elespanol.com/noticia/2026358010/nintendo-anuncia-la-compra-de-pux-corporation-compania-de-tecnologia-de-reconocimiento-de-imagenes-mediante-ia/",
    "https://www.nintenderos.com/2026/12/nintendo-adquirira-el-70-de-pux-corporation-para-reforzar-el-desarrollo-tecnologico-de-sus-videojuegos/"
+  ]
+ },
+ "72a924601f": {
+  "puntaje": 12.4,
+  "titular": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Eurogamer",
+    "titulo": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
+    "link": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-24T10:00+00:00",
+    "resumen": "Pearl Abyss's CEO Heo Jin-young has announced its next project will be another MMO set in the Desert franchise. This comes after the smash success of single-player open-world RPG Crimson Desert, and after the long-running success of Black Desert Online. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/crimson-desert-screen-crop-1.jpg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.5,
+  "id": "72a924601f",
+  "creada": "2026-12-24T10:32+00:00",
+  "links": [
+   "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo"
+  ]
+ },
+ "26d11af4ec": {
+  "puntaje": 10.0,
+  "titular": "LEGO Los Increíbles desaparece de la distribución digital sin previo aviso y en plena oferta del 95 %",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "LEGO Los Increíbles desaparece de la distribución digital sin previo aviso y en plena oferta del 95 %",
+    "link": "https://vandal.elespanol.com/noticia/2026358013/lego-los-increibles-desaparece-de-la-distribucion-digital-sin-previo-aviso-y-en-plena-oferta-del-95-/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-24T09:43+00:00",
+    "resumen": "LEGO Los Increíbles es el último juego con licencia que es retirado de la distribución digital, aunque los compradores podrán continuar descargándolo de su biblioteca. Los juegos con licencias siempre corren peligro de desaparecer de la distribución digital , y en muchas ocasiones no se avisa con tiempo. Esto es lo que ha sucedido con LEGO Los Increíbles , estrenado en 2018. El juego de TT Games con LEGO y los personajes de Los Increíbles , la película de Disney /Pixar, ya no se puede adquirir en Steam o la distribución digital de PS4, Xbox One y Nintendo Switch . Los usuarios que lo han adqui",
+    "imagen": "https://media.vandal.net/m/12-2026/24/2026122410401651_1.jpg"
+   },
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "LEGO Los Increíbles desaparece de Steam, PS Store, eShop y Xbox Store sin previo aviso, convirtiéndose en la nueva víctima de la preservación digital",
+    "link": "https://www.hobbyconsolas.com/videojuegos/lego-los-increibles-desaparece-steam-ps-store-eshop-xbox-store-sin-previo-aviso-convirtiendose-nueva-victima-preservacion-digital_7077470_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-24T10:30+00:00",
+    "resumen": "Disney y Warner Bros retiran LEGO Los Increíbles de todas las tiendas digitales, tanto Steam y PS Store como la eShop y Xbox Store, así que la única forma de comprarlo ahora es en formato físico.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/24/6b2ce1eda1eda0-49429967.jpeg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.0,
+  "id": "26d11af4ec",
+  "creada": "2026-12-24T10:32+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026358013/lego-los-increibles-desaparece-de-la-distribucion-digital-sin-previo-aviso-y-en-plena-oferta-del-95-/",
+   "https://www.hobbyconsolas.com/videojuegos/lego-los-increibles-desaparece-steam-ps-store-eshop-xbox-store-sin-previo-aviso-convirtiendose-nueva-victima-preservacion-digital_7077470_0.html"
   ]
  }
 }

@@ -2651,12 +2651,24 @@
    "fecha": "2026-12-24T01:31:35+0000",
    "padre": "",
    "estado": "nuevo"
+  },
+  "18104105228426350": {
+   "post": "18115003010525075",
+   "post_link": "https://www.instagram.com/p/DhLovMfIDeb/",
+   "post_texto": "🏆 HAPPY, campeón invicto de Smash Ultimate en The Dooms Day",
+   "usuario": "triangulit0",
+   "texto": "¿Con que personaje?",
+   "fecha": "2026-12-24T10:16:35+0000",
+   "padre": "",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 3,
-  "t": "2026-12-24T10:16:52.711409+00:00"
+  "nuevos": 1,
+  "spam_oculto": 0,
+  "pendientes": 4,
+  "t": "2026-12-24T10:32:12.670788+00:00"
  },
- "ultima_captura": "2026-12-24T09:30:46.212872+00:00"
+ "ultima_captura": "2026-12-24T10:32:12.670788+00:00"
 }
