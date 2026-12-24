@@ -2671,12 +2671,24 @@
    "fecha": "2026-12-24T11:26:40+0000",
    "padre": "",
    "estado": "nuevo"
+  },
+  "18081558311752064": {
+   "post": "18588986437073659",
+   "post_link": "https://www.instagram.com/p/DhLmjFrmrWG/",
+   "post_texto": "🏆 Star Platinum, campeón invicto de Street Fighter 6 en The Dooms Day",
+   "usuario": "lanegrota02",
+   "texto": "El mejor",
+   "fecha": "2026-12-24T11:52:41+0000",
+   "padre": "",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 5,
-  "t": "2026-12-24T12:15:50.221142+00:00"
+  "nuevos": 1,
+  "spam_oculto": 0,
+  "pendientes": 6,
+  "t": "2026-12-24T12:32:09.587502+00:00"
  },
- "ultima_captura": "2026-12-24T11:31:48.731731+00:00"
+ "ultima_captura": "2026-12-24T12:32:09.587502+00:00"
 }
