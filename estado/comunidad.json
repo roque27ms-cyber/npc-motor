@@ -2641,12 +2641,24 @@
    "fecha": "2026-12-23T15:23:21+0000",
    "padre": "18186499993436947",
    "estado": "ignorado"
+  },
+  "18086631740370155": {
+   "post": "18022953791969960",
+   "post_link": "https://www.instagram.com/p/DhTffrriUzD/",
+   "post_texto": "Honkai: Star Rail 4.8 ya está disponible, y Astra Yao es gratis. ✨",
+   "usuario": "shymelomano",
+   "texto": "Tremenda update zzz x hsr",
+   "fecha": "2026-12-24T01:31:35+0000",
+   "padre": "",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 2,
-  "t": "2026-12-24T01:17:03.288063+00:00"
+  "nuevos": 1,
+  "spam_oculto": 0,
+  "pendientes": 3,
+  "t": "2026-12-24T01:30:55.917919+00:00"
  },
- "ultima_captura": "2026-12-24T00:30:47.781920+00:00"
+ "ultima_captura": "2026-12-24T01:30:55.917919+00:00"
 }
