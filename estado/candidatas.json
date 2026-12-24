@@ -1,28 +1,4 @@
 {
- "5a9081a797": {
-  "puntaje": 13.2,
-  "titular": "Street Fighter 6 reaches 8.0 million sales milestone, on the verge of usurping Street Fighter 5 as Capcom's best-selling fighting game",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports",
-  "fuentes": [
-   {
-    "fuente": "EventHubs (Street Fighter)",
-    "titulo": "Street Fighter 6 reaches 8.0 million sales milestone, on the verge of usurping Street Fighter 5 as Capcom's best-selling fighting game",
-    "link": "https://www.eventhubs.com/news/2026/dec/10/sf6-8-million-milestone-achieved/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-10T16:16+00:00",
-    "resumen": "Capcom recently updated their Platinum Titles page to show that Street Fighter 6 had reached 7.5 million sales as of September 30, 2026 (reported in early November). This was an impressive jump considering that we had reported Street Fighter 6 hitting 6.3 million sales back in February of this year. If each revision of Street Fighter 2 were counted separately, this would mean Street Fighter 5 (with its last reported 8.0 million sales) is Capcom's best-selling ...",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 1.0,
-  "id": "5a9081a797",
-  "creada": "2026-12-10T17:15+00:00",
-  "links": [
-   "https://www.eventhubs.com/news/2026/dec/10/sf6-8-million-milestone-achieved/"
-  ]
- },
  "92185cda78": {
   "puntaje": 9.0,
   "titular": "Breve: Skull and Bones gratis en la Epic Games Store",
@@ -20022,6 +19998,30 @@
   "links": [
    "https://vandal.elespanol.com/noticia/2026358006/las-mejores-ofertas-de-nintendo-switch-y-switch-2-en-la-eshop-de-esta-semana-24122026/",
    "https://www.nintenderos.com/nintendo-switch-2/lanzamientos-de-juegos-y-ofertas-en-la-eshop-de-nintendo-switch-2-y-nintendo-switch-esta-semana-24-12-26-europa-y-america/"
+  ]
+ },
+ "dd0cf1fbb3": {
+  "puntaje": 8.9,
+  "titular": "Suzuki finalmente fabricará la Hayabusa Tuned by JURI: una edición especial inspirada en Street Fighter 6",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "La Moto",
+    "titulo": "Suzuki finalmente fabricará la Hayabusa Tuned by JURI: una edición especial inspirada en Street Fighter 6",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcFJ6eC1ZcXREVlZCQ3Bua2FHMmkzckd5YmdJVDlYSTlsYUtYM1VhZXVOZ2lGbk5wSkZTaVByS3I4QzMwQTNKRU1fQWdYS1E5cE1OTzY1aGQzYmY0NVF2TUg0eVRMelUyVUdWemJTTkRrRXdWQWtIMURhaGpJSnl6b1NWRWV0SlVQck5QemY5eXZiLVZnNFlhaGoxbGl3ZzhYZ20yZmo5Q2g2LVVEUFBNaHpQU3JuVDdIQnl2ajJ3NE53ZmZJS05YckF1a1ZxdTI5RkE?oc=5",
+    "tipo": "google",
+    "idioma": "es",
+    "fecha": "2026-12-24T17:08+00:00",
+    "resumen": "Suzuki finalmente fabricará la Hayabusa Tuned by JURI: una edición especial inspirada en Street Fighter 6 La Moto",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.4,
+  "id": "dd0cf1fbb3",
+  "creada": "2026-12-24T17:30+00:00",
+  "links": [
+   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcFJ6eC1ZcXREVlZCQ3Bua2FHMmkzckd5YmdJVDlYSTlsYUtYM1VhZXVOZ2lGbk5wSkZTaVByS3I4QzMwQTNKRU1fQWdYS1E5cE1OTzY1aGQzYmY0NVF2TUg0eVRMelUyVUdWemJTTkRrRXdWQWtIMURhaGpJSnl6b1NWRWV0SlVQck5QemY5eXZiLVZnNFlhaGoxbGl3ZzhYZ20yZmo5Q2g2LVVEUFBNaHpQU3JuVDdIQnl2ajJ3NE53ZmZJS05YckF1a1ZxdTI5RkE?oc=5"
   ]
  }
 }
