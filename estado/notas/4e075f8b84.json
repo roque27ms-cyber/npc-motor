@@ -1,0 +1,64 @@
+{
+ "titulo": "Gaules revive G3X en CS2 como academia para jóvenes de Brasil",
+ "frase_clave": "G3X Academy",
+ "titulo_seo": "G3X Academy: Gaules regresa a CS2 con una academia",
+ "meta_descripcion": "G3X Academy marca el regreso de Gaules a Counter-Strike 2 tras diez años: un equipo de jóvenes brasileños que debutará en 2027.",
+ "etiqueta": "ESPORTS",
+ "titular_naranja": "Gaules revive G3X",
+ "titular_blanco": "vuelve a CS2 como academia",
+ "claves": [
+  "Gaules anunció el regreso de G3X a Counter-Strike 2 como un equipo academia para 2027.",
+  "El plantel será mayormente joven y los primeros nombres se anunciarán en enero de 2027.",
+  "G3X no tenía equipo de Counter-Strike desde 2016, cuando ganó la WCA Americas."
+ ],
+ "pregunta": "¿Qué talento brasileño te gustaría ver en G3X Academy?",
+ "cuerpo_html": "<p>La escena brasileña de Counter-Strike suma un proyecto con historia: <strong>G3X Academy</strong>. Alexandre «Gaules» Chiqueta anunció que su organización vuelve a Counter-Strike 2 tras diez años fuera. Además, no regresa como un equipo cualquiera, sino como una academia para jugadores nuevos.</p>\n<p>El anuncio llegó el 22 de diciembre de 2026 en un video extenso en YouTube. Un día antes, Gaules ya había adelantado en X que empezaba una nueva etapa.</p>\n<h2>Qué es G3X Academy</h2>\n<p>La idea es formar talento. Por eso, el plantel será mayormente joven y tendrá, según Gaules, la estructura de un equipo grande. También, lo guiarán un entrenador y un capitán con experiencia, a quienes llamó mentores del proyecto.</p>\n<p>«G3X Academy es un proyecto para la comunidad brasileña y para nuevos jugadores», explicó. Además, adelantó que empezará con CS, pero que la idea es sumar otros juegos.</p>\n<p>Por otro lado, el proyecto quiere abrirle espacio a jugadores que hoy están en la banca de otros equipos. Y si un club más grande se interesa por alguno, la academia lo ayudará a dar el salto. También habrá entrenamiento de medios y clases de idiomas.</p>\n<h2>El regreso de G3X tras 2016</h2>\n<p>G3X no tenía equipo de Counter-Strike desde 2016. Ese año, con jugadores como BIT y kNgV-, ganó la WCA Americas y se clasificó a la final mundial en China. Sin embargo, en diciembre de 2016 Gaules cerró la división por los costos y la falta de inversión.</p>\n<p>Al principio, el plan era armar un equipo para pelear arriba en Brasil. Después, cambió de rumbo tras el título de FURIA en el Major de Singapur y la decisión de FalleN de seguir jugando.</p>\n<h2>Lo que viene para el jugador</h2>\n<p>Los primeros nombres se conocerán en enero de 2027. Mientras tanto, la meta es competir en torneos nacionales, como los de Gamers Club. Si eres un jugador joven de Brasil, G3X Academy puede ser una puerta real a la escena profesional.</p>\n<p><strong>Lectura de NPC (opinión):</strong> G3X Academy llega en buen momento. Brasil necesita más caminos para su talento joven, y que una academia facilite el salto a equipos grandes es un modelo que otras ligas latinas podrían copiar.</p>\n<p>¿Qué talento brasileño te gustaría ver en G3X Academy?</p>",
+ "caption": "Gaules vuelve a Counter-Strike 2 con G3X, pero esta vez como academia 🇧🇷\n\nAlexandre «Gaules» Chiqueta anunció el 22 de diciembre, en un video en YouTube, el regreso de G3X tras diez años fuera de CS. El plantel será mayormente joven y lo guiarán un entrenador y un capitán con experiencia.\n\nLa organización no tenía equipo de Counter-Strike desde 2016, cuando ganó la WCA Americas y cerró la división por falta de inversión. Ahora la idea es formar talento: abrirle espacio a jugadores en la banca de otros equipos y ayudarlos a saltar a clubes más grandes.\n\nLos primeros nombres se anunciarán en enero de 2027 y el equipo apunta a torneos nacionales, como los de Gamers Club.\n\n¿Qué talento brasileño te gustaría ver en G3X Academy?\n\nLee la nota completa en npclatino.com (link en la bio)",
+ "hashtags": [
+  "#NPCLatino",
+  "#SoloParaGamers",
+  "#CS2",
+  "#Gaules",
+  "#EsportsBrasil"
+ ],
+ "fuentes": [
+  {
+   "fuente": "Liquipedia: G3nerationX",
+   "link": "https://liquipedia.net/counterstrike/G3nerationX"
+  }
+ ],
+ "liquipedia": [
+  {
+   "wiki": "counterstrike",
+   "pagina": "G3nerationX"
+  }
+ ],
+ "fuentes_material": [
+  {
+   "fuente": "Hotspawn",
+   "link": "https://www.hotspawn.com/counter-strike/news/gaules-announces-g3x-cs2-team-return"
+  },
+  {
+   "fuente": "SpaceMoney",
+   "link": "https://www.spacemoney.com.br/esportes/gaules-anuncia-retorno-g3x-cs2-2027/"
+  },
+  {
+   "fuente": "Esports Insider (enlace de la fila)",
+   "link": "https://esportsinsider.com/2026/12/gaules-brings-g3x-back-to-cs2-as-an-academy-that-wont-block-moves-to-bigger-teams"
+  },
+  {
+   "fuente": "Liquipedia (logo)",
+   "link": "https://liquipedia.net/counterstrike/G3nerationX"
+  }
+ ],
+ "videos": [],
+ "alt_imagen": "G3X Academy: logo de la organización de Gaules",
+ "fecha_evento": "",
+ "agenda": [],
+ "slug": "g3x-academy",
+ "extracto": "G3X Academy marca el regreso de Gaules a Counter-Strike 2 tras diez años: un equipo de jóvenes brasileños que debutará en 2027.",
+ "es_esports": true,
+ "avisos_yoast": [],
+ "modelo": "claude (texto del editor)",
+ "foto": "https://raw.githubusercontent.com/roque27ms-cyber/npc-motor/main/fotos/g3x-logo.jpg"
+}

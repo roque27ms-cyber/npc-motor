@@ -146,5 +146,21 @@
    "titulo": "Dplus",
    "link": "https://liquipedia.net/leagueoflegends/Dplus"
   }
+ },
+ "leagueoflegends|Bilibili_Gaming": {
+  "t": 1798196457.8280668,
+  "p": {
+   "wiki": "leagueoflegends",
+   "titulo": "Bilibili Gaming",
+   "link": "https://liquipedia.net/leagueoflegends/Bilibili_Gaming"
+  }
+ },
+ "counterstrike|G3nerationX": {
+  "t": 1798196460.1720252,
+  "p": {
+   "wiki": "counterstrike",
+   "titulo": "G3nerationX",
+   "link": "https://liquipedia.net/counterstrike/G3nerationX"
+  }
  }
 }
