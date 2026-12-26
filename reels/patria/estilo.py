@@ -36,7 +36,7 @@ def badge(im):
     d = ImageDraw.Draw(im)
     lg = Image.open(P + 'logo.png').convert('RGBA'); lg.thumbnail((92, 92))
     bx, by = W - 150, 60
-    d.ellipse((bx, by, bx + 110, by + 110), fill=NAVY, outline=NAR, width=3)
+    d.ellipse((bx, by, bx + 110, by + 110), fill=NAVY)
     im.paste(lg, (bx + 55 - lg.width // 2, by + 55 - lg.height // 2), lg)
 
 
@@ -49,7 +49,6 @@ def efc(im):
     caja = Image.new('RGB', (w, h), (20, 8, 10)); caja.paste(L, (0, (h - L.height) // 2))
     x, y = W - 150 - 20 - w, 60
     im.paste(caja, (x, y), m)
-    ImageDraw.Draw(im).rounded_rectangle((x, y, x + w - 1, y + h - 1), 18, outline=NAR, width=3)
 
 
 def marco(im, n, etiqueta='PATRIA AL MANDO  ·  JORNADA 1'):
@@ -81,7 +80,6 @@ def fila(im, y, eq, nombre, dato, sub=None, s=84, resalta=False):
     if resalta:
         d.rounded_rectangle((60, y - 12, W - 60, y + s + 12), 18, fill=(20, 44, 92))
     L, m = logo(eq, s); im.paste(L, (78, y), m)
-    d.ellipse((78, y, 78 + s, y + s), outline=NAR if resalta else (90, 110, 150), width=3)
     x = 78 + s + 28
     d.text((x, y + (2 if sub else 18)), nombre, font=F(B, 40), fill=BL)
     if sub:
@@ -98,5 +96,4 @@ def primus(im, y, w=760):
     bn = bn.resize((w, h), Image.LANCZOS)
     m = Image.new('L', (w, h)); ImageDraw.Draw(m).rounded_rectangle((0, 0, w - 1, h - 1), 20, fill=255)
     x = (im.width - w) // 2; im.paste(bn, (x, y), m)
-    ImageDraw.Draw(im).rounded_rectangle((x, y, x + w - 1, y + h - 1), 20, outline=NAR, width=3)
     return y + h

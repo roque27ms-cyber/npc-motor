@@ -21,8 +21,8 @@ def fondo(c):
     caja = I.new('RGB', (ew, eh), (20, 8, 10)); caja.paste(E, (0, (eh - E.height) // 2))
     m = I.new('L', (ew, eh)); ImageDraw.Draw(m).rounded_rectangle((0, 0, ew - 1, eh - 1), 16, fill=255)
     tot = ew + 24 + 96; x = (W - tot) // 2; y = 250
-    bg.paste(caja, (x, y), m); d.rounded_rectangle((x, y, x + ew - 1, y + eh - 1), 16, outline=NARANJA, width=3)
-    bx = x + ew + 24; d.ellipse((bx, y - 2, bx + 96, y + 94), fill=(7, 22, 52), outline=NARANJA, width=3)
+    bg.paste(caja, (x, y), m)
+    bx = x + ew + 24; d.ellipse((bx, y - 2, bx + 96, y + 94), fill=(7, 22, 52))
     bg.paste(lg, (bx + 48 - lg.width // 2, y + 46 - lg.height // 2), lg)
     fe = f('Inter-Bold.otf', 26); t = c['chip']; tw = d.textlength(t, font=fe) + 56
     d.rounded_rectangle([(W - tw) / 2, 398, (W + tw) / 2, 448], 25, fill=NARANJA)
@@ -39,7 +39,7 @@ def fondo(c):
     bn = bn.resize((bw, bh), I.LANCZOS)
     mk = I.new('L', (bw, bh)); ImageDraw.Draw(mk).rounded_rectangle((0, 0, bw - 1, bh - 1), 22, fill=255)
     bx, by = (W - bw) // 2, 1560
-    bg.paste(bn, (bx, by), mk); d.rounded_rectangle((bx, by, bx + bw - 1, by + bh - 1), 22, outline=NARANJA, width=3)
+    bg.paste(bn, (bx, by), mk)
     return cv2.cvtColor(np.array(bg), cv2.COLOR_RGB2BGR)
 
 
