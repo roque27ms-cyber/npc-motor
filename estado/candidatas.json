@@ -14051,5 +14051,40 @@
   "links": [
    "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/"
   ]
+ },
+ "2725b90c28": {
+  "puntaje": 9.9,
+  "titular": "PS6 podría no ser tan cara como pensamos. Un analista explica qué podría hacer Sony para atraer a los jugadores a su próxima consola",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "3DJuegos",
+    "titulo": "PS6 podría no ser tan cara como pensamos. Un analista explica qué podría hacer Sony para atraer a los jugadores a su próxima consola",
+    "link": "https://www.3djuegos.com/ps5/noticias/ps6-podria-no-ser-cara-como-pensamos-3-analista-explica-que-podria-hacer-sony-para-atraer-a-jugadores-a-su-proxima-consola",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-26T20:21+00:00",
+    "resumen": "Si hace unos años nos hubieran dicho que PS5 acabaría siendo más cara seis años después de su lanzamiento, nos habría costado creerlo. Sin embargo, la crisis de componentes y el auge de la inteligencia artificial han cambiado por completo la industria del videojuego , hasta el punto de que PS5 Pro cuesta en España 900 euros . Ante esta situación, una de las grandes preocupaciones de los jugadores de PlayStation es cuál será el precio a pagar por PlayStation 6 . Sony podría seguir los pasos de Nintendo con el precio de PS6 Si bien la mayoría cree que Sony aumentará drásticamente el precio de PS",
+    "imagen": "https://i.blogs.es/a51e1f/original/1024_2000.jpeg"
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "PS6 might not be as expensive as you'd think at launch, analyst predicts",
+    "link": "https://www.gamesradar.com/platforms/ps5/ps6-might-not-be-as-expensive-as-youd-think-at-launch-analyst-predicts-expecting-sony-to-lock-in-its-most-engaged-players/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-26T17:29+00:00",
+    "resumen": "\"It might be a multi-device platform\"",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/CxQzFqwwFo7mXkwy6v6zWT-1920-80.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.4,
+  "id": "2725b90c28",
+  "creada": "2026-12-26T20:47+00:00",
+  "links": [
+   "https://www.3djuegos.com/ps5/noticias/ps6-podria-no-ser-cara-como-pensamos-3-analista-explica-que-podria-hacer-sony-para-atraer-a-jugadores-a-su-proxima-consola",
+   "https://www.gamesradar.com/platforms/ps5/ps6-might-not-be-as-expensive-as-youd-think-at-launch-analyst-predicts-expecting-sony-to-lock-in-its-most-engaged-players/"
+  ]
  }
 }
