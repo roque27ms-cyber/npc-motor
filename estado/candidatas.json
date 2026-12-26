@@ -13922,5 +13922,29 @@
    "https://www.3djuegos.com/ps5/noticias/ps6-podria-no-ser-cara-como-pensamos-3-analista-explica-que-podria-hacer-sony-para-atraer-a-jugadores-a-su-proxima-consola",
    "https://www.gamesradar.com/platforms/ps5/ps6-might-not-be-as-expensive-as-youd-think-at-launch-analyst-predicts-expecting-sony-to-lock-in-its-most-engaged-players/"
   ]
+ },
+ "029e8663c5": {
+  "puntaje": 12.3,
+  "titular": "Dentist Allows Patients To Trade Pokémon Cards For Root Canals",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Latino · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Kotaku",
+    "titulo": "Dentist Allows Patients To Trade Pokémon Cards For Root Canals",
+    "link": "https://kotaku.com/dentist-allows-patients-to-trade-pokemon-cards-for-root-canals-2001013707",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-26T22:59+00:00",
+    "resumen": "Dr. David Ochoa, a Pokémon collector and dental hygienist out of central Mexico, has introduced an unusual new payment plan to his clinic",
+    "imagen": "https://kotaku.com/app/uploads/2026/12/pokemonsmile.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.8,
+  "id": "029e8663c5",
+  "creada": "2026-12-26T23:45+00:00",
+  "links": [
+   "https://kotaku.com/dentist-allows-patients-to-trade-pokemon-cards-for-root-canals-2001013707"
+  ]
  }
 }
