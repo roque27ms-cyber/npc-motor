@@ -14163,5 +14163,40 @@
    "https://www.esports.net/news/gaming/spirit-bench-zont1x-after-a-0-98-rated-2026-as-syph0-emerges-ahead-of-pgl-bucharest/",
    "https://esportsinsider.com/2026/12/spirit-drop-zont1x-again-leaving-a-four-man-cs2-core-weeks-before-pgl-bucharest"
   ]
+ },
+ "26e8ecdade": {
+  "puntaje": 8.4,
+  "titular": "Los 50 mejores juegos de 2026, según su nota en Metacritic: GTA 6, Zelda Ocarina of Time y el resto de grandes joyas del año",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Los 50 mejores juegos de 2026, según su nota en Metacritic: GTA 6, Zelda Ocarina of Time y el resto de grandes joyas del año",
+    "link": "https://www.hobbyconsolas.com/videojuegos/los-50-mejores-juegos-2026-segun-su-nota-metacritic-gta-6-zelda-ocarina-of-time-resto-grandes-joyas-ano_7076147_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-25T07:00+00:00",
+    "resumen": "Estos son los 50 mejores juegos de 2026 si tenemos en cuenta las notas medias de Metacritic. Conoce cuáles han sido los mejores juegos del año según la prensa internacional.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/21/6b290a7cbd8458-87834823.jpeg"
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "The 50 best games of 2026, ranked: 50-41",
+    "link": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-26T13:00+00:00",
+    "resumen": "Hello! It's that time of year again, although this time we're doing things slightly differently. Here on this page we'll be counting down our 50 best games of 2026 as ever, but rather than publishing them in one big go, we're going to tease you a little - sorry - and spread them out over several days. We'll be starting at numbers 50-41 and continuing each day, 10 at a time, until the big top 10 appears and rounds out the final list, the day before New Year's Eve. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/EG26_EOY_Header_50-41.jpg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.5,
+  "id": "26e8ecdade",
+  "creada": "2026-12-26T13:30+00:00",
+  "links": [
+   "https://www.hobbyconsolas.com/videojuegos/los-50-mejores-juegos-2026-segun-su-nota-metacritic-gta-6-zelda-ocarina-of-time-resto-grandes-joyas-ano_7076147_0.html",
+   "https://www.eurogamer.net/the-50-best-games-of-2026-ranked"
+  ]
  }
 }
