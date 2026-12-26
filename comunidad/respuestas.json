@@ -1,194 +1,6 @@
 {
  "respuestas": [
   {
-   "id": "18123829106102442",
-   "accion": "responder",
-   "texto": "Batman no es para todos 😄 Si no es él, ¿con quién te gustaría jugar en Injustice 3?",
-   "aprobada": true
-  },
-  {
-   "id": "18158858527541280",
-   "accion": "responder",
-   "texto": "Y no es su primer Batman: ya le había dado voz en Batman: Arkham Origins. Llega al papel con experiencia 🦇",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18125255497974595",
-   "accion": "responder",
-   "texto": "Gracias por apoyar a la selección en el Mundial 🇩🇴",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "17876593389645329",
-   "accion": "responder",
-   "texto": "INSTNCT tiene buena barra 🙌 Fue su segundo Mundial con RD, después de Kuala Lumpur 2025.",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "18444267382144359",
-   "accion": "responder",
-   "texto": "¡Por fin! Siete semanas sin online se sintieron largas. ¿Con qué personaje vuelves a entrar?",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "18446860165178682",
-   "accion": "responder",
-   "texto": "Es curioso cómo cambian las opiniones con los años 😄 ¿Tú eras de los que lo criticaban o de los que lo defendían?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18355663318267958",
-   "accion": "responder",
-   "texto": "Por si te preocupa algún cambio: según Sony, solo trae correcciones de seguridad y no toca menús ni funciones.",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18139350568706432",
-   "accion": "responder",
-   "texto": "Buen punto: si el Drive Impact ya no se castiga igual con Perfect Parry, a quien no tiene DP de levantada le toca buscar otra salida. ¿Cuál crees que lo va a sufrir más?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "17998444920116589",
-   "accion": "responder",
-   "texto": "Defenderlo cuando le llovían críticas tiene su mérito 😄 Y para la escena dominicana ese juego siempre va a tener un lugar especial.",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18239672362326365",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Entre usuarios"
-  },
-  {
-   "id": "17947405419388129",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Dudoso — para Roque"
-  },
-  {
-   "id": "17881907868651148",
-   "accion": "responder",
-   "texto": "Así mismo, dejaron la bandera en alto en el Mundial de Mobile Legends 🇩🇴",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "17933906151429222",
-   "accion": "responder",
-   "texto": "Ese es justo el punto: competir contra selecciones con coach, analistas y práctica a tiempo completo es otra liga. ¿Por dónde empezarías tú a invertir: entrenamiento, torneos locales o staff?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18139248119506167",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Debate — sin respuesta (mismo usuario, se respondió en su otro comentario)"
-  },
-  {
-   "id": "17979418578187128",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Debate — sin respuesta (mismo usuario, se respondió en su otro comentario)"
-  },
-  {
-   "id": "18123806758768199",
-   "accion": "responder",
-   "texto": "¡Dale, déjala por aquí y te contamos lo que sepamos! 🎮",
-   "aprobada": true,
-   "tipo": "Pregunta"
-  },
-  {
-   "id": "18132097720906638",
-   "accion": "responder",
-   "texto": "Los loops siempre terminan siendo tema en cada parche. ¿Cuál es el que más te gustaría ver corregido?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18136001215768349",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Dudoso — para Roque"
-  },
-  {
-   "id": "17923101936544740",
-   "accion": "responder",
-   "texto": "Lo de los agarres normales viene desde el lanzamiento, así que no sorprende que siga en la lista de pendientes. ¿Crees que lo toquen en la próxima temporada?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18086332784340799",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Duplicado de 17923101936544740"
-  },
-  {
-   "id": "18092522288287752",
-   "accion": "responder",
-   "texto": "Con entrenamiento constante y respaldo, el talento que ya demostraron puede llegar mucho más lejos. Ojalá ese apoyo llegue para el próximo ciclo 🇩🇴",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18137758628495144",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Dudoso — para Roque"
-  },
-  {
-   "id": "18113654090211102",
-   "accion": "responder",
-   "texto": "Con tanto tiempo arrastrando lo mismo, la desconfianza se entiende. Ojalá algún parche por fin se ocupe de eso.",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18186269548432530",
-   "accion": "responder",
-   "texto": "Buen punto: el agarre es parte del piedra, papel o tijera, y lo que más suma es ajustar lo abusivo y darle herramientas a los low tier. ¿Qué personaje low tier te gustaría ver mejorado?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "17888455095527799",
-   "accion": "responder",
-   "texto": "Representaron con orgullo hasta el final ❤️",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "18052049510825897",
-   "accion": "responder",
-   "texto": "Akira y Vega, buena dupla para echarle horas. Ahora que volvió el online, ¿te animas a desempolvarlo?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18223885042359218",
-   "accion": "responder",
-   "texto": "Si todavía hay gente en línea y no pesa tanto, no hay excusa. ¿Vuelves con Akira o con Vega?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
    "id": "18114105851247582",
    "accion": "responder",
    "texto": "Cada parche deja su lista de pendientes y la tuya va por otro lado. Para ti, ¿qué era lo primero que había que tocar?",
@@ -208,13 +20,6 @@
    "texto": "",
    "aprobada": true,
    "tipo": "Entre usuarios"
-  },
-  {
-   "id": "18139551589679839",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Dudoso — para Roque"
   },
   {
    "id": "18132748798870897",
@@ -316,13 +121,6 @@
   },
   {
    "id": "18111720275219015",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Dudoso"
-  },
-  {
-   "id": "18118837706578152",
    "accion": "ignorar",
    "texto": "",
    "aprobada": true,
@@ -586,6 +384,13 @@
    "texto": "Invicto todo el día y con un 3-2 a Bryan-D en la Gran Final: difícil discutirlo 🏆",
    "aprobada": true,
    "tipo": "Elogio"
+  },
+  {
+   "id": "18104324306442507",
+   "accion": "responder",
+   "texto": "😂 Ese es el gran reto: Pearl Abyss todavía no ha dado datos de rendimiento de la versión de Switch 2. ¿Lo jugarías ahí o prefieres otra plataforma?",
+   "aprobada": true,
+   "tipo": "Debate"
   }
  ]
 }
