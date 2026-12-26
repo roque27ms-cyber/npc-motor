@@ -354,23 +354,134 @@
      ]
     }
    ]
+  },
+  {
+   "n": 3,
+   "fecha": "2026-12-26",
+   "video": "https://www.youtube.com/watch?v=bHaKMxKUbLM",
+   "mvp": {
+    "nick": "Lord Dimos",
+    "equipo": "salary-man",
+    "motivo": "Ganó sus dos duelos de 30 puntos, ante Neshhero y ante Crossover RD, con Ingrid. 60 puntos para Salary Men, que ganó sus dos series de la jornada."
+   },
+   "series": [
+    {
+     "a": "mentality-og",
+     "b": "cross-academy",
+     "encuentros": [
+      {
+       "pts": 15,
+       "a": "Luiman20",
+       "pa": "Dhalsim",
+       "b": "La Grasa",
+       "pb": "Dee Jay",
+       "gana": "a",
+       "remontada": false
+      },
+      {
+       "pts": 15,
+       "a": "HorakyRD",
+       "pa": "Sagat",
+       "b": "Edgon",
+       "pb": "Rashid",
+       "gana": "a",
+       "remontada": false
+      },
+      {
+       "pts": 30,
+       "a": "Lilo",
+       "pa": "Alex",
+       "b": "Crossover RD",
+       "pb": "C. Viper",
+       "gana": "a",
+       "remontada": false
+      }
+     ]
+    },
+    {
+     "a": "perfect-dark",
+     "b": "salary-man",
+     "encuentros": [
+      {
+       "pts": 15,
+       "a": "Oscuridad",
+       "pa": "Kimberly",
+       "b": "Sigalrd",
+       "pb": "Blanka",
+       "gana": "a",
+       "remontada": false
+      },
+      {
+       "pts": 15,
+       "a": "Droker",
+       "pa": "Sagat",
+       "b": "Klauis2915",
+       "pb": "JP",
+       "gana": "b",
+       "remontada": false
+      },
+      {
+       "pts": 30,
+       "a": "Neshhero",
+       "pa": "Jamie",
+       "b": "Lord Dimos",
+       "pb": "Ingrid",
+       "gana": "b",
+       "remontada": false
+      }
+     ]
+    },
+    {
+     "a": "salary-man",
+     "b": "cross-academy",
+     "encuentros": [
+      {
+       "pts": 15,
+       "a": "Klauis2915",
+       "pa": "JP",
+       "b": "La Grasa",
+       "pb": "Dee Jay",
+       "gana": "a",
+       "remontada": false
+      },
+      {
+       "pts": 15,
+       "a": "Sigalrd",
+       "pa": "Blanka",
+       "b": "SaneFox",
+       "pb": "Cammy",
+       "gana": "a",
+       "remontada": false
+      },
+      {
+       "pts": 30,
+       "a": "Lord Dimos",
+       "pa": "Ingrid",
+       "b": "Crossover RD",
+       "pb": "C. Viper",
+       "gana": "a",
+       "remontada": false
+      }
+     ]
+    }
+   ]
   }
  ],
  "proxima": {
-  "n": 3,
-  "fecha": "2026-12-26",
+  "n": 4,
+  "fecha": "2027-01-23",
   "series": [
    [
-    "mentality-og",
-    "cross-academy"
+    "perfect-dark",
+    "mentality-og"
    ],
    [
     "perfect-dark",
-    "salary-man"
+    "cross-academy"
    ],
    [
     "salary-man",
-    "cross-academy"
+    "mentality-og"
    ]
   ]
  },
