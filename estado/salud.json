@@ -1,104 +1,12 @@
 {
- "corrida": "2026-12-26 12:31",
+ "corrida": "2026-12-26 12:37",
  "errores": [],
- "fuentes_ok": 47,
- "fuentes_caidas": [
-  {
-   "fuente": "Riot Games Press Releases",
-   "tipo": "primaria",
-   "ok": false,
-   "error": "HTTP 403",
-   "noticias": 0
-  },
-  {
-   "fuente": "LevelUp",
-   "tipo": "primaria",
-   "ok": false,
-   "error": "HTTP 404",
-   "noticias": 0
-  },
-  {
-   "fuente": "Famitsu",
-   "tipo": "japon",
-   "ok": false,
-   "error": "HTTP 404",
-   "noticias": 0
-  },
-  {
-   "fuente": "Atomix",
-   "tipo": "medio",
-   "ok": false,
-   "error": "HTTP 403",
-   "noticias": 0
-  },
-  {
-   "fuente": "Dot Esports",
-   "tipo": "medio",
-   "ok": false,
-   "error": "HTTP 403",
-   "noticias": 0
-  },
-  {
-   "fuente": "Google News: MenaRD",
-   "tipo": "google",
-   "ok": false,
-   "error": "HTTP 429",
-   "noticias": 0
-  },
-  {
-   "fuente": "Google News: esports \"República Dominicana\"",
-   "tipo": "google",
-   "ok": false,
-   "error": "HTTP 429",
-   "noticias": 0
-  },
-  {
-   "fuente": "Google News: videojuegos \"República Dominicana\"",
-   "tipo": "google",
-   "ok": false,
-   "error": "HTTP 429",
-   "noticias": 0
-  },
-  {
-   "fuente": "Google News: \"Street Fighter 6\" torneo",
-   "tipo": "google",
-   "ok": false,
-   "error": "HTTP 429",
-   "noticias": 0
-  },
-  {
-   "fuente": "Google News: \"Smash Bros\" torneo",
-   "tipo": "google",
-   "ok": false,
-   "error": "HTTP 429",
-   "noticias": 0
-  },
-  {
-   "fuente": "Google News: \"Capcom Cup\"",
-   "tipo": "google",
-   "ok": false,
-   "error": "HTTP 429",
-   "noticias": 0
-  },
-  {
-   "fuente": "Google News: esports Latinoamérica",
-   "tipo": "google",
-   "ok": false,
-   "error": "HTTP 429",
-   "noticias": 0
-  }
- ],
- "noticias": 278,
- "temas": 255,
- "nuevas": 0,
  "instagram": "@npclatino (2930 posts, 4/50 hoy)",
  "publicadas_web": 0,
  "publicadas_ig": 0,
  "producidas": 0,
  "comunidad": {
   "respondidas": 0,
-  "nuevos": 0,
-  "spam_oculto": 0,
   "pendientes": 3
  }
 }
