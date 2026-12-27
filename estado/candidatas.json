@@ -13959,5 +13959,75 @@
   "links": [
    "https://esportsinsider.com/2026/12/nip-and-omg-sit-out-2027-lpl-after-nip-group-wrote-down-its-league-rights-by-41-3-million"
   ]
+ },
+ "3b63372e9a": {
+  "puntaje": 10.1,
+  "titular": "The News Stories That Defined the Games Industry in 2026",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "This Week in Videogames",
+    "titulo": "The News Stories That Defined the Games Industry in 2026",
+    "link": "https://thisweekinvideogames.com/news/the-news-stories-that-defined-the-games-industry-in-2026/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-27T13:00+00:00",
+    "resumen": "From Grand Theft Auto VI's launch to mass, continuous layoffs at Xbox, these are the news stories that defined the videogame industry's 2026 The post The News Stories That Defined the Games Industry in 2026 appeared first on This Week in Videogames - TWIV .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.8,
+  "id": "3b63372e9a",
+  "creada": "2026-12-27T14:46+00:00",
+  "links": [
+   "https://thisweekinvideogames.com/news/the-news-stories-that-defined-the-games-industry-in-2026/"
+  ]
+ },
+ "db1f215a28": {
+  "puntaje": 9.0,
+  "titular": "El director de Persona y Metaphor: ReFantazio espera evolucionar el género JRPG con su nuevo juego, aunque \"aún tardará un tiempo en salir\"",
+  "motivo": "3 fuentes · 2 en las últimas 6 h",
+  "fuentes": [
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "El director de Persona y Metaphor: ReFantazio espera evolucionar el género JRPG con su nuevo juego, aunque \"aún tardará un tiempo en salir\"",
+    "link": "https://www.hobbyconsolas.com/videojuegos/director-persona-metaphor-refantazio-espera-evolucionar-genero-jrpg-con-su-nuevo-juego-aunque-aun-tardara-un-tiempo-salir_7078017_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-27T12:30+00:00",
+    "resumen": "Katsura Hashino, director de Persona y Metaphor: ReFantazio, desvela sus ambiciones por crear un género 3.0 en los JRPG, pero \"aún tardará un tiempo en salir\" lo que esté creando.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/07/03/6a47c84a64abd1-73851302.jpeg"
+   },
+   {
+    "fuente": "Polygon",
+    "titulo": "Don't Expect A Metaphor: ReFantazio Follow Up Announcement Anytime Soon",
+    "link": "https://www.polygon.com/metaphor-refantazio-director-new-project/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-27T14:37+00:00",
+    "resumen": "Katsura Hashino confirmed he's directing a new RPG, but he isn't ready to announce it just yet",
+    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/ar6kim-1.jpg"
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "Persona and Metaphor: ReFantazio director says his next game is \"still some time away\"",
+    "link": "https://www.gamesradar.com/games/persona/persona-and-metaphor-refantazio-director-says-his-next-game-is-still-some-time-away-but-hes-hoping-to-evolve-the-jrpg-genre/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-26T13:01+00:00",
+    "resumen": "Katsura Hashino has ambitions for a JRPG 3.0",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/WY3jEqrmBGs7iF9itYomwS-1920-80.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.2,
+  "id": "db1f215a28",
+  "creada": "2026-12-27T14:46+00:00",
+  "links": [
+   "https://www.hobbyconsolas.com/videojuegos/director-persona-metaphor-refantazio-espera-evolucionar-genero-jrpg-con-su-nuevo-juego-aunque-aun-tardara-un-tiempo-salir_7078017_0.html",
+   "https://www.polygon.com/metaphor-refantazio-director-new-project/",
+   "https://www.gamesradar.com/games/persona/persona-and-metaphor-refantazio-director-says-his-next-game-is-still-some-time-away-but-hes-hoping-to-evolve-the-jrpg-genre/"
+  ]
  }
 }
