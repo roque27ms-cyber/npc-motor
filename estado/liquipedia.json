@@ -170,5 +170,21 @@
    "titulo": "Team Spirit",
    "link": "https://liquipedia.net/counterstrike/Team_Spirit"
   }
+ },
+ "counterstrike|HUASOPEEK": {
+  "t": 1798369279.633226,
+  "p": {
+   "wiki": "counterstrike",
+   "titulo": "HUASOPEEK",
+   "link": "https://liquipedia.net/counterstrike/HUASOPEEK"
+  }
+ },
+ "counterstrike|Legacy": {
+  "t": 1798369281.4563634,
+  "p": {
+   "wiki": "counterstrike",
+   "titulo": "Legacy",
+   "link": "https://liquipedia.net/counterstrike/Legacy"
+  }
  }
 }
