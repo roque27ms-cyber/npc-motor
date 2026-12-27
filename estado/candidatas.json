@@ -13909,5 +13909,40 @@
    "https://www.polygon.com/metaphor-refantazio-director-new-project/",
    "https://www.gamesradar.com/games/persona/persona-and-metaphor-refantazio-director-says-his-next-game-is-still-some-time-away-but-hes-hoping-to-evolve-the-jrpg-genre/"
   ]
+ },
+ "226971a2db": {
+  "puntaje": 8.4,
+  "titular": "Capcom tiene una oportunidad de oro con el remake Resident Evil: Veronica, y va mucho más allá de mejorar sus gráficos",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial",
+  "fuentes": [
+   {
+    "fuente": "VGC Features",
+    "titulo": "Will Resident Evil Veronica finally give the Dreamcast classic the mainstream recognition it deserves?",
+    "link": "https://www.videogameschronicle.com/features/will-resident-evil-veronica-finally-give-the-dreamcast-classic-the-mainstream-recognition-it-deserves/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-27T16:00+00:00",
+    "resumen": "2027 Preview: Capcom is keen to introduce Claire's adventure to a new generation of players",
+    "imagen": "https://www.videogameschronicle.com/files/2026/12/resident-evil-veronica-1.jpg"
+   },
+   {
+    "fuente": "IGN España",
+    "titulo": "Capcom tiene una oportunidad de oro con el remake Resident Evil: Veronica, y va mucho más allá de mejorar sus gráficos",
+    "link": "https://es.ign.com/resident-evil-veronica-1/236714/capcom-tiene-una-oportunidad-de-oro-con-el-remake-resident-evil-veronica-y-va-mucho-mas-alla-de-mejo",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-27T14:00+00:00",
+    "resumen": "¡Fans de Claire Redfield, alzaos! Este artículo habla sobre el Resident Evil: Code Veronica original, por lo que algunos detalles del texto podrían considerarse SPOILERS para quienes todavía no conozcan esta parte de la historia de Claire Redfield. Ha sido un gran año para Resident Evil. La franquicia ha celebrado su 30.º aniversario con …",
+    "imagen": "https://sm.ign.com/ign_es/feature/r/resident-e/resident-evil-veronica-is-capcoms-chance-to-turn-a-flawed-fa_1rhm.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 5.8,
+  "id": "226971a2db",
+  "creada": "2026-12-27T21:47+00:00",
+  "links": [
+   "https://www.videogameschronicle.com/features/will-resident-evil-veronica-finally-give-the-dreamcast-classic-the-mainstream-recognition-it-deserves/",
+   "https://es.ign.com/resident-evil-veronica-1/236714/capcom-tiene-una-oportunidad-de-oro-con-el-remake-resident-evil-veronica-y-va-mucho-mas-alla-de-mejo"
+  ]
  }
 }
