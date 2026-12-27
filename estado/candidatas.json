@@ -13922,5 +13922,40 @@
   "links": [
    "https://kotaku.com/dentist-allows-patients-to-trade-pokemon-cards-for-root-canals-2001013707"
   ]
+ },
+ "9e9fe50b58": {
+  "puntaje": 8.3,
+  "titular": "Spike Chunsoft alerta de filtraciones de Danganronpa 2×2",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Nintenderos",
+    "titulo": "Spike Chunsoft alerta de filtraciones de Danganronpa 2×2",
+    "link": "https://www.nintenderos.com/nintendo-switch-2/spike-chunsoft-alerta-de-filtraciones-de-danganronpa-2x2/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-27T03:45+00:00",
+    "resumen": "¡Ya sabéis que estamos esperando el regreso de Danganronpa 2: Goodbye Despair! Este juego incluye un nuevo escenario con víctimas y culpables diferentes, así como una versión renovada de la historia original de Danganronpa 2. Danganronpa 2×2 llegará a Nintendo Switch 2 y Nintendo Switch y ahora hay más novedades. Spike Chunsoft ha publicado un comunicado para advertir de la […]",
+    "imagen": null
+   },
+   {
+    "fuente": "Kotaku",
+    "titulo": "Spike Chunsoft Breaks Silence On Danganronpa 2×2 Leaks: ‘We Will Pursue Further Legal Action’",
+    "link": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-26T17:00+00:00",
+    "resumen": "Footage of the upcoming Danganronpa began circulating online a month ahead of the game's release, threatening to spoil the high-stakes thriller for fans",
+    "imagen": "https://kotaku.com/app/uploads/2026/12/danganleaks-1280x858.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.0,
+  "id": "9e9fe50b58",
+  "creada": "2026-12-27T04:46+00:00",
+  "links": [
+   "https://www.nintenderos.com/nintendo-switch-2/spike-chunsoft-alerta-de-filtraciones-de-danganronpa-2x2/",
+   "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676"
+  ]
  }
 }
