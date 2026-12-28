@@ -1,207 +1,11 @@
 {
  "respuestas": [
   {
-   "id": "18114105851247582",
-   "accion": "responder",
-   "texto": "Cada parche deja su lista de pendientes y la tuya va por otro lado. Para ti, ¿qué era lo primero que había que tocar?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18120661889018197",
-   "accion": "responder",
-   "texto": "Esa comparación da para rato: los dos juegos te obligan a adivinar, cada uno a su manera. ¿Cuál te parece más justo hoy?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18513467758141585",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Entre usuarios"
-  },
-  {
-   "id": "18132748798870897",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Dudoso — para Roque"
-  },
-  {
-   "id": "18159186661549622",
-   "accion": "responder",
-   "texto": "Tiene sentido: Akira y Vega piden la ejecución fresca. Primero Ryu o Ken para soltar las manos y después a lo serio 🎮",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "17920530621592744",
-   "accion": "responder",
-   "texto": "Buen argumento: en Tekken 8 el riesgo se concentra en el heat, y en SF6 la lectura no da respiro en ningún momento. ¿Qué personaje te parece que más se aprovecha de eso hoy?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18010420326007865",
-   "accion": "responder",
-   "texto": "Arjun llegó con el Año 4 y ya está dando de qué hablar. Si te tocara ajustarlo, ¿qué le bajarías primero?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "17989775766132100",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Entre usuarios"
-  },
-  {
-   "id": "18138242065769889",
-   "accion": "responder",
-   "texto": "Cada quien lo disfruta a su manera: unos juegan para pasarla bien y otros para competir, y en la comunidad caben los dos. ¿Con qué personaje te diviertes tú?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18388480972301174",
-   "accion": "responder",
-   "texto": "@frankgomezr Tiene lógica: si cubrirse cuesta casi lo mismo que comerse el golpe, la defensa pierde sentido. Bajarle el daño en guardia sería un buen punto de partida.",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18144884989714181",
-   "accion": "responder",
-   "texto": "Que es un juego muy técnico nadie lo discute, y criticar el balance también es parte de quererlo. ¿Qué es lo que más te gusta de cómo está ahora?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "17996117013074438",
-   "accion": "responder",
-   "texto": "@deetravel69 Si son mecánicas universales, el debate pasa del roster al sistema. ¿Qué cambiarías primero en cada juego?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18139985605657776",
-   "accion": "responder",
-   "texto": "SFV dejó opiniones muy divididas 😄 ¿Qué fue lo que te alejó de él?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "17986807611070093",
-   "accion": "responder",
-   "texto": "Con Dhalsim, 60-0 y Mentality OG arriba en la tabla: qué manera de cerrar la noche 🔥",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "18068101064526276",
-   "accion": "responder",
-   "texto": "Lo del V-System pesaba muchísimo en los matchups; ganar con Vega o F.A.N.G contra los top tier era cosa de pocos. ¿Con quién lo jugabas tú?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "17877503490640595",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Entre usuarios"
-  },
-  {
-   "id": "18205368973337631",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "18111720275219015",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Dudoso"
-  },
-  {
-   "id": "18108003293419195",
-   "accion": "responder",
-   "texto": "¡Gracias por el fuego! La segunda noche de Patria al Mando dejó muy buenas postales 🔥",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "17981788683149683",
-   "accion": "responder",
-   "texto": "Ahora que volvió el online y está otra vez en PlayStation Store y Steam, puede que más de uno lo desempolve. ¿Te animas a volver?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18145742503714945",
-   "accion": "responder",
-   "texto": "Al final la idea es disfrutarlo: cada parche trae quejas y también cosas buenas. ¿Qué es lo que más te gusta del juego ahora mismo?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18354939865248140",
-   "accion": "responder",
-   "texto": "Larry Hatsu cerró ese 2-1 con Captain America en el decisivo 🛡️",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "18173495158481328",
-   "accion": "responder",
-   "texto": "La transmisión completa de The Dooms Day está en el canal de YouTube de BlizzStars (@blizzstars): youtube.com/watch?v=v4vVwUwYJE0",
-   "aprobada": true,
-   "tipo": "Pregunta"
-  },
-  {
-   "id": "17917438449589912",
-   "accion": "responder",
-   "texto": "Y no se quedó ahí: terminó campeón invicto de Marvel Tōkon con un 2-0 a HAPPY en la Gran Final 💥",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "18110037545528712",
-   "accion": "responder",
-   "texto": "¡Gracias por recibir The Dooms Day! Star Platinum se llevó el SF6 sin perder una serie 🏆",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "18106880264680730",
-   "accion": "responder",
-   "texto": "Qué buen ambiente se armó en Bonao para el Smash; HAPPY lo cerró invicto con un 3-1 a Zapata.",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
    "id": "18143809591552513",
    "accion": "responder",
    "texto": "Shen-Long le puso el cierre perfecto a la jornada en Cinema Oasis. ¡Gracias por el apoyo a la escena! 🙌",
    "aprobada": true,
    "tipo": "Elogio"
-  },
-  {
-   "id": "18002919054108854",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Entre usuarios"
-  },
-  {
-   "id": "18026172035731528",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Entre usuarios"
   },
   {
    "id": "18354071071262182",
@@ -398,6 +202,13 @@
    "texto": "",
    "aprobada": true,
    "tipo": "Entre usuarios"
+  },
+  {
+   "id": "18135774875510944",
+   "accion": "responder",
+   "texto": "Ingrid en manos de Lord Dimos: MVP de la noche y 60 puntos para Salary Men 🙌",
+   "aprobada": true,
+   "tipo": "Elogio"
   }
  ]
 }
