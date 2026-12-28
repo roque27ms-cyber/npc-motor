@@ -13004,5 +13004,40 @@
   "links": [
    "https://news.google.com/rss/articles/CBMihwJBVV95cUxOazE4NkpJTjcyZlFwT0RhbWY0c1dPQ0lqNEtRU2FERnVkQm9VZms0Q01vdlAzUk1GQllMUU5lSU5FNVNlWmpoV1BVWkxlcFZWU2t0SFUwc0doOG1jOU5VQXRNT29MTHprckdsZmNpc1BPeDhKWWhjTXhvbXFBWExxejEtRGNNdjUyekVjZUN6VFkxdEZyaXdHMDhFQnkxWERHZkVxWjRBY0I0dzZLa19FamVLMnNoMktCOWJoTFVQRE9QMGFhcWRVUV9tdHpQbzF3VHBoWVNQX0NoVUVjdUFZOUxZRWtNTjYtdU1GSWV6WjBzUDhzMU5aMmtHSzJMMWVLQVhIcXZGdw?oc=5"
   ]
+ },
+ "6e4d0ffa3b": {
+  "puntaje": 9.8,
+  "titular": "Ni Zelda ni Splatoon: Pokémon Pokopia ha sido el juego de Switch 2 más descargado en Japón de 2026",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "Ni Zelda ni Splatoon: Pokémon Pokopia ha sido el juego de Switch 2 más descargado en Japón de 2026",
+    "link": "https://vandal.elespanol.com/noticia/2026362020/ni-zelda-ni-splatoon-pokemon-pokopia-ha-sido-el-juego-de-switch-2-mas-descargado-en-japon-de-2026/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-28T16:13+00:00",
+    "resumen": "Nintendo ha desvelado que Pokémon Pokopia ha sido el juego de Switch 2 más exitoso en la eShop japonesa de todo 2026. Nintendo ha desvelado cuáles han sido los juegos de Nintendo Switch 2 más descargados de todo 2026 en la eShop japonesa , un top formado en su mayoría por los grandes juegos de la compañía, aunque en él también hay espacio para la saga Dragon Quest y alguna que otra sorpresa. El top Para concretar algo más, nos encontramos con que Pokémon Pokopia se ha hecho con el trono, seguido por Splatoon Raiders y The Legend of Zelda: Ocarina of Time Remake , títulos que se hacen con la me",
+    "imagen": "https://media.vandal.net/m/21/217021/pokemon-pokopia-202511131673535_14.jpg"
+   },
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Los juegos más descargados de Nintendo Switch y Switch 2 en Japón en 2026 muestran que Pokémon y los clásicos de Nintendo arrasan en ambas consolas",
+    "link": "https://www.hobbyconsolas.com/videojuegos/los-juegos-mas-descargados-nintendo-switch-switch-2-japon-2026-muestran-que-pokemon-los-clasicos-nintendo-arrasan-ambas-consolas_7078502_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-28T19:26+00:00",
+    "resumen": "Pokémon Pokopia lidera las descargas de Switch 2, mientras Rhythm Heaven Groove sorprende al conquistar el primer puesto de la consola original en Japón.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/28/6b32b792bf1e38-33493328.jpeg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.0,
+  "id": "6e4d0ffa3b",
+  "creada": "2026-12-28T20:23+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026362020/ni-zelda-ni-splatoon-pokemon-pokopia-ha-sido-el-juego-de-switch-2-mas-descargado-en-japon-de-2026/",
+   "https://www.hobbyconsolas.com/videojuegos/los-juegos-mas-descargados-nintendo-switch-switch-2-japon-2026-muestran-que-pokemon-los-clasicos-nintendo-arrasan-ambas-consolas_7078502_0.html"
+  ]
  }
 }
