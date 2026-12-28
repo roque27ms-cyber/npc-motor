@@ -2735,15 +2735,16 @@
    "texto": "The new low tier hero 🙌",
    "fecha": "2026-12-28T12:39:39+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Ingrid en manos de Lord Dimos: MVP de la noche y 60 puntos para Salary Men 🙌",
+   "respuesta_id": "18113694185256001",
+   "hecho": "2026-12-28T12:50:28.239879+00:00"
   }
  },
  "resumen": {
-  "respondidas": 0,
-  "nuevos": 1,
-  "spam_oculto": 0,
-  "pendientes": 4,
-  "t": "2026-12-28T12:47:31.645359+00:00"
+  "respondidas": 1,
+  "pendientes": 3,
+  "t": "2026-12-28T12:50:22.793212+00:00"
  },
  "ultima_captura": "2026-12-28T12:47:31.645359+00:00"
 }
