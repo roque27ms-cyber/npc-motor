@@ -1,0 +1,100 @@
+[
+ {
+  "id": 26006,
+  "http": 200,
+  "cambio": {
+   "meta": {
+    "npc_ev_lugar": "Anaheim Convention Center, Anaheim, California, EE. UU.",
+    "npc_ev_enlace": "https://blizzcon.com/"
+   }
+  }
+ },
+ {
+  "id": 23735,
+  "http": 200,
+  "cambio": {
+   "meta": {
+    "npc_ev_fin": "2027-01-10"
+   }
+  }
+ },
+ {
+  "id": 23723,
+  "http": 200,
+  "cambio": {
+   "meta": {
+    "npc_ev_fin": "2027-03-14",
+    "npc_ev_lugar": "Ryōgoku Kokugikan, Tokio, Japón"
+   }
+  }
+ },
+ {
+  "id": 23724,
+  "http": 200,
+  "cambio": {
+   "meta": {
+    "npc_ev_inicio": "2027-03-10",
+    "npc_ev_fin": "2027-03-14",
+    "npc_ev_lugar": "Ryōgoku Kokugikan, Tokio, Japón",
+    "npc_ev_enlace": "https://sf.esports.capcom.com/"
+   }
+  }
+ },
+ {
+  "id": 23728,
+  "http": 200,
+  "cambio": {
+   "meta": {
+    "npc_ev_lugar": "París, Francia"
+   }
+  }
+ },
+ {
+  "id": 23721,
+  "http": 200,
+  "cambio": {
+   "meta": {
+    "npc_ev_lugar": "Marina Bay Sands Expo & Convention Centre, Singapur"
+   }
+  }
+ },
+ {
+  "nuevo": "Patria al Mando: jornada 4",
+  "http": 201,
+  "id": 27335
+ },
+ {
+  "nuevo": "VCT Americas Kickoff 2027",
+  "http": 201,
+  "id": 27336
+ },
+ {
+  "nuevo": "VALORANT Masters Seoul 2027",
+  "http": 201,
+  "id": 27337
+ },
+ {
+  "nuevo": "VALORANT Champions Austin 2027",
+  "http": 201,
+  "id": 27338
+ },
+ {
+  "id": 23726,
+  "http": 200,
+  "cambio": {
+   "meta": {
+    "npc_ev_lugar": "Valencia, España",
+    "npc_ev_enlace": "https://valorantesports.com/"
+   }
+  }
+ },
+ {
+  "id": 23727,
+  "http": 200,
+  "cambio": {
+   "meta": {
+    "npc_ev_enlace": "https://worlds.pokemon.com/"
+   }
+  }
+ }
+]
