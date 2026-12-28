@@ -1,153 +1,4 @@
 {
- "a177c0e7c4": {
-  "puntaje": 14.7,
-  "titular": "Los creadores de EVE Online confirman un acceso no autorizado y la filtración de ciertos datos de jugadores",
-  "motivo": "4 fuentes · 2 en las últimas 6 h · fuente oficial",
-  "fuentes": [
-   {
-    "fuente": "This Week in Videogames",
-    "titulo": "EVE Online Player Identities Compromised in Data Breach",
-    "link": "https://thisweekinvideogames.com/news/eve-online-player-identities-compromised-in-data-breach/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-14T11:41+00:00",
-    "resumen": "A data breach exposed some EVE Online and EVE Vanguard player account information, potentially including full names and dates of birth The post EVE Online Player Identities Compromised in Data Breach appeared first on This Week in Videogames - TWIV .",
-    "imagen": null
-   },
-   {
-    "fuente": "Vandal",
-    "titulo": "Los creadores de EVE Online confirman un acceso no autorizado y la filtración de ciertos datos de jugadores",
-    "link": "https://vandal.elespanol.com/noticia/2026348007/los-creadores-de-eve-online-confirman-un-acceso-no-autorizado-y-la-filtracion-de-ciertos-datos-de-jugadores/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-14T10:13+00:00",
-    "resumen": "Fenris Creations confirma que a principios de mes se consiguieron algunos datos de usuario que afectaría a cuentas de EVE Online y posiblemente EVE Vanguard. Fenris Creations, anteriormente conocida como CCP Games, ha anunciado una brecha en su seguridad que habría filtrado información de las cuentas de usuarios de EVE Online , aunque en principio no son datos críticos. En un comunicado oficial , el estudio confirma que el 5 de diciembre se obtuvieron credenciales internos para el inicio de sesión en una de sus páginas con la intención de obtener información masiva de cuentas. La compañía loca",
-    "imagen": "https://media.vandal.net/m/12-2026/14/20261214116438_1.jpg"
-   },
-   {
-    "fuente": "Kotaku",
-    "titulo": "EVE Online Suffers Major Data Breach, Potentially Exposing Real-World Identities Of Players",
-    "link": "https://kotaku.com/eve-online-suffers-major-data-breach-potentially-exposing-real-world-identities-of-players-2001008326",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-13T21:04+00:00",
-    "resumen": "Developers Fenris Creations say they have fixed the vulnerability, but warn players that their personal information may have been compromised, especially accounts predating 2019",
-    "imagen": "https://kotaku.com/app/uploads/2021/11/4b644a1cc563a8253e570a5202646f4c-1280x720.jpg"
-   },
-   {
-    "fuente": "Eurogamer",
-    "titulo": "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\"",
-    "link": "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-13T13:32+00:00",
-    "resumen": "Eve Online developer Fenris Creations has confirmed a data breach that exposed player account information, including, in some cases, details that link characters to the people who play them. Read more",
-    "imagen": "https://assetsio.gnwcdn.com/eve-online-ship_y3b6jAZ.jpg?width=690&quality=85&format=jpg&auto=webp"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 1.1,
-  "id": "a177c0e7c4",
-  "creada": "2026-12-14T12:45+00:00",
-  "links": [
-   "https://thisweekinvideogames.com/news/eve-online-player-identities-compromised-in-data-breach/",
-   "https://vandal.elespanol.com/noticia/2026348007/los-creadores-de-eve-online-confirman-un-acceso-no-autorizado-y-la-filtracion-de-ciertos-datos-de-jugadores/",
-   "https://kotaku.com/eve-online-suffers-major-data-breach-potentially-exposing-real-world-identities-of-players-2001008326",
-   "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names"
-  ]
- },
- "ff9372aa37": {
-  "puntaje": 14.5,
-  "titular": "Armored Core Prisoner’s Vigil comes with a “robust singleplayer campaign” that offers roughly the same playtime as AC6, according to devs",
-  "motivo": "3 fuentes · 3 en las últimas 6 h · fuente oficial",
-  "fuentes": [
-   {
-    "fuente": "AUTOMATON WEST",
-    "titulo": "Armored Core Prisoner’s Vigil comes with a “robust singleplayer campaign” that offers roughly the same playtime as AC6, according to devs",
-    "link": "https://automaton-media.com/en/news/armored-core-prisoners-vigil-comes-with-a-robust-singleplayer-campaign-that-offers-roughly-the-same-playtime-as-ac6-according-to-devs/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-14T08:49+00:00",
-    "resumen": "Directo Masaru Yamamura and producer Yasunori Ogura recently addressed questions about the project's scale and position within the series in an interview with Famitsu.",
-    "imagen": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261214-76605-header.jpg"
-   },
-   {
-    "fuente": "GamesRadar+",
-    "titulo": "Armored Core Prisoner's Vigil designed around a \"robust single-player experience,\" producer says",
-    "link": "https://www.gamesradar.com/games/action/armored-core-prisoners-vigil-designed-around-its-robust-single-player-experience-producer-says-fromsoftwares-new-approach-to-co-op-is-just-a-bonus/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-14T12:37+00:00",
-    "resumen": "It isn't just a rehash of Armored Core 6, either",
-    "imagen": "https://cdn.mos.cms.futurecdn.net/fHt9APJPjURQnExWz4K4Vg-1920-80.jpg"
-   },
-   {
-    "fuente": "Kotaku",
-    "titulo": "Armored Core: Prisoner’s Vigil’s Director Shares More About FromSoftware’s New Mecha Game",
-    "link": "https://kotaku.com/armored-core-prisoners-vigils-fromsoftware-new-mecha-game-2001008354",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-14T11:30+00:00",
-    "resumen": "The latest Armored Core is designed to be an entry point for new players",
-    "imagen": "https://kotaku.com/app/uploads/2026/12/Armored-Core-Prisinors-Vigil-1280x720.jpg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.1,
-  "id": "ff9372aa37",
-  "creada": "2026-12-14T12:45+00:00",
-  "links": [
-   "https://automaton-media.com/en/news/armored-core-prisoners-vigil-comes-with-a-robust-singleplayer-campaign-that-offers-roughly-the-same-playtime-as-ac6-according-to-devs/",
-   "https://www.gamesradar.com/games/action/armored-core-prisoners-vigil-designed-around-its-robust-single-player-experience-producer-says-fromsoftwares-new-approach-to-co-op-is-just-a-bonus/",
-   "https://kotaku.com/armored-core-prisoners-vigils-fromsoftware-new-mecha-game-2001008354"
-  ]
- },
- "a509d50ec6": {
-  "puntaje": 8.9,
-  "titular": "Sega anima al voto para decidir qué series clásicas vuelven al primer plano",
-  "motivo": "3 fuentes · 2 en las últimas 6 h",
-  "fuentes": [
-   {
-    "fuente": "AnaitGames",
-    "titulo": "Sega anima al voto para decidir qué series clásicas vuelven al primer plano",
-    "link": "https://www.anaitgames.com/podcast/recarga-activa/sega-encuesta-2027",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-14T09:44+00:00",
-    "resumen": "Sega anima al voto para decidir qué series clásicas vuelven al primer plano 🕹️ ¿Qué esperar de la gran encuesta que ha propuesto Sega para recuperar IPs clásicas? 📝 Léelo en AnaitGames :",
-    "imagen": null
-   },
-   {
-    "fuente": "Vandal",
-    "titulo": "Sega te permite votar por los clásicos que destacará con la iniciativa Sega Universe",
-    "link": "https://vandal.elespanol.com/noticia/2026348010/sega-te-permite-votar-por-los-clasicos-que-destacara-con-la-iniciativa-sega-universe/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-14T12:01+00:00",
-    "resumen": "Sega tiene abierta una encuesta donde los jugadores pueden votar por sus juegos retro favoritos de la compañía dentro de la iniciativa Sega Universe. Sega no quiere olvidarse de sus clásicos, y han abierto una encuesta para que los fans seleccionen las licencias que serán destacadas en el próximo proyecto de Sega Universe a lo largo de 2027. Hace tiempo que Sega está recuperando juegos clásicos con nuevas entregas, como Shinobi: Art of Vengeance o Crazy Taxi: World Tour . En esta ocasión no están preguntando por el próximo retorno -al menos no directamente-, pero sí podría tener influencia en ",
-    "imagen": "https://media.vandal.net/m/12-2026/14/202612141303528_1.jpg"
-   },
-   {
-    "fuente": "Eurogamer",
-    "titulo": "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027",
-    "link": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-13T13:04+00:00",
-    "resumen": "Sega is asking fans to vote on which of its classic series it should bring back into the spotlight next year as part of its Sega Universe project. Read more",
-    "imagen": "https://assetsio.gnwcdn.com/Screenshot-2026-12-13-at-13.01.08.png?width=690&quality=85&format=jpg&auto=webp"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.7,
-  "id": "a509d50ec6",
-  "creada": "2026-12-14T12:45+00:00",
-  "links": [
-   "https://www.anaitgames.com/podcast/recarga-activa/sega-encuesta-2027",
-   "https://vandal.elespanol.com/noticia/2026348010/sega-te-permite-votar-por-los-clasicos-que-destacara-con-la-iniciativa-sega-universe/",
-   "https://www.eurogamer.net/sega-universe-2027-vote-classic-series"
-  ]
- },
  "ca5262e605": {
   "puntaje": 13.4,
   "titular": "The coolest game over screens in fighting game history",
@@ -13678,6 +13529,65 @@
    "https://www.hobbyconsolas.com/videojuegos/codirector-kingdom-hearts-4-vuelve-asegurar-juego-para-2027-que-es-mas-grande-contenido-saga_7078028_0.html",
    "https://tierragamer.com/noticias/videojuegos/kingdom-hearts-iv-promete-ser-uno-de-los-juegos-mas-grandes-en-la-historia-de-la-saga/",
    "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue"
+  ]
+ },
+ "d76772e183": {
+  "puntaje": 10.4,
+  "titular": "2026 Was the Year of the Girl in Videogames",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "This Week in Videogames",
+    "titulo": "2026 Was the Year of the Girl in Videogames",
+    "link": "https://thisweekinvideogames.com/feature/2026-was-the-year-of-the-girl-in-videogames/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-28T13:00+00:00",
+    "resumen": "GTA VI's Lucia and \"cozy\" breakout hits like Dressmaker brought some women and women's interests to the forefront this year, but it's not enough The post 2026 Was the Year of the Girl in Videogames appeared first on This Week in Videogames - TWIV .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.5,
+  "id": "d76772e183",
+  "creada": "2026-12-28T13:31+00:00",
+  "links": [
+   "https://thisweekinvideogames.com/feature/2026-was-the-year-of-the-girl-in-videogames/"
+  ]
+ },
+ "f381a535da": {
+  "puntaje": 9.9,
+  "titular": "Game Freak lo confirma: el desarrollo de Pokémon Viento y Oleaje avanza a buen ritmo",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "Game Freak lo confirma: el desarrollo de Pokémon Viento y Oleaje avanza a buen ritmo",
+    "link": "https://vandal.elespanol.com/noticia/2026362017/game-freak-lo-confirma-el-desarrollo-de-pokemon-viento-y-oleaje-avanza-a-buen-ritmo/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-28T13:08+00:00",
+    "resumen": "Shigeru Ohmori, el director de Game Freak, ha confirmado que el desarrollo de Pokémon Viento y Oleaje progresa a buen ritmo. Pokémon Viento y Oleaje fue anunciado en febrero de 2026 y desde entonces apenas se han desvelado nuevos detalles sobre este esperadísimo juego con el que la saga dará el salto a una nueva generación. Sin embargo, Shigeru Ohmori , el director de Game Freak , ha querido tranquilizar a los jugadores dejando claro que el desarrollo del título avanza a muy buen ritmo . El desarrollo de la nueva generación de Pokémon fluye a buen ritmo Esto es algo que él mismo ha confirmado ",
+    "imagen": "https://media.vandal.net/m/12-2026/28/202612281481564_1.jpg"
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
+    "link": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-28T12:20+00:00",
+    "resumen": "Game Freak has revealed development on Pokémon Winds and Waves is \"still going strong\" but did not firm up either game's existing 2027 window. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/pokemon-winds-waves-starters.jpg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.4,
+  "id": "f381a535da",
+  "creada": "2026-12-28T13:31+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026362017/game-freak-lo-confirma-el-desarrollo-de-pokemon-viento-y-oleaje-avanza-a-buen-ritmo/",
+   "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak"
   ]
  }
 }
