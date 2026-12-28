@@ -1,39 +1,4 @@
 {
- "1e08b33fd2": {
-  "puntaje": 9.8,
-  "titular": "Nintendo Makes A Big Move In Its Ongoing War With eShop Slop",
-  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Polygon",
-    "titulo": "Nintendo Is Officially Cracking Down on Switch eShop Slop in 2027",
-    "link": "https://www.polygon.com/nintendo-switch-eshop-content-guidelines-copycat-slop/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-14T20:31+00:00",
-    "resumen": "Nintendo is updating content guidelines for the Nintendo Switch eShop in an effort to combat low-quality slop crowding the storefront.",
-    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/screenshot-2026-06-18-at-11-59-11-am.jpg"
-   },
-   {
-    "fuente": "Kotaku",
-    "titulo": "Nintendo Makes A Big Move In Its Ongoing War With eShop Slop",
-    "link": "https://kotaku.com/nintendo-makes-a-big-move-in-its-ongoing-war-with-eshop-slop-2001008525",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-14T17:30+00:00",
-    "resumen": "New guidelines are seemingly designed to stop asset flips and low-effort garbage from flooding the Switch 2's store",
-    "imagen": "https://kotaku.com/app/uploads/2026/12/eshopslop-1280x720.jpg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.7,
-  "id": "1e08b33fd2",
-  "creada": "2026-12-14T21:15+00:00",
-  "links": [
-   "https://www.polygon.com/nintendo-switch-eshop-content-guidelines-copycat-slop/",
-   "https://kotaku.com/nintendo-makes-a-big-move-in-its-ongoing-war-with-eshop-slop-2001008525"
-  ]
- },
  "3d336ca2d4": {
   "puntaje": 12.3,
   "titular": "Halo: Campaign Evolved recibe gratis su actualización Firefight Winter Update este 15 de diciembre",
@@ -13038,6 +13003,41 @@
   "links": [
    "https://vandal.elespanol.com/noticia/2026362020/ni-zelda-ni-splatoon-pokemon-pokopia-ha-sido-el-juego-de-switch-2-mas-descargado-en-japon-de-2026/",
    "https://www.hobbyconsolas.com/videojuegos/los-juegos-mas-descargados-nintendo-switch-switch-2-japon-2026-muestran-que-pokemon-los-clasicos-nintendo-arrasan-ambas-consolas_7078502_0.html"
+  ]
+ },
+ "427b0b6293": {
+  "puntaje": 9.8,
+  "titular": "Médicos de urgencias piden a Rockstar Games eliminar la violencia en hospitales de GTA 6",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "IGN Latinoamérica",
+    "titulo": "Médicos de urgencias piden a Rockstar Games eliminar la violencia en hospitales de GTA 6",
+    "link": "https://latam.ign.com/grand-theft-auto-vi/115905/gta-6-medicos-carta-hospital",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-28T20:24+00:00",
+    "resumen": "El American College of Emergency Physicians (ACEP) envió una carta formal a Rockstar Games solicitando restringir la violencia dentro de los hospitales en Grand Theft Auto VI. El pasado 15 de diciembre de 2026, el ACEP —organización que agrupa a cerca de 38,000 médicos de urgencias en Estados Unidos — dirigió un documento oficial al presidente de Rockstar Games , Sam Houser . En la carta, firmada por el doctor Ryan A. Stanton , el gremio expresó su consternación por las …",
+    "imagen": "https://sm.ign.com/ign_latam/screenshot/default/gta-6-medicos-carta-hospital_qkmn.jpg"
+   },
+   {
+    "fuente": "Polygon",
+    "titulo": "One of GTA 6's Best Missions Is Getting Officially Getting Backlash From Doctors IRL",
+    "link": "https://www.polygon.com/gta-6-hospital-violence-acep-letter/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-28T20:17+00:00",
+    "resumen": "The American College of Emergency Physicians is urging Rockstar to make GTA 6 hospitals safe zones and support health care workers.",
+    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/vs-youtube-1gta6-mission20-dischargetimeps5pro4k-youtube-3-26-1.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.9,
+  "id": "427b0b6293",
+  "creada": "2026-12-28T21:16+00:00",
+  "links": [
+   "https://latam.ign.com/grand-theft-auto-vi/115905/gta-6-medicos-carta-hospital",
+   "https://www.polygon.com/gta-6-hospital-violence-acep-letter/"
   ]
  }
 }
