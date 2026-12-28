@@ -1,28 +1,4 @@
 {
- "80d80d2624": {
-  "puntaje": 9.2,
-  "titular": "Fnatic face BBL Esports rematch in 2027 VCT EMEA Kickoff, with Karmine Corp next",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports",
-  "fuentes": [
-   {
-    "fuente": "Esports Insider",
-    "titulo": "Fnatic face BBL Esports rematch in 2027 VCT EMEA Kickoff, with Karmine Corp next",
-    "link": "https://esportsinsider.com/2026/12/fnatic-face-bbl-esports-rematch-in-2027-vct-emea-kickoff-with-karmine-corp-next",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-14T07:18+00:00",
-    "resumen": "Fnatic received no first-round bye at the live draw and will open the 2027 VCT EMEA Kickoff against BBL Esports. The winner meets Stage 2 champions Karmine Corp, which leaves a demanding route to Masters Seoul for the British organisation's rebuilt line-up. The post Fnatic face BBL Esports rematch in 2027 VCT EMEA Kickoff, with Karmine Corp next appeared first on Esports Insider .",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 1.5,
-  "id": "80d80d2624",
-  "creada": "2026-12-14T08:45+00:00",
-  "links": [
-   "https://esportsinsider.com/2026/12/fnatic-face-bbl-esports-rematch-in-2027-vct-emea-kickoff-with-karmine-corp-next"
-  ]
- },
  "ebdcc5b739": {
   "puntaje": 9.5,
   "titular": "Halo: Campaign Evolved recibirá la actualización Firefight y tiene fecha",
@@ -13886,6 +13862,54 @@
   "creada": "2026-12-28T02:46+00:00",
   "links": [
    "https://www.eventhubs.com/news/2026/dec/27/sf3-character-select-music-samples/"
+  ]
+ },
+ "ebd1061e0e": {
+  "puntaje": 12.4,
+  "titular": "Ya puedes reclamar este Sneasler especial en Pokémon Champions si participaste en el Desafío Global III de 2027",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Nintenderos",
+    "titulo": "Ya puedes reclamar este Sneasler especial en Pokémon Champions si participaste en el Desafío Global III de 2027",
+    "link": "https://www.nintenderos.com/2026/12/ya-puedes-reclamar-este-sneasler-especial-en-pokemon-champions-si-participaste-en-el-desafio-global-iii-de-2027/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-28T08:34+00:00",
+    "resumen": "Tenemos nuevos contenidos para Pokémon Champions. Ya sabéis que el juego se ha lanzado gratis en Nintendo Switch y más adelante móviles. Ahora, tras detallarse cómo irá añadiendo nuevos Pokémon, así como su compatibilidad con Pokémon Home, tenemos más noticias. Tras su actualización 1.3.0, ahora Pokémon Champions ya permite conseguir un Sneasler especial como recompensa por participar en el torneo en […]",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.2,
+  "id": "ebd1061e0e",
+  "creada": "2026-12-28T08:46+00:00",
+  "links": [
+   "https://www.nintenderos.com/2026/12/ya-puedes-reclamar-este-sneasler-especial-en-pokemon-champions-si-participaste-en-el-desafio-global-iii-de-2027/"
+  ]
+ },
+ "78b2fcef72": {
+  "puntaje": 12.1,
+  "titular": "For a third June running, CS2 Major and VALORANT Masters finals land on the same day",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Esports Insider",
+    "titulo": "For a third June running, CS2 Major and VALORANT Masters finals land on the same day",
+    "link": "https://esportsinsider.com/2026/12/for-a-third-june-running-cs2-major-and-valorant-masters-finals-land-on-the-same-day",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-28T07:18+00:00",
+    "resumen": "The Counter-Strike 2 Major in Buenos Aires and VALORANT Masters Valencia will both end on 20 June 2027. This is the third June in a row that the two titles crown global champions on the same day. The post For a third June running, CS2 Major and VALORANT Masters finals land on the same day appeared first on Esports Insider .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.5,
+  "id": "78b2fcef72",
+  "creada": "2026-12-28T08:46+00:00",
+  "links": [
+   "https://esportsinsider.com/2026/12/for-a-third-june-running-cs2-major-and-valorant-masters-finals-land-on-the-same-day"
   ]
  }
 }
