@@ -12470,5 +12470,40 @@
    "https://www.elotrolado.net/hilo_mobile-suit-gundam-battle-operation-2-cerrara-sus-servidores-en-2027_2540135",
    "https://vandal.elespanol.com/noticia/2026363028/mobile-suit-gundam-battle-operation-2-anuncia-el-cierre-de-sus-servidores-pero-hay-una-buena-noticia/"
   ]
+ },
+ "b0b6ad43f1": {
+  "puntaje": 11.1,
+  "titular": "Naughty Dog apuntaría a finales de 2027 para lanzar Intergalactic: The Heretic Prophet",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "VGC Features",
+    "titulo": "Intergalactic: The Heretic Prophet could mark Naughty Dog’s biggest creative risk in decades",
+    "link": "https://www.videogameschronicle.com/features/intergalactic-the-heretic-prophet/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-29T16:00+00:00",
+    "resumen": "2027 Preview: It'll soon finally be time to see what's next from PlayStation's A1 studio",
+    "imagen": "https://www.videogameschronicle.com/files/2026/11/intergalactic.jpg"
+   },
+   {
+    "fuente": "IGN Latinoamérica",
+    "titulo": "Naughty Dog apuntaría a finales de 2027 para lanzar Intergalactic: The Heretic Prophet",
+    "link": "https://latam.ign.com/intergalactic-the-heretic-prophets/115909/naughty-dog-intergalactic-the-heretic-prophet-lanzamiento-2027",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-28T22:11+00:00",
+    "resumen": "Un reporte apunta a que Intergalactic: The Heretic Prophet, el primer juego inédito de Naughty Dog en PS5, llegaría entre septiembre y diciembre de 2027. Intergalactic: The Heretic Prophet , el primer videojuego original de Naughty Dog en la generación de PS5, apunta a una ventana de lanzamiento situada entre finales de septiembre y diciembre de 2027, de acuerdo con un reporte de Bonus XP recogido por GamesRadar+. Aunque el proyecto ha mantenido un perfil bajo …",
+    "imagen": "https://sm.ign.com/ign_latam/screenshot/default/intergalactic-the-heretic-prophet-fecha-lanzamiento_hntj.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 5.3,
+  "id": "b0b6ad43f1",
+  "creada": "2026-12-29T21:16+00:00",
+  "links": [
+   "https://www.videogameschronicle.com/features/intergalactic-the-heretic-prophet/",
+   "https://latam.ign.com/intergalactic-the-heretic-prophets/115909/naughty-dog-intergalactic-the-heretic-prophet-lanzamiento-2027"
+  ]
  }
 }
