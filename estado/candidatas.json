@@ -1,155 +1,4 @@
 {
- "c7cade2d39": {
-  "puntaje": 16.4,
-  "titular": "Server security work for Street Fighter 5 is now complete, once again available for the PlayStation Store and Steam",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "EventHubs (Street Fighter)",
-    "titulo": "Server security work for Street Fighter 5 is now complete, once again available for the PlayStation Store and Steam",
-    "link": "https://www.eventhubs.com/news/2026/dec/15/server-security-sf5-back-online/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-15T16:59+00:00",
-    "resumen": "Back in October, Street Fighter 5 and Dragon Ball FighterZ were shutdown for emergency maintenance. It was suspected that this was due to something known as the \"PHP vulnerability.\" \"The PHP security team is giving advance notice: Upcoming security release Wed, Oct 21st 2026, 14:00UTC, two critical vulnerabilities, both rated CVSSv4 9.2. PHP users are encouraged to prepare to update. Earlier release if details become public or active exploit evidence,\" said The PHP Foundation with regards to the ...",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.3,
-  "id": "c7cade2d39",
-  "creada": "2026-12-15T17:16+00:00",
-  "links": [
-   "https://www.eventhubs.com/news/2026/dec/15/server-security-sf5-back-online/"
-  ]
- },
- "0a91786946": {
-  "puntaje": 14.2,
-  "titular": "Las primeras reacciones a Vengadores: Doomsday son malas noticias para Marvel",
-  "motivo": "5 fuentes · 3 en las últimas 6 h",
-  "fuentes": [
-   {
-    "fuente": "Vida Extra",
-    "titulo": "Primeras reacciones a Vengadores: Doomsday: \"alocada y ambiciosa\", con exceso de fan service y un Robert Downey Jr. que da \"auténtico miedo\"",
-    "link": "https://www.vidaextra.com/cine/primeras-reacciones-a-vengadores-doomsday-alocada-ambiciosa-exceso-fan-service-robert-downey-jr-que-da-autentico-miedo",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-15T08:53+00:00",
-    "resumen": "Parece mentira, pero estamos a punto de poder acudir a las salas de cine para disfrutar de Vengadores: Doomsday . Siete años han pasado desde el estreno de la última cinta del grupo de superhéroes de Marvel y los hermanos Anthony y Joe Russo han preparado el siguiente gran salto para el UCM. Como ya sabéis, el argumento reúne a héroes de distintos universos —entre ellos los Vengadores, los Nuevos Vengadores, los Cuatro Fantásticos y los X-Men clásicos— frente a una amenaza multiversal encabezada por Doctor Doom, el cual es interpretado por el mismísimo Robert Downey Jr. Lo llamativo es que muc",
-    "imagen": "https://i.blogs.es/83f70b/mcdavdo_wd028/1024_2000.jpeg"
-   },
-   {
-    "fuente": "Hobby Consolas",
-    "titulo": "Vengadores: Doomsday divide a la crítica con sus primeras reacciones: emocionante, pero irregular",
-    "link": "https://www.hobbyconsolas.com/hobbycine/vengadores-doomsday-divide-critica-con-sus-primeras-reacciones-emocionante-pero-irregular_7073479_0.html",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-15T07:15+00:00",
-    "resumen": "El embargo a las primeras reacciones de Vengadores: Doomsday se ha levantado y la crítica no perdona las flaquezas que presenta la película de Marvel.",
-    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/07/12/6a533e4baccf33-66850905.jpeg"
-   },
-   {
-    "fuente": "TierraGamer",
-    "titulo": "Avengers: Doomsday recibe sus primeras críticas y parece una de las cintas más divisivas de Marvel",
-    "link": "https://tierragamer.com/noticias/cine/avengers-doomsday-recibe-sus-primeras-criticas-y-parece-una-de-las-cintas-mas-divisivas-de-marvel/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-15T16:20+00:00",
-    "resumen": "Avengers: Doomsday recibió sus primeras impresiones y parece que tendremos un espectáculo visual, pero con una historia que no cumple. La entrada Avengers: Doomsday recibe sus primeras críticas y parece una de las cintas más divisivas de Marvel la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
-    "imagen": null
-   },
-   {
-    "fuente": "IGN España",
-    "titulo": "Las primeras reacciones a Vengadores: Doomsday son malas noticias para Marvel",
-    "link": "https://es.ign.com/avengers-the-kang-dynasty/236580/las-primeras-reacciones-a-vengadores-doomsday-son-malas-noticias-para-marvel",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-15T11:25+00:00",
-    "resumen": "Pánico El estreno de Vengadores: Doomsday está a la vuelta de la esquina. ¿Sabes lo que significa? Además de que pronto podrás disfrutar de una de las películas más esperadas del año, que los críticos ya han tenido la oportunidad de ver la nueva entrega de los hermanos Russo. La nueva …",
-    "imagen": "https://sm.ign.com/ign_es/screenshot/default/sin-titulo-1_ju6b.jpg"
-   },
-   {
-    "fuente": "Kotaku",
-    "titulo": "Avengers: Doomsday Is Already Getting Hammered As ‘The Worst Movie In The MCU By A Considerable Margin’",
-    "link": "https://kotaku.com/avengers-doomsday-early-review-social-media-impressions-2001009318",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-15T14:42+00:00",
-    "resumen": "A giant cast of old faves can't outweigh some glaring issues in the latest MCU crossover",
-    "imagen": "https://kotaku.com/app/uploads/2026/11/cyclops-1280x705.jpg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.9,
-  "id": "0a91786946",
-  "creada": "2026-12-15T17:16+00:00",
-  "links": [
-   "https://www.vidaextra.com/cine/primeras-reacciones-a-vengadores-doomsday-alocada-ambiciosa-exceso-fan-service-robert-downey-jr-que-da-autentico-miedo",
-   "https://www.hobbyconsolas.com/hobbycine/vengadores-doomsday-divide-critica-con-sus-primeras-reacciones-emocionante-pero-irregular_7073479_0.html",
-   "https://tierragamer.com/noticias/cine/avengers-doomsday-recibe-sus-primeras-criticas-y-parece-una-de-las-cintas-mas-divisivas-de-marvel/",
-   "https://es.ign.com/avengers-the-kang-dynasty/236580/las-primeras-reacciones-a-vengadores-doomsday-son-malas-noticias-para-marvel",
-   "https://kotaku.com/avengers-doomsday-early-review-social-media-impressions-2001009318"
-  ]
- },
- "c623b4bf4f": {
-  "puntaje": 10.4,
-  "titular": "Saludos de temporada 2026 de parte del Blog de PlayStation y amigos",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "PlayStation.Blog LATAM",
-    "titulo": "Saludos de temporada 2026 de parte del Blog de PlayStation y amigos",
-    "link": "https://blog.latam.playstation.com/2026/12/15/saludos-de-temporada-2026-de-parte-del-blog-de-playstation-y-amigos/",
-    "tipo": "primaria",
-    "idioma": "es",
-    "fecha": "2026-12-15T17:01+00:00",
-    "resumen": "2026 se acerca a su fin, pero no podemos evitar mirar atrás para celebrar este increíble año para los videojuegos.",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.3,
-  "id": "c623b4bf4f",
-  "creada": "2026-12-15T17:16+00:00",
-  "links": [
-   "https://blog.latam.playstation.com/2026/12/15/saludos-de-temporada-2026-de-parte-del-blog-de-playstation-y-amigos/"
-  ]
- },
- "2249dcb5f5": {
-  "puntaje": 9.8,
-  "titular": "Sony confirma que Until Dawn 2 no tendrá modos gráficos en PS5 ni en PS5 Pro",
-  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Vandal",
-    "titulo": "Sony confirma que Until Dawn 2 no tendrá modos gráficos en PS5 ni en PS5 Pro",
-    "link": "https://vandal.elespanol.com/noticia/2026349017/sony-confirma-que-until-dawn-2-no-tendra-modos-graficos-en-ps5-ni-en-ps5-pro/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-15T16:06+00:00",
-    "resumen": "Until Dawn 2, el juego de terror narrativo con decisiones exclusivo de PS5, funcionará a 30 fotogramas por segundo en todas las versiones de la consola de Sony. Sony aclara que Until Dawn 2 , el juego de terror narrativo para PS5 , funcionará a 30 fotogramas por segundo en la versión estándar de la consola y en PlayStation 5 Pro . Así, el drama interactivo desarrollado por Firesprite se suma a Grand Theft Auto VI y otros pocos juegos que están limitados a 30 FPS en PS5 Pro. El videojuego desarrollado por Firesprite, los creadores de Horizon Call of the Mountain para PS VR2 y adquiridos por Pla",
-    "imagen": "https://media.vandal.net/m/12-2026/15/202612151754138_1.jpg"
-   },
-   {
-    "fuente": "Hobby Consolas",
-    "titulo": "Until Dawn 2 se sube al carro de GTA 6 y solo ofrecerá un modo gráfico a 30 fps, incluso en PS5 Pro, además de detallar otras funciones",
-    "link": "https://www.hobbyconsolas.com/videojuegos/until-dawn-2-se-sube-carro-gta-6-solo-ofrecera-un-modo-grafico-30-fps-incluso-ps5-pro-ademas-detallar-otras-funciones_7073849_0.html",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-15T16:22+00:00",
-    "resumen": "Se han dado a conocer las especificaciones técnicas de GTA 6 en PS5, que se verá limitado a 30 frames por segundo, pero ofrecerá también ray tracing.",
-    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/15/6b216925131df4-38099159.jpeg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.9,
-  "id": "2249dcb5f5",
-  "creada": "2026-12-15T17:16+00:00",
-  "links": [
-   "https://vandal.elespanol.com/noticia/2026349017/sony-confirma-que-until-dawn-2-no-tendra-modos-graficos-en-ps5-ni-en-ps5-pro/",
-   "https://www.hobbyconsolas.com/videojuegos/until-dawn-2-se-sube-carro-gta-6-solo-ofrecera-un-modo-grafico-30-fps-incluso-ps5-pro-ademas-detallar-otras-funciones_7073849_0.html"
-  ]
- },
  "4f31f6761a": {
   "puntaje": 9.8,
   "titular": "Parece que Rahul Kohli y la comunidad de Saros no se llevan especialmente bien",
@@ -12432,6 +12281,192 @@
   "links": [
    "https://tierragamer.com/noticias/videojuegos/the-legend-of-zelda-su-productor-asegura-que-el-siguiente-juego-sera-mucho-mejor-que-ocarina-of-time-remake/",
    "https://es.ign.com/videojuegos/236885/el-maximo-responsable-de-zelda-nos-deja-una-suculenta-pista-sobre-el-proximo-juego-y-dispara-las-exp"
+  ]
+ },
+ "f0445317cf": {
+  "puntaje": 17.0,
+  "titular": "Warhammer 40,000: Dark Heresy retrasa su lanzamiento hasta el 25 de febrero de 2027",
+  "motivo": "4 fuentes · 4 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "ElOtroLado",
+    "titulo": "Warhammer 40,000: Dark Heresy retrasa su lanzamiento hasta el 25 de febrero de 2027",
+    "link": "https://www.elotrolado.net/noticias/juegos/warhammer-40-000-dark-heresy-febrero-2027",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-29T16:21+00:00",
+    "resumen": "Los jugadores que esperaban empezar el nuevo año echando una partida al juego de rol clásico Warhammer 40,000: Dark Heresy, deberán esperar un poco más. En noviembre, Owlcat Games informó que tenía previsto poner a la venta el título el 28 de enero de 2027 , pero ahora se ha dado cuenta de que precisa de más tiempo. En concreto, necesita un mes, así que ha decidido retrasar el lanzamiento del título hasta el 25 de febrero de 2027. \"Necesitamos un poco más de tiempo para prepararnos para la misión en el sector Calixis. El lanzamiento de Warhammer 40,000: Dark Heresy se pospone al 25 de… Leer no",
+    "imagen": "https://images.elotrolado.net/headers/upload/f/8/f81c49_warhammer-dark-heresy_news.jpg"
+   },
+   {
+    "fuente": "Vandal",
+    "titulo": "Warhammer 40,000: Dark Heresy sufre un pequeño retraso y fija su nueva fecha de lanzamiento en febrero",
+    "link": "https://vandal.elespanol.com/noticia/2026363026/warhammer-40000-dark-heresy-sufre-un-pequeno-retraso-y-fija-su-nueva-fecha-de-lanzamiento-en-febrero/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-29T17:08+00:00",
+    "resumen": "Warhammer 40,000: Dark Heresy sufre un ligero retraso y ahora su nueva fecha de lanzamiento queda fijada para el 25 de febrero. Owlcat Games ha anunciado que Warhammer 40,000: Dark Heresy no llegará a las tiendas el 28 de enero tal y como estaba inicialmente previsto, pues ha sufrido un pequeño retraso de apenas un mes . De este modo, su nueva fecha de lanzamiento queda fijada para el 25 de febrero en PC, PS5 y Xbox Series X/S . Un retraso para pulir Según ha explicado el estudio de desarrollo, el equipo que está trabajando en el juego todavía necesita algo de tiempo extra para terminar de pul",
+    "imagen": "https://media.vandal.net/m/20/204925/warhammer-40000-dark-heresy-20251291751017_5.jpg"
+   },
+   {
+    "fuente": "IGN España",
+    "titulo": "Warhammer 40.000: Dark Heresy tiene una de cal y otra de arena: se retrasa, pero llegará a más jugadores",
+    "link": "https://es.ign.com/warhammer-40000-dark-heresy/236889/warhammer-40000-dark-heresy-tiene-una-de-cal-y-otra-de-arena-se-retrasa-pero-llegara-a-mas-jugadores",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-29T16:35+00:00",
+    "resumen": "Se agradece Warhammer 40.000: Dark Heresy retrasa su lanzamiento un mes: pasará del 28 de enero de 2027 al 25 de febrero . En una nota enviada a la prensa, el estudio Owlcat Games afirmó que \"el Dios Emperador concede más tiempo a los desarrolladores\". Dark Heresy es uno de los videojuegos de …",
+    "imagen": "https://sm.ign.com/ign_es/news/w/warhammer-/warhammer-40000-dark-heresy-gets-new-release-date-after-mont_hwef.jpg"
+   },
+   {
+    "fuente": "Kotaku",
+    "titulo": "Warhammer 40K RPG Dark Heresy Gets A Month-Long Delay And Fans Are Relieved",
+    "link": "https://kotaku.com/warhammer-40k-rpg-dark-heresy-gets-a-month-long-delay-and-fans-are-relieved-2001014460",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-29T15:30+00:00",
+    "resumen": "That's a bummer",
+    "imagen": "https://kotaku.com/app/uploads/2026/12/delay-1280x720.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.1,
+  "id": "f0445317cf",
+  "creada": "2026-12-29T17:16+00:00",
+  "links": [
+   "https://www.elotrolado.net/noticias/juegos/warhammer-40-000-dark-heresy-febrero-2027",
+   "https://vandal.elespanol.com/noticia/2026363026/warhammer-40000-dark-heresy-sufre-un-pequeno-retraso-y-fija-su-nueva-fecha-de-lanzamiento-en-febrero/",
+   "https://es.ign.com/warhammer-40000-dark-heresy/236889/warhammer-40000-dark-heresy-tiene-una-de-cal-y-otra-de-arena-se-retrasa-pero-llegara-a-mas-jugadores",
+   "https://kotaku.com/warhammer-40k-rpg-dark-heresy-gets-a-month-long-delay-and-fans-are-relieved-2001014460"
+  ]
+ },
+ "fb86d0c5c7": {
+  "puntaje": 10.5,
+  "titular": "Introducing the Lunar New Year Special Edition Controller",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Xbox Wire",
+    "titulo": "Introducing the Lunar New Year Special Edition Controller",
+    "link": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-29T17:05+00:00",
+    "resumen": "The Breaker Series started with three. Now it’s time to meet the fourth and final member of the lineup: the XBOX Wireless Controller – Lunar New Year Special Edition. To celebrate Lunar New Year in red and gold, this controller pairs vibrant reds with flecks of radiant, metallic gold to heat up your game. Whether […] The post Introducing the Lunar New Year Special Edition Controller appeared first on XBOX Wire .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.2,
+  "id": "fb86d0c5c7",
+  "creada": "2026-12-29T17:16+00:00",
+  "links": [
+   "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/"
+  ]
+ },
+ "2557498756": {
+  "puntaje": 10.4,
+  "titular": "Sony se lía con la caja de PS5: ¿se puede tirar a la basura si te regalan una en Navidad?",
+  "motivo": "3 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "Sony se lía con la caja de PS5: ¿se puede tirar a la basura si te regalan una en Navidad?",
+    "link": "https://vandal.elespanol.com/noticia/2026363025/sony-se-lia-con-la-caja-de-ps5-se-puede-tirar-a-la-basura-si-te-regalan-una-en-navidad/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-29T17:00+00:00",
+    "resumen": "La cuenta oficial de PlayStation Reino Unido en la red social X recomienda a los jugadores tirar la caja de PS5, pero el soporte oficial de Sony indica lo contrario para realizar devoluciones. Un nuevo mensaje de PlayStation en la red social X está siendo criticado por parte de los jugadores. En el post, la división británica de la compañía de Sony dice a sus clientes que pueden tirar la caja de PS5 . Sin embargo, ese mensaje contradice lo que la marca expone en la página oficial de soporte. El mensaje, que supera las dos millones de visualizaciones en X, fue publicado por PlayStation UK el 26",
+    "imagen": "https://media.vandal.net/m/12-2026/29/20261229832163_1.jpg"
+   },
+   {
+    "fuente": "IGN España",
+    "titulo": "PlayStation vuelve a meterse en un lío con sus publicaciones: ahora por una recomendación que se vuelve en su contra",
+    "link": "https://es.ign.com/playstation-5-2/236859/playstation-vuelve-a-meterse-en-un-lio-con-sus-publicaciones-ahora-por-una-recomendacion-que-se-vuel",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-28T16:47+00:00",
+    "resumen": "En el punto de mira de los usuarios PlayStation vuelve a ser objeto de burlas públicamente después de que una de sus cuentas oficiales dijera a los jugadores que no pasa nada por tirar la caja de su consola PS5, a pesar de que la propia política de devoluciones de Sony parece indicar lo contrario. La última metedura …",
+    "imagen": "https://sm.ign.com/ign_es/news/p/playstatio/playstation-tells-fans-its-ok-to-throw-away-ps5-boxes-immedi_7p44.jpg"
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
+    "link": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-28T12:51+00:00",
+    "resumen": "PlayStation UK has found itself corrected by its own returns policy after telling fans it's okay to throw away their PS5 boxes. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/sony-ps5-discs.jpg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "2557498756",
+  "creada": "2026-12-29T17:16+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026363025/sony-se-lia-con-la-caja-de-ps5-se-puede-tirar-a-la-basura-si-te-regalan-una-en-navidad/",
+   "https://es.ign.com/playstation-5-2/236859/playstation-vuelve-a-meterse-en-un-lio-con-sus-publicaciones-ahora-por-una-recomendacion-que-se-vuel",
+   "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy"
+  ]
+ },
+ "5326bc9db9": {
+  "puntaje": 10.2,
+  "titular": "Behind Closed Doors: The Unique Personalities of XBOX Studios",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Xbox Wire",
+    "titulo": "Behind Closed Doors: The Unique Personalities of XBOX Studios",
+    "link": "https://news.xbox.com/en-us/2026/12/29/behind-closed-doors-the-unique-personalities-of-xbox-studios/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-29T16:00+00:00",
+    "resumen": "This article originally appeared in XBOX – The 25th Anniversary Magazine. You can see the original article, and so much more, right here. Every studio is unique – from the people who make them up, to their histories in the industry, to the cultures that form inside them. They might all make games, but the […] The post Behind Closed Doors: The Unique Personalities of XBOX Studios appeared first on XBOX Wire .",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.3,
+  "id": "5326bc9db9",
+  "creada": "2026-12-29T17:16+00:00",
+  "links": [
+   "https://news.xbox.com/en-us/2026/12/29/behind-closed-doors-the-unique-personalities-of-xbox-studios/"
+  ]
+ },
+ "1d863615bf": {
+  "puntaje": 8.3,
+  "titular": "La editora de Stellar Blade y Dispatch para Nintendo Switch 2 nunca quiso lanzar los juegos como tarjetas llave: ''sabía que a nadie le gustaría''",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "La editora de Stellar Blade y Dispatch para Nintendo Switch 2 nunca quiso lanzar los juegos como tarjetas llave: ''sabía que a nadie le gustaría''",
+    "link": "https://www.hobbyconsolas.com/videojuegos/editora-stellar-blade-dispatch-para-nintendo-switch-2-nunca-quiso-lanzar-los-juegos-como-tarjetas-llave-sabia-que-nadie-le-gustaria_7078791_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-29T15:54+00:00",
+    "resumen": "El director de PM Studios, la editora de Stellar Blade y Dispatch para Switch 2, se alegra de haber podido convencer a los estudios para no lanzar sus juegos en formato tarjeta llave.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/11/08/6af06782321636-38328776.jpeg"
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "Stellar Blade and Dispatch Switch 2 publisher says \"We actually never considered the Game-Key Card\"",
+    "link": "https://www.gamesradar.com/platforms/nintendo-switch-2/stellar-blade-and-dispatch-switch-2-publisher-says-we-actually-never-considered-the-game-key-card/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-28T17:53+00:00",
+    "resumen": "PM Studios CEO Michael Yum says \"I was able to convince\" developers to go full physical",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/bgbXVXoE9BhR5RFgv7ZGmB-1920-80.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.4,
+  "id": "1d863615bf",
+  "creada": "2026-12-29T17:16+00:00",
+  "links": [
+   "https://www.hobbyconsolas.com/videojuegos/editora-stellar-blade-dispatch-para-nintendo-switch-2-nunca-quiso-lanzar-los-juegos-como-tarjetas-llave-sabia-que-nadie-le-gustaria_7078791_0.html",
+   "https://www.gamesradar.com/platforms/nintendo-switch-2/stellar-blade-and-dispatch-switch-2-publisher-says-we-actually-never-considered-the-game-key-card/"
   ]
  }
 }
