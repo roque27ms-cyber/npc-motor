@@ -12435,5 +12435,40 @@
   "links": [
    "https://tierragamer.com/noticias/tecnologia/huawei-nova-16s-pro-caracteristicas-precio-lanzamiento-mexico/"
   ]
+ },
+ "8af0a6d270": {
+  "puntaje": 9.8,
+  "titular": "Breve: Mobile Suit Gundam Battle Operation 2 cerrará sus servidores en 2027",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "ElOtroLado",
+    "titulo": "Breve: Mobile Suit Gundam Battle Operation 2 cerrará sus servidores en 2027",
+    "link": "https://www.elotrolado.net/hilo_mobile-suit-gundam-battle-operation-2-cerrara-sus-servidores-en-2027_2540135",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-29T19:33+00:00",
+    "resumen": "Bandai Namco ha anunciado que Mobile Suit Gundam Battle Operation 2, un juego free-to-play de acción y combates por equipos, cerrará sus servidores durante la primavera de 2027. La compañía japonesa tiene la intención de lanzar una versión offline. La fecha exacta del apagado de los servidores y los detalles sobre la transición a la versión sin conexión, se ofrecerán más adelante. Mobile Suit Gundam Battle Operation 2 es un juego que se encuentra disponible en PlayStation 4, PlayStation 5 y PC (Steam) desde julio de 2018. El original Mobile Suit Gundam: Battle Operation dejó de… Leer noticia c",
+    "imagen": "https://images.elotrolado.net/headers/breves_news.jpg"
+   },
+   {
+    "fuente": "Vandal",
+    "titulo": "Mobile Suit Gundam: Battle Operation 2 anuncia el cierre de sus servidores, pero hay una buena noticia",
+    "link": "https://vandal.elespanol.com/noticia/2026363028/mobile-suit-gundam-battle-operation-2-anuncia-el-cierre-de-sus-servidores-pero-hay-una-buena-noticia/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-29T17:33+00:00",
+    "resumen": "Bandai Namco ha confirmado que en primavera de 2027 cerrará los servidores de Mobile Suit Gundam: Battle Operation 2. Cuando suceda, seguirá siendo jugable gracias a una versión offline. Bandai Namco ha anunciado que Mobile Suit Gundam Battle Operation 2 cerrará sus servidores de manera definitiva en primavera de 2027 , aunque en estos momentos no se ha confirmado la fecha exacta en la que se producirá el adiós de este juego gratuito. El cierre de los servidores de Mobile Suit Gundam Battle Operation 2 Eso sí, la buena noticia es que la editora ha anunciado que, a diferencia de lo que suele oc",
+    "imagen": "https://media.vandal.net/m/75122/mobile-suit-gundam-battle-operation-2-20191019351277_1.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.7,
+  "id": "8af0a6d270",
+  "creada": "2026-12-29T20:16+00:00",
+  "links": [
+   "https://www.elotrolado.net/hilo_mobile-suit-gundam-battle-operation-2-cerrara-sus-servidores-en-2027_2540135",
+   "https://vandal.elespanol.com/noticia/2026363028/mobile-suit-gundam-battle-operation-2-anuncia-el-cierre-de-sus-servidores-pero-hay-una-buena-noticia/"
+  ]
  }
 }
