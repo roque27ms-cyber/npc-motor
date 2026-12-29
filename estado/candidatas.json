@@ -1,39 +1,4 @@
 {
- "286b8b3681": {
-  "puntaje": 10.1,
-  "titular": "Breve: Ubisoft pone a un veterano de Total War al frente de Beyond Good and Evil, Might & Magic, Prince of Persia y Rayman",
-  "motivo": "2 fuentes · 2 en las últimas 6 h · fuente oficial",
-  "fuentes": [
-   {
-    "fuente": "VGC News",
-    "titulo": "Ubisoft hires Total War boss for Beyond Good & Evil, Rayman, and Prince of Persia division",
-    "link": "https://www.videogameschronicle.com/news/ubisoft-hires-total-war-boss-for-beyond-good-evil-rayman-and-prince-of-persia-division/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-15T16:45+00:00",
-    "resumen": "Creative Assembly VP Roger Collum will oversee Ubisoft's Creative House 4",
-    "imagen": "https://www.videogameschronicle.com/files/2023/11/beyond-good-evil-20th-anniversary-edition-cropped.jpg"
-   },
-   {
-    "fuente": "ElOtroLado",
-    "titulo": "Breve: Ubisoft pone a un veterano de Total War al frente de Beyond Good and Evil, Might & Magic, Prince of Persia y Rayman",
-    "link": "https://www.elotrolado.net/hilo_ubisoft-pone-a-un-veterano-de-total-war-al-frente-de-beyond-good-and-evil-might-magic-prince-of-persia-y-rayman_2539737",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-15T18:26+00:00",
-    "resumen": "Ubisoft ha anunciado la contratación de Roger Collum como máximo responsable de la Creative House 4. Su primer día de trabajo será el 11 de enero de 2027. Collum es un veterano de la industria que ha participado en el desarrollo de Gears of War, Bulletstorm y Frotnite durante su etapa en Epic Games, fue uno de los responsables de DICE y su último rol antes de fichar por la compañía francesa era el de vicepresidente de Total War. Como líder de la Creative House 4, Collum gestionará los equipos de Ubisoft Mainz, Milán y Montpellier, que son los responsables de las sagas Anno, Beyond… Leer notici",
-    "imagen": "https://images.elotrolado.net/headers/breves_news.jpg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 3.8,
-  "id": "286b8b3681",
-  "creada": "2026-12-15T22:16+00:00",
-  "links": [
-   "https://www.videogameschronicle.com/news/ubisoft-hires-total-war-boss-for-beyond-good-evil-rayman-and-prince-of-persia-division/",
-   "https://www.elotrolado.net/hilo_ubisoft-pone-a-un-veterano-de-total-war-al-frente-de-beyond-good-and-evil-might-magic-prince-of-persia-y-rayman_2539737"
-  ]
- },
  "d643919875": {
   "puntaje": 9.8,
   "titular": "Xbox Will Begin Spin-Off Process In 2027, Analyst Predicts",
@@ -12504,6 +12469,30 @@
   "links": [
    "https://www.videogameschronicle.com/features/intergalactic-the-heretic-prophet/",
    "https://latam.ign.com/intergalactic-the-heretic-prophets/115909/naughty-dog-intergalactic-the-heretic-prophet-lanzamiento-2027"
+  ]
+ },
+ "502f81bfc7": {
+  "puntaje": 9.5,
+  "titular": "Wardogs, Forza Horizon 6, Subnautica 2 y Crimson Desert entre los juegos más vendidos de Steam en 2026",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Latino",
+  "fuentes": [
+   {
+    "fuente": "ElOtroLado",
+    "titulo": "Wardogs, Forza Horizon 6, Subnautica 2 y Crimson Desert entre los juegos más vendidos de Steam en 2026",
+    "link": "https://www.elotrolado.net/noticias/juegos/steam-lo-mejor-2026",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-29T22:04+00:00",
+    "resumen": "Cada año, EOL vota lo mejor y Steam lista los juegos y contenidos que han definido la temporada. La enumeración más interesante (y un poco morbosa) es la de los ingresos, pero también tenemos la de lo más popular o los juegos que más tirón han tenido entre los usuarios de Steam Deck y Steam Machine. Incluso hay un listado de las demos con más demanda. En la categoría platino de los juegos de Steam con más ingresos en 2026, figuran cinco títulos que se han puesto a la venta este año: Crimson Desert, Forza Horizon 6, Wardogs, Subnautica 2 (acceso anticipado) y Resident Evil Requiem. El… Leer not",
+    "imagen": "https://images.elotrolado.net/headers/upload/7/6/76b27f_steam_news.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.2,
+  "id": "502f81bfc7",
+  "creada": "2026-12-29T22:16+00:00",
+  "links": [
+   "https://www.elotrolado.net/noticias/juegos/steam-lo-mejor-2026"
   ]
  }
 }
