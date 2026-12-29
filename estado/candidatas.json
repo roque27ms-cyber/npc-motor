@@ -1,39 +1,4 @@
 {
- "4f31f6761a": {
-  "puntaje": 9.8,
-  "titular": "Parece que Rahul Kohli y la comunidad de Saros no se llevan especialmente bien",
-  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Vida Extra",
-    "titulo": "Rahul Kohli, actor de Saros, sobre la comunidad de videojuegos: \"No me gusta. Si eres una minoría o una mujer, tienen las motosierras encendidas\"",
-    "link": "https://www.vidaextra.com/accion/rahul-kohli-actor-saros-comunidad-videojuegos-no-me-gusta-eres-minoria-mujer-tienen-motosierras-encendidas",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-15T17:24+00:00",
-    "resumen": "Aunque no se llevó el premio a casa, lo cierto es que el trabajo de Rahul Kohli en Saros fue lo suficientemente bueno como para obtener una nominación a Mejor Interpretación en The Game Awards 2026. El actor trabajó con Housemarque para dar forma al personaje protagonista del exclusivo de PS5, aunque parece que la experiencia no le ha resultado demasiado satisfactoria. Durante una charla con Polygon , en la que también ha participado Troy Baker, ha reconocido que, si bien disfrutó el proceso creativo, el pensamiento final le conduce a apartarse del medio de los videojuegos. \"No me gusta la com",
-    "imagen": "https://i.blogs.es/d10902/playstation_2026-12-15_18-04-31_314/1024_2000.jpeg"
-   },
-   {
-    "fuente": "IGN España",
-    "titulo": "Parece que Rahul Kohli y la comunidad de Saros no se llevan especialmente bien",
-    "link": "https://es.ign.com/saros/236552/parece-que-rahul-kohli-y-la-comunidad-de-saros-no-se-llevan-especialmente-bien",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-15T16:03+00:00",
-    "resumen": "\"Se ha convertido en un campo de batalla\" Rahul Kohli no tiene muchas ganas de volver al mundo de los videojuegos. El actor ha reconocido que las reacciones negativas de algunos fans a su participación en Saros le dejaron un mal sabor de boca y le quitaron las ganas de volver a trabajar en otro videojuego . 2026 …",
-    "imagen": "https://sm.ign.com/ign_es/news/i/i-dont-lik/i-dont-like-the-community-rahul-kohli-says-angry-saros-fans_ce5w.png"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.9,
-  "id": "4f31f6761a",
-  "creada": "2026-12-15T18:16+00:00",
-  "links": [
-   "https://www.vidaextra.com/accion/rahul-kohli-actor-saros-comunidad-videojuegos-no-me-gusta-eres-minoria-mujer-tienen-motosierras-encendidas",
-   "https://es.ign.com/saros/236552/parece-que-rahul-kohli-y-la-comunidad-de-saros-no-se-llevan-especialmente-bien"
-  ]
- },
  "8481987fea": {
   "puntaje": 13.2,
   "titular": "Se comparó con Oblivion y tendrá nueva entrega: anunciado Tainted Grail A King Foretold",
@@ -12467,6 +12432,54 @@
   "links": [
    "https://www.hobbyconsolas.com/videojuegos/editora-stellar-blade-dispatch-para-nintendo-switch-2-nunca-quiso-lanzar-los-juegos-como-tarjetas-llave-sabia-que-nadie-le-gustaria_7078791_0.html",
    "https://www.gamesradar.com/platforms/nintendo-switch-2/stellar-blade-and-dispatch-switch-2-publisher-says-we-actually-never-considered-the-game-key-card/"
+  ]
+ },
+ "b523cf9c13": {
+  "puntaje": 13.2,
+  "titular": "Ace Attorney's Phoenix Wright will appear in a future episode of the Street Fighter 6 x Star Detective Precure collab story",
+  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "EventHubs (Street Fighter)",
+    "titulo": "Ace Attorney's Phoenix Wright will appear in a future episode of the Street Fighter 6 x Star Detective Precure collab story",
+    "link": "https://www.eventhubs.com/news/2026/dec/29/phoenix-wright-sf6-precure-collab/",
+    "tipo": "primaria",
+    "idioma": "en",
+    "fecha": "2026-12-29T17:22+00:00",
+    "resumen": "Earlier this month, we learned of the Street Fighter 6 x Star Detective Precure Dream Collaboration . Essentially, it's a miniature story mode that features Street Fighter 6 characters (such as Luke, Jamie and Kimberly) interacting with the Star Detective Precure cast. Of course, some fans were a little disappointed when it was stated that this collaboration would not result in any new characters joining the Street Fighter 6 roster.",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.9,
+  "id": "b523cf9c13",
+  "creada": "2026-12-29T18:16+00:00",
+  "links": [
+   "https://www.eventhubs.com/news/2026/dec/29/phoenix-wright-sf6-precure-collab/"
+  ]
+ },
+ "37df6e8d2f": {
+  "puntaje": 12.4,
+  "titular": "Top 10 juegos más infravalorados de Nintendo que hoy son joyas ocultas",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Nintenderos",
+    "titulo": "Top 10 juegos más infravalorados de Nintendo que hoy son joyas ocultas",
+    "link": "https://www.nintenderos.com/2026/12/top-10-juegos-mas-infravalorados-de-nintendo-que-hoy-son-joyas-ocultas/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-29T18:00+00:00",
+    "resumen": "En la historia de Nintendo, se han presentado muchos juegazos inesperados que se salen de los que sabemos de antemano que van a marcar época. Los Mario tridimensionales más impresionantes, las entregas canónicas de Zelda, los grandes Smash o los superventas de Pokémon. Todos ellos son increíbles, pero hay mucho más si sabemos mirar. Si […]",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "37df6e8d2f",
+  "creada": "2026-12-29T18:16+00:00",
+  "links": [
+   "https://www.nintenderos.com/2026/12/top-10-juegos-mas-infravalorados-de-nintendo-que-hoy-son-joyas-ocultas/"
   ]
  }
 }
