@@ -1,100 +1,4 @@
 {
- "ca94f3d455": {
-  "puntaje": 9.8,
-  "titular": "Astro Bot se une hoy al catálogo de juegos mientras echamos la vista atrás a PlayStation Plus en 2026",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "PlayStation.Blog en español",
-    "titulo": "Astro Bot se une hoy al catálogo de juegos mientras echamos la vista atrás a PlayStation Plus en 2026",
-    "link": "https://blog.es.playstation.com/2026/12/15/astro-bot-se-une-hoy-al-catalogo-de-juegos-mientras-echamos-la-vista-atras-a-playstation-plus-en-2026/",
-    "tipo": "primaria",
-    "idioma": "es",
-    "fecha": "2026-12-15T13:12+00:00",
-    "resumen": "Las fiestas ya están aquí y 2026 está a punto de terminar, pero todavía hay tiempo para una última aventura. A partir de hoy, Astro Bot se une al catálogo de juegos de PlayStation Plus para suscriptores Extra y Premium, brindando la oportunidad a más jugadores para que se unan a su aventura espacial gigante. […]",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 3.1,
-  "id": "ca94f3d455",
-  "creada": "2026-12-15T16:16+00:00",
-  "links": [
-   "https://blog.es.playstation.com/2026/12/15/astro-bot-se-une-hoy-al-catalogo-de-juegos-mientras-echamos-la-vista-atras-a-playstation-plus-en-2026/"
-  ]
- },
- "2ed666ec86": {
-  "puntaje": 9.6,
-  "titular": "Path of Exile 2 Sees Over 958,000 Concurrent Players Following 1.0 Launch",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "This Week in Videogames",
-    "titulo": "Path of Exile 2 Sees Over 958,000 Concurrent Players Following 1.0 Launch",
-    "link": "https://thisweekinvideogames.com/news/path-of-exile-2-sees-over-958000-concurrent-players-following-1-0-launch/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-15T11:59+00:00",
-    "resumen": "The game has been in early access on PC, PS5, and Xbox for over two years, and alongside the 1.0 update it also went free-to-play. The post Path of Exile 2 Sees Over 958,000 Concurrent Players Following 1.0 Launch appeared first on This Week in Videogames - TWIV .",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 4.3,
-  "id": "2ed666ec86",
-  "creada": "2026-12-15T16:16+00:00",
-  "links": [
-   "https://thisweekinvideogames.com/news/path-of-exile-2-sees-over-958000-concurrent-players-following-1-0-launch/"
-  ]
- },
- "faebb0827c": {
-  "puntaje": 9.3,
-  "titular": "Nintendo Appears to Issue New eShop Guidelines Banning Low-Effort, Misleading Titles",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "This Week in Videogames",
-    "titulo": "Nintendo Appears to Issue New eShop Guidelines Banning Low-Effort, Misleading Titles",
-    "link": "https://thisweekinvideogames.com/news/nintendo-appears-to-issue-new-eshop-guidelines-banning-low-effort-misleading-titles/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-15T10:38+00:00",
-    "resumen": "The updated guidelines bans content that contains \"asset repetition\" or \"materially misrepresents\" its gameplay in marketing The post Nintendo Appears to Issue New eShop Guidelines Banning Low-Effort, Misleading Titles appeared first on This Week in Videogames - TWIV .",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 5.6,
-  "id": "faebb0827c",
-  "creada": "2026-12-15T16:16+00:00",
-  "links": [
-   "https://thisweekinvideogames.com/news/nintendo-appears-to-issue-new-eshop-guidelines-banning-low-effort-misleading-titles/"
-  ]
- },
- "ee30d92969": {
-  "puntaje": 9.2,
-  "titular": "Three more SNES games arrive on Switch Online, including one Japanese game getting its first Western release",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "VGC News",
-    "titulo": "Three more SNES games arrive on Switch Online, including one Japanese game getting its first Western release",
-    "link": "https://www.videogameschronicle.com/news/three-more-snes-games-arrive-on-switch-online-including-one-japanese-game-getting-its-first-western-release/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-15T10:33+00:00",
-    "resumen": "Dragon View, Mr Nutz and Umihara Kawase are now available on Nintendo Classics",
-    "imagen": "https://www.videogameschronicle.com/files/2026/12/mr-nutz.jpg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 5.7,
-  "id": "ee30d92969",
-  "creada": "2026-12-15T16:16+00:00",
-  "links": [
-   "https://www.videogameschronicle.com/news/three-more-snes-games-arrive-on-switch-online-including-one-japanese-game-getting-its-first-western-release/"
-  ]
- },
  "c7cade2d39": {
   "puntaje": 16.4,
   "titular": "Server security work for Street Fighter 5 is now complete, once again available for the PlayStation Store and Steam",
@@ -12447,6 +12351,87 @@
   "links": [
    "https://vandal.elespanol.com/noticia/2026363019/gta-6-domina-las-ventas-britanicas-en-la-semana-de-navidad-junto-a-ea-sports-fc-y-switch-sports-resort/",
    "https://www.nintenderos.com/nintendo-switch-2/nintendo-switch-sports-resort-zelda-ocarina-of-time-y-mas-se-mantienen-entre-los-mas-vendidos-de-la-semana-en-reino-unido-29-12-26/"
+  ]
+ },
+ "109813ce4c": {
+  "puntaje": 10.5,
+  "titular": "Konami seguirá apostando fuerte por Silent Hill y quiere que haya una segunda y tercera oleada de juegos",
+  "motivo": "3 fuentes · 3 en las últimas 6 h",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "Konami seguirá apostando fuerte por Silent Hill y quiere que haya una segunda y tercera oleada de juegos",
+    "link": "https://vandal.elespanol.com/noticia/2026363023/konami-seguira-apostando-fuerte-por-silent-hill-y-quiere-que-haya-una-segunda-y-tercera-oleada-de-juegos/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-29T16:03+00:00",
+    "resumen": "Motoi Okamoto, el productor de Silent Hill, ha afirmado que está trabajando en que haya una segunda y tercera oleada de juegos de la saga tras su resurrección. Konami ha confirmado que va a seguir apostando fuerte por Silent Hill tras la resurrección que la saga ha experimentado con juegos como Silent Hill 2 Remake , Silent Hill f o Silent Hill Townfall . No en vano, apunta a que haya una segunda e incluso una tercera oleada de títulos en el futuro . Konami sigue apostando por Silent Hill Esto es algo que ha expresado el mismísimo Motoi Okamoto, el productor de la saga, en un artículo publicad",
+    "imagen": "https://media.vandal.net/m/12/128350/silent-hill-2-remake-202410813414824_25.jpg"
+   },
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Motoi Okamoto, el productor de Silent Hill, reafirma que la saga está lejos de terminar y asegura que ya están trabajando en la segunda y la tercera oleada de juegos",
+    "link": "https://www.hobbyconsolas.com/videojuegos/motoi-okamoto-productor-silent-hill-reafirma-que-saga-esta-lejos-terminar-asegura-que-ya-estan-trabajando-segunda-tercera-oleada-juegos_7078763_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-29T14:06+00:00",
+    "resumen": "El productor y responsable actual de Silent Hill confirma que ya están preparando la segunda y la tercera oleada de nuevos juegos de la saga de terror de Konami.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/08/26/6a8f2e4899f2a1-05304832.jpeg"
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
+    "link": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-29T14:30+00:00",
+    "resumen": "Konami has confirmed it hopes to extend its Silent Hill revival with \"second and third waves\" of games. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/Screenshot-2026-12-29-at-14.24.59.png?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.2,
+  "id": "109813ce4c",
+  "creada": "2026-12-29T16:16+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026363023/konami-seguira-apostando-fuerte-por-silent-hill-y-quiere-que-haya-una-segunda-y-tercera-oleada-de-juegos/",
+   "https://www.hobbyconsolas.com/videojuegos/motoi-okamoto-productor-silent-hill-reafirma-que-saga-esta-lejos-terminar-asegura-que-ya-estan-trabajando-segunda-tercera-oleada-juegos_7078763_0.html",
+   "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto"
+  ]
+ },
+ "01ad4718de": {
+  "puntaje": 8.4,
+  "titular": "The Legend of Zelda: su productor asegura que el siguiente juego será mucho mejor que Ocarina of Time remake",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "TierraGamer",
+    "titulo": "The Legend of Zelda: su productor asegura que el siguiente juego será mucho mejor que Ocarina of Time remake",
+    "link": "https://tierragamer.com/noticias/videojuegos/the-legend-of-zelda-su-productor-asegura-que-el-siguiente-juego-sera-mucho-mejor-que-ocarina-of-time-remake/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-29T02:40+00:00",
+    "resumen": "El productor de The Legend of Zelda asegura que la siguiente entrega de la saga superará al remake de Ocarina of Time y aprovechará el Switch 2. La entrada The Legend of Zelda: su productor asegura que el siguiente juego será mucho mejor que Ocarina of Time remake la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
+    "imagen": null
+   },
+   {
+    "fuente": "IGN España",
+    "titulo": "El máximo responsable de Zelda nos deja una suculenta pista sobre el próximo juego y dispara las expectativas",
+    "link": "https://es.ign.com/videojuegos/236885/el-maximo-responsable-de-zelda-nos-deja-una-suculenta-pista-sobre-el-proximo-juego-y-dispara-las-exp",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-29T15:30+00:00",
+    "resumen": "Supondría otro enorme salto para la franquicia Eiji Aonuma , conocido productor de The Legend of Zelda , ha insinuado en Le Figaro , según recoge ComicBook , que el próximo juego de la saga supondrá un gran salto respecto a Tears of the Kingdom gracias al hardware y las características de la Nintendo Switch …",
+    "imagen": "https://sm.ign.com/ign_es/screenshot/default/zelda-tears-of-the-kingdom_sgmy.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.8,
+  "id": "01ad4718de",
+  "creada": "2026-12-29T16:16+00:00",
+  "links": [
+   "https://tierragamer.com/noticias/videojuegos/the-legend-of-zelda-su-productor-asegura-que-el-siguiente-juego-sera-mucho-mejor-que-ocarina-of-time-remake/",
+   "https://es.ign.com/videojuegos/236885/el-maximo-responsable-de-zelda-nos-deja-una-suculenta-pista-sobre-el-proximo-juego-y-dispara-las-exp"
   ]
  }
 }
