@@ -1,39 +1,4 @@
 {
- "c9d2ca6ff1": {
-  "puntaje": 10.9,
-  "titular": "Rocket League celebra su temporada 25 con un nuevo Hall of Fame, objetivos aéreos y eventos especiales",
-  "motivo": "2 fuentes · 2 en las últimas 6 h · fuente oficial",
-  "fuentes": [
-   {
-    "fuente": "Dekazeta",
-    "titulo": "Rocket League celebra su temporada 25 con un nuevo Hall of Fame, objetivos aéreos y eventos especiales",
-    "link": "https://www.dekazeta.net/rocket-league-celebra-su-temporada-25-con-un-nuevo-hall-of-fame-objetivos-aereos-y-eventos-especiales/",
-    "tipo": "primaria",
-    "idioma": "es",
-    "fecha": "2026-12-15T09:27+00:00",
-    "resumen": "Rocket League estrena su temporada 25 con un Hall of Fame, nuevos modos, recompensas, calcomanías de la RLCS y el regreso de Frosty Fest.",
-    "imagen": "https://www.dekazeta.net/wp-content/uploads/2026/12/Rocket-League-300x195.webp"
-   },
-   {
-    "fuente": "TierraGamer",
-    "titulo": "Rocket League arranca su Temporada 25 y esto es lo que trae",
-    "link": "https://tierragamer.com/noticias/videojuegos/rocket-league-arranca-su-temporada-25-y-esto-es-lo-que-trae/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-15T14:00+00:00",
-    "resumen": "Te contamos todos los detalles acerca de la Temporada 25 de Rocket League, la cual viene llena de contenido bastante atractivo La entrada Rocket League arranca su Temporada 25 y esto es lo que trae la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.3,
-  "id": "c9d2ca6ff1",
-  "creada": "2026-12-15T14:16+00:00",
-  "links": [
-   "https://www.dekazeta.net/rocket-league-celebra-su-temporada-25-con-un-nuevo-hall-of-fame-objetivos-aereos-y-eventos-especiales/",
-   "https://tierragamer.com/noticias/videojuegos/rocket-league-arranca-su-temporada-25-y-esto-es-lo-que-trae/"
-  ]
- },
  "892d3ecc57": {
   "puntaje": 35.7,
   "titular": "Nintendo anuncia un Direct dedicado a Metroid Ravenous para enero",
@@ -12708,6 +12673,41 @@
   "links": [
    "https://vandal.elespanol.com/noticia/2026362012/descubren-posible-contenido-recortado-de-gta-6-una-parodia-de-airbnb-para-alquilar-apartamentos-temporales/",
    "https://www.hobbyconsolas.com/videojuegos/jugadores-gta-6-creen-haber-encontrado-pistas-un-servicio-alquiler-casas-como-airbnb-eliminado-juego-aunque-podria-tener-otra-explicacion_7078611_0.html"
+  ]
+ },
+ "3bdeb91167": {
+  "puntaje": 9.8,
+  "titular": "GTA 6 domina las ventas británicas en la semana de Navidad junto a EA Sports FC y Switch Sports Resort",
+  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "GTA 6 domina las ventas británicas en la semana de Navidad junto a EA Sports FC y Switch Sports Resort",
+    "link": "https://vandal.elespanol.com/noticia/2026363019/gta-6-domina-las-ventas-britanicas-en-la-semana-de-navidad-junto-a-ea-sports-fc-y-switch-sports-resort/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-29T13:09+00:00",
+    "resumen": "Grand Theft Auto VI encabeza la lista de los videojuegos más vendidos en Reino Unido publicada por GfK. Le siguen EA Sports FC 27 y Nintendo Switch Sports Resort. Gfk ha publicado la lista de los videojuegos en caja más vendidos en Reino Unido durante la semana de Navidad. La clasificación de la compañía de investigación de mercados está encabezada por Grand Theft Auto VI una semana más. El nuevo GTA no ha abandonado su puesto como el título más vendido en el país británico desde su lanzamiento el 19 de noviembre. Al título de Rockstar Games le sigue otra saga que funciona como un tiro (de bal",
+    "imagen": "https://media.vandal.net/m/12-2026/29/202612291484892_1.jpg"
+   },
+   {
+    "fuente": "Nintenderos",
+    "titulo": "Nintendo Switch Sports Resort, Zelda: Ocarina of Time y más se mantienen entre los más vendidos de la semana en Reino Unido (29/12/26)",
+    "link": "https://www.nintenderos.com/nintendo-switch-2/nintendo-switch-sports-resort-zelda-ocarina-of-time-y-mas-se-mantienen-entre-los-mas-vendidos-de-la-semana-en-reino-unido-29-12-26/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-29T13:17+00:00",
+    "resumen": "¡Parece que no recupera el trono EA Sports FC 27! Como cada semana, aquí nos llega la lista con los juegos más vendidos durante los últimos días en Reino Unido. La información procede de GamesIndustry y se centra en la última semana. Ventas de Reino Unido En este caso, podemos ver que ya no lidera tampoco Zelda: Ocarina […]",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.0,
+  "id": "3bdeb91167",
+  "creada": "2026-12-29T14:16+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026363019/gta-6-domina-las-ventas-britanicas-en-la-semana-de-navidad-junto-a-ea-sports-fc-y-switch-sports-resort/",
+   "https://www.nintenderos.com/nintendo-switch-2/nintendo-switch-sports-resort-zelda-ocarina-of-time-y-mas-se-mantienen-entre-los-mas-vendidos-de-la-semana-en-reino-unido-29-12-26/"
   ]
  }
 }
