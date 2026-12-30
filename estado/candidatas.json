@@ -1,39 +1,4 @@
 {
- "ff72b44cb2": {
-  "puntaje": 9.9,
-  "titular": "Pragmata supera los 3 millones de copias vendidas y lo celebra con esta ilustración",
-  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Nintenderos",
-    "titulo": "Pragmata supera los 3 millones de copias vendidas y lo celebra con esta ilustración",
-    "link": "https://www.nintenderos.com/nintendo-switch-2/pragmata-supera-los-3-millones-de-copias-vendidas-y-lo-celebra-con-esta-ilustracion/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-16T06:37+00:00",
-    "resumen": "Como ya os informamos, Capcom compartió que Pragmata, su juego de acción sci-fi, también iba a llegar a Nintendo Switch 2 junto al resto de plataformas. Ahora tenemos un nuevo hito en ventas para este juego. El título ha superado los 3 millones de unidades vendidas en todo el mundo. El juego se estrenó el 17 de […]",
-    "imagen": null
-   },
-   {
-    "fuente": "Hobby Consolas",
-    "titulo": "Pragmata termina 2026 superando los 3 millones de copias vendidas, todo un hito para la nueva IP de Capcom",
-    "link": "https://www.hobbyconsolas.com/videojuegos/pragmata-termina-2026-superando-los-3-millones-copias-vendidas-todo-un-hito-para-nueva-ip-capcom_7074031_0.html",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-16T07:45+00:00",
-    "resumen": "La nueva IP de Capcom, anunciada hace años y estrenada en 2026 bajo el nombre de Pragmata, termina 2026 superando los 3 millones de copias vendidas y asegurando su futuro.",
-    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/16/6b223ce6c4c358-17663465.jpeg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.3,
-  "id": "ff72b44cb2",
-  "creada": "2026-12-16T08:01+00:00",
-  "links": [
-   "https://www.nintenderos.com/nintendo-switch-2/pragmata-supera-los-3-millones-de-copias-vendidas-y-lo-celebra-con-esta-ilustracion/",
-   "https://www.hobbyconsolas.com/videojuegos/pragmata-termina-2026-superando-los-3-millones-copias-vendidas-todo-un-hito-para-nueva-ip-capcom_7074031_0.html"
-  ]
- },
  "0756bb6926": {
   "puntaje": 9.8,
   "titular": "Ya disponible el Resumen de Steam 2026: así puedes consultar tus estadísticas, juegos más disfrutados y logros",
@@ -12223,6 +12188,30 @@
   "creada": "2026-12-30T06:16+00:00",
   "links": [
    "https://tierragamer.com/noticias/cine/cuando-y-donde-ver-look-back-live-action-en-mexico-cineteca-nacional-cinepolis-y-cinemex-confirman-funciones/"
+  ]
+ },
+ "ef528a852c": {
+  "puntaje": 9.3,
+  "titular": "LCK moves to run Dplus KIA slot sale after operator misses final wage deadline",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "Esports.net",
+    "titulo": "LCK moves to run Dplus KIA slot sale after operator misses final wage deadline",
+    "link": "https://www.esports.net/news/gaming/lck-moves-to-run-dplus-kia-slot-sale-after-operator-misses-final-wage-deadline/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-30T07:23+00:00",
+    "resumen": "Riot's LCK says Dplus KIA operator AD-ESPORTS broke its Team Participation Agreement by failing to pay players and coaching staff, and the league now wants to lead the sale of the team's slot. With no buyer or timeline named, the 2027 future of a former world-champion organization is in doubt.",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.9,
+  "id": "ef528a852c",
+  "creada": "2026-12-30T08:16+00:00",
+  "links": [
+   "https://www.esports.net/news/gaming/lck-moves-to-run-dplus-kia-slot-sale-after-operator-misses-final-wage-deadline/"
   ]
  }
 }
