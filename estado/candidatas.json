@@ -1,85 +1,4 @@
 {
- "b6b3c82116": {
-  "puntaje": 10.4,
-  "titular": "Breve: Marathon anuncia una edición gratuita que estará disponible en marzo de 2027",
-  "motivo": "3 fuentes · 3 en las últimas 6 h",
-  "fuentes": [
-   {
-    "fuente": "ElOtroLado",
-    "titulo": "Breve: Marathon anuncia una edición gratuita que estará disponible en marzo de 2027",
-    "link": "https://www.elotrolado.net/hilo_marathon-anuncia-una-edicion-gratuita-que-estara-disponible-en-marzo-de-2027_2539764",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-16T19:12+00:00",
-    "resumen": "Bungie ha anunciado que en marzo de 2027 lanzará Marathon Free Starter Edition. \"Esta edición del juego os ofrecerá un punto de acceso gratuito y sencillo para que acompañéis a vuestros amigos, consigáis algo de botín y probéis muchas de las cosas que ofrece Marathon en Tau Ceti IV\", explica el estudio propiedad de Sony. Los jugadores que queden convencidos podrán pasar a la experiencia completa en cualquier momento. Se desconoce por ahora qué contenido incluirá la Free Starter Edition de Marathon. Sí sabemos que llegará acompañada de la actualización Evolved. Bungie ofrecerá los… Leer noticia",
-    "imagen": "https://images.elotrolado.net/headers/breves_news.jpg"
-   },
-   {
-    "fuente": "Hobby Consolas",
-    "titulo": "Marathon busca una segunda oportunidad y prepara una edición gratuita para marzo que permitirá jugar con amigos",
-    "link": "https://www.hobbyconsolas.com/videojuegos/marathon-busca-una-segunda-oportunidad-prepara-una-edicion-gratuita-para-marzo-que-permitira-jugar-con-amigos_7074512_0.html",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-16T19:37+00:00",
-    "resumen": "Bungie amplía las opciones de acceso a Marathon con nuevos contenidos, cambios jugables y una versión sin coste para atraer a nuevos jugadores.",
-    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/16/6b22e7bfab42e5-52341796.jpeg"
-   },
-   {
-    "fuente": "Eurogamer",
-    "titulo": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
-    "link": "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-16T18:56+00:00",
-    "resumen": "Bungie has just announced Marathon's Free Starter Edition, which is an easy way for newcomers to dip their toes into the game. As Bungie tries to give its struggling extraction shooter a second wind, letting people through the gates for free seems like the best course of action. Read more",
-    "imagen": "https://assetsio.gnwcdn.com/Marathon_N0UraGO.png?width=690&quality=85&format=jpg&auto=webp"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.4,
-  "id": "b6b3c82116",
-  "creada": "2026-12-16T20:01+00:00",
-  "links": [
-   "https://www.elotrolado.net/hilo_marathon-anuncia-una-edicion-gratuita-que-estara-disponible-en-marzo-de-2027_2539764",
-   "https://www.hobbyconsolas.com/videojuegos/marathon-busca-una-segunda-oportunidad-prepara-una-edicion-gratuita-para-marzo-que-permitira-jugar-con-amigos_7074512_0.html",
-   "https://www.eurogamer.net/marathon-free-starter-edition-reveal"
-  ]
- },
- "f2ffa3c906": {
-  "puntaje": 9.5,
-  "titular": "Splitgate Developer 1047 Games Publishes “Postmortem” on FPS Failures",
-  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial",
-  "fuentes": [
-   {
-    "fuente": "This Week in Videogames",
-    "titulo": "Splitgate Developer 1047 Games Publishes “Postmortem” on FPS Failures",
-    "link": "https://thisweekinvideogames.com/news/splitgate-developer-1047-games-publishes-postmortem-on-fps-failures/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-16T11:46+00:00",
-    "resumen": "The studio also announced that matchmaking is returning to all three of its released games, and that Empulse is going free-to-play in March 2027. The post Splitgate Developer 1047 Games Publishes “Postmortem” on FPS Failures appeared first on This Week in Videogames - TWIV .",
-    "imagen": null
-   },
-   {
-    "fuente": "Polygon",
-    "titulo": "Dev Apologizes For Every Game It Ever Made, Says Next Shooter Will Be Free",
-    "link": "https://www.polygon.com/splitgate-2-arena-reloaded-halo-with-portals-steam-shooter-1047/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-16T19:47+00:00",
-    "resumen": "Executives at 1047 say they know they messed up with Splitgate and Empulse, and promise to do better on future FPS releases",
-    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/empulse-key-art.png"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.2,
-  "id": "f2ffa3c906",
-  "creada": "2026-12-16T20:01+00:00",
-  "links": [
-   "https://thisweekinvideogames.com/news/splitgate-developer-1047-games-publishes-postmortem-on-fps-failures/",
-   "https://www.polygon.com/splitgate-2-arena-reloaded-halo-with-portals-steam-shooter-1047/"
-  ]
- },
  "cc4f823d42": {
   "puntaje": 9.6,
   "titular": "It’s the Most Plunder-ful Time in Sea of Thieves: Season 22",
@@ -11632,6 +11551,30 @@
    "https://vandal.elespanol.com/noticia/2026364023/los-creadores-de-la-saga-metro-perseguidos-en-rusia-el-pais-los-declara-organizacion-indeseable/",
    "https://www.hobbyconsolas.com/videojuegos/rusia-prohibe-metro-2039-califica-sus-creadores-como-indeseables-un-hecho-que-autor-los-libros-critica-con-ironia-se-reconoce-alguna-dictadura-espejo_7079195_0.html",
    "https://tierragamer.com/noticias/videojuegos/metro-2039-rusia-mete-en-su-lista-negra-a-sus-desarrolladores-que-podrian-enfrentar-la-prision/"
+  ]
+ },
+ "e8e69b155c": {
+  "puntaje": 9.2,
+  "titular": "Street Fighter 2 Champion Edition estrena una espectacular remasterización gratuita en PC, gracias a la inteligencia artificial",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports",
+  "fuentes": [
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Street Fighter 2 Champion Edition estrena una espectacular remasterización gratuita en PC, gracias a la inteligencia artificial",
+    "link": "https://www.hobbyconsolas.com/videojuegos/street-fighter-2-champion-edition-estrena-una-espectacular-remasterizacion-gratuita-pc-gracias-inteligencia-artificial_7079279_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-30T18:48+00:00",
+    "resumen": "Un aficionado utiliza herramientas de IA para renovar los gráficos del clásico Street Fighter 2 Champion Edition, y ya puedes descargarlo sin coste alguno.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/30/6b35518428f1d5-98237130.jpeg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.5,
+  "id": "e8e69b155c",
+  "creada": "2026-12-30T20:16+00:00",
+  "links": [
+   "https://www.hobbyconsolas.com/videojuegos/street-fighter-2-champion-edition-estrena-una-espectacular-remasterizacion-gratuita-pc-gracias-inteligencia-artificial_7079279_0.html"
   ]
  }
 }
