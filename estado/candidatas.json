@@ -1,28 +1,4 @@
 {
- "cc4f823d42": {
-  "puntaje": 9.6,
-  "titular": "It’s the Most Plunder-ful Time in Sea of Thieves: Season 22",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Xbox Wire",
-    "titulo": "It’s the Most Plunder-ful Time in Sea of Thieves: Season 22",
-    "link": "https://news.xbox.com/en-us/2026/12/16/its-the-most-plunder-ful-time-in-sea-of-thieves-season-22/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-16T17:00+00:00",
-    "resumen": "Whether your holiday plans are all ship-shape or you’re still trying to untangle the decorations, be sure to slot Sea of Thieves into your seasonal schedule this week, as its annual Festival of Giving begins tomorrow, December 17, and brings a surge of good tidings to the waves. The celebration includes daily Voyages, where the […] The post It’s the Most Plunder-ful Time in Sea of Thieves: Season 22 appeared first on XBOX Wire .",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 4.0,
-  "id": "cc4f823d42",
-  "creada": "2026-12-16T21:01+00:00",
-  "links": [
-   "https://news.xbox.com/en-us/2026/12/16/its-the-most-plunder-ful-time-in-sea-of-thieves-season-22/"
-  ]
- },
  "7092d18f63": {
   "puntaje": 13.1,
   "titular": "Curse of the Crimson Stag llegará el 18 de enero de 2027 y ya tiene demo en Steam",
@@ -11575,6 +11551,41 @@
   "creada": "2026-12-30T20:16+00:00",
   "links": [
    "https://www.hobbyconsolas.com/videojuegos/street-fighter-2-champion-edition-estrena-una-espectacular-remasterizacion-gratuita-pc-gracias-inteligencia-artificial_7079279_0.html"
+  ]
+ },
+ "2a24a44f22": {
+  "puntaje": 8.3,
+  "titular": "PS5 está agotada en casi todas las tiendas de España durante la campaña de Navidad",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "PS5 está agotada en casi todas las tiendas de España durante la campaña de Navidad",
+    "link": "https://vandal.elespanol.com/noticia/2026364012/ps5-esta-agotada-en-casi-todas-las-tiendas-de-espana-durante-la-campana-de-navidad/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-30T10:38+00:00",
+    "resumen": "Los diferentes modelos de PS5 (sin lector, con lector y PS5 Pro) están agotados en las principales tiendas españolas. Solo quedan unidades de PS5 sin lector en uno de los comercios. PS5 está prácticamente agotada en España. La consola de Sony ha desaparecido de las principales tiendas del país después de la campaña de Navidad. Las estanterías de los grandes comercios de videojuegos y tecnología no tienen unidades de PS5 con lector ni de PS5 Pro . Solo una tienda vende PS5 sin lector a las puertas de las compras de regalos para Reyes Magos. La situación se asimila a la ocurrida días después del",
+    "imagen": "https://media.vandal.net/m/12-2026/30/202612301138768_1.jpg"
+   },
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Comprar una PS5 para Reyes es misión imposible en España y muchas tiendas la ofrecen a partir de febrero",
+    "link": "https://www.hobbyconsolas.com/videojuegos/comprar-una-ps5-para-reyes-es-mision-imposible-espana-muchas-tiendas-ofrecen-partir-febrero_7079301_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-30T20:09+00:00",
+    "resumen": "PS5 permanece agotada en la mayoría de establecimientos de España, y las escasas ofertas disponibles no la proporcionan a tiempo para el día de Reyes.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/30/6b3564c93d4399-42775607.jpeg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.1,
+  "id": "2a24a44f22",
+  "creada": "2026-12-30T21:13+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026364012/ps5-esta-agotada-en-casi-todas-las-tiendas-de-espana-durante-la-campana-de-navidad/",
+   "https://www.hobbyconsolas.com/videojuegos/comprar-una-ps5-para-reyes-es-mision-imposible-espana-muchas-tiendas-ofrecen-partir-febrero_7079301_0.html"
   ]
  }
 }
