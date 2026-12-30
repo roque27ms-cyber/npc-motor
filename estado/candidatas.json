@@ -1,51 +1,4 @@
 {
- "74e6184173": {
-  "puntaje": 13.4,
-  "titular": "Is Injustice 3 the end of the series?",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Pelea/esports",
-  "fuentes": [
-   {
-    "fuente": "EventHubs (Street Fighter)",
-    "titulo": "Is Injustice 3 the end of the series?",
-    "link": "https://www.eventhubs.com/news/2026/dec/15/series-end-injustice-3/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-16T02:55+00:00",
-    "resumen": "After years of leaks and speculations , Injustice 3 was revealed at the Game Awards . Arriving in April 2027, the highly anticipated fighting game title is the series finale. Well, if Ed Boon can be trusted.",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.2,
-  "id": "74e6184173",
-  "creada": "2026-12-16T03:07+00:00",
-  "links": [
-   "https://www.eventhubs.com/news/2026/dec/15/series-end-injustice-3/"
-  ]
- },
- "wec26rdtur": {
-  "id": "wec26rdtur",
-  "creada": "2026-12-16T03:16+00:00",
-  "puntaje": 99,
-  "titular": "RD vs Turquía en el Mundial de IESF de Mobile Legends: partido de eliminación",
-  "motivo": "Encargo del editor: cobertura de RD en el WEC26 (como Patria al Mando)",
-  "fuentes": [
-   {
-    "fuente": "IESF",
-    "link": "https://wec.iesf.org/es",
-    "imagen": "https://raw.githubusercontent.com/roque27ms-cyber/npc-motor/main/fotos/wec26-rd-turquia.jpg"
-   },
-   {
-    "fuente": "Liquipedia",
-    "link": "https://liquipedia.net/mobilelegends/IESF/World_Esports_Championship/2026"
-   }
-  ],
-  "links": [
-   "https://wec.iesf.org/es",
-   "https://liquipedia.net/mobilelegends/IESF/World_Esports_Championship/2026"
-  ],
-  "solo_japon": false
- },
  "f0c99a8070": {
   "puntaje": 10.1,
   "titular": "El combate de Star Wars: Knights of the Old Republic Remake será diferente al del original",
@@ -12224,6 +12177,30 @@
   "links": [
    "https://www.nintenderos.com/2026/12/rumor-este-set-de-lego-smart-play-pokemon-de-blastoise-llegaria-en-2027/",
    "https://tierragamer.com/noticias/geek/pokemon-tendria-un-nuevo-set-de-lego-inspirado-en-blastoise-para-principios-de-2027/"
+  ]
+ },
+ "9e3207bf08": {
+  "puntaje": 12.4,
+  "titular": "Pokémon y McDonald’s anuncian una colaboración que está muy cercana que llegará a Mexico",
+  "motivo": "1 fuente · 1 en las últimas 6 h · bono Latino · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "TierraGamer",
+    "titulo": "Pokémon y McDonald’s anuncian una colaboración que está muy cercana que llegará a Mexico",
+    "link": "https://tierragamer.com/noticias/geek/pokemon-mcdonalds-mexico-fecha/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-30T03:00+00:00",
+    "resumen": "Pokémon y McDonald's confirmaron que su más reciente colaboración llegará a México el 5 de enero con varios coleccionables. La entrada Pokémon y McDonald’s anuncian una colaboración que está muy cercana que llegará a Mexico la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "9e3207bf08",
+  "creada": "2026-12-30T03:16+00:00",
+  "links": [
+   "https://tierragamer.com/noticias/geek/pokemon-mcdonalds-mexico-fecha/"
   ]
  }
 }
