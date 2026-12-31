@@ -1,85 +1,4 @@
 {
- "205d4abb6a": {
-  "puntaje": 12.3,
-  "titular": "El actor Rahul Kohli, protagonista de Saros, cree que no trabajará más en videojuegos: 'No me gusta la comunidad'",
-  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "VGC News",
-    "titulo": "Saros actor Rahul Kohli says discrimination makes him not want to star in any more games: ‘I don’t like the community’",
-    "link": "https://www.videogameschronicle.com/news/saros-actor-rahul-kohli-says-discrimination-makes-him-not-want-to-star-in-any-more-games-i-dont-like-the-community/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-16T10:21+00:00",
-    "resumen": "\"If you're a minority or a woman, they've got chainsaws out\", the award nominated actor says",
-    "imagen": "https://www.videogameschronicle.com/files/2025/03/saros.jpg"
-   },
-   {
-    "fuente": "Vandal",
-    "titulo": "El actor Rahul Kohli, protagonista de Saros, cree que no trabajará más en videojuegos: 'No me gusta la comunidad'",
-    "link": "https://vandal.elespanol.com/noticia/2026351015/el-actor-rahul-kohli-protagonista-de-saros-cree-que-no-trabajara-mas-en-videojuegos-no-me-gusta-la-comunidad/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-17T10:19+00:00",
-    "resumen": "Rahul Kohli no está interesado en trabajar en más videojuegos después de la experiencia con Saros y critica la hostilidad de la comunidad con minorías y jóvenes. El actor Rahul Kohli, que este año interpretó al Arjun en el juego de acción Saros , no tiene interés en trabajar más en esta industria y culpa de ello al comportamiento de la comunidad, especialmente dura con minorías y mujeres. Kohli ( Misa de medianoche , La caída de la casa Usher ) logró una nominación a mejor interpretación en The Game Awards 2026 -premio que se llevó Manni L. Perez por Grand Theft Auto VI -, pero esta experienci",
-    "imagen": "https://media.vandal.net/m/12-2026/17/2026121711173915_1.jpg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.7,
-  "id": "205d4abb6a",
-  "creada": "2026-12-17T11:01+00:00",
-  "links": [
-   "https://www.videogameschronicle.com/news/saros-actor-rahul-kohli-says-discrimination-makes-him-not-want-to-star-in-any-more-games-i-dont-like-the-community/",
-   "https://vandal.elespanol.com/noticia/2026351015/el-actor-rahul-kohli-protagonista-de-saros-cree-que-no-trabajara-mas-en-videojuegos-no-me-gusta-la-comunidad/"
-  ]
- },
- "30cf980f8c": {
-  "puntaje": 8.4,
-  "titular": "Breve: Gothic 1 Remake supera el millón de unidades vendidas",
-  "motivo": "3 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "ElOtroLado",
-    "titulo": "Breve: Gothic 1 Remake supera el millón de unidades vendidas",
-    "link": "https://www.elotrolado.net/hilo_gothic-1-remake-supera-el-millon-de-unidades-vendidas_2539762",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-16T19:01+00:00",
-    "resumen": "THQ Nordic y el equipo de desarrollo catalán Alkimia Interactive han anunciado que, desde su lanzamiento el pasado junio, Gothic 1 Remake ha conseguido despachar más de un millón de unidades entre PlayStation 5, Xbox Series y PC (Steam y GOG). El editor destaca que Gothic 1 Remake ha logrado vender más discos que Grand Theft Auto VI. Gothic 1 Remake es una versión completamente renovada del clásico juego de rol de mundo abierto originalmente desarrollado por Piranha Bytes. El título se mantiene fiel a la experiencia original, pero hace uso de tecnología actual para ofrecer unos… Leer noticia c",
-    "imagen": "https://images.elotrolado.net/headers/breves_news.jpg"
-   },
-   {
-    "fuente": "doope!",
-    "titulo": "歴史的な名作が現世代に復活を果たしたフルリメイク「Gothic 1 Remake」の販売が遂に100万本を突破",
-    "link": "https://doope.jp/2026/12173961.html",
-    "tipo": "japon",
-    "idioma": "ja",
-    "fecha": "2026-12-16T23:19+00:00",
-    "resumen": "今年6月にXBOX Series X|SとPC、海外PS5向けのローンチを果たし、当サイトでも3回に渡る特集をご紹介した（参考：第1回、第2回、第3回）“Gothic”の現世代フルリメイク「Gothic 1 Remake […]",
-    "imagen": null
-   },
-   {
-    "fuente": "4Gamer",
-    "titulo": "「Gothic 1 Remake」の販売本数が100万本を突破。Steamにて40％オフになるセールを実施中",
-    "link": "https://www.4gamer.net/games/492/G049207/20261217046/",
-    "tipo": "japon",
-    "idioma": "ja",
-    "fecha": "2026-12-17T10:21+00:00",
-    "resumen": "THQNordicは本日（2026年12月17日），アクションRPG「Gothic1Remake」の販売本数が100万本を突破したことを明かした。本作は，2001年に発売された「Gothic」をリメイクした作品だ。",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.7,
-  "id": "30cf980f8c",
-  "creada": "2026-12-17T11:01+00:00",
-  "links": [
-   "https://www.elotrolado.net/hilo_gothic-1-remake-supera-el-millon-de-unidades-vendidas_2539762",
-   "https://doope.jp/2026/12173961.html",
-   "https://www.4gamer.net/games/492/G049207/20261217046/"
-  ]
- },
  "wec26cronica4459": {
   "id": "wec26cronica4459",
   "creada": "2026-12-17T11:31+00:00",
@@ -11203,6 +11122,63 @@
   "creada": "2026-12-31T09:17+00:00",
   "links": [
    "https://esportsinsider.com/2026/12/british-esports-wins-full-iesf-membership-and-a-vote-as-federation-rewrites-its-rules"
+  ]
+ },
+ "b58e37d195": {
+  "puntaje": 9.3,
+  "titular": "STALKER 2 adelanta su próxima expansión: todo lo que sabemos",
+  "motivo": "4 fuentes · 1 en las últimas 6 h",
+  "fuentes": [
+   {
+    "fuente": "Vandal",
+    "titulo": "La segunda expansión de STALKER 2 llegará en 2027: GSC Game World publica el primer 'teaser'",
+    "link": "https://vandal.elespanol.com/noticia/2026364021/la-segunda-expansion-de-stalker-2-llegara-en-2027-gsc-game-world-publica-el-primer-teaser/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-30T14:26+00:00",
+    "resumen": "La desarrolladora ucraniana GSC Game World ha publicado un 'teaser' de la segunda expansión de STALKER 2. El vídeo emplaza a los aficionados a 2027. STALKER 2 , el shooter postapocalíptico con mecánicas de rol y de supervivencia de la desarrolladora GSC Game World , volverá a ampliarse el año que viene con una segunda expansión . La compañía ucraniana ha publicado un vídeo a modo de teaser que culmina con una fecha: 2027 . GSC Game World ha publicado en su canal de YouTube un adelanto de Nuevo Año titulado Make a Wish ( pide un deseo , en español). En el vídeo aparecen tres personajes ante una",
+    "imagen": "https://media.vandal.net/m/12-2026/30/2026123015254563_1.jpg"
+   },
+   {
+    "fuente": "3DJuegos",
+    "titulo": "Si te gustó STALKER 2, prepárate. El shooter postapocalíptico sorprende con un nuevo tráiler y demuestra que todavía tiene historia que contar",
+    "link": "https://www.3djuegos.com/juegos/stalker-2-heart-of-chernobyl/noticias/te-gusto-stalker-2-preparate-shooter-postapocaliptico-sorprende-nuevo-trailer-demuestra-que-todavia-tiene-historia-que-contar",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-30T20:00+00:00",
+    "resumen": "GSC Game World no ha dicho su última palabra con S.T.A.L.K.E.R. 2: Heart of Chornobyl . El equipo ucraniano ha sorprendido a todos los jugadores en el día de hoy publicando un particular ' teaser ' en YouTube con el nombre de ' Make a Wish ' (Pide un Deseo). Y, aunque el avance sólo se limita a mostrar una escena común en el shooter postapocalíptico, ha servido para confirmar que el estudio está trabajando en un nuevo DLC . Aún no tenemos fecha para apuntar en el calendario, pero GSC Game World cierra el vídeo indicando que el lanzamiento está previsto para el 2027 . El 'teaser' muestra un pan",
+    "imagen": "https://i.blogs.es/2f433e/stalker-2/1024_2000.jpeg"
+   },
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "STALKER 2 celebra el Año Nuevo con el anuncio de su nuevo DLC tras Cost of Hope: así es el teaser con el que GSC Game World ha sorprendido a los fans",
+    "link": "https://www.hobbyconsolas.com/videojuegos/stalker-2-celebra-ano-nuevo-con-anuncio-su-nuevo-dlc-tras-cost-of-hope-asi-es-teaser-con-que-gsc-game-world-ha-sorprendido-los-fans_7079381_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-31T10:15+00:00",
+    "resumen": "Tras Cost of Hope, Stalker 2 recibirá su segunda expansión en 2027, tal como ha anunciado GSC Game World con un teaser que celebra el Año Nuevo.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/31/6b361bd05ba393-06776115.jpeg"
+   },
+   {
+    "fuente": "TierraGamer",
+    "titulo": "STALKER 2 adelanta su próxima expansión: todo lo que sabemos",
+    "link": "https://tierragamer.com/noticias/videojuegos/stalker-2-adelanta-su-proxima-expansion-todo-lo-que-sabemos/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-31T02:40+00:00",
+    "resumen": "STALKER 2 lanzó un pequeño adelanto de lo que será su próxima expansión que llegaría este 2027. La entrada STALKER 2 adelanta su próxima expansión: todo lo que sabemos la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 1.0,
+  "id": "b58e37d195",
+  "creada": "2026-12-31T11:16+00:00",
+  "links": [
+   "https://vandal.elespanol.com/noticia/2026364021/la-segunda-expansion-de-stalker-2-llegara-en-2027-gsc-game-world-publica-el-primer-teaser/",
+   "https://www.3djuegos.com/juegos/stalker-2-heart-of-chernobyl/noticias/te-gusto-stalker-2-preparate-shooter-postapocaliptico-sorprende-nuevo-trailer-demuestra-que-todavia-tiene-historia-que-contar",
+   "https://www.hobbyconsolas.com/videojuegos/stalker-2-celebra-ano-nuevo-con-anuncio-su-nuevo-dlc-tras-cost-of-hope-asi-es-teaser-con-que-gsc-game-world-ha-sorprendido-los-fans_7079381_0.html",
+   "https://tierragamer.com/noticias/videojuegos/stalker-2-adelanta-su-proxima-expansion-todo-lo-que-sabemos/"
   ]
  }
 }
