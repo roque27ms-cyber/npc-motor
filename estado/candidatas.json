@@ -11320,5 +11320,40 @@
    "https://www.nintenderos.com/2026/12/la-guerra-de-consolas-es-teatro-y-casi-como-la-wwe-segun-shawn-layden-exdirectivo-de-playstation/",
    "https://www.gamesradar.com/games/ex-playstation-boss-says-public-console-wars-were-just-theater-relationships-between-sony-xbox-and-nintendo-are-always-cordial/"
   ]
+ },
+ "6a791726a0": {
+  "puntaje": 8.5,
+  "titular": "Juegos de PS3 podrían dejar de funcionar por un misterioso defecto en sus discos",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Un extraño fallo amenaza con dejar inservibles los juegos físicos de PlayStation 3 anteriores a 2010",
+    "link": "https://www.hobbyconsolas.com/videojuegos/un-extrano-fallo-amenaza-con-dejar-inservibles-los-juegos-fisicos-playstation-3-anteriores-2010_7079245_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-30T17:21+00:00",
+    "resumen": "Los coleccionistas de PS3 se han topado con un problema de origen todavía desconocido capaz de inutilizar numerosos juegos físicos, incluso precintados.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/30/6b353d702fdca3-84052587.jpeg"
+   },
+   {
+    "fuente": "TierraGamer",
+    "titulo": "Juegos de PS3 podrían dejar de funcionar por un misterioso defecto en sus discos",
+    "link": "https://tierragamer.com/noticias/videojuegos/juegos-de-ps3-discos-defectuosos-error-80010514/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-31T04:00+00:00",
+    "resumen": "Coleccionistas reportan que algunos juegos de PS3 dejaron de funcionar pese a estar en buen estado. ¿Qué está pasando con los discos? La entrada Juegos de PS3 podrían dejar de funcionar por un misterioso defecto en sus discos la lees primero en TierraGamer: noticias y entretenimiento de anime, series, videojuegos y tecnología",
+    "imagen": null
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "6a791726a0",
+  "creada": "2026-12-31T04:16+00:00",
+  "links": [
+   "https://www.hobbyconsolas.com/videojuegos/un-extrano-fallo-amenaza-con-dejar-inservibles-los-juegos-fisicos-playstation-3-anteriores-2010_7079245_0.html",
+   "https://tierragamer.com/noticias/videojuegos/juegos-de-ps3-discos-defectuosos-error-80010514/"
+  ]
  }
 }
