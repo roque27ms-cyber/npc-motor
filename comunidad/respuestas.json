@@ -8,160 +8,6 @@
    "tipo": "Elogio"
   },
   {
-   "id": "18354071071262182",
-   "accion": "responder",
-   "texto": "Remontar en pleno desempate y con Sagat: así se gana una serie 🔥",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "18086321441358901",
-   "accion": "responder",
-   "texto": "Esa remontada dice mucho de Droker: no soltó la serie ni en el desempate 🙌",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "18133946473807000",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Entre usuarios"
-  },
-  {
-   "id": "18057866408814913",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Entre usuarios"
-  },
-  {
-   "id": "17898917583617922",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Dudoso — para Roque"
-  },
-  {
-   "id": "18511475581100908",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Dudoso — para Roque"
-  },
-  {
-   "id": "18143222476789825",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Dudoso — para Roque"
-  },
-  {
-   "id": "18040224488931213",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Dudoso — para Roque"
-  },
-  {
-   "id": "18115314626227665",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Dudoso — para Roque"
-  },
-  {
-   "id": "18142688602726900",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Dudoso — para Roque"
-  },
-  {
-   "id": "18103245845103616",
-   "accion": "responder",
-   "texto": "Invicto en Smash y, de paso, segundo en Marvel Tōkon: qué día se echó HAPPY en Bonao 🐐",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "17901576537654423",
-   "accion": "responder",
-   "texto": "Ese 3-1 a Zapata en la Gran Final no dejó dudas 🔥",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "18108053942408562",
-   "accion": "responder",
-   "texto": "Zangief, Ryu y Ken, la terna de siempre 😄 Si tuvieras que quedarte con uno, ¿a cuál crees que le cambia más la vida este parche?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18206675548379348",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Duplicado de 18108053942408562"
-  },
-  {
-   "id": "18206824477375900",
-   "accion": "responder",
-   "texto": "Sí, fue después: el parche salió el 17 de diciembre y The Dooms Day se jugó el domingo 20. Star Platinum terminó campeón invicto jugando con Blanka.",
-   "aprobada": true,
-   "tipo": "Pregunta"
-  },
-  {
-   "id": "18111523025379047",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Elogio — sin respuesta (acuerdo con nuestra respuesta, no aporta)"
-  },
-  {
-   "id": "17918390340477131",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Dudoso — para Roque"
-  },
-  {
-   "id": "18118562156265231",
-   "accion": "responder",
-   "texto": "Buen análisis: con menos margen en los agarres, cada error con Zangief se paga el doble. ¿Crees que lo vamos a seguir viendo igual de seguido en los torneos?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18003439479107949",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Entre usuarios"
-  },
-  {
-   "id": "18133427320866922",
-   "accion": "responder",
-   "texto": "Bien merecidas para Droker 👏",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "18186499993436947",
-   "accion": "responder",
-   "texto": "Se transmitió en vivo por YouTube, en el canal @BlizzStars. Como te dijo @efight.clubrd, búscalo como «primus gaming: doomsday» 🎮",
-   "aprobada": true,
-   "tipo": "Pregunta"
-  },
-  {
-   "id": "18185329885447030",
-   "accion": "ignorar",
-   "texto": "",
-   "aprobada": true,
-   "tipo": "Entre usuarios"
-  },
-  {
    "id": "18086631740370155",
    "accion": "responder",
    "texto": "El crossover con Zenless Zone Zero llegó con todo: Astra Yao gratis y Ellen por gacha. ¿Te animas a tirar por Ellen? ✨",
@@ -209,6 +55,13 @@
    "texto": "Ingrid en manos de Lord Dimos: MVP de la noche y 60 puntos para Salary Men 🙌",
    "aprobada": true,
    "tipo": "Elogio"
+  },
+  {
+   "id": "18116761538094081",
+   "accion": "responder",
+   "texto": "Ojalá: el parche de junio sumó chino y coreano, pero el español sigue sin llegar. Maehiro todavía no ha dicho qué trae ese contenido de 2027, así que toca esperar 🛡️",
+   "aprobada": true,
+   "tipo": "Debate"
   }
  ]
 }
