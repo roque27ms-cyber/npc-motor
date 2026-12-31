@@ -1,76 +1,4 @@
 {
- "fe0613a8e2": {
-  "puntaje": 10.3,
-  "titular": "Free Play Days – Call of Duty: Modern Warfare 4, NBA 2K27, Palworld, Mega Man Legacy Collection 2, and More",
-  "motivo": "1 fuente · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Xbox Wire",
-    "titulo": "Free Play Days – Call of Duty: Modern Warfare 4, NBA 2K27, Palworld, Mega Man Legacy Collection 2, and More",
-    "link": "https://news.xbox.com/en-us/2026/12/17/free-play-days-12-16-2026/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-17T16:00+00:00",
-    "resumen": "Gear up for a massive weekend with Free Play Days! NBA 2K27 Standard Edition, Palworld, ARK: Survival Ascended, SLEEP AWAKE, Wildgate, Stellaris: Console Edition, and Thomas & Friends: Wonders of Sodor are available from Thursday, December 17 through Sunday, December 20. Bloodstained: Ritual of the Night, WWE 2K26 Standard Edition, and PGA TOUR 2K25 Standard […] The post Free Play Days – Call of Duty: Modern Warfare 4, NBA 2K27, Palworld, Mega Man Legacy Collection 2, and More appeared first on XBOX Wire .",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 1.0,
-  "id": "fe0613a8e2",
-  "creada": "2026-12-17T17:01+00:00",
-  "links": [
-   "https://news.xbox.com/en-us/2026/12/17/free-play-days-12-16-2026/"
-  ]
- },
- "cb966ec789": {
-  "puntaje": 9.5,
-  "titular": "Tekken y Nike se alían para lanzar productos temáticos de King con zapatillas, camisetas y más",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports",
-  "fuentes": [
-   {
-    "fuente": "Vandal",
-    "titulo": "Tekken y Nike se alían para lanzar productos temáticos de King con zapatillas, camisetas y más",
-    "link": "https://vandal.elespanol.com/noticia/2026351040/tekken-y-nike-se-alian-para-lanzar-productos-tematicos-de-king-con-zapatillas-camisetas-y-mas/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-17T16:52+00:00",
-    "resumen": "Zapatillas, camisetas, máscaras y otros productos de Nike inspirados en King, tanto en sus versiones de Tekken 8 como Tekken 3, llegarán pronto a las tiendas. King , el icónico luchador con máscara de jaguar de Tekken , es la estrella de los nuevos productos que la marca deportiva Nike lanzará en Europa, Reino Unido, Estados Unidos y otras regiones el viernes 18 de diciembre . Habrá zapatillas, camisetas e incluso máscaras de las versiones de Tekken 8 y Tekken 3 del personaje. Desde ese día estarán disponibles dos versiones especiales y limitadas de las zapatillas Nike Air Max 1 , aunque la di",
-    "imagen": "https://media.vandal.net/m/12-2026/17/2026121717515847_1.jpg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.2,
-  "id": "cb966ec789",
-  "creada": "2026-12-17T17:01+00:00",
-  "links": [
-   "https://vandal.elespanol.com/noticia/2026351040/tekken-y-nike-se-alian-para-lanzar-productos-tematicos-de-king-con-zapatillas-camisetas-y-mas/"
-  ]
- },
- "34841e6052": {
-  "puntaje": 9.5,
-  "titular": "Así es Streamer Brawl, el Super Smash Bros con estrellas de Twitch como Kai Cenat o IShowSpeed que ya puedes jugar gratis",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono Pelea/esports",
-  "fuentes": [
-   {
-    "fuente": "Hobby Consolas",
-    "titulo": "Así es Streamer Brawl, el Super Smash Bros con estrellas de Twitch como Kai Cenat o IShowSpeed que ya puedes jugar gratis",
-    "link": "https://www.hobbyconsolas.com/videojuegos/asi-es-streamer-brawl-super-smash-bros-con-estrellas-twitch-como-kai-cenat-ishowspeed-que-ya-puedes-jugar-gratis_7074945_0.html",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-17T16:48+00:00",
-    "resumen": "Streamer Brawl es un juego de lucha tipo Smash Bros que enfrenta a los creadores de contenido más famosos del mundo anglosajón, incluyendo a Kai Cenat y IShowSpeed, y ya mismo podéis jugar gratis desde el navegador.",
-    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/17/6b240e6a5b2d03-14037654.jpeg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.2,
-  "id": "34841e6052",
-  "creada": "2026-12-17T17:01+00:00",
-  "links": [
-   "https://www.hobbyconsolas.com/videojuegos/asi-es-streamer-brawl-super-smash-bros-con-estrellas-twitch-como-kai-cenat-ishowspeed-que-ya-puedes-jugar-gratis_7074945_0.html"
-  ]
- },
  "3154405371": {
   "puntaje": 13.2,
   "titular": "\"The ball is my friend. Kung Foot is not scary!\"",
@@ -10856,6 +10784,52 @@
   "links": [
    "https://www.hobbyconsolas.com/videojuegos/un-veterano-rockstar-afirma-no-haberse-sentido-presionado-durante-desarrollo-gta-4-pues-estudio-ya-habia-arrasado-con-gta-3-vice-city-san-andreas_7079487_0.html",
    "https://www.gamesradar.com/games/grand-theft-auto/ex-rockstar-dev-didnt-feel-any-pressure-with-gta-4-because-the-studio-had-already-made-a-successful-game-with-3-if-you-already-got-two-gold-medals-at-the-olympics-the-third-one-is-less-important/"
+  ]
+ },
+ "2974171277": {
+  "puntaje": 11.8,
+  "titular": "El creador de Kingdom Come alaba su última creación con IA y carga contra sus antiguos compañeros",
+  "motivo": "3 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vida Extra",
+    "titulo": "El director de Kingdom Come ha creado un mundo abierto descomunal en solo tres semanas al que califica un \"AI Slop\", pero está entusiasmado",
+    "link": "https://www.vidaextra.com/rpg/director-kingdom-come-ha-creado-mundo-abierto-descomunal-solo-tres-semanas-al-que-califica-ai-slop-esta-entusiasmado",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-31T16:27+00:00",
+    "resumen": "Daniel Vávra parece haber encontrado una nueva forma de pasar el tiempo después de haber ejercido de director en la saga Kingdom Come: Deliverance . El creativo checo se ha puesto manos a la obra con un proyecto propio y, en apenas tres semanas, ha logrado generar un mundo abierto que alcanza los 64 kilómetros cuadrados . Es decir, casi tan grande como el de Forza Horizon 4 o The Legend of Zelda: Breath of the Wild . Todo ello ha sido trabajando en solitario, aunque para este prototipo ha sacado partido de la inteligencia artificial, de forma que el propio desarrollador tiene claro que el resu",
+    "imagen": "https://i.blogs.es/8080e6/kingdom-come-delivera/1024_2000.jpeg"
+   },
+   {
+    "fuente": "Vandal",
+    "titulo": "El creador de Kingdom Come alaba su última creación con IA y carga contra sus antiguos compañeros",
+    "link": "https://vandal.elespanol.com/noticia/2026365010/el-creador-de-kingdom-come-alaba-su-ultima-creacion-con-ia-y-carga-contra-sus-antiguos-companeros/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-31T10:53+00:00",
+    "resumen": "Daniel Vávra, creador de Kingdom Come Deliverance y Mafia, y antiguo director creativo en Warhorse Studios, ha usado la inteligencia artificial para crear un prototipo de RPG en mundo abierto. Daniel Vávra , director de Kingdom Come Deliverance y Kingdom Come Deliverance 2, ha mostrado sus avances en el desarrollo de un prototipo de un juego de rol en mundo abierto para el que está utilizando inteligencia artificial generativa y el motor gráfico Unreal Engine. En las publicaciones también ha cargado contra sus antiguos compañeros y empleados de Warhorse Studios . Vávra, quien se hizo un nombre",
+    "imagen": "https://media.vandal.net/m/12-2026/31/2026123111532363_1.jpg"
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI",
+    "link": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-31T14:13+00:00",
+    "resumen": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG prototype on his own using AI and Unreal Engine. Read more",
+    "imagen": "https://assetsio.gnwcdn.com/Screenshot-2026-12-31-at-14.07.44.png?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.8,
+  "id": "2974171277",
+  "creada": "2026-12-31T17:16+00:00",
+  "links": [
+   "https://www.vidaextra.com/rpg/director-kingdom-come-ha-creado-mundo-abierto-descomunal-solo-tres-semanas-al-que-califica-ai-slop-esta-entusiasmado",
+   "https://vandal.elespanol.com/noticia/2026365010/el-creador-de-kingdom-come-alaba-su-ultima-creacion-con-ia-y-carga-contra-sus-antiguos-companeros/",
+   "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg"
   ]
  }
 }
