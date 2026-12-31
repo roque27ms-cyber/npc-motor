@@ -1,27 +1,4 @@
 {
- "wec26cronica4459": {
-  "id": "wec26cronica4459",
-  "creada": "2026-12-17T11:31+00:00",
-  "puntaje": 99,
-  "titular": "Turquía elimina a RD del Mundial de Mobile Legends (crónica 2-0)",
-  "motivo": "Encargo del editor: crónica del RD vs Turquía en el WEC26 (cobertura de RD)",
-  "fuentes": [
-   {
-    "fuente": "IESF",
-    "link": "https://iesf.gg/public/event/284/sub/288?tab=overview",
-    "imagen": "https://raw.githubusercontent.com/roque27ms-cyber/npc-motor/main/fotos/wec26/seleccion-escenario-original.jpg"
-   },
-   {
-    "fuente": "Liquipedia",
-    "link": "https://liquipedia.net/mobilelegends/IESF/World_Esports_Championship/2026"
-   }
-  ],
-  "links": [
-   "https://iesf.gg/public/event/284/sub/288?tab=overview",
-   "https://liquipedia.net/mobilelegends/IESF/World_Esports_Championship/2026"
-  ],
-  "solo_japon": false
- },
  "3a13e0b5be": {
   "puntaje": 15.4,
   "titular": "El bullet ballet Gungrave G.O.R.E: Blood Heat estará disponible el 25 de marzo de 2027",
@@ -11179,6 +11156,41 @@
    "https://www.3djuegos.com/juegos/stalker-2-heart-of-chernobyl/noticias/te-gusto-stalker-2-preparate-shooter-postapocaliptico-sorprende-nuevo-trailer-demuestra-que-todavia-tiene-historia-que-contar",
    "https://www.hobbyconsolas.com/videojuegos/stalker-2-celebra-ano-nuevo-con-anuncio-su-nuevo-dlc-tras-cost-of-hope-asi-es-teaser-con-que-gsc-game-world-ha-sorprendido-los-fans_7079381_0.html",
    "https://tierragamer.com/noticias/videojuegos/stalker-2-adelanta-su-proxima-expansion-todo-lo-que-sabemos/"
+  ]
+ },
+ "cf37912aeb": {
+  "puntaje": 8.4,
+  "titular": "GTA 6 Somehow Reminded Me Of Nintendo’s Weirdest 2026 Game",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "GameSpot",
+    "titulo": "GTA 6 Somehow Reminded Me Of Nintendo’s Weirdest 2026 Game",
+    "link": "https://www.gamespot.com/articles/gta-6-somehow-reminded-me-of-nintendos-weirdest-2026-game/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-30T22:00+00:00",
+    "resumen": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Since its November release, Grand Theft Auto 6 has taken over my television screen, though my Switch has still received a lot of attention due to a quirky little game I started around the same time. I was late to the party with Tomodachi Life: Living the Dream, which came out in April, but as I fiddled around on my island, I found that I was playing this game and GTA 6 with a very similar mindset. A common experience with early GTA 6 players is taking in the l",
+    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Tomodachi-Life_f52243.jpg?w=300"
+   },
+   {
+    "fuente": "Eurogamer",
+    "titulo": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
+    "link": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-31T11:32+00:00",
+    "resumen": "So there you have it! GTA 6 is Eurogamer's game of the year . It's a stellar achievement: a video game as impossibly vast and deep as it is brilliant. Or as we wrote when it took the top spot on our 2026 list, \" GTA 6 is astounding because it's so many separate things, executed so surprisingly well, that it adds up to something almost overwhelmingly powerful.\" Read more",
+    "imagen": "https://assetsio.gnwcdn.com/eurogamer-best-of-2026-gta6-dev-car-no-logo.jpg?width=690&quality=85&format=jpg&auto=webp"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.7,
+  "id": "cf37912aeb",
+  "creada": "2026-12-31T12:16+00:00",
+  "links": [
+   "https://www.gamespot.com/articles/gta-6-somehow-reminded-me-of-nintendos-weirdest-2026-game/",
+   "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special"
   ]
  }
 }
