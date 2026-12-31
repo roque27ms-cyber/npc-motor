@@ -1,50 +1,4 @@
 {
- "6fd25a43ab": {
-  "puntaje": 10.3,
-  "titular": "Veterano creativo de Bungie regresa a Halo como director narrativo en el nuevo estudio de Activision",
-  "motivo": "3 fuentes · 3 en las últimas 6 h",
-  "fuentes": [
-   {
-    "fuente": "IGN Latinoamérica",
-    "titulo": "Veterano creativo de Bungie regresa a Halo como director narrativo en el nuevo estudio de Activision",
-    "link": "https://latam.ign.com/halo-campaign-evolved/115789/halo-methodical-studios-bungie",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-16T21:00+00:00",
-    "resumen": "El exdirector de cinemáticas y líder narrativo de Bungie, CJ Cowan, anunció su incorporación a Methodical Games —el nuevo estudio de Activision— para dirigir la narrativa de la próxima entrega de Halo. Tras confirmarse a principios de este año que Microsoft cedió el futuro de Halo a Activision mediante la creación del estudio Methodical Games , el proyecto suma a una figura clave de la época clásica de la saga. CJ Cowan , quien participó en todas las entregas desarrolladas por Bungie a excepción …",
-    "imagen": "https://sm.ign.com/ign_latam/screenshot/default/halo-methodical-studios-bungie_24yg.jpg"
-   },
-   {
-    "fuente": "Polygon",
-    "titulo": "Bungie Veteran Officially Joins New Halo Studio",
-    "link": "https://www.polygon.com/new-halo-game-studio-methodical-games/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-16T23:06+00:00",
-    "resumen": "The next Halo game just got some help from a Bungie veteran who has worked on Halo 2, Halo 3, and Destiny. CJ Cowan joins Methodical Games.",
-    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/assets_2026_06_1780857686_3b-hce_energy_sword_no_logo_3840x2180.png"
-   },
-   {
-    "fuente": "GameSpot",
-    "titulo": "Halo 2 And 3 Veteran Returns To Franchise For Next Game As Halo Studios Boss Leaves",
-    "link": "https://www.gamespot.com/articles/halo-2-and-3-veteran-returns-to-franchise-for-next-game-as-halo-studios-boss-leaves/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-16T19:37+00:00",
-    "resumen": "Following the announcement that Activision had brought on Methodical Games to make the next Halo game , it's now been confirmed that CJ Cowan, a Bungie veteran, has joined the team as its narrative design director. Cowan worked at Bungie for 13 years, joining the team in 2003. He worked on popular Halo games like Halo 2, Halo 3, Halo 3: ODST, and Halo: Reach. Later in his career, Cowan led the story team on Destiny and Destiny: The Taken King. After Bungie, Cowan spent a decade at ProbablyMonsters, where he was the creative director on Ire: A Prologue. In a post on LinkedIn , Cowan wrote, \"Goi",
-    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/12/HaloGame.png?w=300"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.9,
-  "id": "6fd25a43ab",
-  "creada": "2026-12-17T00:01+00:00",
-  "links": [
-   "https://latam.ign.com/halo-campaign-evolved/115789/halo-methodical-studios-bungie",
-   "https://www.polygon.com/new-halo-game-studio-methodical-games/",
-   "https://www.gamespot.com/articles/halo-2-and-3-veteran-returns-to-franchise-for-next-game-as-halo-studios-boss-leaves/"
-  ]
- },
  "e627d74086": {
   "puntaje": 9.3,
   "titular": "Roblox debuta en los esports internacionales por naciones con RIVALS en la Esports Nations Cup 2027",
@@ -11459,6 +11413,41 @@
   "creada": "2026-12-30T23:16+00:00",
   "links": [
    "https://latam.ign.com/the-witcher-4-1/115949/the-witcher-4-doblaje-latino-argentina"
+  ]
+ },
+ "cdcea2d8c8": {
+  "puntaje": 8.4,
+  "titular": "La guerra de consolas es “teatro” y “casi como la WWE”, según Shawn Layden, exdirectivo de PlayStation",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Nintenderos",
+    "titulo": "La guerra de consolas es “teatro” y “casi como la WWE”, según Shawn Layden, exdirectivo de PlayStation",
+    "link": "https://www.nintenderos.com/2026/12/la-guerra-de-consolas-es-teatro-y-casi-como-la-wwe-segun-shawn-layden-exdirectivo-de-playstation/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-30T23:38+00:00",
+    "resumen": "Declaraciones muy interesantes sobre la industria del videojuego: Shawn Layden, antiguo presidente de Sony Interactive Entertainment Worldwide Studios, ha explicado que las supuestas rivalidades entre Nintendo, Sony y Microsoft son mucho menos intensas de lo que parecen desde fuera. Durante una intervención en el podcast Kit and Krysta, aseguró que los responsables de las tres […]",
+    "imagen": null
+   },
+   {
+    "fuente": "GamesRadar+",
+    "titulo": "Ex-PlayStation boss says console wars were \"theater\" and Sony, Xbox, and Nintendo are \"cordial\"",
+    "link": "https://www.gamesradar.com/games/ex-playstation-boss-says-public-console-wars-were-just-theater-relationships-between-sony-xbox-and-nintendo-are-always-cordial/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-30T17:32+00:00",
+    "resumen": "It's just WWE, really",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/eXESjQp3rquJ72YoCCPJN3-1920-80.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.6,
+  "id": "cdcea2d8c8",
+  "creada": "2026-12-31T00:16+00:00",
+  "links": [
+   "https://www.nintenderos.com/2026/12/la-guerra-de-consolas-es-teatro-y-casi-como-la-wwe-segun-shawn-layden-exdirectivo-de-playstation/",
+   "https://www.gamesradar.com/games/ex-playstation-boss-says-public-console-wars-were-just-theater-relationships-between-sony-xbox-and-nintendo-are-always-cordial/"
   ]
  }
 }
