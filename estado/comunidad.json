@@ -2758,15 +2758,16 @@
    "texto": "Ojalá sea la traducción al español + noticias de la secuela. 🙏🏻",
    "fecha": "2026-12-31T02:47:49+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "respondido",
+   "respuesta": "Ojalá: el parche de junio sumó chino y coreano, pero el español sigue sin llegar. Maehiro todavía no ha dicho qué trae ese contenido de 2027, así que toca esperar 🛡️",
+   "respuesta_id": "18091163093328242",
+   "hecho": "2026-12-31T12:50:28.680907+00:00"
   }
  },
  "resumen": {
-  "respondidas": 0,
-  "nuevos": 0,
-  "spam_oculto": 0,
-  "pendientes": 5,
-  "t": "2026-12-31T12:46:04.853047+00:00"
+  "respondidas": 1,
+  "pendientes": 4,
+  "t": "2026-12-31T12:50:23.112231+00:00"
  },
  "ultima_captura": "2026-12-31T12:46:04.853047+00:00"
 }
