@@ -1,28 +1,4 @@
 {
- "d35facecbd": {
-  "puntaje": 13.6,
-  "titular": "Yamile Gutiérrez advierte sobre las sanciones por promocionar juegos de azar no autorizados en República Dominicana",
-  "motivo": "1 fuente · 1 en las últimas 6 h · bono RD",
-  "fuentes": [
-   {
-    "fuente": "El Pregonero",
-    "titulo": "Yamile Gutiérrez advierte sobre las sanciones por promocionar juegos de azar no autorizados en República Dominicana",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaUtPM0F0T1U2NVUtOHNQUUdBMmktVkhxZWRnYjhtTVpSUHpfYk1hRG9jNlI4Z3ptajJTTVpkLWNvbldGV1dReU5xcTUwbjNnN2hMMUhmeHFRZU0xbktfcnhLdkdzRWJoeGg2U0Nfd2tVTy1EMG4zSTB3T3pJaFpGTjl4bUJuektyeThKUnNJdWFDWnBBYWRUMndVYUhNNk5CV2s1cGZhX1RMWjhDQjU3SXdFOVhpX2NqaWoxb3VGdWprYmYwdnFnd3hUUWJkNk1YTmpKV1dtQ29PUQ?oc=5",
-    "tipo": "google",
-    "idioma": "es",
-    "fecha": "2026-12-17T17:23+00:00",
-    "resumen": "Yamile Gutiérrez advierte sobre las sanciones por promocionar juegos de azar no autorizados en República Dominicana El Pregonero",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 4.4,
-  "id": "d35facecbd",
-  "creada": "2026-12-17T21:46+00:00",
-  "links": [
-   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaUtPM0F0T1U2NVUtOHNQUUdBMmktVkhxZWRnYjhtTVpSUHpfYk1hRG9jNlI4Z3ptajJTTVpkLWNvbldGV1dReU5xcTUwbjNnN2hMMUhmeHFRZU0xbktfcnhLdkdzRWJoeGg2U0Nfd2tVTy1EMG4zSTB3T3pJaFpGTjl4bUJuektyeThKUnNJdWFDWnBBYWRUMndVYUhNNk5CV2s1cGZhX1RMWjhDQjU3SXdFOVhpX2NqaWoxb3VGdWprYmYwdnFnd3hUUWJkNk1YTmpKV1dtQ29PUQ?oc=5"
-  ]
- },
  "b71d039212": {
   "puntaje": 13.3,
   "titular": "Japanese FGC voices frustration with The Game Awards after Bandai Namco and Capcom win zero awards",
@@ -10513,6 +10489,52 @@
   "links": [
    "https://www.nintenderos.com/nintendo-switch-2/dead-island-2-tambien-ha-sido-listado-para-nintendo-switch-2-en-taiwan/",
    "https://www.hobbyconsolas.com/videojuegos/dead-island-2-slitterhead-daran-salto-nintendo-switch-2-dos-juegazos-terror-que-llegaran-hibrida-largo-2027_7079497_0.html"
+  ]
+ },
+ "e890c86ec2": {
+  "puntaje": 8.9,
+  "titular": "Eurogamer: Lo mejor de 2026",
+  "motivo": "3 fuentes · 2 en las últimas 6 h",
+  "fuentes": [
+   {
+    "fuente": "IGN Latinoamérica",
+    "titulo": "Los mejores videojuegos de 2026: los títulos que marcaron el año",
+    "link": "https://latam.ign.com/grand-theft-auto-vi/115946/mejores-juegos-2026-ign",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-30T20:51+00:00",
+    "resumen": "Grandes regresos, nuevas aventuras y propuestas sorprendentes: estos son los juegos que conquistaron y dejaron huella durante 2026. Con el 2026 prácticamente terminado, es de vital importancia reconocer aquellos títulos que nos dejaron incontables horas de diversión, prueba y entretenimiento puro. Se trató de un año inolvidable, desde el terror, la acción, aventura y hasta la nostalgia. Estos juegos destacaron por su calidad, ambición y capacidad para conquistar …",
+    "imagen": "https://sm.ign.com/ign_latam/screenshot/default/mejores-juegos-2026_4pwk.jpg"
+   },
+   {
+    "fuente": "Eurogamer.es",
+    "titulo": "Eurogamer: Lo mejor de 2026",
+    "link": "https://www.eurogamer.es/eurogamer-lo-mejor-de-2026",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-31T17:00+00:00",
+    "resumen": "Como ya es tradición vamos a terminar el año echando la vista atrás para escoger lo que más nos ha gustado de 2026, otros memorables doce meses en los que hemos jugado a montones de fantásticos videojuegos, abarcando desde grandes producciones triple A hasta intimistas proyectos independientes, y los miembros de la redacción de Eurogamer.es nos hemos reunido para escoger nuestros tres títulos favoritos a nivel personal del año que acabamos de dejar atrás. Leer más",
+    "imagen": "https://assetsio.gnwcdn.com/EG26_EOY_Header_General.png?width=690&quality=85&format=jpg&auto=webp"
+   },
+   {
+    "fuente": "Polygon",
+    "titulo": "The Video Games We Played the Most in 2026",
+    "link": "https://www.polygon.com/most-played-video-games-2026-hours/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2026-12-31T22:00+00:00",
+    "resumen": "They might not all be the newest games out there, but these are the ones we truly could not get enough of in 2026",
+    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-gt-6-cal-and-jaosn-playing-games-2.jpeg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.3,
+  "id": "e890c86ec2",
+  "creada": "2026-12-31T22:16+00:00",
+  "links": [
+   "https://latam.ign.com/grand-theft-auto-vi/115946/mejores-juegos-2026-ign",
+   "https://www.eurogamer.es/eurogamer-lo-mejor-de-2026",
+   "https://www.polygon.com/most-played-video-games-2026-hours/"
   ]
  }
 }
