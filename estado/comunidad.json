@@ -2772,12 +2772,24 @@
    "fecha": "2027-01-01T00:01:19+0000",
    "padre": "",
    "estado": "nuevo"
+  },
+  "18115874368900451": {
+   "post": "17945610006404315",
+   "post_link": "https://www.instagram.com/p/DhoaddPG4My/",
+   "post_texto": "¡Arranca el año con nuevos juegos! PlayStation Plus confirmó los títulos que llegan este enero a tu biblioteca.",
+   "usuario": "_ashmendxz",
+   "texto": "@hamiltonmichaelezra anotame",
+   "fecha": "2027-01-01T05:40:46+0000",
+   "padre": "18151311781505411",
+   "estado": "nuevo"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "pendientes": 5,
-  "t": "2027-01-01T05:31:02.428525+00:00"
+  "nuevos": 1,
+  "spam_oculto": 0,
+  "pendientes": 6,
+  "t": "2027-01-01T05:47:05.308108+00:00"
  },
- "ultima_captura": "2027-01-01T04:46:07.790605+00:00"
+ "ultima_captura": "2027-01-01T05:47:05.308108+00:00"
 }
