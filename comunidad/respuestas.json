@@ -8,34 +8,6 @@
    "tipo": "Elogio"
   },
   {
-   "id": "18086631740370155",
-   "accion": "responder",
-   "texto": "El crossover con Zenless Zone Zero llegó con todo: Astra Yao gratis y Ellen por gacha. ¿Te animas a tirar por Ellen? ✨",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
-   "id": "18104105228426350",
-   "accion": "responder",
-   "texto": "En el cierre de la Gran Final contra Zapata fue con Little Mac: ese último stock selló el 3-1 🥊",
-   "aprobada": true,
-   "tipo": "Pregunta"
-  },
-  {
-   "id": "18102062309676192",
-   "accion": "responder",
-   "texto": "Por eso la LCK dijo que su prioridad es mantener al roster y al cuerpo técnico. Con Kanavi y Doran recién llegados, ¿crees que esto les pese en 2027?",
-   "aprobada": true,
-   "tipo": "Debate"
-  },
-  {
-   "id": "18081558311752064",
-   "accion": "responder",
-   "texto": "Invicto todo el día y con un 3-2 a Bryan-D en la Gran Final: difícil discutirlo 🏆",
-   "aprobada": true,
-   "tipo": "Elogio"
-  },
-  {
    "id": "18104324306442507",
    "accion": "responder",
    "texto": "😂 Ese es el gran reto: Pearl Abyss todavía no ha dado datos de rendimiento de la versión de Switch 2. ¿Lo jugarías ahí o prefieres otra plataforma?",
@@ -62,6 +34,20 @@
    "texto": "Ojalá: el parche de junio sumó chino y coreano, pero el español sigue sin llegar. Maehiro todavía no ha dicho qué trae ese contenido de 2027, así que toca esperar 🛡️",
    "aprobada": true,
    "tipo": "Debate"
+  },
+  {
+   "id": "18151311781505411",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Entre usuarios"
+  },
+  {
+   "id": "18115874368900451",
+   "accion": "ignorar",
+   "texto": "",
+   "aprobada": true,
+   "tipo": "Entre usuarios"
   }
  ]
 }
