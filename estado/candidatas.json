@@ -9249,5 +9249,40 @@
   "links": [
    "https://www.videogameschronicle.com/features/clockwork-revolution-has-more-riding-on-it-than-developer-inxile-may-have-hoped/"
   ]
+ },
+ "462133bfab": {
+  "puntaje": 8.4,
+  "titular": "Nintendo Switch 2 arranca 2027 con dos lanzamientos perfectos para desconectar",
+  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Nintenderos",
+    "titulo": "Conoce los 10 juegos de Nintendo Switch 2 mejor valorados de 2026 en Metacritic",
+    "link": "https://www.nintenderos.com/nintendo-switch-2/conoce-los-10-juegos-de-nintendo-switch-2-mejor-valorados-de-2026-en-metacritic/",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2027-01-01T20:11+00:00",
+    "resumen": "En 2026 recibimos algunos de los mejores juegos de Nintendo Switch y también de Nintendo Switch 2, pero hay otros juegos que no se han colado en estas listas. Metacritic ha publicado su lista de los diez videojuegos mejor valorados en la consola Nintendo Switch 2 de 2026, elaborada a partir de las puntuaciones de […]",
+    "imagen": null
+   },
+   {
+    "fuente": "IGN España",
+    "titulo": "Nintendo Switch 2 arranca 2027 con dos lanzamientos perfectos para desconectar",
+    "link": "https://es.ign.com/switch-2-/236935/nintendo-switch-2-arranca-2027-con-dos-lanzamientos-perfectos-para-desconectar",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2026-12-31T13:30+00:00",
+    "resumen": "Ve calentando Si tienes una Nintendo Switch 2 en tus manos y las aventuras cozy son tu debilidad, la noticia de hoy te interesa. Ahora sabemos que dos grandes títulos darán el salto a la consola dentro de poco. El primero es Slime Rancher 2 , de la desarrolladora Monomi Park. Este …",
+    "imagen": "https://sm.ign.com/ign_es/screenshot/default/sin-titulo-1_urs8.jpg"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.6,
+  "id": "462133bfab",
+  "creada": "2027-01-01T20:45+00:00",
+  "links": [
+   "https://www.nintenderos.com/nintendo-switch-2/conoce-los-10-juegos-de-nintendo-switch-2-mejor-valorados-de-2026-en-metacritic/",
+   "https://es.ign.com/switch-2-/236935/nintendo-switch-2-arranca-2027-con-dos-lanzamientos-perfectos-para-desconectar"
+  ]
  }
 }
