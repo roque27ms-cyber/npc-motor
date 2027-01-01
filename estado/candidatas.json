@@ -1,109 +1,4 @@
 {
- "1be78fe989": {
-  "puntaje": 12.1,
-  "titular": "Sony Isn’t “Aggressively” Pursuing the PlayStation 6, Says CEO",
-  "motivo": "2 fuentes · 1 en las últimas 6 h · fuente oficial · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "This Week in Videogames",
-    "titulo": "Sony Isn’t “Aggressively” Pursuing the PlayStation 6, Says CEO",
-    "link": "https://thisweekinvideogames.com/news/sony-isnt-aggressively-pursuing-the-playstation-6-says-ceo/",
-    "tipo": "primaria",
-    "idioma": "en",
-    "fecha": "2026-12-18T09:58+00:00",
-    "resumen": "Sony CEO Hiroko Totoki said the company needs to \"think about how to drive further growth in unit sales\" for the PS5 The post Sony Isn’t “Aggressively” Pursuing the PlayStation 6, Says CEO appeared first on This Week in Videogames - TWIV .",
-    "imagen": null
-   },
-   {
-    "fuente": "Destructoid",
-    "titulo": "Sony thinks it doesn’t have to ‘push a generational transition aggressively’ and move to the PS6 just yet",
-    "link": "https://www.destructoid.com/sony-does-not-want-to-rush-ps6/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-17T20:21+00:00",
-    "resumen": "No rush. The post Sony thinks it doesn’t have to ‘push a generational transition aggressively’ and move to the PS6 just yet appeared first on Destructoid .",
-    "imagen": null
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 1.4,
-  "id": "1be78fe989",
-  "creada": "2026-12-18T11:24+00:00",
-  "links": [
-   "https://thisweekinvideogames.com/news/sony-isnt-aggressively-pursuing-the-playstation-6-says-ceo/",
-   "https://www.destructoid.com/sony-does-not-want-to-rush-ps6/"
-  ]
- },
- "c358ce1a53": {
-  "puntaje": 10.0,
-  "titular": "Palworld Has Been Indefinitely Removed from the Epic Games Store Ahead of Fortnite Collab",
-  "motivo": "2 fuentes · 2 en las últimas 6 h · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Polygon",
-    "titulo": "Palworld Has Been Indefinitely Removed from the Epic Games Store Ahead of Fortnite Collab",
-    "link": "https://www.polygon.com/palworld-epic-games-store-removed-fortnite-skin-delayed/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-18T10:44+00:00",
-    "resumen": "Just a few hours before the Palworld x Fortnite collab was supposed to drop, the game was removed from the Epic Games Store, seemingly out of nowhere.",
-    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/palworld.jpg"
-   },
-   {
-    "fuente": "GamesRadar+",
-    "titulo": "Epic admits \"we messed something up\" as Palworld is pulled from store, canceling Fortnite crossover",
-    "link": "https://www.gamesradar.com/games/fortnite/epic-admits-we-messed-something-up-as-palworld-is-pulled-from-store-3-days-after-launch-canceling-fortnite-crossover-last-minute-in-the-process/",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-18T11:20+00:00",
-    "resumen": "\"Palworld will return to the Epic Games Store soon,\" however",
-    "imagen": "https://cdn.mos.cms.futurecdn.net/7maZGTkbtbJXnmxUx2qUo8-1920-80.jpg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.1,
-  "id": "c358ce1a53",
-  "creada": "2026-12-18T11:24+00:00",
-  "links": [
-   "https://www.polygon.com/palworld-epic-games-store-removed-fortnite-skin-delayed/",
-   "https://www.gamesradar.com/games/fortnite/epic-admits-we-messed-something-up-as-palworld-is-pulled-from-store-3-days-after-launch-canceling-fortnite-crossover-last-minute-in-the-process/"
-  ]
- },
- "724a3e05ab": {
-  "puntaje": 8.4,
-  "titular": "Sony quiere reemplazar trabajadores y mitigar gastos con la inteligencia artificial",
-  "motivo": "2 fuentes · 1 en las últimas 6 h · bono Franquicia grande",
-  "fuentes": [
-   {
-    "fuente": "Vandal",
-    "titulo": "Sony quiere reemplazar trabajadores y mitigar gastos con la inteligencia artificial",
-    "link": "https://vandal.elespanol.com/noticia/2026352014/sony-quiere-reemplazar-trabajadores-y-mitigar-gastos-con-la-inteligencia-artificial/",
-    "tipo": "medio",
-    "idioma": "es",
-    "fecha": "2026-12-18T10:40+00:00",
-    "resumen": "Hiroki Totoki, presidente y director ejecutivo de Sony, anticipa el uso de IA generativa en el negocio de PlayStation, aunque reconoce que deben crear 'algo especial' para destacar. Sony ve una oportunidad en la inteligencia artificial generativa para reemplazar trabajadores y reducir costes en el negocio de PlayStation. Con todo, la empresa fabricante de PS5 señala que actualmente hay muchos contenidos , también videojuegos, por lo que reconocen que deben crear algo \"especial\" para destacar entre tanta oferta. La observación procede de Hiroki Totoki, presidente y director ejecutivo de Sony. L",
-    "imagen": "https://media.vandal.net/m/12-2026/18/2026121811402618_1.jpg"
-   },
-   {
-    "fuente": "Kotaku",
-    "titulo": "Sony CEO Says AI May ‘Reduce Costs,’ But The Company Won’t Rely On The Tech As It’s Not ‘Distinctive’ And ‘There’s Already More Than Enough Content’",
-    "link": "https://kotaku.com/sony-ceo-says-ai-may-reduce-costs-but-the-company-wont-rely-on-the-tech-as-its-not-distinctive-and-theres-already-more-than-enough-content-2001010376",
-    "tipo": "medio",
-    "idioma": "en",
-    "fecha": "2026-12-17T20:45+00:00",
-    "resumen": "Hiroki Totoki doesn't seem concerned that AI will 'disrupt' creative industries in the future, as there's already 'an enormous amount of music, games, films, and shows out there'",
-    "imagen": "https://kotaku.com/app/uploads/2026/12/Hiroki-Totoki-via-Getty-Image.jpg"
-   }
-  ],
-  "solo_japon": false,
-  "ultima_hora": 0.7,
-  "id": "724a3e05ab",
-  "creada": "2026-12-18T11:24+00:00",
-  "links": [
-   "https://vandal.elespanol.com/noticia/2026352014/sony-quiere-reemplazar-trabajadores-y-mitigar-gastos-con-la-inteligencia-artificial/",
-   "https://kotaku.com/sony-ceo-says-ai-may-reduce-costs-but-the-company-wont-rely-on-the-tech-as-its-not-distinctive-and-theres-already-more-than-enough-content-2001010376"
-  ]
- },
  "d4e55bf5d0": {
   "puntaje": 13.7,
   "titular": "República Dominicana clasifica por primera vez a unos Juegos Panamericanos sus dos equipos de voleibol de playa el masculino y el femenino",
@@ -10281,6 +10176,63 @@
   "creada": "2027-01-01T10:55+00:00",
   "links": [
    "https://www.nintenderos.com/2027/01/nuevo-regalo-especial-en-pokemon-champions-ya-disponible-para-celebrar-el-2027/"
+  ]
+ },
+ "bf91c66680": {
+  "puntaje": 16.9,
+  "titular": "Próximos lanzamientos de videojuegos en 2027: los más esperados",
+  "motivo": "4 fuentes · 4 en las últimas 6 h · bono Franquicia grande",
+  "fuentes": [
+   {
+    "fuente": "Vida Extra",
+    "titulo": "Próximos lanzamientos de videojuegos en 2027: los más esperados",
+    "link": "https://www.vidaextra.com/industria/proximos-lanzamientos-videojuegos-2027-esperados",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2027-01-01T11:32+00:00",
+    "resumen": "Se acaba de producir el reseteo anual. 2027 arranca y trae consigo una ingente cantidad de lanzamientos que prometen tenernos enganchados durante muchísimas horas. Puede que no volvamos a vivir la histeria colectiva que fue Grand Theft Auto VI , pero eso no implica una ausencia total de sorpresas. De hecho, todo lo contrario. Hay material muy prometedor. Al igual que hicimos en 2026, hemos preparado un artículo para mostrarte los lanzamientos más destacados de 2027. Es importante que tengas en cuenta que esta lista no contiene todos los lanzamientos del año y que se irá actualizando cada poco ",
+    "imagen": "https://i.blogs.es/be65b6/metro/1024_2000.jpeg"
+   },
+   {
+    "fuente": "Hobby Consolas",
+    "titulo": "Los 106 juegos más esperados de 2027: los lanzamientos más potentes con fecha confirmada",
+    "link": "https://www.hobbyconsolas.com/videojuegos/los-106-juegos-mas-esperados-2027-los-lanzamientos-mas-potentes-con-fecha-confirmada_7074145_0.html",
+    "tipo": "medio",
+    "idioma": "es",
+    "fecha": "2027-01-01T07:00+00:00",
+    "resumen": "Estos son los videojuegos más esperados de 2027 para PS5, Xbox Series X|S, Nintendo Switch 2 y PC.",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/30/6b34dcb1877413-72857450.jpeg"
+   },
+   {
+    "fuente": "Polygon",
+    "titulo": "The 50 Most Anticipated Games of 2027",
+    "link": "https://www.polygon.com/most-anticipated-games-2027/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2027-01-01T11:00+00:00",
+    "resumen": "The most anticipated games of 2027 include new AAA hits like God of War Laufey and FF7 Revelation in addition to plenty of breakout indies.",
+    "imagen": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fable-key-art-79ae275c0bbdd48876f07a89c69ee792.jpg"
+   },
+   {
+    "fuente": "GameSpot",
+    "titulo": "The Biggest New Game Releases Of January 2027",
+    "link": "https://www.gamespot.com/articles/the-biggest-new-game-releases-of-january-2027/",
+    "tipo": "medio",
+    "idioma": "en",
+    "fecha": "2027-01-01T09:00+00:00",
+    "resumen": "It's the start of a new year, and typically, January is a sparse month when it comes to new releases. With the festive dust settling and a number of big games lined up for February and March releases, this is the month for smaller titles to shine before things get hectic. That doesn't mean that there aren't any big games arriving, but if there's one trend that you'll spot below, it's that publishers are banking on nostalgia to attract audiences in January. Between a reimagining of Danganronpa 2 with a completely new killing-game scenario, the revival of a Sega Saturn classic, and the return of",
+    "imagen": "https://www.gamespot.com/wp-content/uploads/2026/12/January-2027-games.jpg?w=300"
+   }
+  ],
+  "solo_japon": false,
+  "ultima_hora": 0.2,
+  "id": "bf91c66680",
+  "creada": "2027-01-01T11:46+00:00",
+  "links": [
+   "https://www.vidaextra.com/industria/proximos-lanzamientos-videojuegos-2027-esperados",
+   "https://www.hobbyconsolas.com/videojuegos/los-106-juegos-mas-esperados-2027-los-lanzamientos-mas-potentes-con-fecha-confirmada_7074145_0.html",
+   "https://www.polygon.com/most-anticipated-games-2027/",
+   "https://www.gamespot.com/articles/the-biggest-new-game-releases-of-january-2027/"
   ]
  }
 }
