@@ -2771,7 +2771,7 @@
    "texto": "Busco coro para jugar",
    "fecha": "2027-01-01T00:01:19+0000",
    "padre": "",
-   "estado": "nuevo"
+   "estado": "ignorado"
   },
   "18115874368900451": {
    "post": "17945610006404315",
@@ -2781,15 +2781,13 @@
    "texto": "@hamiltonmichaelezra anotame",
    "fecha": "2027-01-01T05:40:46+0000",
    "padre": "18151311781505411",
-   "estado": "nuevo"
+   "estado": "ignorado"
   }
  },
  "resumen": {
   "respondidas": 0,
-  "nuevos": 0,
-  "spam_oculto": 0,
-  "pendientes": 6,
-  "t": "2027-01-01T12:46:49.718155+00:00"
+  "pendientes": 4,
+  "t": "2027-01-01T12:49:42.622405+00:00"
  },
  "ultima_captura": "2027-01-01T12:46:49.718155+00:00"
 }
